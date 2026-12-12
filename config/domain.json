@@ -10,7 +10,7 @@
   "repo": "yavuzuf/ib-dach-business-pulse-feed",
   "branch": "main",
   "workflowName": "Update IB DACH Business Pulse Feed",
-  "audience": "international higher education and German-language economics and business studies in Germany and Switzerland",
+  "audience": "student-admissions and higher-education advisory (advising an International Baccalaureate graduate who plans to study German-language Economics and Business degrees in Germany and Switzerland). Prioritise items that directly affect such a student: university admissions and IB recognition, numerus clausus, tuition and living costs, scholarships, visas and residence, housing, German-language requirements, university and research developments, and the graduate labour market in Germany and Switzerland. Treat general corporate, consumer, aviation or cybersecurity news as low priority and select it only if fewer than the required number of study-relevant items exist. For 'action', give a concrete next step for the student or their family, not for a company. Write as an advisor, even though the briefing goes to a decision-maker",
   "cve": { "enabled": false },
   "categories": [
     { "name": "Study & Campus", "color": "sky", "icon": "building" },
@@ -36,19 +36,16 @@
 
     { "category": "International Students", "subTag": "Global Mobility", "name": "The PIE News", "type": "Independent", "url": "https://thepienews.com/feed/" },
 
-    { "category": "Germany Economy", "subTag": "Economic Research", "name": "ifo Institut", "type": "Vendor", "url": "https://www.ifo.de/rss.xml" },
+    { "category": "Germany Economy", "subTag": "Economic Research", "name": "ifo Institut", "type": "Vendor", "url": "https://www.ifo.de/pressemitteilungen/rss.xml" },
     { "category": "Germany Economy", "subTag": "Economy", "name": "ZEIT Wirtschaft", "type": "Independent", "url": "https://newsfeed.zeit.de/wirtschaft/index" },
     { "category": "Germany Economy", "subTag": "Economy", "name": "Tagesschau Wirtschaft", "type": "Independent", "url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml" },
     { "category": "Germany Economy", "subTag": "Business", "name": "FAZ Wirtschaft", "type": "Independent", "url": "https://www.faz.net/rss/aktuell/wirtschaft/" },
-    { "category": "Germany Economy", "subTag": "Business", "name": "SPIEGEL Wirtschaft", "type": "Independent", "url": "https://www.spiegel.de/wirtschaft/index.rss" },
 
     { "category": "Swiss Economy", "subTag": "Economy", "name": "NZZ Wirtschaft", "type": "Independent", "url": "https://www.nzz.ch/wirtschaft.rss" },
     { "category": "Swiss Economy", "subTag": "Business", "name": "Blick Wirtschaft", "type": "Independent", "url": "https://www.blick.ch/wirtschaft/rss.xml" },
 
     { "category": "Europe & Markets", "subTag": "Central Bank", "name": "ECB Press", "type": "Vendor", "url": "https://www.ecb.europa.eu/rss/press.xml" },
     { "category": "Europe & Markets", "subTag": "Markets", "name": "Deutschlandfunk Wirtschaft", "type": "Independent", "url": "https://www.deutschlandfunk.de/wirtschaft-106.rss" },
-    { "category": "Europe & Markets", "subTag": "Markets", "name": "SZ Wirtschaft", "type": "Independent", "url": "https://rss.sueddeutsche.de/rss/Wirtschaft" },
-    { "category": "Europe & Markets", "subTag": "Markets", "name": "WELT Wirtschaft", "type": "Independent", "url": "https://www.welt.de/feeds/section/wirtschaft.rss" },
     { "category": "Europe & Markets", "subTag": "International", "name": "NZZ International", "type": "Independent", "url": "https://www.nzz.ch/international.rss" },
 
     { "category": "Life in Germany", "subTag": "Expat Life", "name": "The Local Germany", "type": "Independent", "url": "https://www.thelocal.de/feed" },
@@ -89,8 +86,7 @@
         { "name": "ECB", "type": "Vendor", "url": "https://www.ecb.europa.eu/" },
         { "name": "ZEIT Wirtschaft", "type": "Independent", "url": "https://www.zeit.de/wirtschaft" },
         { "name": "NZZ Wirtschaft", "type": "Independent", "url": "https://www.nzz.ch/wirtschaft" },
-        { "name": "Blick Wirtschaft", "type": "Independent", "url": "https://www.blick.ch/wirtschaft/" },
-        { "name": "SZ Wirtschaft", "type": "Independent", "url": "https://www.sueddeutsche.de/wirtschaft" }
+        { "name": "Blick Wirtschaft", "type": "Independent", "url": "https://www.blick.ch/wirtschaft/" }
       ]
     },
     {

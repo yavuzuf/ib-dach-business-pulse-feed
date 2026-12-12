@@ -11,7 +11,7 @@ window.PULSE_CONFIG = {
   "repo": "yavuzuf/ib-dach-business-pulse-feed",
   "branch": "main",
   "workflowName": "Update IB DACH Business Pulse Feed",
-  "audience": "international higher education and German-language economics and business studies in Germany and Switzerland",
+  "audience": "student-admissions and higher-education advisory (advising an International Baccalaureate graduate who plans to study German-language Economics and Business degrees in Germany and Switzerland). Prioritise items that directly affect such a student: university admissions and IB recognition, numerus clausus, tuition and living costs, scholarships, visas and residence, housing, German-language requirements, university and research developments, and the graduate labour market in Germany and Switzerland. Treat general corporate, consumer, aviation or cybersecurity news as low priority and select it only if fewer than the required number of study-relevant items exist. For 'action', give a concrete next step for the student or their family, not for a company. Write as an advisor, even though the briefing goes to a decision-maker",
   "categories": [
     {
       "name": "Study & Campus",
@@ -159,11 +159,6 @@ window.PULSE_CONFIG = {
           "name": "Blick Wirtschaft",
           "type": "Independent",
           "url": "https://www.blick.ch/wirtschaft/"
-        },
-        {
-          "name": "SZ Wirtschaft",
-          "type": "Independent",
-          "url": "https://www.sueddeutsche.de/wirtschaft"
         }
       ]
     },
