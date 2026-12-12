@@ -1,0 +1,75 @@
+.github/workflows/update-feed.yml
+  s_3d9a47d5b1caea::t_b406c80d922946 1-68
+.gitignore
+  s_3d9a47d5b1caea::t_454522f9b0b37e 1-3
+README.md
+  s_3d9a47d5b1caea::t_bb7caed3925aa6 1-39
+assets/app.js
+  s_3d9a47d5b1caea::t_10b944d268a205 1-782
+assets/config.js
+  s_3d9a47d5b1caea::t_c06bb269f373bb 1-199
+assets/styles.css
+  s_3d9a47d5b1caea::t_b1c4a004aebfa0 1-34
+assets/tailwind.css
+  s_3d9a47d5b1caea::t_2a08ac2995547b 1
+assets/tailwind.input.css
+  s_3d9a47d5b1caea::t_89115d43998bd4 1-3
+config/domain.json
+  s_3d9a47d5b1caea::t_5b6afd5fc1655f 1-106
+data/health.json
+  s_3d9a47d5b1caea::t_59e238feb70341 1-180
+data/news.json
+  s_3d9a47d5b1caea::t_741ee2c58507be 1-2594
+data/overrides.json
+  s_3d9a47d5b1caea::t_132461bea01cd3 1
+dist/index.html
+  s_3d9a47d5b1caea::t_731b02262d1c58 1-1308
+index.html
+  s_3d9a47d5b1caea::t_5b0ddcee25fd9d 1-285
+package-lock.json
+  s_3d9a47d5b1caea::t_240d2a340caac9 1-1008
+package.json
+  s_3d9a47d5b1caea::t_17b804d3314c51 1-12
+schema/news.schema.json
+  s_3d9a47d5b1caea::t_abaf8cfb1bf852 1-28
+scripts/build.js
+  s_3d9a47d5b1caea::t_9463077d1aeee0 1-29
+scripts/check_feeds.py
+  s_3d9a47d5b1caea::t_3edefe0536deca 1-74
+scripts/domain_map.py
+  s_3d9a47d5b1caea::t_47a53c54c11993 1-29
+scripts/fetch_infra_news.py
+  s_3d9a47d5b1caea::t_b0da7b8b8a0e28 1-523
+scripts/generate_summary.py
+  s_3d9a47d5b1caea::t_7667a825dc1c5a 1-233
+scripts/init_topic.py
+  s_3d9a47d5b1caea::t_bfeb3cd302e58f 1-142
+scripts/pulse_config.py
+  s_3d9a47d5b1caea::t_fcbfd56cbee8c6 1-95
+scripts/validate_feed.py
+  s_3d9a47d5b1caea::t_0953c0559a24e9 1-63
+tailwind.config.js
+  s_3d9a47d5b1caea::t_7dc81540fa9fc7 1-13
+tests/test_collector.py
+  s_3d9a47d5b1caea::t_fc52e9005988cf 1-132
+tests/test_config.py
+  s_3d9a47d5b1caea::t_aea9064fe914a6 1-94
+tests/test_summary.py
+  s_3d9a47d5b1caea::t_87ac8bffcc49f3 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7e8db649babf3bc482b7c2f1435c658c2760191d",
+  "prompts": {},
+  "sessions": {
+    "s_3d9a47d5b1caea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_3d9a47d5b1caea",
+        "model": "unknown"
+      },
+      "human_author": "UFUK YAVUZ <TCUYAVUZ@turkcell.entp.tgc>"
+    }
+  }
+}
