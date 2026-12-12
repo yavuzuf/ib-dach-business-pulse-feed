@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InfraPulse Ops Intelligence Dashboard — 14 InfraOps Domains (CVSS &gt; 8.0)</title>
+  <link rel="stylesheet" href="assets/tailwind.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="min-h-screen noc-grid antialiased selection:bg-sky-500/30 selection:text-sky-200 flex flex-col">
+
+  <!-- Top Command Bar with Google Sites Safe-Area Header Padding -->
+  <header class="sticky top-0 z-30 border-b border-slate-800/90 bg-slate-950/95 backdrop-blur-md safe-top">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <!-- Brand & Live Feed Status -->
+        <div class="flex items-center gap-3.5">
+          <div class="h-10 w-10 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 data-cfg="name" class="text-lg sm:text-xl font-bold tracking-tight text-white">InfraPulse Ops Intelligence</h1>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span data-cfg="badge">14 DOMAINS · CVSS &gt; 8.0</span>
+              </span>
+              <span id="feedSyncBadge" role="status" aria-live="polite" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-slate-800/90 text-slate-300 border border-slate-700/80">
+                CONNECTING...
+              </span>
+            </div>
+            <p data-cfg="tagline" class="text-xs text-slate-400 mt-0.5">Live GitHub Feed · DB, Cloud, Containers, MW, OS, Security, Hardware, AI, DC, Storage, Net, O11y, Backup/DR &amp; IaC</p>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="syncNowBtn" onclick="loadDailyFeed(true)"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium bg-slate-900 hover:bg-slate-800 text-emerald-300 border border-emerald-500/30 transition"
+            title="Fetch the latest JSON feed from GitHub">
+            <svg id="syncIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>Sync Feed</span>
+          </button>
+
+          <button id="cvssOnlyBtn" data-cve-only onclick="toggleCvssOnly()"
+            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-semibold bg-rose-950/50 hover:bg-rose-900/60 text-rose-300 border border-rose-500/40 transition">
+            <svg class="w-4 h-4 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+            <span data-cfg="cvssBtn">CVSS &gt; 8.0 CVEs Only</span>
+          </button>
+
+          <button id="toggleWatchlistBtn" onclick="toggleWatchlistView()"
+            class="inline-flex items-center gap-2 px-3 py-2 rounded-lg text-xs font-medium bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+            </svg>
+            <span>Ops Watchlist</span>
+            <span id="watchlistCountBadge" class="px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 font-mono">0</span>
+          </button>
+
+          <button onclick="exportWatchlistMarkdown()"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700/80 transition"
+            title="Download saved watchlist or filtered items as Markdown">
+            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+            <span>Export .MD</span>
+          </button>
+
+          <button onclick="openSourcesModal()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-sky-600 hover:bg-sky-500 text-white shadow-sm shadow-sky-900/50 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+            </svg>
+            <span>Trusted Sources</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- AI Executive Summary (data/summary.json, generated by the workflow) -->
+    <section id="execSummary" aria-labelledby="execSummaryTitle" class="hidden rounded-xl bg-slate-900/90 border border-sky-500/30 p-4 sm:p-5">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <h2 id="execSummaryTitle" class="text-sm font-bold text-white uppercase tracking-wider">Executive Summary</h2>
+        <span id="execSummaryMeta" class="text-[11px] font-mono text-slate-400"></span>
+      </div>
+      <ul id="execSummaryList" class="grid grid-cols-1 lg:grid-cols-2 gap-3"></ul>
+    </section>
+
+    <!-- Metrics Strip -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+      <div class="rounded-xl bg-slate-900/85 border border-slate-800 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-medium text-slate-400 uppercase tracking-wider">Tracked Advisories</p>
+          <p id="metricTotal" class="text-2xl font-bold text-white font-mono mt-1">0</p>
+        </div>
+        <div class="h-10 w-10 rounded-lg bg-slate-800/80 flex items-center justify-center text-sky-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+      </div>
+
+      <div data-cve-only class="rounded-xl bg-slate-900/85 border border-rose-950/80 p-4 flex items-center justify-between">
+        <div>
+          <p data-cfg="cvssAlerts" class="text-xs font-medium text-rose-300/80 uppercase tracking-wider">CVSS &gt; 8.0 Alerts</p>
+          <p id="metricCritical" class="text-2xl font-bold text-rose-400 font-mono mt-1">0</p>
+        </div>
+        <div class="h-10 w-10 rounded-lg bg-rose-500/10 border border-rose-500/20 flex items-center justify-center text-rose-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+        </div>
+      </div>
+
+      <div data-cve-only class="rounded-xl bg-slate-900/85 border border-amber-950/70 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-medium text-amber-300/80 uppercase tracking-wider">Active Exploits (KEV)</p>
+          <p id="metricKev" class="text-2xl font-bold text-amber-400 font-mono mt-1">0</p>
+        </div>
+        <div class="h-10 w-10 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+      </div>
+
+      <div class="rounded-xl bg-slate-900/85 border border-indigo-950/70 p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs font-medium text-indigo-300/80 uppercase tracking-wider">New · Last 2 Days</p>
+          <p id="metricNew" class="text-2xl font-bold text-indigo-400 font-mono mt-1">0</p>
+        </div>
+        <div class="h-10 w-10 rounded-lg bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Level Breakdown -->
+    <section aria-label="Impact level breakdown" class="grid grid-cols-2 lg:grid-cols-4 gap-3.5" id="impactStrip"></section>
+
+    <!-- Controls & Filtering Bar -->
+    <section class="rounded-xl bg-slate-900/90 border border-slate-800 p-4 space-y-4">
+      <!-- Domain Category Tabs (All 14 Disciplines) -->
+      <div class="flex flex-wrap items-center gap-1.5" id="categoryTabs"></div>
+
+      <!-- Search + Severity + Source Type + Date Range -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+        <div class="md:col-span-4 relative">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input id="searchInput" type="search" aria-label="Search advisories" placeholder="Search CVE IDs, CVSS scores, Oracle, RHEL, OpenShift, PQC..."
+            class="w-full pl-10 pr-4 py-2 rounded-lg bg-slate-950 border border-slate-700/80 text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" />
+        </div>
+
+        <div class="md:col-span-3">
+          <select id="severityFilter" aria-label="Filter by impact level" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700/80 text-sm text-slate-200 focus:outline-none focus:border-sky-500">
+            <option value="All">All Impact Levels</option>
+            <option id="critPatchOption" data-cve-only value="Critical Patch">Critical Patch (CVSS &gt; 8.0)</option>
+            <option value="Major Release">Major Release</option>
+            <option value="Feature Update">Feature Update</option>
+            <option value="Industry Trend">Industry Trend</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-3">
+          <select id="sourceTypeFilter" aria-label="Filter by source type" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700/80 text-sm text-slate-200 focus:outline-none focus:border-sky-500">
+            <option value="All">All Source Types</option>
+            <option value="Vendor">Official Vendor Engineering</option>
+            <option value="Independent">Independent Tech Journalism</option>
+          </select>
+        </div>
+
+        <div class="md:col-span-2">
+          <select id="dateRangeFilter" aria-label="Filter by date range" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700/80 text-sm text-slate-200 focus:outline-none focus:border-sky-500">
+            <option value="All">All Dates</option>
+            <option value="1">Last 1 Day</option>
+            <option value="7">Last 7 Days</option>
+            <option value="30">Last 30 Days</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Quick-Filter Tech Stack Pills -->
+      <div class="flex flex-wrap items-center gap-2 pt-1 border-t border-slate-800/80">
+        <span class="text-xs font-mono text-slate-400 mr-1">STACK TAGS:</span>
+        <div id="techPills" class="flex flex-wrap gap-1.5"></div>
+        <button id="resetFiltersBtn" onclick="resetFilters()" class="ml-auto text-xs text-sky-400 hover:text-sky-300 font-medium hidden">
+          Reset Filters
+        </button>
+      </div>
+    </section>
+
+    <!-- Active Filter Notice -->
+    <div id="activeStatusBanner" class="hidden rounded-lg bg-slate-900/90 border border-slate-700/80 px-4 py-2.5 flex items-center justify-between text-xs text-slate-200">
+      <span id="activeStatusText">Showing filtered advisories</span>
+      <button onclick="resetFilters()" class="underline font-semibold text-sky-400 hover:text-sky-300">Show All Advisories</button>
+    </div>
+
+    <!-- Loading Skeleton State -->
+    <section id="loadingState" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
+      <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-5 space-y-3 animate-pulse">
+        <div class="h-4 w-1/3 bg-slate-800 rounded"></div>
+        <div class="h-5 w-4/5 bg-slate-800 rounded"></div>
+        <div class="h-16 w-full bg-slate-800/70 rounded"></div>
+      </div>
+      <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-5 space-y-3 animate-pulse">
+        <div class="h-4 w-1/3 bg-slate-800 rounded"></div>
+        <div class="h-5 w-4/5 bg-slate-800 rounded"></div>
+        <div class="h-16 w-full bg-slate-800/70 rounded"></div>
+      </div>
+      <div class="rounded-xl bg-slate-900/70 border border-slate-800 p-5 space-y-3 animate-pulse">
+        <div class="h-4 w-1/3 bg-slate-800 rounded"></div>
+        <div class="h-5 w-4/5 bg-slate-800 rounded"></div>
+        <div class="h-16 w-full bg-slate-800/70 rounded"></div>
+      </div>
+    </section>
+
+    <!-- News Feed Grid -->
+    <section id="newsGrid" class="hidden grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5"></section>
+    <p id="resultsStatus" class="sr-only" aria-live="polite"></p>
+
+    <div id="loadMoreWrap" class="hidden flex justify-center">
+      <button type="button" onclick="showMore()"
+        class="px-5 py-2.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700 transition">
+        <span id="loadMoreLabel">Show more</span>
+      </button>
+    </div>
+
+    <!-- Empty / Feed Error State -->
+    <div id="emptyState" class="hidden rounded-xl bg-slate-900/70 border border-slate-800 p-12 text-center space-y-3">
+      <p id="emptyStateTitle" class="text-base font-semibold text-slate-200">No infrastructure advisories match your active filters.</p>
+      <p id="emptyStateDesc" class="text-xs text-slate-400 max-w-lg mx-auto">Try widening the date range (Last 30 Days / All Dates), clearing your keyword search, or clicking Sync Feed.</p>
+      <div class="flex items-center justify-center gap-2 pt-2">
+        <button onclick="resetFilters()" class="px-4 py-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 transition">
+          Reset All Filters
+        </button>
+        <button onclick="loadDailyFeed(true)" class="px-4 py-2 rounded-lg text-xs font-semibold bg-sky-600 hover:bg-sky-500 text-white transition">
+          Sync Feed Now
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bottom Footer -->
+  <footer class="border-t border-slate-800/90 bg-slate-950/90 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+      <span data-cfg="footer">InfraPulse Ops Intelligence Dashboard · 14 InfraOps Domains · Strict CVSS &gt; 8.0 Vulnerability Filter</span>
+      <span data-cfg="credit" class="font-mono text-slate-300">Prompted by Ufuk Yavuz</span>
+    </div>
+  </footer>
+
+  <!-- Trusted Sources Directory Modal -->
+  <div id="sourcesModal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-5xl w-full max-h-[88vh] flex flex-col shadow-2xl">
+      <div class="px-6 py-4 border-b border-slate-800 flex items-center justify-between">
+        <div>
+          <h2 class="text-lg font-bold text-white">Trusted Intelligence Sources</h2>
+          <p data-cfg="modalSub" class="text-xs text-slate-400 mt-0.5">Authoritative vendor engineering blogs and independent journalism across all 14 domains</p>
+        </div>
+        <button onclick="closeSourcesModal()" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="sourcesModalBody" class="p-6 overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-4 text-sm"></div>
+      <div class="px-6 py-3.5 border-t border-slate-800 bg-slate-950/60 rounded-b-2xl flex items-center justify-between text-xs text-slate-400">
+        <span data-cfg="modalFeed">Source Feed: yavuzuf/infrapulse-feed/main/data/news.json (CVSS &gt; 8.0)</span>
+        <button onclick="closeSourcesModal()" class="px-4 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden px-4 py-2.5 rounded-lg bg-slate-800 border border-slate-700 text-xs font-medium text-white shadow-xl"></div>
+
+  <script src="assets/config.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

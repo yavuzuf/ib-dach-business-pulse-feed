@@ -1,0 +1,12 @@
+{
+  "name": "ib-dach-business-pulse-feed",
+  "private": true,
+  "description": "IB to DACH Business Pulse (static front end)",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i assets/tailwind.input.css -o assets/tailwind.css --minify",
+    "build": "npm run build:css && node scripts/build.js"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
