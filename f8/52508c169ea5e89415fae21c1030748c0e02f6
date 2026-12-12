@@ -1,0 +1,25 @@
+config/domain.json
+  s_0c01182c6ac8b2::t_cd689372be8d51 13
+  s_0c01182c6ac8b2::t_53ef1bd221a386 89
+  s_0c01182c6ac8b2::t_716b2dfcd74b4a 39
+assets/config.js
+  s_0c01182c6ac8b2::t_324484327a8afa 14
+dist/index.html
+  s_0c01182c6ac8b2::t_c447482b838498 334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f852508c169ea5e89415fae21c1030748c0e02f6",
+  "prompts": {},
+  "sessions": {
+    "s_0c01182c6ac8b2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "46938633-5055-498c-a5a9-6119c31547b3",
+        "model": "unknown"
+      },
+      "human_author": "UFUK YAVUZ <TCUYAVUZ@turkcell.entp.tgc>"
+    }
+  }
+}
