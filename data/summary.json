@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-13T06:43:08Z",
+  "generatedAt": "2026-12-13T13:20:23Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "4aa1d76ca30c4e33",
+  "inputHash": "8e37562b70c8b5cf",
   "items": [
     {
+      "id": "83b3848970c0",
+      "headline": "Commercial Test Prep vs. Official University Materials",
+      "why": "University admissions tests often rely on commercial preparation courses, but test organizers are moving to provide their own official learning materials. This directly impacts how you prepare for competitive business and economics degree entry evaluations in Germany.",
+      "action": "Check the official university admissions portals for newly released first-party study materials before purchasing external preparation courses.",
+      "category": "Study & Campus",
+      "sourceName": "FAZ Karriere & Hochschule",
+      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/medizinertest-und-co-lohnen-sich-teure-vorbereitungskurse-wirklich-accg-201667053.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "960b7a044da9",
+      "headline": "Corporate Strategy and Adhesive Demand in the AI Boom",
+      "why": "Major industrial firms like Henkel are seeing traditional corporate models intersect with high-tech growth, noting that specialized products like adhesives now benefit directly from the artificial intelligence boom. Understanding these market dynamics is vital for your future studies in German corporate economics.",
+      "action": "Research how specialized manufacturing sectors in Germany integrate with high-tech infrastructure as a case study for your upcoming business courses.",
+      "category": "Germany Economy",
+      "sourceName": "FAZ Wirtschaft",
+      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firma-vor-familie-henkel-chef-knobel-und-aufsichtsratschefin-bagel-trah-im-interview-accg-201762236.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "e6ca113e2abb",
+      "headline": "Swiss Pension Funds Experience Record Returns",
+      "why": "Swiss pension funds are posting exceptional capital returns due to stock market booms, contrasting sharply with AHV state funding challenges. This highlights the unique macroeconomic and financial landscape of Switzerland that you will study during your degree.",
+      "action": "Review the basic structure of Switzerland's multi-pillar pension system to build foundational knowledge for Swiss economic courses.",
+      "category": "Swiss Economy",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/den-pensionskassen-geht-es-blendend-der-spitzenreiter-verzinst-das-kapital-dieses-jahr-sogar-mit-17-prozent-ld.10086611",
+      "cveId": null,
+      "isKev": false
+    },
+    {
       "id": "f4b84e5b21eb",
-      "headline": "New Deutsche Bahn Timetable Changes Cross-Border Connections",
-      "why": "The new rail schedule impacts travel logistics between Germany, Switzerland, and neighboring countries with increased direct routes, though ongoing construction will cause disruptions that students must account for when planning transit.",
-      "action": "Factor in potential construction delays and check the updated international connections when booking travel to university.",
+      "headline": "European Rail Timetable Changes and International Routes",
+      "why": "The new rail timetable introduces expanded international connections across Europe alongside extensive construction work and line closures. This infrastructure shift affects your future travel planning between Germany and Switzerland for university visits or relocation.",
+      "action": "Map out your prospective transit routes between Germany and Switzerland, taking into account current construction-related delays and schedule adjustments.",
       "category": "Germany Economy",
       "sourceName": "Tagesschau Wirtschaft",
       "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "2f1a62d8ca7c",
-      "headline": "German Rail Updates Schedule with New Sprinters and Stable Prices",
-      "why": "Changes to the rail network infrastructure and timetables directly affect regional mobility and commuting times for students living in Germany or traveling across borders.",
-      "action": "Review the newly released timetable for your specific university route to anticipate delays and plan alternative transit options.",
-      "category": "Germany Economy",
-      "sourceName": "FAZ Wirtschaft",
-      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/deutsche-bahn-neuer-fahrplan-bringt-mehr-sprinter-und-stabile-preise-accg-201770797.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "7d4c99640892",
-      "headline": "Aldi Closes Select Swiss Branches Following Strategic Missteps",
-      "why": "Retail adjustments in Switzerland reflect local market challenges and cost-of-living dynamics, which directly influence student budgeting and grocery expenses in the region.",
-      "action": "Research local discount supermarkets near your intended campus to optimize your monthly living cost estimates.",
-      "category": "Germany Economy",
-      "sourceName": "ZEIT Wirtschaft",
-      "sourceUrl": "https://www.zeit.de/2026/54/aldi-schweiz-filialen-discounter-schliessungen",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "0db421e22d0f",
-      "headline": "Legal Context on Inflation-Linked Salaries in Germany",
-      "why": "Understanding how wage increases relate to inflation under local legal frameworks provides valuable context for future graduate employment and expected entry-level purchasing power.",
-      "action": "Incorporate realistic inflation and salary progression expectations into your long-term financial planning for living and working in Germany.",
-      "category": "Study & Campus",
-      "sourceName": "FAZ Karriere & Hochschule",
-      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/mein-urteil/arbeitsrecht-inflationskopplung-von-gehaeltern-ist-verboten-accg-201765352.html",
       "cveId": null,
       "isKev": false
     }

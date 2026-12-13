@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:44:01Z",
+ "generatedAt": "2026-12-13T13:20:44Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -100,11 +100,6 @@
   "7b7d471bc26e": {
    "headline": "Ryanair, Wizz Air ve Jet2 havayolu şirketlerine siber saldırı",
    "summary": "Birkaç havayolu şirketinde siber saldırılar meydana geldiği anlaşıldı. Yüz binlerce müşteri bundan etkileniyor. Wizz Air müşterilerine şifrelerini değiştirmeleri çağrısında bulunuyor. Ryanair ve Jet2'de ise bir ödeme hizmeti sağlayıcısı etkilendi.",
-   "takeaway": ""
-  },
-  "fe8fabfac9d4": {
-   "headline": "Süper zenginlerin gücü: Luther teknoloji milyarderlerine ne söylerdi",
-   "summary": "Bağış yapmanın en bilinen savunucusu Warren Buffett hayatını kaybetti. Ancak onun \"Giving Pledge\" (Bağış Sözü) girişimi, süper zenginlerin paralarından ayrılmasının ne kadar zor olduğunu da gösteriyor. Luther'i okumalılardı.",
    "takeaway": ""
   },
   "e50826a10ca8": {
@@ -242,11 +237,6 @@
    "summary": "Dönemin Katalonya hükümet başkanı, yasaklanan bir referandumun ardından bölgesinin bağımsızlığını ilan etmiş ve ardından Belçika'ya kaçmıştı. Şimdi binlerce destekçi, ayrılıkçı liderin Barselona'ya dönüşünü kutluyor.",
    "takeaway": ""
   },
-  "f89172e7ed40": {
-   "headline": "Belgrad yakınlarındaki patlayıcı fabrikasında patlamalar: En az 11 ölü ve 1700 yaralı",
-   "summary": "Yetkililer üç günlük ulusal yas ilan etti. Felaket nedenine ilişkin soruşturma henüz başlatılamadı. Sabotage ihtimali göz ardı edilmiyor.",
-   "takeaway": ""
-  },
   "80bb52b7f0a3": {
    "headline": "AB'nin yeni kriz ülkesi: Belçika hükümeti sona erdi",
    "summary": "Daha da fazla tasarruf mu, yoksa daha yüksek vergiler mi? Beş hükümet partisi Belçika'da bir bütçe üzerinde anlaşamadı. Şimdi önlerinde iki seçenek var, ikisi de tehlikeli.",
@@ -260,11 +250,6 @@
   "a2ad81d07401": {
    "headline": "Katalan ayrılıkçı lider Puigdemont İspanya'ya döndü",
    "summary": "Carles Puigdemont, Katalonya'nın başarısız bağımsızlık ilanının ardından dokuz yıl önce Belçika'ya kaçmıştı. Çıkarılan bir af kanunu, şimdi İspanya'ya dönüşünün önünü açtı.",
-   "takeaway": ""
-  },
-  "8f031db8249f": {
-   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Trump, Zelenskiy'yi Moskova'da barış görüşmeleri yapmaya zorluyor",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
    "takeaway": ""
   },
   "51d790db6f7b": {
@@ -746,30 +731,320 @@
    "headline": "2027 yılında Almanya'nın resmi tatillerini değerlendirerek tatil sürenizi nasıl maksimize edebilirsiniz?",
    "summary": "İleriyi düşünen çalışanlar, tatiller ve uzun hafta sonları etrafında plan yaparak seyahatler için sahip oldukları ücretli izin sürelerini iki katından fazla artırabilirler. İşte 2027'de tatili maksimize etmek için rehberiniz.",
    "takeaway": ""
+  },
+  "83b3848970c0": {
+   "headline": "Öğrenci Seçme Sınavı: Kendi başınıza mı yoksa ticari yardımla mı?",
+   "summary": "Tıp sınavı ve benzerleri için çalışanlar, hızla hazırlık kursları sunan ticari sağlayıcılarla karşılaşıyor. Sınav düzenleyicileri bu tekliflerden memnun değil ve artık daha fazla kendi ders materyalini sunmak istiyor.",
+   "takeaway": ""
+  },
+  "cd47cf5e23cb": {
+   "headline": "Gece şöleni: Geminidler meteor yağmuru - Ne görülebilecek?",
+   "summary": "Gece gökyüzünde şölen: Geminidler, hava açık olduğunda gece gökyüzünde uzun, parlak izler bırakıyor. Ancak ülke genelinde yoğun bulutların gökyüzü manzarasını kapatması muhtemel.",
+   "takeaway": ""
+  },
+  "431a3c333b40": {
+   "headline": "Büyükanne endişeleniyor, büyükbaba ise duyarsız: Kadınların erkeklerden duygusal olarak daha zeki olması bir doğa kanunu değil – sebebi yaş",
+   "summary": "Neredeyse herkes kadınların erkeklerden daha empatik olduğuna inanıyor. Ancak günümüzün genç insanlarında bu fark neredeyse kalmadı. «Günlük Yaşamın Psikolojisi» köşesi.",
+   "takeaway": ""
+  },
+  "584f7fef94ff": {
+   "headline": "Meme kanserinin geri dönmemesi için: Yeni etken madde Giredestrant ne işe yarıyor?",
+   "summary": "En yaygın meme kanseri türünün klasik antihormonal tedavisinde iki yıldır pek az şey değişti. Şimdi ise yeni bir ilaç heyecan yaratıyor.",
+   "takeaway": ""
+  },
+  "f47748e891d1": {
+   "headline": "Aşırı El Niño hava durumunu nasıl altüst ediyor – Sel suları ve kuraklık sadece Latin Amerika'yı vurmuyor",
+   "summary": "Ekvador kıyılarındaki su sıcaklığı her zamankinden altı derece Celsius'a kadar daha yüksek. Bunun tropik bölgelerdeki ve güney yarımküredeki hava koşulları üzerinde sonuçları var. Bir genel bakış.",
+   "takeaway": ""
+  },
+  "f453c10eef1b": {
+   "headline": "Cern Genel Direktörü Cenevre'deki bir sonraki dev hızlandırıcı için destek arıyor: «Kaba kuvvet makinesini bir neşter ile değiştiriyoruz»",
+   "summary": "Mark Thomson yeni parçacıkların keşfedileceğine dair söz vermek istemiyor. Söyleşide, Future Circular Collider'ın neden yine de Cern için doğru bir sonraki adım olduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "83cb2a905a67": {
+   "headline": "Daha birkaç yıl öncesine kadar bilgisayar sesleri yapay duyuluyordu. Nasıl bu kadar iyi hale geldiler?",
+   "summary": "Konuşan makineler insanlığın hayalinin nasıl gerçeğe dönüştüğü ve günümüzün yapay zeka seslerinin mükemmelliğe ulaşmak için hâlâ neye ihtiyaç duyduğu: akustik bir zaman yolculuğu.",
+   "takeaway": ""
+  },
+  "41422299b5b1": {
+   "headline": "Çin'de elektrikli uçak: Yakında elektrikli uçaklar da Çin'den gelecek",
+   "summary": "Elektrikli otomobillerden sonra elektrikli uçaklar ve uçan taksiler bir sonraki büyük olay. Çin bunu çoktan anladı. Ancak Almanya ekoloji karşıtı tuzağın içine derinlemesine saplanmış durumda.",
+   "takeaway": ""
+  },
+  "8ad885bc7dba": {
+   "headline": "Siber saldırılar: Şimdi siber kıyamet mi geliyor?",
+   "summary": "Yapay zeka destekli hacker saldırıları resmi kurumları ve şirketleri felç ediyor, ilk banka hesapları boşaltıldı. Bu dalga, yalnızca doğal afetlerden bilinen bir stratejiye yol açıyor.",
+   "takeaway": ""
+  },
+  "04d6dcdc9711": {
+   "headline": "Bir iş modeli olarak toplu davalar: Vekaletler ticari mala dönüştüğünde",
+   "summary": "Toplu davalar tüketicilere masraf riski olmadan adalet vaat ediyor. Ancak dizel skandalında bazı davacılar ve dava finansörleri hâlâ paralarını bekliyor. Uzmanlar zayıf yönleri olan bir model görüyor. E. Verheyen'den.",
+   "takeaway": ""
+  },
+  "5e16e38d8062": {
+   "headline": "Isınma birçok hane için 2025'e göre belirgin şekilde daha pahalı",
+   "summary": "Bu sonbaharda ısınma, bir yıl öncesine göre çok daha pahalı: Bir tüketici analizine göre özellikle kalorifer yakıtı kullanan hanelerin daha fazla ödeme yapması gerekiyor. Buna karşılık ısı pompası sahipleri daha az ödüyorum.",
+   "takeaway": ""
+  },
+  "f4b84e5b21eb": {
+   "headline": "Tren yolcuları için tarife değişikliğiyle neler değişiyor",
+   "summary": "Daha az aktarma ve yurt dışına daha fazla bağlantı: Tren yolları bugünkü tarife değişikliği ile bazı iyileştirmeler vadediyor. Ancak kapanmalar ve yönlendirmelerle birlikte çok sayıda inşaat çalışması da kapıda.",
+   "takeaway": ""
+  },
+  "e64d58ce89b2": {
+   "headline": "İş dünyası bülteni: İngiliz nükleer enerji kurumuna hacker saldırısı – Microsoft servisleri çevrimdışı",
+   "summary": "Bill Gates \"her hafta\" bir siber saldırıya karşı uyarıyor +++ OpenAI yapay zeka cihazını muhtemelen ancak gelecek yıl sunacak +++ şirketler canlı blogundaki tüm yenilikler",
+   "takeaway": ""
+  },
+  "960b7a044da9": {
+   "headline": "Henkel yönetiminden röportaj: „‚Önce şirket, sonra aile‘ mottosu derin bir inançla çok uzun süredir var“",
+   "summary": "Simone Bagel-Trah, Henkel'in denetleme kurulu başkanı ve şirket kurucusunun dku-kuşak torunu. Burada CEO Carsten Knobel ile şirket içindeki aile ve sorumluluk, Rusya'dan çekilme ve yapay zeka patlamasından yapıştırıcıların neden karlı çıktığı hakkında konuşuyor.",
+   "takeaway": ""
+  },
+  "59d3ac8531ad": {
+   "headline": "Nicky Hilton iyi görgü kurallarını savunuyor – ve Amerika'nın gerçeklikten kopmuş süper zenginlerinin sembolü haline geliyor",
+   "summary": "Otel varisi bir podcast'te dadısının kendi hesabına ıstakoz salatası sipariş ettiğini anlatıyor. Şimdi enflasyonla boğuşan halkın öfkesi onun üzerinde patlıyor.",
+   "takeaway": ""
+  },
+  "00cf2ae4f998": {
+   "headline": "Geçmişin lütfu: Günümüzde yoksullar bile Güneş Kral'dan daha iyi yaşıyor",
+   "summary": "Teknolojik ilerlemenin nimetlerinden tüm nüfus yararlanıyor. Bu durum, gelir eşitsizliği hakkındaki tartışmaları göreceli hale getiriyor.",
+   "takeaway": ""
+  },
+  "e6ca113e2abb": {
+   "headline": "Emeklilik kasalarının keyfi yerinde: Lider kurum bu yıl sermayeye yüzde 17 faiz veriyor",
+   "summary": "AHV'nin milyarları eksilirken, ikinci sütun borsa patlamasından faydalanıyor. Ancak kazananlar ile kaybedenler arasındaki fark devasa boyutta.",
+   "takeaway": ""
+  },
+  "a6a375c95900": {
+   "headline": "Gianluigi Aponte'nin yılı: Cenevreli nakliye devi MSC dünya denizlerine hükmediyor ve İran'da düşmanlar ediniyor",
+   "summary": "MSC'nin patronu Aponte, ticari deniz taşımacılığının en önemli figürü haline geldi. Konteyner gemilerini, yolcu gemilerini, limanları ve artık petrol tankerlerini de kontrol ediyor. İsviçre'nin en etkili imparatorluğuna bir bakış.",
+   "takeaway": ""
+  },
+  "08b0d8ac43c2": {
+   "headline": "«Misafirlere böyle davranmak rezalet»",
+   "summary": "Yenilenmiş lüks otelde bir hafta sonu dinlenme getirmeliydi. Bunun yerine Zermatt gezisi Francis B. için düşen havalandırma kapağı, sızdıran kahve makinesi ve çaresiz personelle dolu pahalı bir kabusa dönüştü.",
+   "takeaway": ""
+  },
+  "108477a77e6b": {
+   "headline": "«Hangi İsviçre hisselerini tercih ediyorsunuz, Bay Gattiker?»",
+   "summary": "Julius Bär İsviçre Yatırım Stratejisi Başkanı Christian Gattiker-Ericsson, röportajda SMI'daki yeni tüm zamanların en yüksek seviyelerinin neden olumlu olduğunu ve hangi hisselerin cazibesini koruduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "df8666e358da": {
+   "headline": "Çinliler Volvo'ya olan sabrını yitiriyor – Kriz zirvesi!",
+   "summary": "Volvo krizde: Satışlar düşüyor, üretim duruyor ve hisse senedi cuma günü geçici olarak yüzde 14,3 değer kaybetti. Grup CEO'su Håkan Samuelsson yeniden yapılandırma planını sertleştirmek istiyor. Pazartesi günü büyük bir kriz zirvesi planlanıyor. Neler oluyor?",
+   "takeaway": ""
+  },
+  "b74ae4b6d6be": {
+   "headline": "Belgrad yakınlarındaki patlayıcı fabrikasında patlamalar – en az on üç ölü ve 1800 yaralı",
+   "summary": "Yetkililer üç günlük ulusal yas ilan etti. Felaketin nedenine ilişkin soruşturma henüz başlatılamadı. Sabotaj ihtimali göz ardı edilmiyor.",
+   "takeaway": ""
+  },
+  "e3a2ecbfbf7a": {
+   "headline": "Demokratlar muhafazakar kalhlerdeki tarihi zaferlerle seçim zaferi kazandı – Sonuçlara genel bakış",
+   "summary": "Amerikan Demokratları, Kongre'nin her iki kamarasında da şaşırtıcı bir netlikle çoğunluğu elde etti. Başkan Trump, Cumhuriyetçi Parti için bir ayak bağı olduğunu kanıtladı. Bu seçim yenilgisi döneminin sonunun habercisi.",
+   "takeaway": ""
+  },
+  "9852e09c3086": {
+   "headline": "Yeni İsrail hükümetinin on binlerce destekçisi ve karşıtı protesto düzenledi – yer yer şiddet olayları yaşandı",
+   "summary": "Polis çok sayıda gözaltı bildirdi ve tazyikli su kullandı. Görevden alınan Başbakan Benjamin Netanyahu, «Bu sadece başlangıç» açıklamasında bulundu.",
+   "takeaway": ""
+  },
+  "5f147ab97c4b": {
+   "headline": "Rostock'un dilindeki konu: İnsanların sarhoş olmaması için bir bardak sıcak şarap en az ne kadar mal olmalı?",
+   "summary": "Enflasyon, Alman Noel pazarlarının çoğunda fiyatları yukarı çekiyor. Rostock'ta bu işi zabıta müdürlüğü üstleniyor.",
+   "takeaway": ""
+  },
+  "ec8aea9eda78": {
+   "headline": "Eisenkot, ultra Ortodokslarla hassas bir anlaşma yaptı. Birçok İsrailli onlardan neredeyse Araplar kadar nefret ediyor",
+   "summary": "Eisenkot'a hükümeti getiren nihayetinde Birleşik Tora Yahudiliği parti koalisyonunun oyları oldu. Ancak katılımlarının bedeli çok yüksek olabilir.",
+   "takeaway": ""
+  },
+  "99129d67d37a": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Putin G20 Zirvesi'ne video konferansla katılıyor +++ Trump, Zelenski'yi barış görüşmelerine zorluyor",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "f6ec10cc247b": {
+   "headline": "Zürihli vatandaş anlatıyor: «Evimi bir geneleve çevireceğini hayatta tahmin etmezdim»",
+   "summary": "Bir adam evini bilmeden suç dünyasında tanınan «Huren-Heiko»ya kiraya verir. Kısa süre sonra dairenin önünde erkeklerin kuyruk oluşturduğu haberi kendisine ulaşır. Yetkililer çaresiz.",
+   "takeaway": ""
+  },
+  "0a83f8b21964": {
+   "headline": "Val-d’Isère'de Slalom: Meillard en iyi ara derecesiyle bitime kısa süre kala düştü – Pinheiro Braathen yine 100 puan topladı",
+   "summary": "Neuchâtel'li sporcu Val-d’Isère'deki 2. yarışa lider olarak başladı ve son derece acı bir an yaşadı. Bu sırada bir Fransız 27 sıra birden yükseldi.",
+   "takeaway": ""
+  },
+  "db0305e2b54a": {
+   "headline": "Fiva ve Haugan için çapraz bağ yırtıkları sonrası sezon kapandı +++ Hedlund'a 3 maç ceza",
+   "summary": "İsviçre'deki Yaşam kategorisinden watson Schweiz'ın son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "6bde114c2c56": {
+   "headline": "Acı! Meillard en iyi dereceyle yarış dışı kaldı ve zaferi kaçırdı",
+   "summary": "Loïc Meillard, Val d’Isère'deki slalomda zaferi kaçırdı. İkinci turda bitime kısa süre kala yarış dışı kaldı; bunun yerine Lucas Pinheiro Braathen yeniden sevinç yaşadı.",
+   "takeaway": ""
+  },
+  "7565e5324380": {
+   "headline": "Meillard bitime kısa süre kala düştü – Brezilyalı yıldız duygusal anlar yaşadı",
+   "summary": "Bu gerçek olamaz. Loïc Meillard, Val d'Isère'deki slalomun ilk turundan sonra sıralamanın zirvesindeydi. İkinci turda yine en iyi dereceyle ilerlerken final kısmında düştü. Genel sıralamada 1. sıra yerine Meillard, son derece acı bir «DNF» (yarışı tamamlayamadı) sonucuyla kabullenmek zorunda kaldı. Bitiş çizgisinde...",
+   "takeaway": ""
+  },
+  "b058847c5a8d": {
+   "headline": "Yeni Epstein bombası: Andrew hakkında sarsıcı ses kayıtları ortaya çıktı",
+   "summary": "Andrew Mountbatten-Windsor, Epstein skandalı nedeniyle kamusal rolünü kaybetmişti. Yeni ses kayıtları onu yeniden baskı altına sokabilir.",
+   "takeaway": ""
+  },
+  "fc8edc2d2a47": {
+   "headline": "Personel çöp torbalarını ve ıslak mendilleri kendi cebinden ödedi",
+   "summary": "Chiesa'nın kreş vakfı devlet yardımları almasına rağmen çalışanlar maaşlarını almak için bekledi. Yeni seçilen SVP'li Federal Konsey Üyesi, sorunların çözüldüğünü söylüyor.",
+   "takeaway": ""
+  },
+  "8b44f82449be": {
+   "headline": "Ölümcül Shamonda virüsü Almanya'ya ulaştı",
+   "summary": "Shamonda virüsünün uzun süre insanlara bulaşmadığı düşünülüyordu. Ardından Fransa'da enfekte olmuş, bağışıklığı baskılanmış bir hasta hayat kaybetti. Şimdi Almanya'da da birden fazla enfeksiyon belirtisi var.",
+   "takeaway": ""
+  },
+  "96cbe60c8d99": {
+   "headline": "«Gürültüden uzaklaşmak istedik»: Hänni çifti Yunanistan'a kaçtı",
+   "summary": "Christina ve Luca Hänni ilişkilerini üç ay sonra kamuoyuna açıkladılar. O dönemde medya ilgisini bilinçli olarak geride bırakıp birlikte ilk tatillerine uçtular.",
+   "takeaway": ""
+  },
+  "2f1a62d8ca7c": {
+   "headline": "Deutsche Bahn: Yeni tarife daha fazla hızlı tren ve istikrarlı fiyatlar getiriyor",
+   "summary": "Yurtdışına daha fazla direkt bağlantı ve yeni hızlı trenler: Deutsche Bahn'ın yeni tarifesi bugünden itibaren geçerli. Çok sayıda inşaat sahası dakikliği olumsuz etkilemeye devam edebilir.",
+   "takeaway": ""
+  },
+  "2633b28f5e35": {
+   "headline": "Ticaret politikası: Kanada ve Hindistan serbest ticaret anlaşması imzalıyor",
+   "summary": "İki yıl önce bir cinayet vakası sonrasında Ottawa ve Yeni Delhi hükümetleri arasında açık bir anlaşmazlık çıkmıştı. Şimdi iki ülke – kısmen Donald Trump nedeniyle de – yeniden yakınlaşıyor.",
+   "takeaway": ""
+  },
+  "3d5fb8f748a5": {
+   "headline": "Etkileme lisansıyla – Efsanevi kurumun nasıl değiştiğini gösteren yeni MI6 başkanı",
+   "summary": "Blaise Metreweli, İngiliz dış istihbarat teşkilatını yönetiyor ve son derece zeki ile göz alıcı biri olarak biliniyor. O istisnai bir figür.",
+   "takeaway": ""
+  },
+  "d596a14228a3": {
+   "headline": "Süper zenginlerin gücü: Luther teknoloji milyarderlerine ne söylerdi?",
+   "summary": "Bağışçılığın en tanınmış savunucusu Warren Buffett hayatını kaybetti. Ancak onun «Giving Pledge» girişimi, süper zenginlerin paralarından ayrılmasının ne kadar zor olduğunu da gösteriyor. Luther'i okumalılar.",
+   "takeaway": ""
+  },
+  "3fa434584d7c": {
+   "headline": "Çalkantılı zamanlar: Gayrimenkuller aniden bir risk haline geldi",
+   "summary": "Finans krizinden bu yana gayrimenkul fonları bu kadar büyük zorluklar yaşamamıştı. İster fon sahibi ister mülk sahibi olsun, parasını gayrimenkule yatıranların çalkantılı zamanlara hazırlıklı olması gerekiyor.",
+   "takeaway": ""
+  },
+  "e686af9196e1": {
+   "headline": "Almanya'da bir ilk: Bavyera'daki beş kan bağışçısında Shamonda virüsü tespit edildi",
+   "summary": "Robert Koch Enstitüsü, Bavyera'daki beş kan bağışçısında Shamonda virüsüne karşı antikor tespit etti. Enfeksiyon muhtemel kabul edilirken, semptomlar hakkında henüz bir bilgi bulunmuyor.",
+   "takeaway": ""
+  },
+  "f2031f8a4b09": {
+   "headline": "İsviçre'deki AB vatandaşlarının 'düzenlenmiş meslekler' hakkındaki değişiklikler neleri bilmesi gerekiyor?",
+   "summary": "İsviçre hükümeti, düzenlenmiş bir meslek kapsamında hizmet veren AB vatandaşları için beyanname prosedürünü basitleştirdiğini duyurdu. Tam olarak bu ne anlama geliyor?",
+   "takeaway": ""
+  },
+  "f5784f97ebfa": {
+   "headline": "Yeni İsviçre hükümetinde iki aşırı sağcı bakanın bulunması göç politikasını etkileyecek mi?",
+   "summary": "Popülist İsviçre Halk Partisi'nden (SVP) Marco Chiesa'nın Federal Konsey'e seçilmesiyle, yeni hükümetin daha yabancı karşıtı bir tutum benimseme riski var mı?",
+   "takeaway": ""
+  },
+  "883a0564e958": {
+   "headline": "YORUM - Çocuklar ve gençler için pandemiyaya hazırlık, geçmişin hatalarından kaçınmak adına gelecekteki önlemleri bugünden düşünmek demektir",
+   "summary": "Korona krizi sırasında çocukların ve gençlerin ihtiyaçlarına yeterince dikkat edilmedi. Sosyal yaşamın gelecekte durma noktasında gelmesini engellemek için şimdiden araştırmalar planlanmalı ve iletişim kanalları kurulmalıdır.",
+   "takeaway": ""
+  },
+  "fbf9b805e43f": {
+   "headline": "Piyasa Raporu: Yapay zeka balonu sona mı erdi?",
+   "summary": "Faiz endişeleri ve ABD'deki yapay zeka balonunun geleceğine dair korkular şu sıralar toplu halde Atlas Okyanusu'nu aşıyor. DAX bunun dışında kalamadı. Haftayı kayıplarla kapattı.",
+   "takeaway": ""
+  },
+  "770bd132894d": {
+   "headline": "Michela Giorcelli: Bir ekonomi yıldızının derin düşüşü",
+   "summary": "İktisat tarihçisi Michela Giorcelli istisnai bir bilim insanı olarak görülüyordu. Şimdi ise tüm araştırmaları sahtecilik şüphesi altında. Münihli bir profesör topu yuvarlayan isim oldu.",
+   "takeaway": ""
+  },
+  "a9dae244c122": {
+   "headline": "Terapi olarak spor: Parkinson'a karşı boks: „Ailem beni deli ilan etti“",
+   "summary": "Hücrelerin öldüğü bu hastalık tedavi edilemez durumda, ancak hareketin hastalığın seyri üzerinde büyük bir etkisi var. Boks antrenmanından bir izlenim.",
+   "takeaway": ""
+  },
+  "b357fe6fc752": {
+   "headline": "Yeni fiyat modelleri ve acil durumda bir fon: İsviçre, Trump'ın pharma taarruzuna böyle hazırlanıyor",
+   "summary": "ABD, ilaç fiyatlarını düşürmek istiyor. İsviçre'dekiler bu yüzden artabilir - prim ödeyenlerin sırtından. Şimdi Federal Konsey bir önlemler kataloğu sundu.",
+   "takeaway": ""
+  },
+  "049cc9662a1d": {
+   "headline": "Yükselen faizler dört yıllık borsa rallisini tehdit ediyor: Borsalarda fırtına kopuyor",
+   "summary": "Enflasyon baskısı ve yapay zeka balonunun finansmanına yönelik endişeler, ABD ve Asya borsalarını aşağı çekiyor. İsviçre borsa piyasası şimdiye kadar güvenli bir liman olduğunu kanıtlıyor.",
+   "takeaway": ""
+  },
+  "d7c37c787401": {
+   "headline": "Federal Konsey, bir ilaç merkezi olarak İsviçre'yi böyle kurtarmak istiyor",
+   "summary": "ABD Başkanı ilaç üreticilerinden daha düşük fiyatlar ve Amerika'da daha fazla yatırım talep ettiğinden beri, ilaç maliyetleri ve istihdam konusunda kıyasıya bir mücadele yaşanıyor. Şimdi hükümet işlerin nasıl ilerleyeceğini söylüyor.",
+   "takeaway": ""
+  },
+  "e68667f7cdb2": {
+   "headline": "Savaşta yapay zeka: „Şüphe duyduğumda makinenin sınırlılığını insanların kötülüğüne tercih ederim“",
+   "summary": "Sebastian Clauß gibi geliştiriciler tam da savaşı değiştiren yapay zeka yaratıyorlar. Yanlışlıkla bir okulu hedef olarak tanımlama ve kimsenin bunu fark etmeme riski ne kadar büyük?",
+   "takeaway": ""
+  },
+  "ee8f11ded7f1": {
+   "headline": "Emeklilik açığı kontrolü: Yaşlılıkta ne kadar paraya ihtiyacınız var",
+   "summary": "SZ'nin emeklilik açığı hesaplayıcısı, gerçekten ne kadar paraya ihtiyacınız olacağını ve yaşlılığınızı maddi endişeler olmadan geçirmek için şimdi neler yapabileceğinizi gösteriyor.",
+   "takeaway": ""
+  },
+  "b5806b69d56e": {
+   "headline": "Otomotiv endüstrisi: VW, Dresden'de çip geliştirmek istiyor",
+   "summary": "Otomobil üreticisi, ortaklarıyla birlikte destek sistemleri, bilgi-eğlence ve yapay zeka için yarı iletkenler tasarlamak istiyor. Çiplere sahip ilk araçların 2030'lu yılların başında piyasaya çıkması bekleniyor.",
+   "takeaway": ""
+  },
+  "1d017a7b92bb": {
+   "headline": "Yönetim danışmanlığı: PwC: 130 milyon euro para cezası – ve büyük bir imaj kaybı",
+   "summary": "Danışmanlık şirketi PwC, yıllardır makamlara çok yüksek faturalar kestiği iddiasıyla yüksek bir para cezası ödüyor. Bunun denetim şirketinin gelecekteki işlerini etkilemesi muhtemel.",
+   "takeaway": ""
+  },
+  "ff7a9fe46b90": {
+   "headline": "Üniversitelerde savunma araştırmaları: Hava savunma füzeleri üretiyor. Eski üniversite ekibi mesafeli duruyor",
+   "summary": "Giorgi bir savunma start-up'ı kuruyor, Cornelius ise askeri araştırmalara karşı mücadele ediyor. Üniversiteler silah üretmeli mi?",
+   "takeaway": ""
+  },
+  "9c4fd1090a8c": {
+   "headline": "„Kararım“ köşesi: Çalışan ayartmaları ne zaman fesih nedeni olur",
+   "summary": "Çalışanların, bir iş sözleşmesi sona ermeden önce bir rakip lehine meslektaşlarını veya müşterilerini aktif olarak ayartması yasaktır. Ancak bu tür bir yükümlülük ihlalinin ispat yükü işverene aittir.",
+   "takeaway": ""
+  },
+  "f121b39a3d9a": {
+   "headline": "Her dakikanın önemli olduğu anlar: Lausitz'de dronlar gölde arama kurtarma öğreniyor",
+   "summary": "Eski bir maden gölünde bir insan kayıp. BTU Cottbus-Senftenberg'den araştırmacılar, onu daha hızlı bulmak için dronların nerede arama yapması gerektiğini hesaplıyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-13T06:43:08Z",
+  "generatedAt": "2026-12-13T13:20:23Z",
   "items": {
+   "83b3848970c0": {
+    "headline": "Ticari Test Hazırlığına Karşı Resmi Üniversite Materyalleri",
+    "why": "Üniversite kabul testleri genellikle ticari hazırlık kurslarına dayanır, ancak test düzenleyiciler kendi resmi öğrenim materyallerini sağlamaya yönelmektedir. Bu durum, Almanya'daki rekabetçi işletme ve ekonomi lisans programı giriş değerlendirmelerine nasıl hazırlandığınızı doğrudan etkiler.",
+    "action": "Harici hazırlık kursları satın almadan önce, yeni yayınlanan birinci taraf çalışma materyalleri için resmi üniversite kabul portallarını kontrol edin."
+   },
+   "960b7a044da9": {
+    "headline": "Yapay Zeka Patlamasında Kurumsal Strateji ve Yapıştırıcı Talebi",
+    "why": "Henkel gibi büyük sanayi firmaları, geleneksel kurumsal modellerin yüksek teknoloji büyümesiyle kesiştiğini görüyor ve yapıştırıcılar gibi özel ürünlerin artık doğrudan yapay zeka patlamasından faydalandığını belirtiyor. Bu piyasa dinamiklerini anlamak, gelecekteki Alman kurumsal ekonomisi çalışmalarınız için hayati önem taşımaktadır.",
+    "action": "Yaklaşan işletme dersleriniz için bir vaka çalışması olarak Almanya'daki özel imalat sektörlerinin yüksek teknoloji altyapısıyla nasıl entegre olduğunu araştırın."
+   },
+   "e6ca113e2abb": {
+    "headline": "İsviçre Emeklilik Fonları Rekor Getiri Elde Ediyor",
+    "why": "İsviçre emeklilik fonları, borsadaki patlamalar nedeniyle olağanüstü sermaye getirileri açıklıyor ve bu durum AHV devlet fonlaması zorluklarıyla keskin bir tezat oluşturuyor. Bu, eğitimin sırasında inceleyeceğiniz İsviçre'nin benzersiz makroekonomik ve finansal manzarasını vurgulamaktadır.",
+    "action": "İsviçre ekonomi dersleri için temel bilgi oluşturmak amacıyla İsviçre'nin çok sütunlu emeklilik sisteminin temel yapısını gözden geçirin."
+   },
    "f4b84e5b21eb": {
-    "headline": "Yeni Deutsche Bahn Tarifesi Sınır Ötesi Bağlantıları Değiştiriyor",
-    "why": "Yeni demiryolu tarifesi; artan direkt güzergahlarla Almanya, İsviçre ve komşu ülkeler arasındaki seyahat lojistiğini etkilemektedir. Ancak devam eden inşaat çalışmaları, öğrencilerin ulaşım planlaması yaparken dikkate alması gereken aksamalara yol açacaktır.",
-    "action": "Seyahat rezervasyonu yaparken olası inşaat gecikmelerini hesaba katın ve güncellenmiş uluslararası bağlantıları kontrol edin."
-   },
-   "2f1a62d8ca7c": {
-    "headline": "Alman Demiryolları Yeni Yüksek Hızlı Trenler ve İstikrarlı Fiyatlarla Tarifeyi Güncelledi",
-    "why": "Demiryolu ağ altyapısındaki ve tarifelerdeki değişiklikler, Almanya'da yaşayan veya sınır ötesi seyahat eden öğrencilerin bölge içi hareketliliğini ve işe gidip gelme sürelerini doğrudan etkilemektedir.",
-    "action": "Gecikmeleri öngörmek ve alternatif ulaşım seçeneklerini planlamak için kendi üniversite güzergahınıza ait yeni yayınlanan tarifeyi inceleyin."
-   },
-   "7d4c99640892": {
-    "headline": "Aldi Stratejik Hatalar Sonrası Bazı İsviçre Şubelerini Kapatıyor",
-    "why": "İsviçre'deki perakende düzenlemeleri, bölgedeki öğrenci bütçesini ve market harcamalarını doğrudan etkileyen yerel pazar zorluklarını ve yaşam maliyeti dinamiklerini yansıtmaktadır.",
-    "action": "Aylık yaşam maliyeti tahminlerinizi optimize etmek için planladığınız kampüsün yakınındaki yerel indirimli süpermarketleri araştırın."
-   },
-   "0db421e22d0f": {
-    "headline": "Almanya'da Enflasyona Endeksli Maaşlara İlişkin Yasal Bağlam",
-    "why": "Ücret artışlarının yerel yasal çerçeveler kapsamında enflasyonla nasıl ilişkili olduğunu anlamak, gelecekteki mezun istihdamı ve beklenen başlangıç düzeyi alım gücü için değerli bir bağlam sağlar.",
-    "action": "Almanya'da yaşamak ve çalışmak için yapacağınız uzun vadeli finansal planlamanıza gerçekçi enflasyon ve maaş artış beklentilerini dahil edin."
+    "headline": "Avrupa Demiryolu Tarifesi Değişiklikleri ve Uluslararası Rotalar",
+    "why": "Yeni tren tarifesi, kapsamlı inşaat çalışmaları ve hat kapatmalarının yanı sıra Avrupa genelinde genişletilmiş uluslararası bağlantılar sunuyor. Bu altymı değişikliği, üniversite ziyaretleri veya yerleşim için Almanya ve İsviçre arasındaki gelecekteki seyahat planlamanızı etkiler.",
+    "action": "Mevcut inşaat kaynaklı gecikmeleri ve tarife ayarlamalarını hesaba katarak Almanya ve İsviçre arasındaki olası transit rotalarınızı haritalandırın."
    }
   }
  }
