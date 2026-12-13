@@ -6,6 +6,7 @@ const CVSS_TAG = `CVSS > ${MIN_CVSS.toFixed(1)}`;
 const RAW_BASE = `https://raw.githubusercontent.com/${PULSE.repo}/${PULSE.branch}`;
 const LIVE_FEED_JSON_URL = `${RAW_BASE}/data/news.json`;
 const LIVE_SUMMARY_JSON_URL = `${RAW_BASE}/data/summary.json`;
+const LIVE_TR_JSON_URL = `${RAW_BASE}/data/news.tr.json`;
 const LIVE_FEED_COMMIT_API_URL =
   `https://api.github.com/repos/${PULSE.repo}/commits?path=data/news.json&per_page=1`;
 
@@ -16,6 +17,129 @@ let loadError = false;
 const trustedSources = PULSE.trustedSources || [];
 const categories = ['All', ...PULSE.categories.map(c => c.name)];
 const quickTags = [...(CVE_ON ? [CVSS_TAG] : []), ...(PULSE.quickTags || [])];
+
+// --- Language (EN / TR) -------------------------------------------------------------------------
+// UI strings live in I18N; topic-specific labels (categories, tagline, ...) come from
+// config/domain.json -> i18n.tr. Feed text is translated by scripts/translate_feed.py into
+// data/news.tr.json (cached by item id); missing translations fall back to the original text.
+const LANG_KEY = `${PULSE.slug}_lang`;
+const LANGS = ['en', 'tr'];
+const I18N = {
+  en: {
+    connecting: 'CONNECTING...', sync: 'Sync Feed', syncTitle: 'Fetch the latest JSON feed from GitHub',
+    watchlist: 'Ops Watchlist', exportMd: 'Export .MD', exportTitle: 'Download saved watchlist or filtered items as Markdown',
+    sources: 'Trusted Sources', execTitle: 'Executive Summary', tracked: 'Tracked Advisories',
+    kev: 'Active Exploits (KEV)', newRecent: 'New · Last 2 Days', impactAria: 'Impact level breakdown',
+    searchAria: 'Search advisories', filterSeverity: 'Filter by impact level', filterSource: 'Filter by source type',
+    filterDate: 'Filter by date range', allImpact: 'All Impact Levels', allSources: 'All Source Types',
+    'sev_Critical Patch': 'Critical Patch', 'sev_Major Release': 'Major Release',
+    'sev_Feature Update': 'Feature Update', 'sev_Industry Trend': 'Industry Trend',
+    srcOpt_Vendor: 'Official Vendor Engineering', srcOpt_Independent: 'Independent Tech Journalism',
+    src_Vendor: 'Vendor', src_Independent: 'Independent',
+    allDates: 'All Dates', last1: 'Last 1 Day', last7: 'Last 7 Days', last30: 'Last 30 Days',
+    stackTags: 'STACK TAGS:', resetFilters: 'Reset Filters', showAll: 'Show All Advisories',
+    resetAll: 'Reset All Filters', syncNow: 'Sync Feed Now', modalTitle: 'Trusted Intelligence Sources', close: 'Close',
+    all: 'All', newBadge: 'NEW', also: 'also', alsoTitle: 'Also covered under these domains',
+    actionItem: 'SRE Action Item', readSource: 'Read Source', whyMatters: 'Why it matters:', action: 'Action:',
+    hintNew: 'New versions', hintFeature: 'New capabilities', hintTrend: 'Market signals',
+    impactCvss: 'Impact level from CVSS score', impactManual: 'Impact level set manually',
+    impactAuto: 'Impact level auto-classified from the headline; may be imprecise',
+    saveWl: 'Save to Ops Watchlist', removeWl: 'Remove from Ops Watchlist',
+    savedToast: 'Saved to Ops Watchlist', removedToast: 'Removed from Ops Watchlist',
+    cvssOnly: tag => `${tag} CVEs Only`, savedView: 'Saved Ops Watchlist',
+    lastDays: d => `Last ${d} Day${d === '1' ? '' : 's'}`,
+    activeView: (parts, n) => `Active View: ${parts} (${n} matching advisories)`,
+    resultsStatus: n => `${n} advisories match the current filters.`,
+    showingOf: (shown, total, next) => `Showing ${shown} of ${total} · Show ${next} more`,
+    errTitle: 'Could not load data/news.json from GitHub.',
+    errDesc: (repo, wf) => `Verify that ${repo} is Public and that the ${wf} workflow has populated data/news.json.`,
+    emptyFeedTitle: 'data/news.json is currently empty.',
+    emptyFeedDesc: wf => `Run the "${wf}" workflow in GitHub Actions to populate data/news.json, then click Sync Feed Now.`,
+    noMatchTitle: 'No advisories match your active filters.',
+    noMatchDesc: 'Try widening the date range (Last 30 Days / All Dates), clearing your keyword search, or resetting filters.',
+    aiGenerated: 'AI-generated', syncError: 'SYNC ERROR', commit: 'COMMIT',
+    synced: (n, stamp) => `Synced ${n} advisories · ${stamp}`, syncFail: 'Failed to fetch data/news.json from GitHub.',
+    searchPh: hints => `Search headlines, sources, ${hints}...`,
+    modalSub: n => `Authoritative vendor engineering blogs and independent journalism across all ${n} domains`,
+    noExport: 'No advisories available to export.',
+    mdWatch: name => `# ${name} Watchlist Briefing`, mdFiltered: (name, title) => `# ${name} Filtered ${title}`,
+    mdGenerated: 'Generated', mdTotal: 'Total Items', mdDomain: 'Domain', mdImpact: 'Impact', mdDate: 'Date',
+    mdSource: 'Source', mdSummary: 'Operational Summary', mdAction: 'SRE Action Item',
+    exported: n => `Exported ${n} advisories to Markdown (.md)`
+  },
+  tr: {
+    connecting: 'BAĞLANIYOR...', sync: 'Akışı Güncelle', syncTitle: 'En güncel JSON akışını GitHub\'dan getir',
+    watchlist: 'İzleme Listesi', exportMd: 'MD Olarak Dışa Aktar', exportTitle: 'Kayıtlı izleme listesini veya filtrelenmiş haberleri Markdown olarak indir',
+    sources: 'Güvenilir Kaynaklar', execTitle: 'Yönetici Özeti', tracked: 'Takip Edilen Haberler',
+    kev: 'Aktif Sömürülen Açıklar (KEV)', newRecent: 'Yeni · Son 2 Gün', impactAria: 'Etki seviyesi dağılımı',
+    searchAria: 'Haberlerde ara', filterSeverity: 'Etki seviyesine göre filtrele', filterSource: 'Kaynak türüne göre filtrele',
+    filterDate: 'Tarih aralığına göre filtrele', allImpact: 'Tüm Etki Seviyeleri', allSources: 'Tüm Kaynak Türleri',
+    'sev_Critical Patch': 'Kritik Yama', 'sev_Major Release': 'Büyük Sürüm',
+    'sev_Feature Update': 'Özellik Güncellemesi', 'sev_Industry Trend': 'Sektör Trendi',
+    srcOpt_Vendor: 'Resmi Kurumsal Kaynaklar', srcOpt_Independent: 'Bağımsız Gazetecilik',
+    src_Vendor: 'Kurumsal', src_Independent: 'Bağımsız',
+    allDates: 'Tüm Tarihler', last1: 'Son 1 Gün', last7: 'Son 7 Gün', last30: 'Son 30 Gün',
+    stackTags: 'ETİKETLER:', resetFilters: 'Filtreleri Sıfırla', showAll: 'Tüm Haberleri Göster',
+    resetAll: 'Tüm Filtreleri Sıfırla', syncNow: 'Akışı Şimdi Güncelle', modalTitle: 'Güvenilir İstihbarat Kaynakları', close: 'Kapat',
+    all: 'Tümü', newBadge: 'YENİ', also: 'ayrıca', alsoTitle: 'Bu alanlarda da yer alıyor',
+    actionItem: 'Önerilen Aksiyon', readSource: 'Kaynağı Oku', whyMatters: 'Neden önemli:', action: 'Aksiyon:',
+    hintNew: 'Yeni sürümler', hintFeature: 'Yeni yetenekler', hintTrend: 'Piyasa sinyalleri',
+    impactCvss: 'Etki seviyesi CVSS puanından gelir', impactManual: 'Etki seviyesi elle belirlendi',
+    impactAuto: 'Etki seviyesi başlığa göre otomatik sınıflandırıldı; kesin olmayabilir',
+    saveWl: 'İzleme Listesine Kaydet', removeWl: 'İzleme Listesinden Çıkar',
+    savedToast: 'İzleme Listesine kaydedildi', removedToast: 'İzleme Listesinden çıkarıldı',
+    cvssOnly: tag => `Yalnızca ${tag} CVE'ler`, savedView: 'Kayıtlı İzleme Listesi',
+    lastDays: d => `Son ${d} Gün`,
+    activeView: (parts, n) => `Aktif Görünüm: ${parts} (${n} eşleşen haber)`,
+    resultsStatus: n => `${n} haber mevcut filtrelerle eşleşiyor.`,
+    showingOf: (shown, total, next) => `${total} haberden ${shown} tanesi gösteriliyor · ${next} tane daha göster`,
+    errTitle: 'data/news.json GitHub\'dan yüklenemedi.',
+    errDesc: (repo, wf) => `${repo} deposunun herkese açık olduğunu ve "${wf}" iş akışının data/news.json dosyasını doldurduğunu kontrol edin.`,
+    emptyFeedTitle: 'data/news.json şu anda boş.',
+    emptyFeedDesc: wf => `data/news.json dosyasını doldurmak için GitHub Actions'ta "${wf}" iş akışını çalıştırın, ardından Akışı Şimdi Güncelle'ye tıklayın.`,
+    noMatchTitle: 'Etkin filtrelerinizle eşleşen haber yok.',
+    noMatchDesc: 'Tarih aralığını genişletmeyi (Son 30 Gün / Tüm Tarihler), anahtar kelime aramasını temizlemeyi veya filtreleri sıfırlamayı deneyin.',
+    aiGenerated: 'Yapay zekâ ile üretildi', syncError: 'SENKRONİZASYON HATASI', commit: 'COMMIT',
+    synced: (n, stamp) => `${n} haber güncellendi · ${stamp}`, syncFail: 'data/news.json GitHub\'dan alınamadı.',
+    searchPh: hints => `Başlık, kaynak, ${hints} ara...`,
+    modalSub: n => `Tüm ${n} alanı kapsayan güvenilir kurumsal kaynaklar ve bağımsız gazetecilik`,
+    noExport: 'Dışa aktarılacak haber yok.',
+    mdWatch: name => `# ${name} İzleme Listesi Bülteni`, mdFiltered: (name, title) => `# ${name} Filtrelenmiş ${title}`,
+    mdGenerated: 'Oluşturulma', mdTotal: 'Toplam Kayıt', mdDomain: 'Alan', mdImpact: 'Etki', mdDate: 'Tarih',
+    mdSource: 'Kaynak', mdSummary: 'Özet', mdAction: 'Önerilen Aksiyon',
+    exported: n => `${n} haber Markdown (.md) olarak dışa aktarıldı`
+  }
+};
+
+function detectLang() {
+  const fromHash = new URLSearchParams(window.location.hash.replace(/^#/, '')).get('lang');
+  if (LANGS.includes(fromHash)) return fromHash;
+  try {
+    const saved = localStorage.getItem(LANG_KEY);
+    if (LANGS.includes(saved)) return saved;
+  } catch (_) { /* storage can be blocked in sandboxed embeds */ }
+  return 'en';
+}
+let LANG = detectLang();
+let trNews = {};     // id -> {headline, summary, takeaway}
+let trSummary = {};  // id -> {headline, why, action}
+
+const trCfg = () => (LANG === 'tr' && PULSE.i18n && PULSE.i18n.tr) || {};
+// t('key', ...args): string or function entries; falls back to English, then to the key itself.
+function t(key, ...args) {
+  const v = I18N[LANG][key] !== undefined ? I18N[LANG][key] : I18N.en[key];
+  return typeof v === 'function' ? v(...args) : (v !== undefined ? v : key);
+}
+const catLabel = name => (trCfg().categories || {})[name] || name;
+const subTagLabel = name => (trCfg().subTags || {})[name] || name;
+const groupLabel = name => (trCfg().trustedGroups || {})[name] || name;
+function itemText(item, field) {
+  if (LANG === 'tr') {
+    const v = (trNews[item.id] || {})[field];
+    if (v) return v;
+  }
+  return item[field];
+}
 
 // Full class strings must stay literal here so Tailwind's scanner compiles them.
 const COLOR_BADGES = {
@@ -115,7 +239,7 @@ function renderCategoryTabs() {
             ? 'bg-sky-600 text-white shadow-sm shadow-sky-900/50'
             : 'bg-slate-950/80 text-slate-300 hover:bg-slate-800 border border-slate-800'
         }">
-        <span>${cat}</span>
+        <span>${esc(cat === 'All' ? t('all') : catLabel(cat))}</span>
         <span class="text-[11px] font-mono ${active ? 'text-sky-100' : 'text-slate-400'}">${count}</span>
       </button>
     `;
@@ -164,7 +288,8 @@ function getFilteredItems(ignoreSeverity = false) {
 
     if (state.search.trim()) {
       const q = state.search.toLowerCase();
-      const haystack = `${item.headline || ''} ${item.category || ''} ${item.subTag || ''} ${item.cveId || ''} ${item.cvssScore || ''} ${item.summary || ''} ${item.takeaway || ''} ${item.sourceName || ''}`.toLowerCase();
+      const tr = LANG === 'tr' ? (trNews[item.id] || {}) : {};
+      const haystack = `${item.headline || ''} ${item.category || ''} ${item.subTag || ''} ${item.cveId || ''} ${item.cvssScore || ''} ${item.summary || ''} ${item.takeaway || ''} ${item.sourceName || ''} ${tr.headline || ''} ${tr.summary || ''} ${tr.takeaway || ''} ${LANG === 'tr' ? catLabel(item.category) : ''}`.toLowerCase();
       if (!haystack.includes(q)) return false;
     }
     return true;
@@ -189,9 +314,9 @@ function safeUrl(value) {
 
 const impactCardStyles = {
   'Critical Patch': { hint: CVSS_TAG, text: 'text-rose-300', num: 'text-rose-400', border: 'border-rose-950/80', active: 'border-rose-400 ring-1 ring-rose-400/60 bg-rose-950/40' },
-  'Major Release':  { hint: 'New versions', text: 'text-indigo-300', num: 'text-indigo-400', border: 'border-indigo-950/70', active: 'border-indigo-400 ring-1 ring-indigo-400/60 bg-indigo-950/40' },
-  'Feature Update': { hint: 'New capabilities', text: 'text-emerald-300', num: 'text-emerald-400', border: 'border-emerald-950/70', active: 'border-emerald-400 ring-1 ring-emerald-400/60 bg-emerald-950/40' },
-  'Industry Trend': { hint: 'Market signals', text: 'text-slate-300', num: 'text-slate-200', border: 'border-slate-800', active: 'border-slate-300 ring-1 ring-slate-300/50 bg-slate-800/60' }
+  'Major Release':  { hint: 'hintNew', text: 'text-indigo-300', num: 'text-indigo-400', border: 'border-indigo-950/70', active: 'border-indigo-400 ring-1 ring-indigo-400/60 bg-indigo-950/40' },
+  'Feature Update': { hint: 'hintFeature', text: 'text-emerald-300', num: 'text-emerald-400', border: 'border-emerald-950/70', active: 'border-emerald-400 ring-1 ring-emerald-400/60 bg-emerald-950/40' },
+  'Industry Trend': { hint: 'hintTrend', text: 'text-slate-300', num: 'text-slate-200', border: 'border-slate-800', active: 'border-slate-300 ring-1 ring-slate-300/50 bg-slate-800/60' }
 };
 
 // Counts honour every active filter except the impact level itself, so the cards show the full breakdown.
@@ -204,9 +329,9 @@ function renderImpactStrip() {
     const isActive = state.severity === key;
     return `<button type="button" onclick="setSeverity('${key}')" aria-pressed="${isActive}"
       class="text-left rounded-xl border p-4 transition hover:bg-slate-800/70 ${isActive ? st.active : 'bg-slate-900/85 ' + st.border}">
-      <p class="text-xs font-medium ${st.text} uppercase tracking-wider">${key}</p>
+      <p class="text-xs font-medium ${st.text} uppercase tracking-wider">${esc(t('sev_' + key))}</p>
       <p class="text-2xl font-bold ${st.num} font-mono mt-1">${counts[key] || 0}</p>
-      <p class="text-[11px] text-slate-400 mt-0.5">${st.hint}</p>
+      <p class="text-[11px] text-slate-400 mt-0.5">${esc(st.hint === CVSS_TAG ? st.hint : t(st.hint))}</p>
     </button>`;
   }).join('');
 }
@@ -227,6 +352,7 @@ function writeHash() {
   });
   if (state.cvssOnly) params.set('cvss', '1');
   if (state.watchlistOnly) params.set('wl', '1');
+  if (LANG !== 'en') params.set('lang', LANG);
   const hash = params.toString();
   try {
     history.replaceState(null, '', hash ? `#${hash}` : window.location.pathname + window.location.search);
@@ -287,7 +413,7 @@ function renderDashboard() {
     lastFilterSignature = signature;
   }
   writeHash();
-  document.getElementById('resultsStatus').textContent = `${filtered.length} advisories match the current filters.`;
+  document.getElementById('resultsStatus').textContent = t('resultsStatus', filtered.length);
 
   document.getElementById('metricTotal').textContent = filtered.length;
   // CVE-only widgets are removed from the page when the topic has no CVE feed.
@@ -316,10 +442,10 @@ function renderDashboard() {
   if (state.cvssOnly || state.watchlistOnly || state.dateRange !== 'All') {
     banner.classList.remove('hidden');
     const parts = [];
-    if (state.cvssOnly) parts.push(`${CVSS_TAG} CVEs Only`);
-    if (state.watchlistOnly) parts.push('Saved Ops Watchlist');
-    if (state.dateRange !== 'All') parts.push(`Last ${state.dateRange} Day${state.dateRange === '1' ? '' : 's'}`);
-    document.getElementById('activeStatusText').textContent = `Active View: ${parts.join(' · ')} (${filtered.length} matching advisories)`;
+    if (state.cvssOnly) parts.push(t('cvssOnly', CVSS_TAG));
+    if (state.watchlistOnly) parts.push(t('savedView'));
+    if (state.dateRange !== 'All') parts.push(t('lastDays', state.dateRange));
+    document.getElementById('activeStatusText').textContent = t('activeView', parts.join(' · '), filtered.length);
   } else {
     banner.classList.add('hidden');
   }
@@ -330,14 +456,14 @@ function renderDashboard() {
     empty.classList.remove('hidden');
 
     if (loadError) {
-      document.getElementById('emptyStateTitle').textContent = 'Could not load data/news.json from GitHub.';
-      document.getElementById('emptyStateDesc').textContent = `Verify that ${PULSE.repo} is Public and that the ${PULSE.workflowName} workflow has populated data/news.json.`;
+      document.getElementById('emptyStateTitle').textContent = t('errTitle');
+      document.getElementById('emptyStateDesc').textContent = t('errDesc', PULSE.repo, PULSE.workflowName);
     } else if (newsData.length === 0) {
-      document.getElementById('emptyStateTitle').textContent = 'data/news.json is currently empty.';
-      document.getElementById('emptyStateDesc').textContent = `Run the "${PULSE.workflowName}" workflow in GitHub Actions to populate data/news.json, then click Sync Feed Now.`;
+      document.getElementById('emptyStateTitle').textContent = t('emptyFeedTitle');
+      document.getElementById('emptyStateDesc').textContent = t('emptyFeedDesc', PULSE.workflowName);
     } else {
-      document.getElementById('emptyStateTitle').textContent = 'No advisories match your active filters.';
-      document.getElementById('emptyStateDesc').textContent = 'Try widening the date range (Last 30 Days / All Dates), clearing your keyword search, or resetting filters.';
+      document.getElementById('emptyStateTitle').textContent = t('noMatchTitle');
+      document.getElementById('emptyStateDesc').textContent = t('noMatchDesc');
     }
     return;
   }
@@ -349,7 +475,7 @@ function renderDashboard() {
   const moreWrap = document.getElementById('loadMoreWrap');
   moreWrap.classList.toggle('hidden', filtered.length <= pageItems.length);
   document.getElementById('loadMoreLabel').textContent =
-    `Showing ${pageItems.length} of ${filtered.length} · Show ${Math.min(PAGE_SIZE, filtered.length - pageItems.length)} more`;
+    t('showingOf', pageItems.length, filtered.length, Math.min(PAGE_SIZE, filtered.length - pageItems.length));
 
   grid.innerHTML = pageItems.map(item => {
     const catMeta = categoryStyles[item.category] || DEFAULT_CATEGORY_STYLE;
@@ -363,18 +489,20 @@ function renderDashboard() {
       ? `<span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">CISA KEV</span>`
       : '';
     const newBadge = isNewItem(item)
-      ? `<span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-sky-500/20 text-sky-300 border border-sky-500/40">NEW</span>`
+      ? `<span class="px-2 py-0.5 rounded text-[11px] font-mono font-bold bg-sky-500/20 text-sky-300 border border-sky-500/40">${esc(t('newBadge'))}</span>`
       : '';
     const alsoInBadge = Array.isArray(item.alsoIn) && item.alsoIn.length
-      ? `<span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-950 text-slate-400 border border-slate-800" title="Also covered under these domains">also: ${esc(item.alsoIn.join(', '))}</span>`
+      ? `<span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-950 text-slate-400 border border-slate-800" title="${esc(t('alsoTitle'))}">${esc(t('also'))}: ${esc(item.alsoIn.map(catLabel).join(', '))}</span>`
       : '';
     const impactHint = item.cveId
-      ? 'Impact level from CVSS score'
-      : (item.impactAuto === false ? 'Impact level set manually' : 'Impact level auto-classified from the headline; may be imprecise');
-    const takeawayBlock = item.takeaway
+      ? t('impactCvss')
+      : (item.impactAuto === false ? t('impactManual') : t('impactAuto'));
+    const headline = itemText(item, 'headline');
+    const takeaway = itemText(item, 'takeaway');
+    const takeawayBlock = takeaway
       ? `<div class="rounded-lg bg-slate-950/90 border border-slate-800/90 p-2.5">
-            <p class="text-[11px] font-mono uppercase tracking-wider text-sky-400 mb-0.5">SRE Action Item</p>
-            <p class="text-xs text-slate-200 leading-snug">${esc(item.takeaway)}</p>
+            <p class="text-[11px] font-mono uppercase tracking-wider text-sky-400 mb-0.5">${esc(t('actionItem'))}</p>
+            <p class="text-xs text-slate-200 leading-snug">${esc(takeaway)}</p>
           </div>`
       : '';
 
@@ -387,10 +515,10 @@ function renderDashboard() {
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="${catMeta.icon}" />
                 </svg>
-                ${esc(item.category)}
+                ${esc(catLabel(item.category))}
               </span>
               <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-slate-950 text-slate-300 border border-slate-800">
-                ${esc(item.subTag || item.category)}
+                ${esc(item.subTag ? subTagLabel(item.subTag) : catLabel(item.category))}
               </span>
               ${cvssBadge}
               ${kevBadge}
@@ -399,13 +527,13 @@ function renderDashboard() {
             </div>
 
             <button onclick="toggleBookmark('${esc(item.id)}')" aria-pressed="${isSaved}"
-              aria-label="${isSaved ? 'Remove from Ops Watchlist' : 'Save to Ops Watchlist'}: ${esc(item.headline)}"
+              aria-label="${esc(isSaved ? t('removeWl') : t('saveWl'))}: ${esc(headline)}"
               class="p-1.5 rounded-lg border transition shrink-0 ${
                 isSaved
                   ? 'bg-amber-500/15 border-amber-500/40 text-amber-400'
                   : 'bg-slate-950 border-slate-800 text-slate-400 hover:text-amber-300 hover:border-slate-700'
               }"
-              title="${isSaved ? 'Remove from Ops Watchlist' : 'Save to Ops Watchlist'}">
+              title="${esc(isSaved ? t('removeWl') : t('saveWl'))}">
               <svg class="w-4 h-4" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
               </svg>
@@ -413,14 +541,14 @@ function renderDashboard() {
           </div>
 
           <div class="flex items-center justify-between text-[11px] mb-2.5">
-            <span class="px-2 py-0.5 rounded font-medium border ${sevClass}" title="${impactHint}">${esc(item.severity || 'Update')}${item.cveId || item.impactAuto === false ? '' : ' <span aria-hidden="true" class="opacity-70">≈</span>'}</span>
+            <span class="px-2 py-0.5 rounded font-medium border ${sevClass}" title="${esc(impactHint)}">${esc(severityStyles[item.severity] ? t('sev_' + item.severity) : (item.severity || 'Update'))}${item.cveId || item.impactAuto === false ? '' : ' <span aria-hidden="true" class="opacity-70">≈</span>'}</span>
             <span class="font-mono text-slate-400">${esc(item.date || '')}</span>
           </div>
 
           <h3 class="text-base font-bold leading-snug mb-2.5">
             <a href="${safeUrl(item.sourceUrl)}" target="_blank" rel="noopener noreferrer"
               class="text-slate-100 hover:text-sky-400 transition inline-flex items-start gap-1.5 group/link">
-              <span>${esc(item.headline)}</span>
+              <span>${esc(headline)}</span>
               <svg class="w-3.5 h-3.5 mt-1 shrink-0 text-slate-400 group-hover/link:text-sky-400 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
               </svg>
@@ -428,7 +556,7 @@ function renderDashboard() {
           </h3>
 
           <p class="text-xs sm:text-[13px] text-slate-300 leading-relaxed mb-4">
-            ${esc(item.summary)}
+            ${esc(itemText(item, 'summary'))}
           </p>
         </div>
 
@@ -438,11 +566,11 @@ function renderDashboard() {
           <div class="flex items-center justify-between text-[11px] text-slate-400">
             <span class="truncate pr-2">
               <strong class="text-slate-300 font-medium">${esc(item.sourceName)}</strong>
-              <span class="text-slate-400"> · ${esc(item.sourceType)}</span>
+              <span class="text-slate-400"> · ${esc(I18N.en['src_' + item.sourceType] ? t('src_' + item.sourceType) : item.sourceType)}</span>
             </span>
             <a href="${safeUrl(item.sourceUrl)}" target="_blank" rel="noopener noreferrer"
               class="shrink-0 font-mono font-medium text-sky-400 hover:text-sky-300 inline-flex items-center gap-1">
-              <span>Read Source</span>
+              <span>${esc(t('readSource'))}</span>
               <span>↗</span>
             </a>
           </div>
@@ -483,10 +611,10 @@ function toggleBookmark(id) {
   const idx = state.watchlist.indexOf(id);
   if (idx > -1) {
     state.watchlist.splice(idx, 1);
-    showToast('Removed from Ops Watchlist');
+    showToast(t('removedToast'));
   } else {
     state.watchlist.push(id);
-    showToast('Saved to Ops Watchlist');
+    showToast(t('savedToast'));
   }
   saveWatchlist(state.watchlist);
   renderDashboard();
@@ -516,26 +644,29 @@ function exportWatchlistMarkdown() {
     : getFilteredItems();
 
   if (itemsToExport.length === 0) {
-    showToast('No advisories available to export.');
+    showToast(t('noExport'));
     return;
   }
 
+  const briefingTitle = trCfg().briefingTitle || PULSE.briefingTitle;
   const title = state.watchlist.length > 0
-    ? `# ${PULSE.shortName} Watchlist Briefing`
-    : `# ${PULSE.shortName} Filtered ${PULSE.briefingTitle}`;
+    ? t('mdWatch', PULSE.shortName)
+    : t('mdFiltered', PULSE.shortName, briefingTitle);
 
   const mdLines = [
     title,
-    `Generated: ${new Date().toISOString().split('T')[0]} | Total Items: ${itemsToExport.length}${CVE_ON ? ` | CVE Filter: ${CVSS_TAG}` : ''}`,
+    `${t('mdGenerated')}: ${new Date().toISOString().split('T')[0]} | ${t('mdTotal')}: ${itemsToExport.length}${CVE_ON ? ` | CVE Filter: ${CVSS_TAG}` : ''}`,
     '',
     ...itemsToExport.map(item => {
       const cvssInfo = item.cvssScore ? ` | **CVSS ${Number(item.cvssScore).toFixed(1)} (${item.cvssVersion || 'v3.1'})**${item.isKev ? ' [CISA KEV]' : ''}` : '';
+      const sev = severityStyles[item.severity] ? t('sev_' + item.severity) : item.severity;
+      const takeaway = itemText(item, 'takeaway');
       return [
-        `## [${item.headline}](${item.sourceUrl})`,
-        `- **Domain:** ${item.category} (\`${item.subTag || item.category}\`) | **Impact:** ${item.severity}${cvssInfo} | **Date:** ${item.date}`,
-        `- **Source:** [${item.sourceName}](${item.sourceUrl}) (${item.sourceType})`,
-        `- **Operational Summary:** ${item.summary}`,
-        ...(item.takeaway ? [`- **SRE Action Item:** ${item.takeaway}`] : []),
+        `## [${itemText(item, 'headline')}](${item.sourceUrl})`,
+        `- **${t('mdDomain')}:** ${catLabel(item.category)} (\`${item.subTag ? subTagLabel(item.subTag) : catLabel(item.category)}\`) | **${t('mdImpact')}:** ${sev}${cvssInfo} | **${t('mdDate')}:** ${item.date}`,
+        `- **${t('mdSource')}:** [${item.sourceName}](${item.sourceUrl}) (${item.sourceType})`,
+        `- **${t('mdSummary')}:** ${itemText(item, 'summary')}`,
+        ...(takeaway ? [`- **${t('mdAction')}:** ${takeaway}`] : []),
         ''
       ].join('\n');
     }),
@@ -552,14 +683,14 @@ function exportWatchlistMarkdown() {
   a.click();
   document.body.removeChild(a);
   URL.revokeObjectURL(url);
-  showToast(`Exported ${itemsToExport.length} advisories to Markdown (.md)`);
+  showToast(t('exported', itemsToExport.length));
 }
 
 function openSourcesModal() {
   const body = document.getElementById('sourcesModalBody');
   body.innerHTML = trustedSources.map(sec => `
     <div class="rounded-xl bg-slate-950/90 border border-slate-800 p-4">
-      <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-sky-400 mb-3">${sec.group}</h3>
+      <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-sky-400 mb-3">${esc(groupLabel(sec.group))}</h3>
       <ul class="space-y-2">
         ${sec.items.map(src => `
           <li class="flex items-center justify-between gap-2 text-xs">
@@ -570,7 +701,7 @@ function openSourcesModal() {
               src.type === 'Vendor'
                 ? 'bg-indigo-500/15 text-indigo-300 border border-indigo-500/30'
                 : 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
-            }">${src.type}</span>
+            }">${esc(I18N.en['src_' + src.type] ? t('src_' + src.type) : src.type)}</span>
           </li>
         `).join('')}
       </ul>
@@ -632,42 +763,84 @@ async function fetchLatestFeedCommitTimestamp() {
 }
 
 // LLM-written summary: every field is escaped, links come from the feed (never from the model).
-async function loadExecSummary() {
+let execData = null;
+function renderExecSummary() {
   const box = document.getElementById('execSummary');
+  const items = execData && Array.isArray(execData.items) ? execData.items.slice(0, 5) : [];
+  if (!items.length) {
+    box.classList.add('hidden');
+    return;
+  }
+  const field = (it, f) => (LANG === 'tr' && (trSummary[it.id] || {})[f]) || it[f];
+  document.getElementById('execSummaryList').innerHTML = items.map(it => `
+    <li class="rounded-lg bg-slate-950/70 border border-slate-800 p-3.5 space-y-1.5">
+      <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-mono text-slate-400">
+        <span>${esc(catLabel(it.category))}</span>
+        ${it.isKev ? '<span class="px-1.5 rounded bg-amber-500/20 text-amber-300">KEV</span>' : ''}
+        ${it.cveId ? `<span class="text-rose-300">${esc(it.cveId)}</span>` : ''}
+      </div>
+      <p class="text-sm font-semibold text-slate-100">${esc(field(it, 'headline'))}</p>
+      <p class="text-xs text-slate-300"><span class="font-semibold text-slate-200">${esc(t('whyMatters'))}</span> ${esc(field(it, 'why'))}</p>
+      <p class="text-xs text-sky-300"><span class="font-semibold">${esc(t('action'))}</span> ${esc(field(it, 'action'))}</p>
+      <a href="${safeUrl(it.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[11px] text-slate-400 hover:text-sky-300 underline">${esc(it.sourceName)} &rarr;</a>
+    </li>`).join('');
+  const when = execData.generatedAt ? formatIstanbulDateTime(execData.generatedAt) : '';
+  document.getElementById('execSummaryMeta').textContent = `${t('aiGenerated')}${execData.model ? ' · ' + execData.model : ''}${when ? ' · ' + when : ''}`;
+  box.classList.remove('hidden');
+}
+
+async function loadExecSummary() {
   try {
     const res = await fetch(LIVE_SUMMARY_JSON_URL + '?t=' + Date.now());
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    const data = await res.json();
-    const items = Array.isArray(data.items) ? data.items.slice(0, 5) : [];
-    if (!items.length) throw new Error('empty summary');
-
-    document.getElementById('execSummaryList').innerHTML = items.map(it => `
-      <li class="rounded-lg bg-slate-950/70 border border-slate-800 p-3.5 space-y-1.5">
-        <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-mono text-slate-400">
-          <span>${esc(it.category)}</span>
-          ${it.isKev ? '<span class="px-1.5 rounded bg-amber-500/20 text-amber-300">KEV</span>' : ''}
-          ${it.cveId ? `<span class="text-rose-300">${esc(it.cveId)}</span>` : ''}
-        </div>
-        <p class="text-sm font-semibold text-slate-100">${esc(it.headline)}</p>
-        <p class="text-xs text-slate-300"><span class="font-semibold text-slate-200">Why it matters:</span> ${esc(it.why)}</p>
-        <p class="text-xs text-sky-300"><span class="font-semibold">Action:</span> ${esc(it.action)}</p>
-        <a href="${safeUrl(it.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-[11px] text-slate-400 hover:text-sky-300 underline">${esc(it.sourceName)} &rarr;</a>
-      </li>`).join('');
-    const when = data.generatedAt ? formatIstanbulDateTime(data.generatedAt) : '';
-    document.getElementById('execSummaryMeta').textContent = `AI-generated${data.model ? ' · ' + data.model : ''}${when ? ' · ' + when : ''}`;
-    box.classList.remove('hidden');
+    execData = await res.json();
+    if (!Array.isArray(execData.items) || !execData.items.length) throw new Error('empty summary');
+    renderExecSummary();
   } catch (err) {
     console.warn('Executive summary unavailable:', err);
-    box.classList.add('hidden');
+    execData = null;
+    renderExecSummary();
+  }
+}
+
+// Turkish translations are optional: if the file is missing or stale the UI falls back to the original text.
+async function loadTranslations() {
+  try {
+    const res = await fetch(LIVE_TR_JSON_URL + '?t=' + Date.now());
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const data = await res.json();
+    trNews = (data && typeof data.items === 'object' && data.items) || {};
+    const s = data && data.summary;
+    // Only use summary translations that belong to the summary currently published.
+    trSummary = s && execData && s.generatedAt === execData.generatedAt ? (s.items || {}) : {};
+  } catch (err) {
+    console.warn('Turkish translations unavailable:', err);
+    trNews = {};
+    trSummary = {};
+  }
+}
+
+// Sync badge state is kept so it can be re-rendered when the language changes.
+let badgeState = { kind: 'connecting' };
+function renderBadge() {
+  const badge = document.getElementById('feedSyncBadge');
+  if (badgeState.kind === 'ok') {
+    badge.textContent = `${t('commit')} · ${badgeState.stamp} (${badgeState.count})`;
+    badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-sky-500/15 text-sky-300 border border-sky-500/40';
+  } else if (badgeState.kind === 'error') {
+    badge.textContent = t('syncError');
+    badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-rose-500/15 text-rose-300 border border-rose-500/40';
+  } else {
+    badge.textContent = t('connecting');
   }
 }
 
 async function loadDailyFeed(isManual = false) {
-  const badge = document.getElementById('feedSyncBadge');
   const syncIcon = document.getElementById('syncIcon');
   if (syncIcon) syncIcon.classList.add('animate-spin');
 
-  loadExecSummary();
+  // Summary first (the translation of it is matched against its generatedAt), then translations.
+  const translationsReady = loadExecSummary().then(loadTranslations).then(renderExecSummary);
   try {
     const [feedRes, commitIso] = await Promise.all([
       fetch(LIVE_FEED_JSON_URL + '?t=' + Date.now()),
@@ -682,6 +855,7 @@ async function loadDailyFeed(isManual = false) {
     newsData = freshItems.filter(item => !item.cveId || Number(item.cvssScore) > MIN_CVSS);
     loadError = false;
     isLoading = false;
+    await translationsReady; // cards render with translations from the first paint
 
     renderCategoryTabs();
     renderTechPills();
@@ -691,9 +865,9 @@ async function loadDailyFeed(isManual = false) {
       ? formatIstanbulDateTime(commitIso)
       : `${newsData[0]?.date || formatIstanbulDateTime().slice(0, 10)} (sync)`;
 
-    badge.textContent = `COMMIT · ${stampLabel} (${newsData.length})`;
-    badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-sky-500/15 text-sky-300 border border-sky-500/40';
-    if (isManual) showToast(`Synced ${newsData.length} advisories · ${stampLabel}`);
+    badgeState = { kind: 'ok', stamp: stampLabel, count: newsData.length };
+    renderBadge();
+    if (isManual) showToast(t('synced', newsData.length, stampLabel));
   } catch (err) {
     console.error('Failed to load remote news.json:', err);
     loadError = true;
@@ -702,9 +876,9 @@ async function loadDailyFeed(isManual = false) {
     renderTechPills();
     renderDashboard();
 
-    badge.textContent = 'SYNC ERROR';
-    badge.className = 'inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-mono bg-rose-500/15 text-rose-300 border border-rose-500/40';
-    if (isManual) showToast('Failed to fetch data/news.json from GitHub.');
+    badgeState = { kind: 'error' };
+    renderBadge();
+    if (isManual) showToast(t('syncFail'));
   } finally {
     if (syncIcon) syncIcon.classList.remove('animate-spin');
   }
@@ -751,29 +925,64 @@ document.getElementById('sourcesModal').addEventListener('click', e => {
 
 // Fills the static page chrome (titles, taglines, CVE-only controls) from config/domain.json.
 function applyConfigToPage() {
+  const tr = trCfg();
+  const isTr = LANG === 'tr';
   const text = {
     name: PULSE.name,
-    tagline: PULSE.tagline,
-    badge: `${PULSE.categories.length} DOMAINS${CVE_ON ? ' · ' + CVSS_TAG : ''}`,
-    footer: PULSE.footer,
+    tagline: tr.tagline || PULSE.tagline,
+    badge: isTr
+      ? `${PULSE.categories.length} ALAN${CVE_ON ? ' · ' + CVSS_TAG : ''}`
+      : `${PULSE.categories.length} DOMAINS${CVE_ON ? ' · ' + CVSS_TAG : ''}`,
+    footer: tr.footer || PULSE.footer,
     credit: PULSE.credit || '',
-    cvssBtn: `${CVSS_TAG} CVEs Only`,
-    cvssAlerts: `${CVSS_TAG} Alerts`,
-    modalSub: `Authoritative vendor engineering blogs and independent journalism across all ${PULSE.categories.length} domains`,
-    modalFeed: `Source Feed: ${PULSE.repo}/${PULSE.branch}/data/news.json${CVE_ON ? ' (' + CVSS_TAG + ')' : ''}`
+    cvssBtn: t('cvssOnly', CVSS_TAG),
+    cvssAlerts: isTr ? `${CVSS_TAG} Uyarıları` : `${CVSS_TAG} Alerts`,
+    modalSub: t('modalSub', PULSE.categories.length),
+    modalFeed: `${isTr ? 'Kaynak Akışı' : 'Source Feed'}: ${PULSE.repo}/${PULSE.branch}/data/news.json${CVE_ON ? ' (' + CVSS_TAG + ')' : ''}`
   };
-  document.title = PULSE.pageTitle || PULSE.name;
+  document.title = tr.pageTitle || PULSE.pageTitle || PULSE.name;
   document.querySelectorAll('[data-cfg]').forEach(el => {
     const v = text[el.dataset.cfg];
     if (v !== undefined) el.textContent = v;
   });
   if (!CVE_ON) document.querySelectorAll('[data-cve-only]').forEach(el => el.remove());
   const crit = document.getElementById('critPatchOption');
-  if (crit) crit.textContent = `Critical Patch (${CVSS_TAG})`;
+  if (crit) crit.textContent = `${t('sev_Critical Patch')} (${CVSS_TAG})`;
   const hints = (PULSE.quickTags || []).slice(0, 5).join(', ');
-  if (hints) document.getElementById('searchInput').placeholder = `Search headlines, sources, ${hints}...`;
+  if (hints) document.getElementById('searchInput').placeholder = t('searchPh', hints);
 }
 
+// Static page chrome marked with data-i18n (text), data-i18n-title / data-i18n-aria (attributes).
+function applyStaticI18n() {
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+  const on = 'bg-sky-600 text-white';
+  const off = 'bg-slate-900 text-slate-300 hover:bg-slate-800';
+  LANGS.forEach(l => {
+    const btn = document.getElementById(l === 'en' ? 'langBtnEn' : 'langBtnTr');
+    const active = LANG === l;
+    btn.setAttribute('aria-pressed', String(active));
+    btn.className = `px-2.5 py-2 transition ${l === 'tr' ? 'border-l border-slate-700/80 ' : ''}${active ? on : off}`;
+  });
+}
+
+function setLang(lang) {
+  if (!LANGS.includes(lang) || lang === LANG) return;
+  LANG = lang;
+  try { localStorage.setItem(LANG_KEY, LANG); } catch (_) { /* in-memory only */ }
+  applyStaticI18n();
+  applyConfigToPage();
+  renderBadge();
+  renderExecSummary();
+  renderCategoryTabs();
+  renderTechPills();
+  renderDashboard();
+  if (!document.getElementById('sourcesModal').classList.contains('hidden')) openSourcesModal();
+}
+
+applyStaticI18n();
 applyConfigToPage();
 readHash();
 renderCategoryTabs();

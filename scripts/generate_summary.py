@@ -125,14 +125,15 @@ def build_user_prompt(candidates: list) -> str:
     )
 
 
-def call_gemini(api_key: str, model: str, user_prompt: str, timeout: int = 60) -> dict:
+def call_gemini(api_key: str, model: str, user_prompt: str, timeout: int = 60,
+                system_prompt: str = None, schema: dict = None, temperature: float = 0.3) -> dict:
     body = {
-        "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+        "systemInstruction": {"parts": [{"text": system_prompt or SYSTEM_PROMPT}]},
         "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
         "generationConfig": {
-            "temperature": 0.3,
+            "temperature": temperature,
             "responseMimeType": "application/json",
-            "responseSchema": RESPONSE_SCHEMA,
+            "responseSchema": schema or RESPONSE_SCHEMA,
         },
     }
     req = urllib.request.Request(

@@ -12,6 +12,47 @@ window.PULSE_CONFIG = {
   "branch": "main",
   "workflowName": "Update IB DACH Business Pulse Feed",
   "audience": "student-admissions and higher-education advisory (advising an International Baccalaureate graduate who plans to study German-language Economics and Business degrees in Germany and Switzerland). Prioritise items that directly affect such a student: university admissions and IB recognition, numerus clausus, tuition and living costs, scholarships, visas and residence, housing, German-language requirements, university and research developments, and the graduate labour market in Germany and Switzerland. Treat general corporate, consumer, aviation or cybersecurity news as low priority and select it only if fewer than the required number of study-relevant items exist. For 'action', give a concrete next step for the student or their family, not for a company. Write as an advisor, even though the briefing goes to a decision-maker",
+  "i18n": {
+    "tr": {
+      "pageTitle": "IB to DACH Business Pulse - Almanya ve İsviçre'de Ekonomi ve İşletme Okumak",
+      "tagline": "Canlı GitHub Akışı - Kampüs, Kariyer, Araştırma, Uluslararası Öğrenciler, DE ve CH Ekonomisi, Avrupa Piyasaları, Almanya ve İsviçre'de Yaşam",
+      "footer": "IB to DACH Business Pulse - Almanya ve İsviçre'deki Almanca ekonomi ve işletme programları için çalışma rehberi",
+      "briefingTitle": "DACH Eğitim İstihbarat Bülteni",
+      "categories": {
+        "Study & Campus": "Eğitim ve Kampüs",
+        "Careers": "Kariyer",
+        "Research & Policy": "Araştırma ve Politika",
+        "International Students": "Uluslararası Öğrenciler",
+        "Germany Economy": "Almanya Ekonomisi",
+        "Swiss Economy": "İsviçre Ekonomisi",
+        "Europe & Markets": "Avrupa ve Piyasalar",
+        "Life in Germany": "Almanya'da Yaşam",
+        "Life in Switzerland": "İsviçre'de Yaşam"
+      },
+      "subTags": {
+        "Campus": "Kampüs",
+        "Universities": "Üniversiteler",
+        "Jobs & Careers": "İş ve Kariyer",
+        "Science": "Bilim",
+        "Higher Ed Policy": "Yükseköğretim Politikası",
+        "Global Mobility": "Küresel Hareketlilik",
+        "Economic Research": "Ekonomik Araştırma",
+        "Economy": "Ekonomi",
+        "Business": "İş Dünyası",
+        "Central Bank": "Merkez Bankası",
+        "Markets": "Piyasalar",
+        "International": "Uluslararası",
+        "Expat Life": "Yurtdışında Yaşam",
+        "News": "Haberler"
+      },
+      "trustedGroups": {
+        "Study & Careers": "Eğitim ve Kariyer",
+        "Research & International": "Araştırma ve Uluslararası",
+        "Economy & Markets": "Ekonomi ve Piyasalar",
+        "Life in DACH": "DACH'ta Yaşam"
+      }
+    }
+  },
   "categories": [
     {
       "name": "Study & Campus",

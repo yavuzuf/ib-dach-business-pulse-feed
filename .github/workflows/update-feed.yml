@@ -53,11 +53,20 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python scripts/generate_summary.py
 
+      - name: Translate feed and summary to Turkish (Gemini)
+        # Best effort and cached by item id: only new items are sent to the model.
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python scripts/translate_feed.py
+
       - name: Commit and push updated feed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json data/health.json
+          if [ -f data/news.tr.json ]; then git add data/news.tr.json; fi
           # summary.json may not exist yet if the Gemini step failed on the first run.
           if [ -f data/summary.json ]; then git add data/summary.json; fi
           if ! git diff --staged --quiet; then
