@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:20:44Z",
+ "generatedAt": "2026-12-14T07:49:14Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -727,11 +727,6 @@
    "summary": "Almanya güçlü işçi koruma yasalarıyla tanınır. Belki de bu yüzden kalıcı bir iş sözleşmesi elde ettiğinizde işvereninizin sizden kurtulmasının neredeyse imkansız olduğuna dair bir efsane gelişmiştir. Bu doğru mu?",
    "takeaway": ""
   },
-  "16ad7238f5bc": {
-   "headline": "2027 yılında Almanya'nın resmi tatillerini değerlendirerek tatil sürenizi nasıl maksimize edebilirsiniz?",
-   "summary": "İleriyi düşünen çalışanlar, tatiller ve uzun hafta sonları etrafında plan yaparak seyahatler için sahip oldukları ücretli izin sürelerini iki katından fazla artırabilirler. İşte 2027'de tatili maksimize etmek için rehberiniz.",
-   "takeaway": ""
-  },
   "83b3848970c0": {
    "headline": "Öğrenci Seçme Sınavı: Kendi başınıza mı yoksa ticari yardımla mı?",
    "summary": "Tıp sınavı ve benzerleri için çalışanlar, hızla hazırlık kursları sunan ticari sağlayıcılarla karşılaşıyor. Sınav düzenleyicileri bu tekliflerden memnun değil ve artık daha fazla kendi ders materyalini sunmak istiyor.",
@@ -1021,30 +1016,270 @@
    "headline": "Her dakikanın önemli olduğu anlar: Lausitz'de dronlar gölde arama kurtarma öğreniyor",
    "summary": "Eski bir maden gölünde bir insan kayıp. BTU Cottbus-Senftenberg'den araştırmacılar, onu daha hızlı bulmak için dronların nerede arama yapması gerektiğini hesaplıyor.",
    "takeaway": ""
+  },
+  "33310d748dbb": {
+   "headline": "Bağımsız çalışanlar ve ödenmeyen alacaklar: Ödemelerin yapılmadığı durumlarda hangi stratejiler yardımcı olur",
+   "summary": "Ödenmeyen bir telif veya hizmet bedeli, serbest çalışan bir kişinin varlığını tehdit edebilir. Yaşadıklarıyla başa çıkmak zorunda kalan üç kişi, kendilerini nasıl savunduklarını ve neyin işe yaradığını anlatıyor.",
+   "takeaway": ""
+  },
+  "900a618d1d3a": {
+   "headline": "İş başvurusu: Beş aydır mülakat daveti yok – şimdi gerçekten ne yardımcı olur?",
+   "summary": "Bu durum özsaygıyı zedeliyor: Yaklaşık yarım yıldır kendisine uygun pozisyonlara başvuran Alexandra, çoğunlukla olumsuz yanıt bile alamıyor. Beklentileri çok mu yüksek? Gerçekte ne yardımcı olur.",
+   "takeaway": ""
+  },
+  "2d08a8523f4b": {
+   "headline": "İklim olayı: Ekvador, El Niño nedeniyle olağanüstü hal ilan etti",
+   "summary": "El Niño iklim olayı Ekvador'u sert bir şekilde vuruyor: Yüz binlerce insan bundan olumsuz etkilenirken, hükümet verilerine göre onlarca kişi hayatını kaybetti. Hükümet şimdi alarm veriyor.",
+   "takeaway": ""
+  },
+  "af8dae3bc642": {
+   "headline": "Mitolojik figürler üzerine çalışma: Kral Arthur'dan Krishna'ya: Kahraman figürleri sıklıkla aynı şeyleri yaşıyor",
+   "summary": "Kral Arthur, Hindu tanrısı Krishna ve Polinezyalı Maui'nin ortak yönü nedir? Hepsi doğumdan sonra ebeveynlerinden ayrılmıştır. Ortak yönler bununla da bitmiyor.",
+   "takeaway": ""
+  },
+  "ba7b527d6394": {
+   "headline": "Hayvanlar: 2027 yılının yabani arısı seçildi",
+   "summary": "Geçtiğimiz yıllarda iki renkli salyangoz arısı, hardal mavisi parıldayan kum arısı ve çan çiçeği dar arısı gibi türler seçilmişti. Yeni yılın yabani arısını özel kılan şeyler.",
+   "takeaway": ""
+  },
+  "6a58e15700c3": {
+   "headline": "Anket: \"İnsanlar sosyal varlıklardır\" - Birçok kişi kendini zaman zaman yalnız hissediyor",
+   "summary": "Noel dönemi yalnızlık hiss فَی \u0000ini artırabilir. Kimler etkilendi ve ne yardımcı olabilir?",
+   "takeaway": ""
+  },
+  "2eac3c505bb9": {
+   "headline": "Studyportals, Singapurlu burs platformu BrightSparks'ı satın aldı",
+   "summary": "Bu anlaşmayla birlikte Hollanda merkezli şirket, finansmanı öğrencilerin çalışma tercihlerinin daha merkezinde bir parça haline getirmek amacıyla BrightSparks'ın burs modelini uluslararası alanda genişletecek. The post Studyportals acquires Singapore scholarship platform BrightSparks appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "20897b0e49b2": {
+   "headline": "Piyasa raporu: Yatırımcılar haftanın başlangıcında temkinli davranıyor",
+   "summary": "Yeni borsa haftasının başlangıcında yatırımcıların temkinli kalması muhtemel. AMB faiz kararı yaklaşırken yapay zeka patlamasına dair endişeler dinmiyor. Şu anda yıl sonu rallisinden neredeyse hiç kimse söz etmiyor.",
+   "takeaway": ""
+  },
+  "f97bf0835057": {
+   "headline": "2026 yılı, birleşme ve satın almalar için rekor yılı",
+   "summary": "2026 yılı birleşme ve satın almalar için rekor yılı. Tercih edilen hedef: Alman şirketleri. Bunun arkasında bir fırsat mı var, yoksa Alman know-how'ının yok pahasına elden çıkarılması tehlikesi mi söz konusu? Yazan: Bianca von der Au.",
+   "takeaway": ""
+  },
+  "f8fdb7c492cd": {
+   "headline": "AOK değerlendirmesi: GTA-6'nın çıkışında genç erkekler arasında daha fazla iş göremezlik raporu",
+   "summary": "„Grand Theft Auto VI“ video oyununun piyasaya çıkışı Berlin'de genç erkekler arasındaki daha fazla hastalık izniyle aynı döneme denk geldi. Ancak AOK, çalışanları zan altında bırakmaktan kaçınılması konusunda uyarıyor.",
+   "takeaway": ""
+  },
+  "37e45bd6f79a": {
+   "headline": "Meta: Instagram ve Whatsapp'ta çok sayıda kesinti bildirildi",
+   "summary": "Instagram, Facebook ve Whatsapp kullanıcıları sabahın erken saatlerinden bu yana mesajlaşma servislerinde çok sayıda kesinti yaşandığını bildiriyor. Şirketten bir sözcü şimdi kısıtlamaları doğruladı.",
+   "takeaway": ""
+  },
+  "b9215cabe872": {
+   "headline": "İş dünyası bülteni: Gayrimenkul işinde sorunlar – Münih'teki Merkur Bank destekleniyor",
+   "summary": "İngiliz nükleer enerji kurumuna siber saldırı – Microsoft servisleri çevrimdışı dışı +++ Bill Gates her hafta bir siber saldırıya karşı uyarıyor +++ şirketteki tüm gelişmeler canlı blogda",
+   "takeaway": ""
+  },
+  "0e5412ebfad4": {
+   "headline": "Uzayda Avrupa: Geniş uzayda küçük devlet zihniyetine yer olmamalı",
+   "summary": "İtalyan roket üreticisi Avio, Finlandiyalı Iceye şirketinden bir satın alma teklifi aldı. İtalya müzakere etmek istiyor. SpaceX'in kazanmaması için nihayet bir yakınlaşma gerçekleşecek mi?",
+   "takeaway": ""
+  },
+  "de965998e12b": {
+   "headline": "F.A.Z. özel: Orta ölçekli işletmeler sürdürülemez elektrik maliyetlerinden korkuyor",
+   "summary": "Düşen enerji fiyatları mı? „Hadi oradan!“, diye eleştiriyor 15 dernek. Planlanan şebeke ücreti reformu, küçük şirketlerin sırtından sadece büyük tüketicileri rahatlatıyor.",
+   "takeaway": ""
+  },
+  "9ef19b4afe11": {
+   "headline": "G-20 zirvesinde Xi Jinping ve Donald Trump ticaret savaşlarını dondurmak istiyor",
+   "summary": "Dünyanın en büyük yirmi sanayi ülkesinin Trump'ın Miami'deki golf otelindeki buluşması çok taraflı anlaşmalar ortaya çıkaracak gibi görünmüyor. Buna karşılık Çin ve ABD'nin gümrük savaşındaki \"ateşkeslerini\" uzatma şansları oldukça yüksek.",
+   "takeaway": ""
+  },
+  "4afa7ae813be": {
+   "headline": "Kan plazma ilaçları için dünyanın en büyük tesislerinden biri Bern'de bulunuyor - ancak Almanya'dan bağışçılar olmasa orada işler yürümez",
+   "summary": "Almanya'da kan plazması bağışlayanlar yılda 1500 euroya kadar kazanabiliyor. İsviçre'de ise bağışlar sadece münferit olarak yapılıyor. Bunun nedeni kısmen yasal düzenlemeler.",
+   "takeaway": ""
+  },
+  "13ef092feeee": {
+   "headline": "UBS Başkanı Colm Kelleher'in Washington'daki izleri: Fed başkanlarının takvimleri İsviçre hakkında ne söylüyor?",
+   "summary": "On binlerce randevunun incelenmesi, iki on yıllık İsviçre finans diplomasisine ve Donald Trump ile eski Fed Başkanı Jerome Powell arasındaki güç mücadelesine ışık tutuyor.",
+   "takeaway": ""
+  },
+  "ef98e8a0c84d": {
+   "headline": "Avustralya, bir hack dalgasının ardından yapay zeka şirketlerini sorumluluk almaya çağırmak istiyor",
+   "summary": "Son günlerde Avustralya'da aralarında ülkenin en büyük süpermarket zinciri ve iki devlet kurumunun da bulunduğu en az yirmiden fazla şirket hacklendi. Başbakan Anthony Albanese bu konuyu G20 Zirvesi'nde büyük yapay zeka şirketlerinin yöneticileriyle doğrudan görüşmek istiyor.",
+   "takeaway": ""
+  },
+  "1d428e956437": {
+   "headline": "Ron Prosor İsrail'in Washington'daki yeni büyükelçisi oluyor: Eisenkot ABD ile ilişkilerde süreklilikten yana",
+   "summary": "İsrail'in yeni atanan Dışişleri Bakanı Yair Lapid farklı bir tarz vaat ediyor. Ancak Yahudi devletinin en önemli büyükelçiliğinde pek çok şey olduğu gibi kalacağa benziyor.",
+   "takeaway": ""
+  },
+  "094a57421cd0": {
+   "headline": "Havadan göz yaşartıcı gaz: Protestoculara karşı drone kullanımı Arnavutluk'ta ortalığı kızıştırdı",
+   "summary": "Arnavutluk, hükümetin eylemlerinin meşruiyeti konusunda iki haftadır tartışıyor. Yapılan araştırmacı bir haber soruları beraberinde getiriyor. Göstericiler ile başbakan arasındaki çatışma büyüyor.",
+   "takeaway": ""
+  },
+  "d1cda52584f5": {
+   "headline": "Bondi Beach'teki terör saldırısının üzerinden bir yıl geçti: Birçok Yahudi yeniden kendilerini görünmez kılıyor",
+   "summary": "7 Ekim 2023'ten bu yana dünya çapında antisemitik olayların sayısı hızla artıyor. Bir yıl önce Avustralya'da gerçekleşen terör saldırısı, Yahudi yaşamını giderek tehdit eden bir gelişmenin dramatik bir zirvesi oldu.",
+   "takeaway": ""
+  },
+  "659974698017": {
+   "headline": "Kokain paradoksu: Avrupa'da toptan satış fiyatları neden aniden yeniden yükseliyor?",
+   "summary": "Güney Amerika'daki karteller her zamankinden daha fazla üretim yapıyor. Buna rağmen uyuşturucu Avrupa pazarında daha pahalı hale geliyor.",
+   "takeaway": ""
+  },
+  "402eade3d0a6": {
+   "headline": "Bugün Almanya'da: Pazartesi gününün en son haberlerinden bir derleme",
+   "summary": "Kuzeydoğu Almanya'da bir Flixbus'ın devrilmesi sonucu iki ölü ve 27 yaralı var, Saksonya-Anhalt seçimlerinin ardından AfD protestoları on binlerce kişiyi bir araya getirdi, Meta kesintileri Whatsapp, Instagram ve Facebook kullanıcılarını etkiledi ve 14 Aralık Pazartesi gününe ait diğer haberler.",
+   "takeaway": ""
+  },
+  "e919bc6e054a": {
+   "headline": "Bugün İsviçre'de: Pazartesi gününün en son haberlerinden bir derleme",
+   "summary": "Fransa, 2027 yılında Cenevre Gölü geçişleri için ortak ödeme yapmayı kabul etti; Zürih'teki okullar yaza kadar klima ile donatılacak; ayrıca bu Pazartesi günkü derlememizde daha fazla İsviçre haberi.",
+   "takeaway": ""
+  },
+  "e16a374a73cd": {
+   "headline": "10 rapor: «Ghetto-Bitches gibi davranıyorlar»: Öğretmenler gerçekten ne düşünüyor?",
+   "summary": "Aşırı cinsiyetçilik, ChatGPT'den gelen veli mektupları ve havada uçuşan klozet kapakları: İlkokuldan liseye kadar İsviçreli öğretmenler okul çocuklarını, gençleri ve velileri neyin sinirlendirdiğini anlatıyor.",
+   "takeaway": ""
+  },
+  "f8cae1d486fd": {
+   "headline": "Meslek hayatında kırılma: Kasaplıktaki işi onu vejetaryen yaptı",
+   "summary": "Roger Vögeli yıllarca et uzmanı olarak çalıştı. Ardından mezbahadan çekilen bir fotoğraf onu o kadar sarstı ki dört yıl önce et yememeye karar verdi. Şimdi televizyona çıkıyor.",
+   "takeaway": ""
+  },
+  "a15747800e57": {
+   "headline": "Schauspielhaus'ta «Werther» prömiyeri: Üç kişi ikiden daha mükemmel olabilir mi - bir ilişkide de?",
+   "summary": "Eş sanat yönetmeni Goethe'nin Fırtına ve Coşku (Sturm und Drang) klasiğini ele aldı. Uyarlama, kostümler ve sahne tasarımı da kendisine ait. Sadece genç bir üçlünün oynamasına ve birbirini öpmesine izin veriliyor.",
+   "takeaway": ""
+  },
+  "bb7e3acbdbfb": {
+   "headline": "İş ahlakı ve iş tatmini: Gen Z bize ayna tutuyor: Hayallerdeki iş bir illüzyon",
+   "summary": "En çok istenen meslek bile üç hafta sonra sinir bozucu geliyorsa, beklentilerimizde bir sorun var demektir. İşinizi her şeyinizle sevmemenin neden normal olduğu ve yol süpürücüsü Beppo'nun bu konuda ne öğrettiği.",
+   "takeaway": ""
+  },
+  "ffc3d4d1ae85": {
+   "headline": "Kane İngiltere'de yılın sporcusu seçildi +++ Moser, Suter'e karşı NHL düellosunu kazandı",
+   "summary": "watson Schweiz'in Life in Switzerland bölümünden son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "9a679905041b": {
+   "headline": "«Senin sevgin kalıyor» – 19 yaşındaki Travis'in ölümü sorular doğuruyor",
+   "summary": "Triemli'de büyük bir anıt, hayatını kaybeden 19 yaşındaki Travis'i hatırlatıyor. Zürih'te çok sayıda kişi yas tutuyor. Nasıl öldüğü hâlâ belirsiz. Savcılık soruşturma başlattı.",
+   "takeaway": ""
+  },
+  "0173c35e9ea7": {
+   "headline": "Zürih ile Luzern arasındaki hat kesildi",
+   "summary": "Sabah trafiğinde Zürih ile Luzern arasındaki hat kesintiye uğradı. Kesinti en az saat 10.00'a kadar sürecek.",
+   "takeaway": ""
+  },
+  "035dd90b4b88": {
+   "headline": "Anthropic yöneticisi: «Zürih lokasyonu için bir üst sınır yok»",
+   "summary": "Anthropic Zürih'te güçlü bir şekilde büyümek istiyor: Kurucu ortak Jared Kaplan, «Üst sınır yok» diyor. Karşılaştırma olarak Londra'ya işaret ediyor; orada bugün 800 kişilik kontenjan bulunuyor.",
+   "takeaway": ""
+  },
+  "455476876437": {
+   "headline": "Görevi kötüye kullanma mı? Enzian polis memuru, Bernli bir kişiyi (44) 5 kurşunla vurdu",
+   "summary": "2020 yılında Adelboden'deki Enzian özel birliğinden bir polis memuru, 44 yaşındaki bir adamı yatak odasında vurararak öldürdü. Pazartesi günü tetikçi ve diğer dört polis hakim karşısına çıkıyor. 20 Minuten, saat 8.30'dan itibaren mahkeme salonundan canlı bildirim yapacak.",
+   "takeaway": ""
+  },
+  "4ee9098f1a57": {
+   "headline": "«Benden bu kadar»: Patron tüm çalışanlarını tek seferde işten çıkardı",
+   "summary": "Şirket patronu Peer Leithold, öfke dolu bir konuşmayla tüm çalışanlarını tek seferde işten çıkardı. Sakson şirketi Agricon'un web sitesinde yayınlanan bir videoda bunun nedenini açıklıyor. Birkaç aydır şirketi elinden almak için dahili bir komplo kurulduğunu iddia ediyor.",
+   "takeaway": ""
+  },
+  "02fe7177c18b": {
+   "headline": "Graber'in eski kayınbiraderi video gönderdi: «Onu engellemek istedim»",
+   "summary": "Michael Graber'in eski kayınbiraderi, kendi ifadelerine göre, Graber'in adaylığını sonlandıran videoyu iletti. Graber'in çekilmesinin ardından Marco Chiesa Federal Konsey Üyesi seçildi.",
+   "takeaway": ""
+  },
+  "becb219275b6": {
+   "headline": "Haftanın bulmacası: İki doğru parçasından oluşan bir daire ve bir bilinmeyen",
+   "summary": "Bir dairenin içine iki doğru parçası çizilmiştir. Bunlar birbirine diktir ve biri dairenin merkezinden geçmektedir. Dairenin yarıçapı ne kadardır?",
+   "takeaway": ""
+  },
+  "d88d2f72da24": {
+   "headline": "Perakende ticaret: Noel dönemi tacirler için hayal kırıklığı yaratmaya devam ediyor",
+   "summary": "Perakende birliğinin yaptığı bir ankete göre, tacirlerin büyük çoğunluğu Noel ticaretinden memnun olmaya devam ediyor. Özellikle küçük ölçekli tacirler baskı altında.",
+   "takeaway": ""
+  },
+  "9b74e53a0c2c": {
+   "headline": "Birçok hane için ısınma 2025 yılına göre belirgin şekilde daha pahalı",
+   "summary": "Bu sonbaharda ısınma, bir yıl öncesine göre çok daha pahalı: Bir tüketici analizine göre, özellikle kalorifer yakıtı kullanan hanelerin daha fazla ödeme yapması gerekiyor. Isı pompası sahipleri ise daha az ödeme yapıyor.",
+   "takeaway": ""
+  },
+  "b33d102603ce": {
+   "headline": "400 Zürihli hane güneşi nasıl paylaşıyor",
+   "summary": "Niederweningen, Oberweningen, Schleinikon ve Schöfflisdorf'taki 400 Zürihli hane, yerel bir enerji topluluğunda bir araya geliyor. Blick'in yerinde doğruladığı üzere, çatısında kendi sistemi olmayan kiracılar da ucuz güneş enerjisinden yararlanıyor.",
+   "takeaway": ""
+  },
+  "c80b98d346c2": {
+   "headline": "Kühne + Nagel, Adidas için paket selini böyle yönetiyor",
+   "summary": "Mantua'da, İsviçreli lojistik firmasının sözleşmeli lojistik alanındaki amiral gemisi yer alıyor. Burada Kühne + Nagel, indirim peşinde koşan tüketicilerin alışveriş çılgınlığını Adidas için yönetiyor. Yerinde bir inceleme.",
+   "takeaway": ""
+  },
+  "2ed992183e28": {
+   "headline": "Kült çanta 30 yaşında – ve her zamankinden daha çok talep görüyor",
+   "summary": "Mavi Ikea çantası bir plastikten çok daha fazlası: O çok yönlü bir araç, bir kült obje ve İsviçre'de hala büyük bir hit. Yuvarlak doğum gününde, sevilen Frakta bir yükseltme alıyor.",
+   "takeaway": ""
+  },
+  "3eb9bd662de3": {
+   "headline": "Ölüm döşeğindeki hastane",
+   "summary": "Wetzikon Hastanesi iflasın eşiğinde. Yaklaşık 200 milyon franklık alacağı bulunan alacaklılar bugüne kadar yeniden yapılandırma planını onaylamadı. 16 Aralık'ta mahkeme karar verecek.",
+   "takeaway": ""
+  },
+  "a30a6d1d53eb": {
+   "headline": "Eski Kanada Başbakanı Paul Martin 88 yaşında hayatını kaybetti",
+   "summary": "Martin, Kanada'nın 21. başbakanıydı ve ülkeyi 2003'ten 2006'ya kadar yönetti.",
+   "takeaway": ""
+  },
+  "bacc652705ab": {
+   "headline": "EN YENİ GELİŞMELER - Gazze Şeridi'ndeki durum: İsrail, 7 Ekim katliamını soruşturmak istiyor +++ Hava saldırılarının ardından ölüler var",
+   "summary": "İsrail ile Hamas arasındaki ateşkes istikrarsız, Gazze Şeridi'ndeki insani kriz büyük. ABD'nin barış planı şimdiye kadar yalnızca kısmen uygulandı. En önemli soru ve cevaplar.",
+   "takeaway": ""
+  },
+  "cf3b9ba14ddd": {
+   "headline": "Mesleki eğitime yönelik interaktif araç: Almanlar, Eritreliler, İsviçreliler: Çıraklık eğitimindeki farklar ne kadar büyük",
+   "summary": "Yeni veriler, İsviçre'deki yabancı öğrencilerin meslek seçimini ilk kez gösteriyor. Hangi çıraklık eğitimleri yabancı kadınlar arasında özellikle yaygın ve bazı işlerde şanslarının neden daha düşük olduğu.",
+   "takeaway": ""
+  },
+  "5ed9eea44b82": {
+   "headline": "Ulrich Siegmund'un Seçimi: İlk AfD'li Başbakan İçin Endişeli misiniz, Sayın Lucke?",
+   "summary": "Bernd Lucke, 2013 yılında avoyu kurtarma politikasını yanlış bulduğu için AfD'yi kurdu. Partiye iki yıl liderlik yaptıktan sonra istifa etti. Ekonomi profesörü burada Ulrich Siegmund'un seçimi, Federal Hükümet ve o zamanki kararından pişmanlık duyup duymadığı hakkında konuşuyor.",
+   "takeaway": ""
+  },
+  "590f1097ae58": {
+   "headline": "Yaşanabilir Bir Geleceği Böyle Şekillendirirsiniz: Siyasetçiler İçin Okuma Önerilerim",
+   "summary": "Köşe yazarımıza göre siyasette çok az kitap okunuyor ve gelecek hakkında çok az düşünülüyor. Eylemsizlik başka türlü açıklanamazdı. Sakin günler için doğru okuma materyalini seçti.",
+   "takeaway": ""
+  },
+  "45f63fc1a261": {
+   "headline": "Krogerus ve Tschäppeler'den Güven Üzerine: Kim Daha Avantajlı: İyimser mi, Kötümser mi?",
+   "summary": "Dünyaya olumlu ya da olumsuz bakılabilir. Her iki bakış açısına da ihtiyaç var; ekibinizde de.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-13T13:20:23Z",
+  "generatedAt": "2026-12-14T07:48:53Z",
   "items": {
-   "83b3848970c0": {
-    "headline": "Ticari Test Hazırlığına Karşı Resmi Üniversite Materyalleri",
-    "why": "Üniversite kabul testleri genellikle ticari hazırlık kurslarına dayanır, ancak test düzenleyiciler kendi resmi öğrenim materyallerini sağlamaya yönelmektedir. Bu durum, Almanya'daki rekabetçi işletme ve ekonomi lisans programı giriş değerlendirmelerine nasıl hazırlandığınızı doğrudan etkiler.",
-    "action": "Harici hazırlık kursları satın almadan önce, yeni yayınlanan birinci taraf çalışma materyalleri için resmi üniversite kabul portallarını kontrol edin."
+   "2eac3c505bb9": {
+    "headline": "Studyportals, Uluslararası Burs Erişimini Genişletmek İçin BrightSparks'ı Satın Aldı",
+    "why": "Bu satın alma, finansman modellerini doğrudan çalışma seçenekleriyle bütünleştirir; bu da Almanya ve İsviçre'deki Ekonomi ve İşletme eğitiminiz için öğrenim ücreti ve mali yardım planlaması açısından kritik önem taşır.",
+    "action": "Almanca verilen işletme programları için geçerli olan uluslararası burs fırsatlarını aramak üzere genişletilmiş Studyportals platformunu kontrol edin."
    },
-   "960b7a044da9": {
-    "headline": "Yapay Zeka Patlamasında Kurumsal Strateji ve Yapıştırıcı Talebi",
-    "why": "Henkel gibi büyük sanayi firmaları, geleneksel kurumsal modellerin yüksek teknoloji büyümesiyle kesiştiğini görüyor ve yapıştırıcılar gibi özel ürünlerin artık doğrudan yapay zeka patlamasından faydalandığını belirtiyor. Bu piyasa dinamiklerini anlamak, gelecekteki Alman kurumsal ekonomisi çalışmalarınız için hayati önem taşımaktadır.",
-    "action": "Yaklaşan işletme dersleriniz için bir vaka çalışması olarak Almanya'daki özel imalat sektörlerinin yüksek teknoloji altyapısıyla nasıl entegre olduğunu araştırın."
+   "f97bf0835057": {
+    "headline": "Alman Firmalarına Odaklanan Birleşme ve Satın Almalar İçin 2026 Rekor Yıl Olarak Belirlendi",
+    "why": "Almanya'daki aktif bir M&A (Birleşme ve Satın Alma) piyasası, geleceğin işletme ve ekonomi profesyonelleri için güçlü bir kurumsal sektörü ve sağlam bir mezun istihdam piyasasını öne çıkarır.",
+    "action": "Lisans eğitiminiz sırasında potansiyel stajları hedeflemek için Alman M&A sektöründeki büyük kurumsal oyuncuları ve gelecekteki işverenleri araştırın."
    },
-   "e6ca113e2abb": {
-    "headline": "İsviçre Emeklilik Fonları Rekor Getiri Elde Ediyor",
-    "why": "İsviçre emeklilik fonları, borsadaki patlamalar nedeniyle olağanüstü sermaye getirileri açıklıyor ve bu durum AHV devlet fonlaması zorluklarıyla keskin bir tezat oluşturuyor. Bu, eğitimin sırasında inceleyeceğiniz İsviçre'nin benzersiz makroekonomik ve finansal manzarasını vurgulamaktadır.",
-    "action": "İsviçre ekonomi dersleri için temel bilgi oluşturmak amacıyla İsviçre'nin çok sütunlu emeklilik sisteminin temel yapısını gözden geçirin."
+   "de965998e12b": {
+    "headline": "Alman İş Dünyası Dernekleri Sürdürülemez Elektrik ve Şebeke Maliyetleri Konusunda Uyardı",
+    "why": "Artan enerji ve şebeke ücreti baskıları, işletme ve ekonomi müfredatlarının temel konuları olan daha geniş Alman makroekonomik ortamını ve endüstriyel maliyet yapılarını etkiler.",
+    "action": "Ekonomi hazırlıklarınızda Alman sanayi politikası ve enerji maliyetleri üzerindeki güncel tartışmaları bir vaka çalışması konusu olarak dahil edin."
    },
-   "f4b84e5b21eb": {
-    "headline": "Avrupa Demiryolu Tarifesi Değişiklikleri ve Uluslararası Rotalar",
-    "why": "Yeni tren tarifesi, kapsamlı inşaat çalışmaları ve hat kapatmalarının yanı sıra Avrupa genelinde genişletilmiş uluslararası bağlantılar sunuyor. Bu altymı değişikliği, üniversite ziyaretleri veya yerleşim için Almanya ve İsviçre arasındaki gelecekteki seyahat planlamanızı etkiler.",
-    "action": "Mevcut inşaat kaynaklı gecikmeleri ve tarife ayarlamalarını hesaba katarak Almanya ve İsviçre arasındaki olası transit rotalarınızı haritalandırın."
+   "035dd90b4b88": {
+    "headline": "Anthropic Yöneticileri Zürih Merkezinde Önemli Büyüme Planlarını Doğruladı",
+    "why": "Zürih'in büyüyen teknoloji ve yapay zeka sektörü, yerel ekonomiye ve konut talebine önemli ölçüde katkıda bulunarak İsviçre'deki öğrenci yaşam koşullarını ve gelecekteki kariyer fırsatlarını doğrudan etkiler.",
+    "action": "Şehirdeki genişleyen teknoloji merkezlerinin yönlendirdiği artan talebi göz önünde bulundurarak Zürih'teki öğrenci konut seçeneklerini erkenden araştırın."
    }
   }
  }
