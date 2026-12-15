@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-14T07:48:53Z",
+  "generatedAt": "2026-12-15T05:07:35Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "8621f74b037ceba3",
+  "inputHash": "c7aa6619f590a1d7",
   "items": [
     {
-      "id": "2eac3c505bb9",
-      "headline": "Studyportals Acquires BrightSparks to Expand Scholarship Access Internationally",
-      "why": "This acquisition integrates funding models directly into study choices, which is critical for planning tuition and financial aid for your Economics and Business degree in Germany and Switzerland.",
-      "action": "Check the expanded Studyportals platform to search for international scholarship opportunities applicable to German-taught business programs.",
-      "category": "International Students",
-      "sourceName": "The PIE News",
-      "sourceUrl": "https://thepienews.com/studyportals-acquires-singapore-scholarship-platform-brightsparks/",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "f97bf0835057",
-      "headline": "2026 Set as a Record Year for Mergers and Acquisitions with Focus on German Firms",
-      "why": "An active M&A market in Germany highlights a strong corporate sector and robust graduate labor market for future business and economics professionals.",
-      "action": "Research major corporate players and upcoming employers in the German M&A sector to target potential internships during your undergraduate studies.",
-      "category": "Germany Economy",
-      "sourceName": "Tagesschau Wirtschaft",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "de965998e12b",
-      "headline": "German Business Associations Warn of Unsustainable Electricity and Grid Costs",
-      "why": "Rising energy and grid fee pressures impact the broader German macroeconomic environment and industrial cost structures, which are core topics in business and economics curricula.",
-      "action": "Include current debates on German industrial policy and energy costs as a case study topic in your economic preparations.",
-      "category": "Germany Economy",
-      "sourceName": "FAZ Wirtschaft",
-      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/netzentgeltreform-15-verbaende-warnen-vor-hoeheren-stromkosten-fuer-den-mittelstand-accg-201771440.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "035dd90b4b88",
-      "headline": "Anthropic Executives Confirm Plans for Significant Expansion at Zurich Hub",
-      "why": "Zurich's growing tech and AI sector contributes significantly to the local economy and housing demand, directly affecting student living conditions and future career opportunities in Switzerland.",
-      "action": "Investigate student housing options in Zurich early, keeping in mind the rising demand driven by expanding technology hubs in the city.",
+      "id": "3f99e6a390e6",
+      "headline": "AI Labor Market Impact in Switzerland",
+      "why": "New economic research from KOF and the University of Zurich indicates that chatbots are replacing human labor more strongly than previously thought, generating 20,000 additional unemployed individuals in Switzerland. This shift directly affects the future business and economic landscape you plan to enter upon graduation.",
+      "action": "You should research which specific business and economic sectors in Switzerland are proving most resilient against AI automation.",
       "category": "Life in Switzerland",
-      "sourceName": "20 Minuten",
-      "sourceUrl": "https://www.20min.ch/story/ki-firma-anthropic-kader-es-gibt-keine-obergrenze-beim-zuercher-standort-103685107",
+      "sourceName": "Tages-Anzeiger",
+      "sourceUrl": "https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "47bdc01c6989",
+      "headline": "European Research Act and Academic Integration",
+      "why": "The European Commission is pushing forward with the European Research Act to unify the fragmented European science landscape into a single knowledge market. This policy initiative impacts higher education structures, cross-border academic collaboration, and research funding across the EU.",
+      "action": "You should monitor how upcoming EU research and education directives might influence academic mobility and funding opportunities between Germany and Switzerland.",
+      "category": "Study & Campus",
+      "sourceName": "FAZ Karriere & Hochschule",
+      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/der-european-research-act-der-eu-accg-201744715.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "59cecc378b67",
+      "headline": "ESA Space Strategy and European Cooperation",
+      "why": "The European Space Agency (ESA) is re-evaluating its strategy regarding independent access to space and potential European space station development, highlighting Europe's collaborative framework with global partners. Such strategic high-tech developments shape the broader high-tech industrial environment within which European enterprises operate.",
+      "action": "You should review how European high-tech industrial policy and public funding priorities influence regional economic growth.",
+      "category": "Research & Policy",
+      "sourceName": "Tagesspiegel Wissen",
+      "sourceUrl": "https://www.tagesspiegel.de/wissen/dpa-raumfahrt-von-europa-ins-all-das-sind-die-neuen-plane-der-esa-16408754.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "a1d649f5608b",
+      "headline": "German Savings and Interest Rate Dynamics",
+      "why": "Current high-yield savings account offers in Germany prompt savers to evaluate financial returns alongside stringent regulatory and credit checks by institutions like the Schufa. Understanding these consumer finance mechanics provides practical context for managing personal finances and living costs as a student in Germany.",
+      "action": "You should investigate how German banking regulations and credit score systems impact student banking and cost-of-living logistics.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/tagesgeldzinsen-bank-kontowechsel-finanzen",
       "cveId": null,
       "isKev": false
     }
