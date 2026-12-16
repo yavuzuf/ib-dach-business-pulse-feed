@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:55:39Z",
+ "generatedAt": "2026-12-16T17:08:47Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -1227,11 +1227,6 @@
    "summary": "Yeni veriler, İsviçre'deki yabancı öğrencilerin meslek seçimini ilk kez gösteriyor. Hangi çıraklık eğitimleri yabancı kadınlar arasında özellikle yaygın ve bazı işlerde şanslarının neden daha düşük olduğu.",
    "takeaway": ""
   },
-  "5ed9eea44b82": {
-   "headline": "Ulrich Siegmund'un Seçimi: İlk AfD'li Başbakan İçin Endişeli misiniz, Sayın Lucke?",
-   "summary": "Bernd Lucke, 2013 yılında avoyu kurtarma politikasını yanlış bulduğu için AfD'yi kurdu. Partiye iki yıl liderlik yaptıktan sonra istifa etti. Ekonomi profesörü burada Ulrich Siegmund'un seçimi, Federal Hükümet ve o zamanki kararından pişmanlık duyup duymadığı hakkında konuşuyor.",
-   "takeaway": ""
-  },
   "590f1097ae58": {
    "headline": "Yaşanabilir Bir Geleceği Böyle Şekillendirirsiniz: Siyasetçiler İçin Okuma Önerilerim",
    "summary": "Köşe yazarımıza göre siyasette çok az kitap okunuyor ve gelecek hakkında çok az düşünülüyor. Eylemsizlik başka türlü açıklanamazdı. Sakin günler için doğru okuma materyalini seçti.",
@@ -1652,11 +1647,6 @@
    "summary": "G-20 zirvesinin sonunda bile Amerikan başkanı, Kremlin liderinin bir tür sözcüsü gibi davrandı. Zelenski'ye istifa etmesini önerdi.",
    "takeaway": ""
   },
-  "7fcc8ffab195": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Trump, Zelenski'nin barış iradesinden şüphe duyuyor",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
-   "takeaway": ""
-  },
   "d145aa3f0d35": {
    "headline": "Ekonominin dönüşümü: Bankalar gidiyor, teknoloji şirketleri geliyor – ve Zürih'in refah modeli sarsılıyor",
    "summary": "Apple, Anthropic ve Nvidia büyüme kaydederken 2100 finans sektörü iş yeri ortadan kalkıyor. Bu gelişme şu anda eleştirilere yol açıyor. Zürih'te tam olarak ne oluyor?",
@@ -1951,30 +1941,425 @@
    "headline": "Enzian polisi bir sivili vurdu: \"Karar doğruydu\"",
    "summary": "2020 yılında Enzian özel birliğinden bir polis memuru Adelboden'de 44 yaşındaki bir kişiyi yatak odasında vurarak öldürdü. Pazartesi gününden bu yana tetikçi ve dört polis memuru hakim karşısına çıkıyor. 20 Minuten duruşma salonundan canlı bildiri yapıyor.",
    "takeaway": ""
+  },
+  "8d2af41b7220": {
+   "headline": "İş dünyasında dayanıklılık: Kendi çalışanlarınıza danışın",
+   "summary": "Pek çok yönetici şirketlerini her senaryoya karşı hazırlamaya çalışıyor. Daha iyi stratejiler var. Örneğin: Ekibin üzerinde süzülmek yerine onlarla birlikte çözümler aramak.",
+   "takeaway": ""
+  },
+  "8d4e5fb02fbc": {
+   "headline": "Otomotiv sektörü: VW Denetim Kurulu, ABD'de bir Audi fabrikası kurulmasını onayladı",
+   "summary": "Audi, ABD'nin Georgia eyaletinde yeni bir fabrika kurmak istiyor. Ana şirket VW'nin Denetim Kurulu bu planları onayladı.",
+   "takeaway": ""
+  },
+  "8d06c5c94321": {
+   "headline": "Gaz tedariği: Katherina Reiche ek gaz teslimatları için ihale açıyor",
+   "summary": "Almanya'daki gaz depolama tesisleri sadece yüzde 45 oranında dolu. Ekonomi Bakanlığı, devlet alımlarından kaçınmak için ihtiyaç halinde ek teslimatları güvence altına almak istiyor.",
+   "takeaway": ""
+  },
+  "044b9890f0ae": {
+   "headline": "Yatırım Koruma Yasası: İşte karşınızda Berlin freni",
+   "summary": "Kamulaştırma karşıtı yasa büyük bir tantanayla duyuruldu. Şimdi ise kabine bir yasa tasarısını değil, temel ilkeleri karara bağlıyor. Friedrich Merz çok fazla söz verdi.",
+   "takeaway": ""
+  },
+  "8f60d0501ca8": {
+   "headline": "Kuzey Denizi'ndeki av kotası: Kuzey Denizi balıkçıları 2027'de daha fazlaçaça balığı avlayabilecek",
+   "summary": "Yıllardır azalan av miktarlarının ardından Alman Kuzey Denizi balıkçıları 2027 yılında daha fazla ringa balığı avlayabilecek. Diğer balık türleri için izin verilen kotalar ise düşüyor.",
+   "takeaway": ""
+  },
+  "2226ca6ecfe8": {
+   "headline": "AB ve Hindistan Serbest Ticaret Anlaşması'nı imzaladı",
+   "summary": "AB ve Hindistan, dünyanın en büyük serbest ticaret bölgesine ilişkin anlaşmayı imzaladı. Alman şirketleri şimdi çok daha fazla sipariş almayı umuyor. Ancak Hindistan pazarı kıyasıya rekabetçi. Tobias Faißt'in haberine göre.",
+   "takeaway": ""
+  },
+  "f65a95fe9064": {
+   "headline": "AB'nin Hindistan ile Serbest Ticaret Anlaşması ne içeriyor?",
+   "summary": "Yıllarca süren müzakerelerin ardından ocak ayında uzlaşmaya varıldı ve şimdi imza atıldı: AB ve Hindistan bir serbest ticaret anlaşması imzaladı. Bu anlaşma neleri düzenliyor? Ve karşılıklı ticari ilişkiler bugüne kadar ne kadar yakın?",
+   "takeaway": ""
+  },
+  "a13f21faca86": {
+   "headline": "Kamu sektöründe emekli maaşları yüzde 4,7 oranında arttı",
+   "summary": "Kamu sektöründeki emekli maaşları bu yıl arttı. Ortalama emeklilik maaşı bir önceki yıla göre yaklaşık yüzde 4,7 daha yüksekti. Aynı zamanda devlet hizmetindeki emeklilerin sayısı da arttı.",
+   "takeaway": ""
+  },
+  "e6b3e0bb659a": {
+   "headline": "Konut sektöründen kamulaştırma karşıtı planlara onay",
+   "summary": "Federal hükümet, konutların olası kamulaştırılmasına sıkı sınırlar getirmek istiyor. Kabine şimdi temel ilkeler üzerinde uzlaşmaya vardı. Emlak sektörü bu planları memnuniyetle karşılıyor ve hızlı bir şekilde uygulanmasını talep ediyor.",
+   "takeaway": ""
+  },
+  "d45d0916ea4a": {
+   "headline": "VW Denetim Kurulu ABD'deki Audi fabrikasını onayladı",
+   "summary": "VW Denetim Kurulu, ABD'de bir Audi fabrikasının kurulması yönünde oy kullandı. Şirketin iştiraki vergi ve gümrük kolaylıklarının yanı sıra devlet destekleri de umuyor. VW CEO'su Blume ayrıca Almanya'daki tüm VW fabrikalarının faaliyetlerine devam edeceği yönünde umut verdi.",
+   "takeaway": ""
+  },
+  "02c964eb3c6a": {
+   "headline": "2026 yılı Toplumsal Cinsiyet Ücret Farkı hafifçe azaldı",
+   "summary": "Sözde toplumsal cinsiyet ücret farkı 2026 yılında biraz daha küçüldü. Alt gelir segmentinde aradaki fark azken, en üst düzey pozisyonlarda kadınlar ortalama olarak erkeklerden çok daha az kazanıyor.",
+   "takeaway": ""
+  },
+  "9ae353a0b68d": {
+   "headline": "Uzmanların önerileri: Sağlık sistemi için 76 tavsiye",
+   "summary": "Uzmanlar hükümete bir reform kataloğu sunuyor. Sağlık sistemi daha verimli hale getirilecek ve her şeyden önemlisi ödenebilir kalacak. Doktorlar ve sigorta fonlarından övgü gelirken, ilaç sektörü tepki gösterdi.",
+   "takeaway": ""
+  },
+  "2230da1d57eb": {
+   "headline": "İş dünyası özeti: Reiche, ek önlemlerle gaz tedariğini güvence altına alıyor",
+   "summary": "Şebeke Ajansı 5G frekanslarının yeni bir açık artırmasını istemiyor +++ Büyük siparişler Nucera'yı öne geçirecek +++ Dinkelacker ve Radeberger'in birleşmesi onaylandı +++ Nvidia CEO'sunun yabancı kadınlarla başka ilişkileri de itiraf ettiği iddia ediliyor +++ şirketler canlı blogundaki tüm haberler",
+   "takeaway": ""
+  },
+  "47d88d161883": {
+   "headline": "Damen 2,3 milyar euro talep ediyor: Hollandalı tersane fırkateyn anlaşmazlığında federal hükümete dava açıyor",
+   "summary": "Federal hükümet, kendi açıklamasına göre Damen tersanesinin geç ve pahalı teslimat yapması nedeniyle savaş gemileri ihalesini geri çekti. Damen bunu reddediyor ve mahkemeye başvuruyor. Ve bu henüz sadece başlangıç.",
+   "takeaway": ""
+  },
+  "85efcc6f62d9": {
+   "headline": "Yapay zeka: ABD eyaletleri OpenAI, Anthropic ve diğerlerine dava açıyor",
+   "summary": "OpenAI, Anthropic ve rakipleri \"Rus ruleti\" oynamakla suçlanıyor. Davacılar \"yüksek riskli yapay zeka\" geliştirilmesinin durdurulmasını talep ediyor.",
+   "takeaway": ""
+  },
+  "374d7b20d39b": {
+   "headline": "ABD ile gümrük anlaşması: İsviçre için ekonomik açıdan önemli",
+   "summary": "Kantonlar Konseyi İşletme Denetleme Komisyonu, Kasım 2025'teki gümrük anlaşmasının ortaya çıkış biçimini eleştiriyor. Ancak anlaşma, etkilenen ihracat sektörleri için bugüne kadar büyük bir rahatlama sağladı.",
+   "takeaway": ""
+  },
+  "6daf6a5eee61": {
+   "headline": "İsviçre Kasım 2025'ten beri bir gümrük anlaşmasına sahip – Trump ile müzakere eden adamlar bunlardı",
+   "summary": "Bu iş insanları kimler ve ne kadar etkileri vardı?",
+   "takeaway": ""
+  },
+  "4bf557899f91": {
+   "headline": "EKONOMİ HABERLERİ - AB Parlamentosu Endonezya ile ekonomik anlaşmayı onayladı",
+   "summary": "Ekonomiden son haberler.",
+   "takeaway": ""
+  },
+  "e01ac4ad1345": {
+   "headline": "Hbersiz bir Federal Konsey, öne atılan bir devlet sekreteri ve son derece iyi ilişkilere sahip girişimciler: İsviçre gümrük anlaşmazlığında gerçekten ne oldu",
+   "summary": "Kantonlar Konseyi İşletme Denetleme Komisyonu, Federal Konsey ve makamlara karışık bir karne veriyor. Özellikle özel girişimcilerin sürece ancak sonradan dahil edildiği belirtiliyor.",
+   "takeaway": ""
+  },
+  "87bb291e5810": {
+   "headline": "EN YENİ GELİŞMELER - Nvidia skandalı: Basın raporlarına göre Huang, yabancı kadınlarla başka ilişkileri de olduğunu kabul etti",
+   "summary": "Nvidia'nın CEO'su Jensen Huang'ın Çinli olduğu iddia edilen bir casusla ilişkisi vardı. Görevinden istifa etti, ancak daha sonra CEO olarak geri döndü. Vakayla ilgili son gelişmeler.",
+   "takeaway": ""
+  },
+  "127f0c7f1fe6": {
+   "headline": "Herzog & de Meuron'un Basel'de bir sorunu var: Biyoteknoloji şirketleri ofis binalarını beğenmiyor",
+   "summary": "Aşırı arz nedeniyle Basel bölgesindeki ofisler ve laboratuvarlar giderek boş kalıyor. Bu durum kentin yıldız mimarları için de bir sorun teşkil ediyor.",
+   "takeaway": ""
+  },
+  "4ab7cee95ed6": {
+   "headline": "Lego ailesi yüksek borçlu eğlence parkı devini satın alıyor",
+   "summary": "Lego ailesi imparatorluğunu büyük ölçüde genişletiyor. İngiliz park devi Merlin Entertainments'ı satın alıyorlar. Bu durumdan komşuluğumuzdaki tanınmış gezi yerleri de etkileniyor.",
+   "takeaway": ""
+  },
+  "649464d74ba2": {
+   "headline": "Axpo bir hacker saldırısının kurbanı oldu",
+   "summary": "Axpo bir siber saldırıya uğradı. Ancak şebekeler ve santraller bundan etkilenmedi ve sorunsuz bir şekilde çalışmaya devam ediyor. Buna rağmen zararın boyutu henüz bilinmiyor.",
+   "takeaway": ""
+  },
+  "664daa135b26": {
+   "headline": "Stadler, ABD'ye ilk metro trenlerini teslim ediyor",
+   "summary": "Stadler Rail'in ilk dört metro treni salı günü ABD'nin Atlanta metropolünde hizmete girdi. Ancak Thurgau merkezli tren üreticisinin ABD'deki büyük projesi defalarca gecikmişti. Ayrıca trenlerin henüz planlandığı gibi otomatik sürüş modunda hareket etmesine izin verilmiyor.",
+   "takeaway": ""
+  },
+  "cf64e70d036e": {
+   "headline": "Teleferik başkanı kült kayak liftini nihayet devretmek istiyor",
+   "summary": "Bu sürpriz oldu: Braunwald teleferikleri Mattwald liftini bir ilgi grubuna devretmek istiyor. Ancak ilgi grubuna göre bu kış devralmak için artık çok geç. Liftin önümüzdeki kış tekrar çalışıp çalışmayacağı hala belirsiz.",
+   "takeaway": ""
+  },
+  "0ec1064f3cc9": {
+   "headline": "Zürih'in lüks oteline sinsi hacker saldırısı",
+   "summary": "Zürih'in lüks oteli Dolder Grand bir hacker saldırısının hedefi oldu. Suçlular konukların kişisel verilerini çaldı. Bu olay, son dönemdeki pek çok siber saldırıdan sadece biri.",
+   "takeaway": ""
+  },
+  "b6f925c2d97f": {
+   "headline": "\"Oyunun kuralları büyük ölçüde değişecek\"",
+   "summary": "Kuoni'nin CEO'su Stephanie Schulze zur Wiesch'i zorlu yıllar bekliyor. Ona göre yapay zeka devrimleri, erken internet yıllarındakinden çok daha ciddi. Yapılan röportajda, duygusal üstünlüğün insanda kalmaya devam edeceğini söylüyor.",
+   "takeaway": ""
+  },
+  "ee0cc5a66b53": {
+   "headline": "İsrail Suriye'deki bir BM tesisini vurdu – iki mavi bereli asker öldürüldü",
+   "summary": "Golan Tepeleri'ndeki BM misyonu, İsrail ile Suriye arasındaki bir bölgeyi denetliyor ve farklı ülkelerden yüzlerce asker içeriyor. Şimdi ise yanlışlıkla İsrail ateşinin hedefi olduğu belirtiliyor.",
+   "takeaway": ""
+  },
+  "745dd098e527": {
+   "headline": "Jeopolitika G-20'yi belirliyor. Bunu en çok yükselen piyasalar hissediyor",
+   "summary": "Güney Afrika'nın Miami'deki görüşmelerden dışlanması Afrika'yı ve yükselen piyasaları zayıflattı. Gelişmekte olan ülkelerin en acil soruları ABD'de neredeyse hiç dikkate alınmadı.",
+   "takeaway": ""
+  },
+  "adddd9adb6d9": {
+   "headline": "İtalya'nın muhalefetini seçim yılına kim götürmeli? Giuseppe Conte bozguncu rolünü oynuyor",
+   "summary": "İtalya'nın merkez sol kampında Ukrayna politikası nedeniyle sular durulmuyor. İyi anket sonuçlarına rağmen Giorgia Meloni'nin rakipleri 2027 seçim yılındaki zafer şanslarını harcıyorlar. Odak noktasında ise Meloni'den önceki önceki başbakan Giuseppe Conte var.",
+   "takeaway": ""
+  },
+  "21c59bf49c53": {
+   "headline": "Sırbistan patlamanın kurbanlarının yasını tutarken, siyaset sahnesinde suçlamalar başladı",
+   "summary": "Eski cumhurbaşkanı Aleksandar Vucic'in kampı, patlayıcı fabrikasındaki felaketi öğrenci hareketini gözden düşürmek için kullanıyor. Öğrenci hareketi bu oyunlara gelmiyor ancak felç olmuş gibi görünüyor.",
+   "takeaway": ""
+  },
+  "44d55f6cdc20": {
+   "headline": "«SS dedeniz bununla gurur duyuyordur herhalde»: Polonya Dışişleri Bakanı'ndan Alice Weidel'a sert saldırı",
+   "summary": "AfD lideri, İkinci Dünya Savaşı'ndaki müttefik hava saldırıları hakkındaki açıklamalarıyla Varşova'da öfke yarattı. Radoslaw Sikorski, onun tarih revizyonizmi yaptığını ilk kez dile getirmiyor.",
+   "takeaway": ""
+  },
+  "601e0ee7025b": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Harkiv'deki Rus saldırısında çok sayıda ölü var +++ Yaklaşık 1000 mahkum yine serbest bırakıldı",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
+   "takeaway": ""
+  },
+  "2d67fbd0f2f6": {
+   "headline": "Alman kabinesi Berlin'in özel daireleri kamulaştırmasını durdurma planını onayladı",
+   "summary": "Almanya hükümeti Çarşamba günü, Berlin'deki Die Linke partisinin büyük kurumsal ev sahiplerine ait daireleri kamu mülkiyetine geçirme planlarının önüne geçmek için harekete geçti.",
+   "takeaway": ""
+  },
+  "deb13beff6a3": {
+   "headline": "Ayda €18.36: Almanya'nın 'radyo vergisi' karşılığında ne alıyorsunuz?",
+   "summary": "Almanya'da kamu yayın medyasını dinleyin veya izleyin, herkes 'radyo vergisi' ödemek zorundadır. Ayda ödediğiniz €18.36'nın nereye gittiği ve paranız karşılığında ne elde ettiğiniz işte burada.",
+   "takeaway": ""
+  },
+  "7db0ea1ab6f1": {
+   "headline": "Muafiyetler ve alkol yasakları: Almanya'nın sağlık hizmetleri için uzun vadeli planı bu mu?",
+   "summary": "Almanya, hastalar için ek ücretlerden alkol veya tütün ürünlerine yönelik daha katı sınırlamalara kadar değişen önerilerle sağlık sistemini finansal olarak istikrarlı tutmayı amaçlayan bir dizi teklifi değerlendiriyor.",
+   "takeaway": ""
+  },
+  "6995db8bd828": {
+   "headline": "Saksonya-Anhalt'ın aşırı sağcı hükümeti kamu yayıncılığının 'sesini susturmak' için harekete geçiyor",
+   "summary": "Saksonya-Anhalt parlamentosu Çarşamba günü ARD, ZDF ve MDR'nin temelini oluşturan anlaşmaları feshetmek için oylama yapıyor. Aylık €18.36'lık ücretiniz kısa sürede değişmeyecek ancak yerel haberler ve habercilik standartları değişebilir.",
+   "takeaway": ""
+  },
+  "922c1ee5cd91": {
+   "headline": "İsviçre'de ilacınız bulunamazsa ne yapabilirsiniz?",
+   "summary": "İsviçre'ye - veya herhangi yeni bir ülkeye - yerleşirken yeni gelen birinin karşılaşabileceği en kötü sorunlardan biri, alışkın olduğu ilaçları bulamamasıdır. Ancak bu zorluğun üstesinden gelmenin yolları vardır.",
+   "takeaway": ""
+  },
+  "fca8d1438912": {
+   "headline": "İsviçreli milletvekillerinin bu hafta tartışmakta olduğu kritik göç konuları",
+   "summary": "İsviçre parlamentosunun kış oturumunun sona ermekte olduğu son birkaç gündür milletvekilleri, AB'den gelen göçmenlerin İsviçre'de hangi haklara sahip olması gerektiği (veya olmaması gerektiği) ile ilgili bir dizi tartışmalı konuyu ele aldı.",
+   "takeaway": ""
+  },
+  "e3736a748cad": {
+   "headline": "İsviçre vatandaşlığı için ikamet süresi şartlarının kısaltılması amacıyla kampanya başlatıldı",
+   "summary": "Yabancıların İsviçre vatandaşlığına başvurabilmeleri için gereken ikamet süresini kısaltacak bir girişime destek toplamak amacıyla İsviçre'de bir kampanya başlatıldı.",
+   "takeaway": ""
+  },
+  "20f987048561": {
+   "headline": "16 Aralık 2026: Günün en önemli gelişmeleri",
+   "summary": "GPK'dan gümrük müzakerelerine azarlama | Ulusal Konsey kantonlar çoğunluğu hakkında karar veriyor | İklim değişikliği bildirisi olmayan G20 Zirvesi | «ZH 7» en pahalı plaket oluyor | Opera binası ek binası anlaşmazlığı",
+   "takeaway": ""
+  },
+  "47dde0ca2fe6": {
+   "headline": "İsviçre - ABD gümrük anlaşmazlığı kronolojisi: Helene Budliger Trump için külçe altın organize etti, Fredy Gantner ise ABD'li bakanlarla görüşmeler ayarladı",
+   "summary": "Bir rapor, bir grup İsviçreli girişimcinin Seco başkanının yönetiminde ABD hükümetiyle aylarca nasıl müzakere ettiğini ve bu sırada kırmızı çizgileri nasıl aştığını titizlikle gözler önüne seriyor.",
+   "takeaway": ""
+  },
+  "85a4caf78dbf": {
+   "headline": "GPK raporuna tepkiler: «Federal Konsey derhal Bayan Budliger'i görevden uzaklaştırmalıdır»",
+   "summary": "Özellikle sol kanat, ABD gümrük müzakereleri hakkındaki raporda ortaya konulan eksikliklerden ötürü alarma geçmiş durumda. Ancak FDP de cezalandırılması gereken suç unsurlarının olup olmadığının açıklığa kavuşturulmasını istiyor.",
+   "takeaway": ""
+  },
+  "e433bd3ae7a8": {
+   "headline": "İsviçre gümrük diplomasisi: Budliger ABD gümrük vergilerini düşürdü - ancak bu onun yöntemlerini haklı çıkarmaz",
+   "summary": "Gizli teklifler, altın hediyeler ve yok sayılan federal konsey üyeleri: Donald Trump ile yapılan gümrük müzakerelerine ilişkin GPK raporu tehlikeli bir yönetim zaafiyetini gözler önüne seriyor.",
+   "takeaway": ""
+  },
+  "1b53b2f4b96d": {
+   "headline": "Meilen Bölge Mahkemesi: Wetzikon Hastanesi kendi iflasını talep ediyor - Uster'de ise acil durum planı olarak çadırlar hazır",
+   "summary": "GZO Wetzikon Hastanesi yönetimi dramatik bir mahkeme duruşmasında son anda iflasın önüne geçmeye çalıştı. Ardından beklenmedik bir çark etme yaşandı.",
+   "takeaway": ""
+  },
+  "44ac77c3a137": {
+   "headline": "Val Gardena'daki inişler değiştiriliyor +++ Buz Hokeyi Milliler 2004'ten beri ilk kez Zug'da",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "02cc5ea988a8": {
+   "headline": "Nagelsmann eski kulübünün gündeminde +++ BVB, Kobel ile uzun vadeli sözleşme uzatmak istiyor",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "d4e849477cc8": {
+   "headline": "«Derhal görevden alınmalı»: GPK raporunun ardından Budliger baskı altında",
+   "summary": "Seco müdürü, altın külçesi hediyesi de dahil olmak üzere Oval Ofis'teki altın külçesi toplantısını daha önceki açıklamalarının aksine kendisinin organize ettiği ortaya çıktı. GPK raporunun ardından Budliger'in yanı sıra patronu Federal Başkan Guy Parmelin de baskı altında.",
+   "takeaway": ""
+  },
+  "938954685bda": {
+   "headline": "Siber saldırı İsviçre'nin en büyük elektrik tedarikçisini vurdu",
+   "summary": "Axpo bir siber saldırının hedefi oldu. Şebekeler ve santraller etkilenmezken, elektrik tedarikçisi saldırının hangi alanlara odaklandığı konusunda sessizliğini koruyor.",
+   "takeaway": ""
+  },
+  "7b6590d08c52": {
+   "headline": "«Dettling, Putin rejiminin yardımcısı konumuna geliyor»",
+   "summary": "SVP lideri Marcel Dettling bir röportajda, Alman Şansölye Friedrich Merz'in Ukrayna politikasının kendisini AfD'den daha fazla endişelendirdiğini söylüyor; bu durum sert tepkilere yol açıyor.",
+   "takeaway": ""
+  },
+  "4226d42d8565": {
+   "headline": "Balta saldırısından kurtulan Ariane (18) – Saldırgan mahkemede sırıtıyor",
+   "summary": "Genç bir kadın lise mezuniyet partisinin ardından baltalı bir saldırıdan sağ kurtuldu. Şimdi şüpheli fail olan eski erkek arkadaşına karşı dava başladı.",
+   "takeaway": ""
+  },
+  "a57aa524dc36": {
+   "headline": "Devlet başkanları bu «pahalı» hediyelik eşyaya karşı koyamıyor",
+   "summary": "G20 Zirvesi bu yıl ABD'nin Florida eyaletinde gerçekleşti. Zirveyi ABD organize etti. Kapanış konuşmasında Donald Trump, katılan ülkelerden isimliklerini yanlarına almalarını rica etti. Çok pahalı olduklarını ve sonrasında başlarına ne geleceğinin belirsiz olduğunu söyledi. Türkiye Cumhuriyeti Cumhurbaşkanı Recep Tayyip Erdoğan ve Alman",
+   "takeaway": ""
+  },
+  "9eb24b14a976": {
+   "headline": "Sursee'de cehennem: Yangının çıkış nedeni artık biliniyor",
+   "summary": "Sursee'deki bir endüstriyel binada çıkan yangın, elektroteknik bir arıza nedeniyle başladı. Yaralanan kimse olmadı.",
+   "takeaway": ""
+  },
+  "44b5961005b9": {
+   "headline": "Aşılama oranı çok düşük: Aşı sayesinde rahim ağzı kanseri yarı yarıya azaldı",
+   "summary": "Almanya'da her yıl yüzlerce genç insan HPV aşısı sayesinde kansere yakalanmaktan kurtuluyor. Ancak aşılama oranı hedeflerin oldukça gerisinde kalmaya devam ediyor.",
+   "takeaway": ""
+  },
+  "bdec18127ae9": {
+   "headline": "René Obermann: René Obermann, yola devam etmek için doğru zaman ne zamandır?",
+   "summary": "Kendisi Telekom CEO'su ve Airbus Denetleme Kurulu Başkanıydı. Podcast'te hırsından bahsediyor. Ve siyaset ile iş dünyası arasında daha fazla yakınlık arzusundan.",
+   "takeaway": ""
+  },
+  "dfc9be8ba791": {
+   "headline": "Saksonya-Anhalt'ta AfD: AfD'nin yeni medya düzeni böyle görün хал",
+   "summary": "İşten çıkarmak, baskı yapmak, reform yapmak: Saksonya-Anhalt'taki AfD, kamu yayıncılığını baskı altına alıyor. Gerçekte ne kadar ileri gidebilir?",
+   "takeaway": ""
+  },
+  "33a2545a5bcc": {
+   "headline": "Saksonya-Anhalt'ta AfD: AfD'nin büyüsünün bozulmasını beklemek saflıktır",
+   "summary": "Yanlış bir yaşamda doğru bir yaşamın olamayacağı gibi, kesinleşmiş aşırı sağcı olarak sınıflandırılan bir partinin hedeflerine hizmet eden iyi bir ekonomi politikası da olamaz.",
+   "takeaway": ""
+  },
+  "8cafd3af728a": {
+   "headline": "Yükselen petrol fiyatları: Almanya'nın enerji tüketimi rekor düzeyde düştü",
+   "summary": "Almanya, yeniden birleşmeden bu yana en düşük enerji tüketimini gerçekleştiriyor. Ancak bu düşüş enerji kaynakları arasında oldukça farklı dağılıyor. Yenilenebilir enerjiler payını artırıyor.",
+   "takeaway": ""
+  },
+  "a1c9b6cb7407": {
+   "headline": "İş Dünyası Bülteni: Nvidia CEO'sunun yabancı kadınlarla başka ilişkilerini de itiraf ettiği iddia ediliyor",
+   "summary": "Jensen Huang'ın ilişkileri İstihbarat Komitesi'ne itiraf ettiği söyleniyor +++ Mahkemede elektro gitar kavgası +++ Paris'ten Meta'ya 275 milyon euro para cezası +++ Şirketler canlı blogunda tüm haberler",
+   "takeaway": ""
+  },
+  "3748653ecb5d": {
+   "headline": "RÖPORTAJ - «Rvonlar her zaman finans piyasası için sağlıklı olandan daha uzun sürer»: Dört uzman büyük borsa trendlerini tartışıyor",
+   "summary": "Yapay zeka balonunun patlamasının hemen gerçekleşmeyeceği öngörülüyor. Ancak 2027 baharındaki Fransa seçimlerinin piyasayı sınaması ve yüksek volatiliteye yol açması muhtemel. NZZ finans piyasası yuvarlak masa toplantısı.",
+   "takeaway": ""
+  },
+  "062977d89844": {
+   "headline": "İngiltere üniversiteleri, CBBC yüksek eğitim konferansında Çin stratejilerini karşılaştırıyor",
+   "summary": "İngiltere yüksek eğitim kurumlarından Çin odaklı ekipler, öğrenci kazanımı, mezunlarla ilişkiler ve ulusaşırı eğitim ortaklıkları konularındaki yaklaşımlarını paylaşmak üzere Londra'da bir araya geldi. The post UK universities compare China strategies at CBBC higher education conference appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "e0eeb8182268": {
+   "headline": "Makineler bizden çok şey bildiğinde ne öğrenmeliyiz?",
+   "summary": "Raquel Martin Rivero, yapay zekanın bilgiyi neredeyse sınırsız hale getirdiği günümüzde eğitimin gerçek görevinin muhakeme, dikkat ve bizi insan yapan diğer yetileri geliştirmek olabileceğini savunuyor. The post What should we learn when machines know more than we do? appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "1ad3fc2daff1": {
+   "headline": "ABD'deki Hintli lisansüstü öğrenci kayıtları neden üçte bir oranında düştü?",
+   "summary": "Hintli lisans öğrencisi kayıtları sadece %1,1 oranında düşerken danışmanlar, vize gecikmelerinin ve mezuniyet sonrası çalışma konusundaki belirsizliğin, yüksek lisans için borç alan öğrencileri özellikle ağır bir şekilde etkilediğini belirtiyor. The post Why has Indian graduate enrolment in the US fallen by a third? appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "d948396a7ba3": {
+   "headline": "Örgün yüksek lisanstaki düşüş, İngiltere'deki uluslararası öğrenci sayısında 27 binlik azalmaya yol açtı",
+   "summary": "Yeni lisansüstü öğrencilerindeki %10'luk düşüşün üç yıllık bir gerileme trendini uzatmasıyla, İngiltere üniversitelerindeki uluslararası öğrenci sayısı 2025/26 döneminde 26.755 kişi azaldı. The post Taught masters slump drives 27k drop in UK international students appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "6b9c4ea2114d": {
+   "headline": "30.000'e kadar ek işsiz: Yapay zeka etkisi İsviçre'yi neden diğer birçok ülkeden daha erken vuruyor?",
+   "summary": "Yeni bir araştırma, ChatGPT'nin piyasaya sürülmesinden bu yana İsviçre'de işsizlikte belirgin bir artış olduğunu ölçüyor. Akademisyenler iki kat daha fazla etkileniyor. Maliyetler şimdiden milyarları buluyor.",
+   "takeaway": ""
+  },
+  "3fba110ed4ab": {
+   "headline": "Yeni e-vinyeti satın alırken nelere dikkat etmelisiniz?",
+   "summary": "Tüm araç sahipleri için zorunlu vinyet değişimi yaklaşıyor. Ancak dikkat: E-vinyet pazarında paranızın peşinde olan üçüncü taraf satıcılar da yer alıyor.",
+   "takeaway": ""
+  },
+  "cd984dcee300": {
+   "headline": "Edelweiss'ten yeni bir saklı cennet rotası",
+   "summary": "Edelweiss, 2027 yaz için Zürih kalkışlı rota ağını genişletiyor. Havayolu artık kitlesel turizmden uzak Yunan adalarına doğrudan uçuşlar düzenleyecek. Aynı zamanda popüler tatil yerlerine olan sefer sayıları da artırılıyor.",
+   "takeaway": ""
+  },
+  "a9f40562701c": {
+   "headline": "Valais kayak merkezleri pist uzunlukları konusunda nasıl hile yapıyor?",
+   "summary": "Valais kayak merkezi 4 Vallées, 410 kilometre pist uzunluğuyla reklam yapıyor. Ancak bir kış sporları uzmanının GPS ölçümleri yalnızca 228 kilometreyi gösteriyor. Diğer bölgelerde de veriler belirgin şekilde farklılık gösteriyor. Kayak merkezlerinin verdiği bilgilere gerçekten güvenilebilir mi?",
+   "takeaway": ""
+  },
+  "8063259ee503": {
+   "headline": "Yeni İsviçreli SUV Microverdi böyle görünüyor",
+   "summary": "Mini SUV, cabrio, buggy veya pickup: Ouboter ailesinin elektrikli Microverdi modeli dönüştürülebiliyor. Giriş seviyesi modelin 15.000 surodan daha ucuza mal olması bekleniyor. Akşam saatlerinde Torino'da basına tanıtıldı.",
+   "takeaway": ""
+  },
+  "307f2145b7c4": {
+   "headline": "İsviçre'nin en iyi aşçılarından biri 18 puanlık restoranını kapatıyor",
+   "summary": "Cenevre Gölü'nün yükseklerinde 18 puanlık şef Stéphane Décotterd, \"Maison\" adlı mekanında beş yıl boyunca misafirlerini büyüledi. Ancak şimdi gurme tapınağını kapatıyor. Yıldız aşçı, Blick'e her şeyin neden artık uymadığını anlatıyor.",
+   "takeaway": ""
+  },
+  "b4c2784231e8": {
+   "headline": "Basel'in hayalet gezinti mekanı satıldı – Restoran yeniden açılacak",
+   "summary": "Basel'deki Bruderholz'da bulunan eski La Torre restoranının yeni bir sahibi var. Tarihi koruma altındaki villayı bir buçuk yıl içinde tekrar restoran olarak açmak istiyor. Bu durum, yıllar süren bir anlaşmazlığın ardından yerel gastronomi dünyası için mutlu bir son anlamına geliyor.",
+   "takeaway": ""
+  },
+  "e1e33fca1e6b": {
+   "headline": "Almanya'nın kira yasalarını reform etme planları hakkında bilmeniz gerekenler",
+   "summary": "Yeni bir uzman raporu, Almanya'nın aşırı kiralar, tahliyeler ve alt kiralama ile ilgili kurallarını değiştirebilir. Kiracıların ve ev sahiplerinin gelecekte olabilecekler hakkında bilmesi gerekenler burada.",
+   "takeaway": ""
+  },
+  "3eaf59249c15": {
+   "headline": "2027'de Almanya'dan ABD'ye başlayacak yeni direkt uçuşlar",
+   "summary": "Almanya'da ABD seyahati düşünenler veya ABD'de Avrupa'ya seyahat etmeyi planlayanlar, 2027'nin ilkbahar ve yaz aylarında iki ülke arasında birkaç yeni direkt uçuşun başlayacağını duymaktan memnuniyet duyacaktır.",
+   "takeaway": ""
+  },
+  "35a0ecb70b8f": {
+   "headline": "Almanya'dan Merz, Ukrayna müttefiklerinin Putin üzerindeki baskıyı artırmaya devam edeceğine söz verdi",
+   "summary": "Almanya Başbakanı Friedrich Merz, Avrupalı liderlerin Rusya devlet başkanını işgal nedeniyle azarlamasından bir gün sonra, Salı günü yaptığı açıklamada Ukrayna'nın müttefiklerinin Vladimir Putin üzerindeki baskıyı artırmaya devam edeceğine söz verdi.",
+   "takeaway": ""
+  },
+  "f72d7d321ec4": {
+   "headline": "AB, Musk'ın Tesla'sına yardımlı sürüş teknolojisi için onay verdi",
+   "summary": "Elon Musk'ın iş imparatorluğuna destek niteliğinde olan kararla AB ülkeleri, Salı günü Tesla'nın yardımlı sürüş yazılımını birlik genelindeki araçlarda kullanıma sunmasına yeşil ışık yaktı.",
+   "takeaway": ""
+  },
+  "1a54483e6525": {
+   "headline": "Almanya'da aşırı sağcı eyalet lideri 'remigrasyon taarruzu' başlattı",
+   "summary": "Nazi döneminden bu yana Almanya'nın ilk aşırı sağcı eyalet lideri Salı günü yaptığı açıklamada, hükümetinin yasa dışı göçmenlerin ve reddedilen sığınmacıların toplu sınır dışı edilmesini denetlemek üzere bir ofis kuracağını belirtti.",
+   "takeaway": ""
+  },
+  "0db7dc5aced9": {
+   "headline": "Bernd Lucke'den ilk AfD hükümetine: \"Hükümet sorumluluğu parti tabanını disipline ediyor\"",
+   "summary": "Bernd Lucke, euroyu kurtarma politikasını yanlış bulduğu için 2013 yılında AfD'yi kurdu, iki yıl parti liderliği yaptıktan sonra istifa etti. İlk AfD'li başbakana ve federal hükümete nasıl bakıyor?",
+   "takeaway": ""
+  },
+  "da15dea041c5": {
+   "headline": "Miras kalmasın da ne olursa olsun!: Kimsenin devralmadığı tüm o aile şirketlerine ne oluyor?",
+   "summary": "Orta ölçekli şirketler Alman ekonomisinin omurgasını oluşturuyor. Ancak şirketlerin yaşam eserlerini çocuklarına devretmeleri artık giderek daha az kanıksanıyor. Üstelik satış yapmak çoğunlukla pek kazanç sağlamıyor.",
+   "takeaway": ""
+  },
+  "7dcbda11b333": {
+   "headline": "Almanya dijital ehliyetini hizmete soktu",
+   "summary": "Almanya'nın dijital ehliyeti Çarşamba günü hizmete girdi ve sürücülere kimlik kartını telefonlarındaki bir uygulamada saklama ve ibraz etme seçeneği sundu.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-16T05:54:59Z",
+  "generatedAt": "2026-12-16T17:07:56Z",
   "items": {
-   "d145aa3f0d35": {
-    "headline": "Zürih'in İş Piyasasında Değişim: Geleneksel Bankacılık İşleri Azalırken Teknoloji Devleri Büyüyor",
-    "why": "Uluslararası teknoloji şirketleri varlıklarını genişletirken geleneksel bankacılık pozisyonlarının daralması Zürih'in ekonomik manzarasını değiştirmekte ve işletme ile iktisat bölümü mezunlarının yerel istihdam piyasasını doğrudan yeniden şekillendirmektedir.",
-    "action": "Yeteneklerinizi değişen sektör talepleriyle uyumlu hale getirmek için Zürih'te büyüyen teknoloji firmalarının kurduğu özel işe alım hatlarını ve staj olanaklarını araştırın."
+   "62cdfc9a51b1": {
+    "headline": "Uluslararası yükseköğretim kalitesine yatırım yapmak",
+    "why": "Politika şokları uluslararası öğrenci alımını zorlaştırıyor, ancak yapısal talep güçlü kalmaya devam ederek uzun vadeli kaliteye öncelik veren kurumları ödüllendiriyor. Bu durum, ekonomi ve işletme diplomaları için birinci sınıf Alman ve İsviçre üniversiteleri seçiminizi doğrudan etkiler.",
+    "action": "Üniversite başvurularınızı, daha yeni ve değişken programlar yerine, sürdürülebilir akademik mükemmeliyet sergileyen Almanya ve İsviçre'deki köklü devlet kurumlarına odaklayın."
    },
-   "e11d80a90735": {
-    "headline": "En Üst Düzey Uluslararası Yetenekleri Çeken Yükselen Bir Teknoloji Metropolü Olarak Zürih",
-    "why": "Küresel teknoloji güç merkezlerinin Zürih'e akını, en üst düzey akademik ve profesyonel yetenekleri aktif olarak çekmekte, bu da konut ve yüksek vasıflı mezun pozisyonları için yerel rekabeti artırmaktadır.",
-    "action": "Artan metropol talebi ortasında istikrarlı bir yaşam düzeni sağlamak için Zürih'teki erken konut seçeneklerini ve uzun vadeli konaklama stratejilerini çok önceden araştırın."
+   "67c546afac44": {
+    "headline": "Finlandiya öğrenci oturma izinlerini dil yeterliliğine bağlıyor",
+    "why": "Avrupa'daki öğrenci ikamet kurallarındaki değişiklikler, yasal kalış ve entegrasyonu yerel dil yetkinliğine sıkı bir şekilde bağlama yönündeki daha geniş bölgesel eğilimi vurgulamaktadır. Bu durum, Almanca konuşulan Avrupa'da eğitim görmek ve kariyer inşa etmek için Almancaya hakim olmanın kritik önemini ortaya koymaktadır.",
+    "action": "Tüm yaklaşan üniversite giriş ve mezuniyet sonrası vize gerekliliklerini karşılamak için Almanca dil hazırlığınızın ileri düzeyde mesleki akıcılığa (en az C1 seviyesi) ulaştığından emin olun."
    },
-   "836249636c91": {
-    "headline": "Yüksek Öğretimde Akademik Baskı ve Ruhsal Sağlığın Yönetilmesi",
-    "why": "Almanya ve İsviçre'deki zorlu derece programları yüksek performans standartları dayatmakta, bu da yapılandırılmış stres yönetimini ve zihinsel dayanıklılığı uzun vadeli akademik başarı için kritik araçlar haline getirmektedir.",
-    "action": "Eğitiminiz başlamadan önce sağlam başa çıkma stratejileri hazırlamak için hedef üniversitelerinizdeki mevcut öğrenci sağlığı hizmetlerini ve zihinsel dayanıklılık çerçevelerini inceleyin."
+   "aeff21d27595": {
+    "headline": "AB ve Hindistan dönüm noktası niteliğinde bir serbest ticaret anlaşması imzaladı",
+    "why": "AB ve Hindistan arasındaki yeni serbest ticaret bölgesi, ikili ticareti ve kurumsal büyümeyi önemli ölçüde artırmak, gelecekteki sınır ötesi iş fırsatlarını genişletmek için tasarlanmıştır. Bir ekonomi ve işletme öğrencisi için bu durum, uluslararası stajlar ve mezun istihdamı açısından heyecan verici olasılıklar yaratmaktadır.",
+    "action": "Potansiyel gelecekteki işverenleri belirlemek için AB-İSTANBUL (AB-Hindistan) ticaret koridorunda faaliyet gösteren çok uluslu firmaları araştırın ve eğitiminiz sırasında uluslararası ticaret alanındaki seçmeli dersleri hedefleyin."
    },
-   "be52fde8bd1b": {
-    "headline": "Avrupa Piyasasında Rekabet Edebilirlik: Uzmanlaşmış Perakende Başarısının Örnek Olay İncelemesi",
-    "why": "Avrupalı pazar liderlerinin küresel devlere karşı nasıl ölçeklendiğini anlamak, bölgesel pazar dinamiklerine odaklanan ileri düzey işletme ve iktisat çalışmaları için değerli pratik bilgiler sağlar.",
-    "action": "Yaklaşan işletme programı başvuruları ve mülakatları için ticari becerinizi güçlendirmek amacıyla bu şirket vaka çalışmasını hazırlık okuması olarak analiz edin."
+   "374d7b20d39b": {
+    "headline": "İsviçre'nin ABD ile stratejik ekonomik ticaret anlaşmaları",
+    "why": "Önemli gümrük anlaşmaları ve ticaret anlaşmaları İsviçre ihracat sanayileri için büyük bir rahatlama sağlayarak İsviçre'nin küresel bir ekonomi merkezi olarak güçlü konumunu pekiştirmektedir. Bu makroekonomik istikrar, bölgedeki geleceğin işletme ve ekonomi mezunları için güçlü bir iş piyasasını doğrudan desteklemektedir.",
+    "action": "Yerel ihracat ve finans sektörleriyle olan güçlü bağlarından yararlanmak üzere Lisans dereceniz için St. Gallen veya ETH Zurich gibi en iyi İsviçre üniversitelerini araştırın."
    }
   }
  }
