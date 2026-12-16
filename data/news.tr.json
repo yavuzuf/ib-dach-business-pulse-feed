@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:01:15Z",
+ "generatedAt": "2026-12-16T05:55:39Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -1587,11 +1587,6 @@
    "summary": "Genişletme çalışmaları hukuki anlaşmazlıklar nedeniyle yıllardır durmuş durumda. Son olarak kaybeden Tank & Rast dava açmaya devam ediyor, şimdi de bir ihalenin durdurulmasını talep ediyor.",
    "takeaway": ""
   },
-  "1db5fb003c41": {
-   "headline": "EKONOMİ HABERLERİ - Rewe yöneticisi Migros Online'ın liderliğini devralıyor +++ State Street'in ABD'de UBS ile iş birliklerini değerlendirdiği iddia ediliyor",
-   "summary": "Ekonomiden son haberler.",
-   "takeaway": ""
-  },
   "357026ca13b7": {
    "headline": "Yatırımcı Warren Buffett'ın sekreteri (67) 3 milyon miras aldı",
    "summary": "Warren Buffett (†96) uzun yıllardır asistanı olan Debbie Bosanek'e 3 milyon dolar bıraktı. Vasiyetinde diğer çalışanlar da düşünüldü. Ancak servetin büyük kısmı hayır kurumlarına gidiyor.",
@@ -1615,11 +1610,6 @@
   "5c097722b7ae": {
    "headline": "Trump gümrük vergisi tehditleri stratejisine devam ediyor: Vietnam ve Hindistan ticaret anlaşmaları duyurdu",
    "summary": "İki Trump Tower, bir golf sahası: ABD ve Vietnam arasındaki anlaşma, Amerikan gümrük politikasının bir al-ver ticaretine ne kadar benzediğini bir kez daha gözler önüne seriyor. Hindistan da benzer acı deneyimler yaşamıştı.",
-   "takeaway": ""
-  },
-  "04e3d66187c7": {
-   "headline": "CANLI BLOG - Ukrayna'da Savaş: Rus işgali altındaki şehirden drone ile bir asker tahliye edildi +++ Moskova ve Kiev muhtemelen şimdiye kadarki en büyük esir takasını planlıyor",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler derlemede.",
    "takeaway": ""
   },
   "095d6a6f0005": {
@@ -1656,30 +1646,335 @@
    "headline": "Parlamentoda Kış Oturumu: Bundeshaus'taki en önemli tartışmalar",
    "summary": "30 Kasım - 18 Aralık tarihleri arasında Ulusal Konsey ve Eyaletler Konseyi Bern'de toplanıyor. Gündemde birkaç hassas konu yer alıyor.",
    "takeaway": ""
+  },
+  "9d8b08a5d787": {
+   "headline": "«Putin'in bir anlaşma istediğine inanıyorum» diyor Trump. «Zelenski'nin bir anlaşma istediğine inanmıyorum»",
+   "summary": "G-20 zirvesinin sonunda bile Amerikan başkanı, Kremlin liderinin bir tür sözcüsü gibi davrandı. Zelenski'ye istifa etmesini önerdi.",
+   "takeaway": ""
+  },
+  "7fcc8ffab195": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Trump, Zelenski'nin barış iradesinden şüphe duyuyor",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "d145aa3f0d35": {
+   "headline": "Ekonominin dönüşümü: Bankalar gidiyor, teknoloji şirketleri geliyor – ve Zürih'in refah modeli sarsılıyor",
+   "summary": "Apple, Anthropic ve Nvidia büyüme kaydederken 2100 finans sektörü iş yeri ortadan kalkıyor. Bu gelişme şu anda eleştirilere yol açıyor. Zürih'te tam olarak ne oluyor?",
+   "takeaway": ""
+  },
+  "e11d80a90735": {
+   "headline": "«Apropos» – günlük podcast: Zürih bir teknoloji metropolüne dönüşüyor: «ABD'li şirketler İsviçre'nin en parlak zekalarını kendine çekiyor»",
+   "summary": "Zürih bankacılık sektörü küçülürken Anthropic gibi uluslararası teknoloji şirketleri şehirdeki varlıklarını genişletiyor. Editör Felix Rüdiger, bunun İsviçre'nin bir iş merkezi olarak ne anlama geldiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "a3bd13c6369b": {
+   "headline": "İsviçre'nin elektrik arzı: Badran, yurt dışından santral alımlarını sınırlamak istiyor",
+   "summary": "Elektrik anlaşmasına verilen \"hayır\" oyunun ardından Kantonlar Konseyi'ni bir sonraki hassas enerji tartışması bekliyor. SP Ulusal Konsey üyesinin bir önergesi, enerji santrallerinin Lex Koller kapsamına alınmasını talep ediyor.",
+   "takeaway": ""
+  },
+  "e2dd28b1e6f4": {
+   "headline": "Kızışmış bir tartışma bekleniyor: SVP'nin sınır koruma girişimi Federal Konsey'e göre «milyarlarca maliyete» yol açacak",
+   "summary": "SVP sınırları kontrol etmek istiyor, hükümet hesap yapıyor: Çarşamba günü Kantonlar Konseyi, sığınma sistemini alt üst edecek bir tasarıyı tartışacak.",
+   "takeaway": ""
+  },
+  "95ff9c91ff90": {
+   "headline": "«Wegovy sayesinde 25 kilo verdim – şimdi neredeyse körüm»",
+   "summary": "Zayıflama iğnesi, 32 yaşındaki Isabella'nın çok fazla kilo vermesine yardımcı oldu. Ancak kan dolaşımı bozuklukları nedeniyle tek gözü neredeyse tamamen kör oldu. Bugün tazminat için mücâdele ediyor.",
+   "takeaway": ""
+  },
+  "0241b314c94e": {
+   "headline": "«Göz enfarktüsü»: Zayıflama iğnelerinin riskleri hakkında bilinenler",
+   "summary": "32 yaşındaki Isabella, zayıflama iğneleri kullandıktan sonra tek gözünden kısmen kör oldu. Etken madde semaglutid ve bu ağır ama nadir yan etki hakkında bilinenler.",
+   "takeaway": ""
+  },
+  "218be0701935": {
+   "headline": "«Şoke oldum»: Evli futbolcular kaçamakları böyle arıyor",
+   "summary": "İlişkisi olan bazı futbolcuların açıkça iki anlamlı tekliflerini geri çevirdiği için Julia S.* büyük bir tehdit alıyor. 20 Minuten'a sarsıcı mesajları anlattı.",
+   "takeaway": ""
+  },
+  "e356a0a612f8": {
+   "headline": "Aargau sakinleri İsviçre'nin en özgür vatandaşları",
+   "summary": "Politika vatandaşlarına ne kadar özgürlük tanıyor? Avenir Suisse'in en son özgürlük endeksi gösteriyor ki: Farklılıklar büyük, Aargau sakinleri en özgür olanlar, Cenevre ve Basel sakinleri ise listenin diğer ucunda.",
+   "takeaway": ""
+  },
+  "774f42282e5c": {
+   "headline": "«The Show»: Bu akşam bunu kaçıran pişman olacak",
+   "summary": "Canlı müzik, 90'lar nostaljisi ve sürprizler: 16 Aralık'ta Dübendorf'taki The Hall, 2026 yılı için büyük bir sahneye dönüşüyor. 20 Minuten «The Show» etkinliğini düzenliyor.",
+   "takeaway": ""
+  },
+  "f21e347e64f0": {
+   "headline": "Mario Hänsli bir yavru çengel geyiğini ölümden kurtardı ve mahkemelik oldu",
+   "summary": "Solothurnlu bir av koruma görevlisi, terk edilmiş genç bir çengel geyiğini biberonla besleyerek büyüttü. Av yasasını ihlal ettiği gerekçesiyle dava açıldı – beraatle sonuçlandı.",
+   "takeaway": ""
+  },
+  "836249636c91": {
+   "headline": "»Stres yönetimi bir el sanatıdır«",
+   "summary": "Sınavlar, performans baskısı ve her zaman mükemmel olmak zorunda olma hissi birçok öğrenciyi baskı altında bırakıyor. TK MentalStratejileri nasıl yardımcı olabilir?",
+   "takeaway": ""
+  },
+  "be52fde8bd1b": {
+   "headline": "Müzik Evi Thomann: Amazon bile bu adamın karşısında şans bulamıyor",
+   "summary": "Eskiden ailesinin evinden gitarlar, davullar ve trompetler satan Hans Thomann, bugün Avrupa'nın en büyük enstrüman satıcısı. Bunu nasıl başardı?",
+   "takeaway": ""
+  },
+  "ee24e18a3f96": {
+   "headline": "Norveçliler neleri farklı yapıyor: Karanlık kış mevsimini atlatmanın yolları",
+   "summary": "Daha az gün ışığı ve düşen sıcaklıklar: Birçok insan soğuk mevsimle başa çıkmakta zorlanıyor. Sağlık psikoloğu Kari Leibowitz, karanlık döneme zihinsel olarak nasıl hazırlanabileceğini açıklıyor.",
+   "takeaway": ""
+  },
+  "871dcf729ce7": {
+   "headline": "Avusturya'da yolsuzluk davası: İş insanı Wolf ve eski Maliye Bakanı Schelling beraat etti",
+   "summary": "Avusturyalı iş insanı Siegfried Wolf hakkındaki yolsuzluk davası beraatle sonuçlandı. Eski Maliye Bakanı Schelling de beraat etti.",
+   "takeaway": ""
+  },
+  "4eb3bbb77313": {
+   "headline": "Maske skandalına ilişkin BGH kararı: Yine de doğru değildi",
+   "summary": "Federal Yargıtay (BGH), Federal Hükümetin sipariş edilen korona maskelerinin büyük bir kısmını ödemek zorunda olmadığını belirtiyor. Ancak hatalı hükümet uygulamaları bu kararı haklı çıkarmaz.",
+   "takeaway": ""
+  },
+  "fb94aa5d34c9": {
+   "headline": "ECB Başkanı: AB Parlamentosu, Hernández de Cos'u ECB Başkanı olarak onayladı",
+   "summary": "Pablo Hernández de Cos, Avrupa Merkez Bankası başkanlığında Christine Lagarde'ın halefi olacak. AB milletvekillerinin çoğunluğu onu destekliyor.",
+   "takeaway": ""
+  },
+  "8e420485380a": {
+   "headline": "Sağlık reformu: \"Sevk kağıdı olmadan uzmana gitmek isteyen, parasını kendi öder\"",
+   "summary": "Pek çok hastayı yakında çok daha yüksek maliyetler bekleyebilir. Sağlık ekonomisti Leonie Sundmacher'a göre bu kaçınılmaz. Nedenini burada açıklıyor.",
+   "takeaway": ""
+  },
+  "8d1de39830d0": {
+   "headline": "Doğalgaz ve ham petrol fiyatları belirgin şekilde düşüyor: Isınma yakında ucuzlayacak mı?",
+   "summary": "Avrupa doğalgaz fiyatı iki ayı aşkın süredir ilk kez 70 oyun altına geriledi. Ham petrol de ucuzladı. Bunun tüketiciler ve ısınma masrafları ne anlama geldiği.",
+   "takeaway": ""
+  },
+  "83306321ce86": {
+   "headline": "Frankfurt'ta kömür santralinin yerini doğalgaz alıyor - bu durum neden tartışma yaratıyor",
+   "summary": "Frankfurtlu enerji sağlayıcısı Mainova yeni bir doğalgaz santrali açıyor ve bunun karşılığında kömür yakımına son veriyor. Bu durum CO2 salınımını belirgin şekilde azaltıyor. Yine de anlaşmazlıklar var. Arne Bartram'ın haberi.",
+   "takeaway": ""
+  },
+  "bb18356de4f0": {
+   "headline": "Borsadaki \"Gizli Şampiyonlar\" - Symrise örneği",
+   "summary": "Alman şirketleri arasındaki \"gizli\" dünya pazar liderleri ekonominin omurgası olarak kabul edilir. Çoğu orta ölçekli yapıdadır ancak bazılarını borsada da bulmak mümkündür. Bianca von der Au'nun haberi.",
+   "takeaway": ""
+  },
+  "5706cf031839": {
+   "headline": "Saturn şehir merkezlerinden kayboluyor - marka kalacak",
+   "summary": "Teknoloji marketleri zinciri Saturn'ün kalan şubeleri, tek bir şube hariç kapatılıyor. MediaMarkt'ın da bünyesinde bulunduğu şirkette, Çinli bir perakendeci tarafından satın alınmasının ardından başka değişikliklerin de yaşanması bekleniyor.",
+   "takeaway": ""
+  },
+  "fea6100ac8c5": {
+   "headline": "AB'den Tesla'nın sürüş asistanına yeşil ışık",
+   "summary": "AB, Tesla'nın yarı otonom sürüş asistanının onaylanmasının önünü açıyor. Brüksel'deki 27 üye ülkenin temsilcileri lehte oy kullandı. Ancak teknolojinin güvenliğine dair sorular devam ediyor.",
+   "takeaway": ""
+  },
+  "6181e222ee11": {
+   "headline": "AB Parlamentosu oylama yapıyor: İçten yanmalı motorlara veda için daha fazla zaman mı?",
+   "summary": "AB ülkeleri ortak bir pozisyon arayışını sürdürürken, AB Parlamentosu bugün karar almak istiyor: Milletvekilleri \"içten yanmalı motorların yasaklanmasından\" vazgeçilmesi konusundaki tutumlarını karara bağlayacak. Sarah López'in haberi.",
+   "takeaway": ""
+  },
+  "1090bb30175c": {
+   "headline": "ABD'de otomobil ticareti: Son bir senatör Mercedes için savaşıyor",
+   "summary": "ABD Kongresi Çin otomobillerini yasaklamak istiyor. Yalnızca Senatör Rand Paul, Mercedes'i korumak için yasayı bloke ediyor. Ancak şirket çoktan duruma uyum sağladı.",
+   "takeaway": ""
+  },
+  "0dc944536136": {
+   "headline": "Avusturya: Siegfried Wolf için beraat kararı",
+   "summary": "Sanayici hakkındaki yolsuzluk davasındaki deliller mahkumiyet için yeterli değil. Ancak dava sırasındaki mesajlaşmalar Avusturya'nın elit ağlarına dair içgörüler sunuyor.",
+   "takeaway": ""
+  },
+  "c90eb3726bc8": {
+   "headline": "Küçülme süreci: Avrupa'nın önde gelen hukuk büroları seri bir şekilde avukat kaybediyor",
+   "summary": "CMS, AB içindeki en büyük hukuk bürosu olmaya devam ediyor ancak geçen yıla göre yaklaşık yüzde yedi daha az avukata sahip. İspanya ve Almanya'dan iki önde gelen rakip ise trendin aksine büyüyor.",
+   "takeaway": ""
+  },
+  "e07348ea65c4": {
+   "headline": "Gelecek banknotlar yine pamuktan: SNB, kağıt endüstrisindeki pahalı maceraya son veriyor",
+   "summary": "Merkez Bankası dokuz yıldır şirket kurtarıcı rolü üstlenmeye çalışıyordu. Şimdi Grisons merkezli banknot kağıdı üreticisi Landqart ile yollarını ayırıyor ve veda ederken yüklü bir çeyiz ödemesi yapıyor.",
+   "takeaway": ""
+  },
+  "b0004c7c02cc": {
+   "headline": "AB korumacı sanayi politikasına dönüyor ve İsviçre'ye istisna tanıyor",
+   "summary": "AB'de gelecekte kamu ihalelerinde kısmen Avrupa şirketlerine öncelik tanınacak. İsviçre uzun süre şirketlerinin dezavantajlı duruma düşmesinden korktu. Ancak AB bir istisna yapmayı kabul etti.",
+   "takeaway": ""
+  },
+  "d6b30c384e3e": {
+   "headline": "Züriç'te yaşayan yabancı ülke vatandaşlarının oranı rekor seviyeye ulaştı",
+   "summary": "İsviçre'nin en büyük şehri daha da uluslararası hale geliyor: Yeni rakamlar, Züriç'teki yabancı ülke vatandaşları oranının yüzde 34,4 ile yeni bir zirveye ulaştığını ortaya koyuyor.",
+   "takeaway": ""
+  },
+  "cfd9ee017b02": {
+   "headline": "Sosyal medya fenomeni İsviçre Alplerinde bilerek çığ tetikledi",
+   "summary": "Alpler'de tehlike seviyesinin 'yüksek' ilan edildiğini bilmesine rağmen fenomen Tonda Böhm, İsviçre'nin Grindelwald tatil beldesinde pist dışında kayak yaparken çığ düşürdüğü anları filme aldı. Bu olay, iki snowboardcunun bir kayakçının ölümüne yol açan çığı tetiklemesinden sadece günler sonra gerçekleşti.",
+   "takeaway": ""
+  },
+  "5d8b1f6389d0": {
+   "headline": "İsviçre Ulusal Konseyi göç vergisi teklifini reddetti",
+   "summary": "İsviçre ile AB arasındaki yeni anlaşma paketine ilişkin parlamento tartışmalarının bir parçası olarak Ulusal Konsey milletvekilleri 14 Aralık'ta İsviçre'ye yerleşen yabancılara göç vergisi getirme planını reddetti.",
+   "takeaway": ""
+  },
+  "5b56a778adfc": {
+   "headline": "Gelişim psikoloğu ile röportaj: Çocuğu hiç arkadaş edinmediğinde ebeveynler ne yapabilir?",
+   "summary": "Okuldan kaçınma, içe kapanma ve üzüntü bir çocuğun yalnız olduğunun işaretleridir. Psikolog Claus Koch, ailenin nasıl yardımcı olabileceğini ve hangi cümlelerin artık zehirli olduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "708bf680905f": {
+   "headline": "Gülsha'nın köşe yazısı: Siz sürekli daha fazla ödün verirken karşı taraf daha da mı fazlasını talep ediyor?",
+   "summary": "Kapıya ayak basma prensibini biliyor musunuz? Köşe yazarımız sosyal psikolojiye başvurarak kendi tavizlerinizi zaman zaman toplamanın neden değerli olduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "315330a7a833": {
+   "headline": "Almanya kadın hentbol takımı Avrupa Şampiyonası yarı finalinde +++ Messi yeniden MLS'te en değerli oyuncu (MVP) seçildi",
+   "summary": "Watson Schweiz'ın Hayat İsviçre kategorisindeki son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "7a1b0312cc22": {
+   "headline": "\"Timmy\" adlı kambur balinanın otopsisinde zorluklar: Kesin ölüm nedeni belirsizliğini koruyor",
+   "summary": "Kuzey Denizi'ne çekilen kambur balinanın tam olarak neden öldüğü, ayrıntılı bir analizle bile netleştirilemiyor. Muhtemelen yüzeyde nefes almak için artık yeterli gücü kalmamıştı.",
+   "takeaway": ""
+  },
+  "6d7ad65bad0a": {
+   "headline": "İklim değişikliği ve El Niño: Fiji'deki şehirde 1914'ten bu yana ilk kez kasım ayında hiç yağmur ölçülmedi",
+   "summary": "Hava durumu olgusu El Niño nedeniyle şiddetlenen kuraklık, Fiji'de yüz yılı aşkın yağış rekorlarını kırdı. Ba şehrinde 1914'ten bu yana ilk kez kasım ayının tamamında hiç yağmur yağmadı.",
+   "takeaway": ""
+  },
+  "c0b87e3ae5dd": {
+   "headline": "2025'e göre yüzde sekiz daha az: Almanya'da her geçen gün daha az hayvan deneyi gerçekleştiriliyor",
+   "summary": "Sayıları hafifçe düşse de fareler en çok kullanılan deneyi hayvanları olmaya devam ediyor. Sıçanlar ve tavşanlarda ise farklı bir eğilim görülüyor.",
+   "takeaway": ""
+  },
+  "9b3c6eb8dcdc": {
+   "headline": "Euro ve enflasyon: Euro'ya geçiş belirgin fiyat artışlarına yol açmadı",
+   "summary": "Euro neredeyse 25 yıldır varlığını sürdürüyor. Federal İstatistik Dairesi'ne göre bu süreçte enflasyon ortalamanın üzerinde bir artış göstermedi. Euro, \"Teuro\" (pahalı euro) olduğunu kanıtlamadı.",
+   "takeaway": ""
+  },
+  "a44f773c41bd": {
+   "headline": "Federal İstatistik Dairesi: Toptan satış fiyatları daha yavaş artıyor",
+   "summary": "Toptan satış fiyatları hafifçe düştü ancak bir önceki yılın seviyesinin oldukça üzerinde kalmaya devam ediyor. Başlıca itici güç hâlâ petrol ürünlerindeki fiyat artışı.",
+   "takeaway": ""
+  },
+  "cd6646ba2a42": {
+   "headline": "Yatırım Koruma Yasası: Dobrindt kamulaştırmalara karşı yasayı kabineye sunuyor",
+   "summary": "Alexander Dobrindt, kamulaştırmaları ol出来る en kısa sürede durdurmayı planlıyor. Federal İçişleri Bakanı bu hafta içinde ilgili bir yasa tasviri sunmayı amaçlıyor.",
+   "takeaway": ""
+  },
+  "918030604eaa": {
+   "headline": "Yenilenebilir enerjiler: Yenilenebilir enerjilerdeki istihdam belirgin şekilde artıyor",
+   "summary": "Güneş ve rüzgar enerjisi veya ısı pompası üretimi gibi sektörlerde her zamankinden daha fazla insan çalışıyor. Bir araştırmaya göre bu işler üç eyalette yoğunlaşıyor.",
+   "takeaway": ""
+  },
+  "0dd22118f990": {
+   "headline": "Piyasa raporu: ECB faiz kararı öncesinde temkinli hava",
+   "summary": "DAX, işlem gününün başlangıcında hafif bir gerileme yaşıyor. Aslında iyi Oracle bilançoları ve düşük petrol fiyatı olumlu ivmeler sağlayabilirdi. Görünüşe göre ECB'nin faiz kararı piyasayı frenliyor.",
+   "takeaway": ""
+  },
+  "8e8b34718b52": {
+   "headline": "Düzenlemeler ve vergiler: David Lisnard Fransa'da motorlu testereyi çalıştırıyor mu?",
+   "summary": "Fransız devleti hanelere ve şirketlere her geçen gün daha fazla yük bindiriyor, ancak yine de para yetmiyor. Şimdi ise yeni bir umut ışığı var.",
+   "takeaway": ""
+  },
+  "29969bb066b6": {
+   "headline": "İçten yanmalı motorların sonu: \"Teknoloji çeşitliliği 50.000 istihdamı kurtarabilir\"",
+   "summary": "Alman otomotiv sektörünün baş temsilcisi Hildegard Müller, elektrikli araçlar ve içten yanmalı motorlarla ilgili Avrupa mevzuatında şu anda tartışılan değişikliklerden memnun değil. Aklında başka bir plan var.",
+   "takeaway": ""
+  },
+  "4b71013dc8ca": {
+   "headline": "Aksiliklerle dolu görkemli akşam yemeğinin ardından: Bugün Çin ile yakın temas",
+   "summary": "Belki de Trump için bu G20 Zirvesi'nin en önemli anı buydu: Mar-a-Lago'daki görkemli malikanesinde evinde ağırladığı üst düzey konuklar. Peki zirvenin ikinci gününde herhangi bir sonuç bekleniyor mu?",
+   "takeaway": ""
+  },
+  "16b401b7dfa1": {
+   "headline": "G20 Fotoğrafı: 14 kadının arasındaki bu adam kim?",
+   "summary": "G20 eşler programının grup fotoğrafında sadece bir erkek yer alıyor: Heiko von der Leyen. Üç hükümet başkanı kadın, Miami'ye eşleri olmadan geldi.",
+   "takeaway": ""
+  },
+  "c108f2c2165a": {
+   "headline": "Akşam yemeği konuşmasında: Trump seyirciler arasındaki devlet başkanlarına hakaret etti",
+   "summary": "ABD Başkanı Donald Trump, pazartesi günü Florida'daki Mar-a-Lago tatil köyünde dünyanın dört bir yanından gelen devlet ve hükümet başkanlarını ağırladı. Bir konuşmasında önce bazı kibar nezaket cümleleri sarf etti. Ardından tonu sertleşti: \"Size karşı dürüst olmalıyım: Bazılarınıza en ufak bir saygı duymuyorum.\" Trump görevlilerini",
+   "takeaway": ""
+  },
+  "cbf4eb281c80": {
+   "headline": "Burada şiddetli bir düşüş, şurada çapraz bağ yırtılması: Sakatlık kabusu ortalığı kasıp kavuruyor",
+   "summary": "2026/2027 Dünya Kupası kışı henüz başlarında olmasına rağmen şimdiden çok sayıda sezon kapamasına sahne oldu. Sakatlık kabusunun kurbanı olan en büyük isimlerin bir özeti.",
+   "takeaway": ""
+  },
+  "446425e54f3e": {
+   "headline": "İsviçreli denizci kayboldu ve bir daha asla görülmedi",
+   "summary": "Adli tıp uzmanı Madeleine Wilson, denizci Peter Baggenstos'un (80) dört yıl önce kaybolmasını inceledi. Denizcinin ölümcül bir kaza geçirdiği sonucuna varıyor.",
+   "takeaway": ""
+  },
+  "8f51d1b16452": {
+   "headline": "Vize yok, sınır yok: Çevrim içi araştırma programları elit eğitimi nasıl erişilebilir kılıyor?",
+   "summary": "Kenya'daki bir mülteci kampından savaşın yıktığı Beyrut'a kadar, yurtdışında eğitim alma imkanı bulamayan öğrenciler, en iyi üniversitelerdeki akademisyenlerle çevrim içi olarak çalışıyor",
+   "takeaway": ""
+  },
+  "4e10b78c5244": {
+   "headline": "ManUnited'ın Ardon Jashari ile ilgilendiği iddia ediliyor +++ Vaduz yeni bir defans oyuncusu transfer ediyor",
+   "summary": "İsviçre'deki yaşam hakkında watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "fb95968daf19": {
+   "headline": "FT araştırması, İngiltere İçişleri Bakanlığı'nın vize kriterlerini değiştirdiğini ancak detayları üniversitelere vermeyeceğini ortaya koydu",
+   "summary": "Financial Times tarafından yürütülen bir araştırma, İngiltere İçişleri Bakanlığı'nın, çalışma vizesi reddi dalgasından hemen önce UKVI memurlarına yeni talimatlar gönderdiğini, ancak sahte başvurulara yol açacağı korkusuyla bu değişiklikleri üniversitelerle paylaşmadığını ortaya koydu.",
+   "takeaway": ""
+  },
+  "8b7ec8aaf169": {
+   "headline": "Filipinler, UNESCO derece tanıma anlaşmasına katılan Güneydoğu Asya'daki ilk ülke oldu",
+   "summary": "Filipin üniversiteleri daha fazla denizaşırı ortak ararken Tokyo Sözleşmesi, öğrencilere diplomalarının Avustralya ve Japonya gibi ülkelerde nasıl değerlendirileceği konusunda daha fazla kesinlik sağlayabilir.",
+   "takeaway": ""
+  },
+  "be7f7e825d49": {
+   "headline": "Neden daha fazla Brezilya okulu uluslararası eğitimi benimseriyor?",
+   "summary": "Brezilya'daki 117'den fazla okul ile Cambridge International Education, ebeveynlerin ve okulların çift dilli eğitimin ötesine geçerek tamamen uluslararası bir müfredata nasıl yöneldiğini ilk elden görüyor.",
+   "takeaway": ""
+  },
+  "d794082a975d": {
+   "headline": "14.12.2026 tarihli Wirtschaft vor acht",
+   "summary": "14.12.2026 tarihli Wirtschaft vor acht",
+   "takeaway": ""
+  },
+  "6fba894cf4cc": {
+   "headline": "Alışveriş turistlerinin, seyahat edenlerin ve diğerlerinin yeni euro banknotları hakkında bilmesi gerekenler",
+   "summary": "Tamamen yeni motifler ancak aynı renkler ve formatlar: ECB yeni euro banknotlarını tanıttı. Ne zaman geleceklerini ve eski banknotlar için nelerin geçerli olduğunu buradan öğrenebilirsiniz.",
+   "takeaway": ""
+  },
+  "9061ede4c617": {
+   "headline": "İsviçreli yardım kuruluşlarına destek: Doğru, güvenli ve anlamlı bir şekilde nasıl bağış yapılır?",
+   "summary": "Şüpheli yardım kuruluşlarının nasıl tanınacağı, neden çok sayıda küçük miktarda bağış yapmanın akıllıca olmadığı ve vergilerden neleri düşebileceğiniz. Beş adımda bir rehber.",
+   "takeaway": ""
+  },
+  "50f3d7bead96": {
+   "headline": "Maaşım: Sol görüşlü gazeteci ayda 4800 frank kazanıyor ve «Bu işin insanın kendisini sömürmesine yol açan bir yönü var» diyor",
+   "summary": "WOZ editörü Renato Beck maaşını «kesinlikle adil» buluyor. Ancak üç çocuk babası olarak ailesini geçindirebilmek için partnerinin de çalışmasına bağımlı.",
+   "takeaway": ""
+  },
+  "4da639103720": {
+   "headline": "Enzian polisi bir sivili vurdu: \"Karar doğruydu\"",
+   "summary": "2020 yılında Enzian özel birliğinden bir polis memuru Adelboden'de 44 yaşındaki bir kişiyi yatak odasında vurarak öldürdü. Pazartesi gününden bu yana tetikçi ve dört polis memuru hakim karşısına çıkıyor. 20 Minuten duruşma salonundan canlı bildiri yapıyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-15T05:07:35Z",
+  "generatedAt": "2026-12-16T05:54:59Z",
   "items": {
-   "3f99e6a390e6": {
-    "headline": "İsviçre'de Yapay Zekanın İş Gücü Piyasasına Etkisi",
-    "why": "KOF ve Zürih Üniversitesi'nden yeni bir ekonomik araştırma, sohbet robotlarının insan emeğinin yerini daha önce düşünüldüğünden daha güçlü bir şekilde aldığını ve İsviçre'de 20.000 ek işsize neden olduğunu gösteriyor. Bu değişim, mezuniyetiniz sonrasında girmeyi planladığınız gelecekteki iş ve ekonomi ortamını doğrudan etkilemektedir.",
-    "action": "İsviçre'deki hangi belirli iş ve ekonomi sektörlerinin yapay zeka otomasyonuna karşı en dirençli olduğunu araştmalısınız."
+   "d145aa3f0d35": {
+    "headline": "Zürih'in İş Piyasasında Değişim: Geleneksel Bankacılık İşleri Azalırken Teknoloji Devleri Büyüyor",
+    "why": "Uluslararası teknoloji şirketleri varlıklarını genişletirken geleneksel bankacılık pozisyonlarının daralması Zürih'in ekonomik manzarasını değiştirmekte ve işletme ile iktisat bölümü mezunlarının yerel istihdam piyasasını doğrudan yeniden şekillendirmektedir.",
+    "action": "Yeteneklerinizi değişen sektör talepleriyle uyumlu hale getirmek için Zürih'te büyüyen teknoloji firmalarının kurduğu özel işe alım hatlarını ve staj olanaklarını araştırın."
    },
-   "47bdc01c6989": {
-    "headline": "Avrupa Araştırma Yasası ve Akademik Entegrasyon",
-    "why": "Avrupa Komisyonu, parçalanmış Avrupa bilim ortamını tek bir bilgi pazarında birleştirmek için Avrupa Araştırma Yasası'nı ilerletiyor. Bu politika girişimi, yüksek öğretim yapılararını, sınır ötesi akademik iş birliğini ve AB genelindeki araştırma finansmanını etkilemektedir.",
-    "action": "Yaklaşan AB araştırma ve eğitim direktiflerinin Almanya ve İsviçre arasındaki akademik hareketliliği ve finansman fırsatlarını nasıl etkileyebileceğini takip etmelisiniz."
+   "e11d80a90735": {
+    "headline": "En Üst Düzey Uluslararası Yetenekleri Çeken Yükselen Bir Teknoloji Metropolü Olarak Zürih",
+    "why": "Küresel teknoloji güç merkezlerinin Zürih'e akını, en üst düzey akademik ve profesyonel yetenekleri aktif olarak çekmekte, bu da konut ve yüksek vasıflı mezun pozisyonları için yerel rekabeti artırmaktadır.",
+    "action": "Artan metropol talebi ortasında istikrarlı bir yaşam düzeni sağlamak için Zürih'teki erken konut seçeneklerini ve uzun vadeli konaklama stratejilerini çok önceden araştırın."
    },
-   "59cecc378b67": {
-    "headline": "ESA Uzay Stratejisi ve Avrupa İş Birliği",
-    "why": "Avrupa Uzay Ajansı (ESA), uzaya bağımsız erişim ve potansiyel Avrupa uzay istasyonu geliştirilmesi konusundaki stratejisini yeniden değerlendirerek Avrupa'nın küresel ortaklarla iş birliği çerçevesini vurgulamaktadır. Bu tür stratejik yüksek teknoloji gelişmeleri, Avrupa işletmelerinin faaliyet gösterdiği daha geniş yüksek teknoloji endüstriyel ortamını şekillendirmektedir.",
-    "action": "Avrupa'nın yüksek teknoloji endüstriyel politikasının ve kamu finansmanı önceliklerinin bölgesel ekonomik büyüme üzerindeki etkilerini incelemelisiniz."
+   "836249636c91": {
+    "headline": "Yüksek Öğretimde Akademik Baskı ve Ruhsal Sağlığın Yönetilmesi",
+    "why": "Almanya ve İsviçre'deki zorlu derece programları yüksek performans standartları dayatmakta, bu da yapılandırılmış stres yönetimini ve zihinsel dayanıklılığı uzun vadeli akademik başarı için kritik araçlar haline getirmektedir.",
+    "action": "Eğitiminiz başlamadan önce sağlam başa çıkma stratejileri hazırlamak için hedef üniversitelerinizdeki mevcut öğrenci sağlığı hizmetlerini ve zihinsel dayanıklılık çerçevelerini inceleyin."
    },
-   "a1d649f5608b": {
-    "headline": "Alman Tasarruf ve Faiz Oranı Dinamikleri",
-    "why": "Almanya'daki mevcut yüksek getirili tasarruf hesabı teklifleri, tasarruf sahiplerini finansal getiri ile birlikte Schufa gibi kurumların katı düzenleyici ve kredi kontrollerini değerlendirmeye yöneltmektedir. Bu tüketici finansmanı mekanizmalarını anlamak, Almanya'da bir öğrenci olarak kişisel finansmanı ve yaşam maliyetlerini yönetmek için pratik bir bağlam sunar.",
-    "action": "Alman bankacılık düzenlemelerinin ve kredi puanlama sistemlerinin öğrenci bankacılığını ve yaşam maliyeti lojistiğini nasıl etkilediğini araştırmalısınız."
+   "be52fde8bd1b": {
+    "headline": "Avrupa Piyasasında Rekabet Edebilirlik: Uzmanlaşmış Perakende Başarısının Örnek Olay İncelemesi",
+    "why": "Avrupalı pazar liderlerinin küresel devlere karşı nasıl ölçeklendiğini anlamak, bölgesel pazar dinamiklerine odaklanan ileri düzey işletme ve iktisat çalışmaları için değerli pratik bilgiler sağlar.",
+    "action": "Yaklaşan işletme programı başvuruları ve mülakatları için ticari becerinizi güçlendirmek amacıyla bu şirket vaka çalışmasını hazırlık okuması olarak analiz edin."
    }
   }
  }

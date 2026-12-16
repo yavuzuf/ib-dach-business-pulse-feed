@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-15T05:07:35Z",
+  "generatedAt": "2026-12-16T05:54:59Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "c7aa6619f590a1d7",
+  "inputHash": "a930665a6b90c3d4",
   "items": [
     {
-      "id": "3f99e6a390e6",
-      "headline": "AI Labor Market Impact in Switzerland",
-      "why": "New economic research from KOF and the University of Zurich indicates that chatbots are replacing human labor more strongly than previously thought, generating 20,000 additional unemployed individuals in Switzerland. This shift directly affects the future business and economic landscape you plan to enter upon graduation.",
-      "action": "You should research which specific business and economic sectors in Switzerland are proving most resilient against AI automation.",
+      "id": "d145aa3f0d35",
+      "headline": "Shift in Zurich's Labor Market: Tech Giants Expand as Traditional Banking Jobs Decline",
+      "why": "Zurich's economic landscape is evolving as international technology corporations expand their footprint while traditional banking positions contract, directly reshaping the local graduate employment market for business and economics majors.",
+      "action": "Research the specific recruiting pipelines and internship opportunities established by expanding technology firms in Zurich to align your skillset with shifting industry demands.",
       "category": "Life in Switzerland",
       "sourceName": "Tages-Anzeiger",
-      "sourceUrl": "https://www.tagesanzeiger.ch/ai-studie-20000-zusaetzliche-arbeitslose-in-der-schweiz-837885467086",
+      "sourceUrl": "https://www.tagesanzeiger.ch/zuerich-verliert-geld-ai-firmen-kommen-banken-ziehen-weg-478217891343",
       "cveId": null,
       "isKev": false
     },
     {
-      "id": "47bdc01c6989",
-      "headline": "European Research Act and Academic Integration",
-      "why": "The European Commission is pushing forward with the European Research Act to unify the fragmented European science landscape into a single knowledge market. This policy initiative impacts higher education structures, cross-border academic collaboration, and research funding across the EU.",
-      "action": "You should monitor how upcoming EU research and education directives might influence academic mobility and funding opportunities between Germany and Switzerland.",
+      "id": "e11d80a90735",
+      "headline": "Zürich as an Emerging Tech Metropolis Attracting Top International Talent",
+      "why": "The influx of global technology powerhouses into Zurich is actively drawing top-tier academic and professional talent, heightening local competition for housing and high-skilled graduate roles.",
+      "action": "Investigate early housing options and long-term accommodation strategies in Zurich well in advance to secure stable living arrangements amid rising metropolitan demand.",
+      "category": "Life in Switzerland",
+      "sourceName": "Tages-Anzeiger",
+      "sourceUrl": "https://www.tagesanzeiger.ch/zuerich-wird-zur-tech-metropole-die-us-konzerne-ziehen-die-schlausten-koepfe-der-schweiz-ab-479054075053",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "836249636c91",
+      "headline": "Managing Academic Pressure and Mental Well-being in Higher Education",
+      "why": "Rigorous degree programs in Germany and Switzerland impose high performance standards, making structured stress management and mental resilience critical tools for long-term academic success.",
+      "action": "Review available student health services and mental resilience frameworks at target universities to prepare robust coping strategies before your studies begin.",
+      "category": "Study & Campus",
+      "sourceName": "ZEIT Campus",
+      "sourceUrl": "https://www.zeit.de/campus/angebote/howitworks/2026/25-interview/stressmanagement-ist-handwerkszeug",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "be52fde8bd1b",
+      "headline": "European Market Competitiveness: Case Study of Specialized Retail Success",
+      "why": "Understanding how European market leaders scale against global giants provides valuable practical insights for advanced business and economics studies focused on regional market dynamics.",
+      "action": "Analyze this corporate case study as preparatory reading to strengthen your commercial acumen for upcoming business program applications and interviews.",
       "category": "Study & Campus",
       "sourceName": "FAZ Karriere & Hochschule",
-      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/der-european-research-act-der-eu-accg-201744715.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "59cecc378b67",
-      "headline": "ESA Space Strategy and European Cooperation",
-      "why": "The European Space Agency (ESA) is re-evaluating its strategy regarding independent access to space and potential European space station development, highlighting Europe's collaborative framework with global partners. Such strategic high-tech developments shape the broader high-tech industrial environment within which European enterprises operate.",
-      "action": "You should review how European high-tech industrial policy and public funding priorities influence regional economic growth.",
-      "category": "Research & Policy",
-      "sourceName": "Tagesspiegel Wissen",
-      "sourceUrl": "https://www.tagesspiegel.de/wissen/dpa-raumfahrt-von-europa-ins-all-das-sind-die-neuen-plane-der-esa-16408754.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "a1d649f5608b",
-      "headline": "German Savings and Interest Rate Dynamics",
-      "why": "Current high-yield savings account offers in Germany prompt savers to evaluate financial returns alongside stringent regulatory and credit checks by institutions like the Schufa. Understanding these consumer finance mechanics provides practical context for managing personal finances and living costs as a student in Germany.",
-      "action": "You should investigate how German banking regulations and credit score systems impact student banking and cost-of-living logistics.",
-      "category": "Germany Economy",
-      "sourceName": "ZEIT Wirtschaft",
-      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/tagesgeldzinsen-bank-kontowechsel-finanzen",
+      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/unternehmergespraech/thomann-musikhaus-gegen-diesen-mann-hat-selbst-amazon-keine-chance-accg-201698362.html",
       "cveId": null,
       "isKev": false
     }
