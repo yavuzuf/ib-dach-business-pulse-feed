@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T00:00:24Z",
+ "generatedAt": "2026-12-17T05:45:17Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -1292,11 +1292,6 @@
    "summary": "Myanmar, Vietnam ve Kamboçya'daki dolandırıcılık merkezlerinin kapatılmasının ardından suçlular faaliyetlerini Sri Lanka'ya taşıdı. 2026 yılında polis 1200'den fazla çevrimiçi dolandırıcıyı tutukladı. Failler, yapay zeka sayesinde de kurbanlarını her zamankinden daha hızlı ve dünyanın her yerinde buluyor.",
    "takeaway": ""
   },
-  "49388c5cee99": {
-   "headline": "CANLI ANLATIM - Ara Seçimlerden Sonra ABD: Mahkeme Eski FBI Şefi Comey Hakkındaki Davayı Reddetti",
-   "summary": "Başkan Donald Trump'ın ikinci görev süresi boyunca ABD'den en son haberler.",
-   "takeaway": ""
-  },
   "c2615673f9fa": {
    "headline": "Röntgen Kontrolünden Geçen Ürünler: Alışverişlerimizde Ne Kadar Çok Hava Var",
    "summary": "Aldatmaca ambalaj mı? Cipsleri, pirinci ve çamaşır deterjanlarını taradık ve ambalajın içinde ne kadar içerik olduğunu kontrol ettik. Bulgularla üreticileri yüzleştirdik.",
@@ -2421,30 +2416,140 @@
    "headline": "Eğitim Komitesi başkanı, İçişleri Bakanı'nı \"sahte\" vize reddedilmeleri nedeniyle köşeye sıkıştırdı",
    "summary": "İngiltere Eğitim Komitesi başkanı, İçişleri Bakanı Shabana Mahmood'a bir mektup yazdı. Milletvekili Helen Hayes, İçişleri Bakanlığı'nın uluslararası öğrencilere yaklaşımının meşru başvuru sahiplerine ve onlara kabul veren üniversitelere zarar verdiğini söyledi. Gönderi Eğitim Komitesi başkanı İçişleri Bakanı'nı &#8220;sahte&#8221;",
    "takeaway": ""
+  },
+  "6ebdca811e9a": {
+   "headline": "«Düzenleme küçük hesapçı ve titiz»: Karton rejimi mahalle sakinlerini kızdırıyor",
+   "summary": "Yanlış katlanmış veya çok gevşek bağlanmış: Bu durumda karton yol kenarında kalıyor. Winterthur ve Zell ZH'de mahalle sakinleri katı kurallara tepkili. En azından Zell'in artık bir çözümü var.",
+   "takeaway": ""
+  },
+  "c5098640d079": {
+   "headline": "«Are we a match?»: Ovomaltine, Zweifel ile flört ediyor",
+   "summary": "Bir Instagram kullanıcısı, Ovi-Zweifel cipsleriyle yapay zeka destekli bir video yükledi ve büyük ilgi gördü. Ovi üreticisi Wander da duruma tepki gösterdi.",
+   "takeaway": ""
+  },
+  "c105c815a296": {
+   "headline": "Yük altındaki çiftçi aileleri: «Sürekli baskı altındasınız»",
+   "summary": "Steinach vakası Doğu İsviçre'yi meşgul ediyor. Bir uzman ve bir kadın çiftçi, çiftçi ailelerini neyin strese soktuğunu ve nereden yardım bulabileceklerini anlatıyor.",
+   "takeaway": ""
+  },
+  "514eccc4073b": {
+   "headline": "Muai ve Thomas, İsviçre'nin en sempatik çifti olarak parlıyor",
+   "summary": "20 Minuten'ın «The Show» programında Muai ve Thomas, İsviçre'nin en sempatik çifti seçildi. Sahnede Thomas, Muai'de en çok neyi sevdiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "03a2816ab67b": {
+   "headline": "«Nine To Five» Köşesi: Tam Gaz Yayında",
+   "summary": "Black Friday indirimiyle alınan ürün teslim ediliyor. Erkekler, müşterinin medyada sessiz kalmasından memnun. Çünkü bazı müşterilerin giderek artan bir şekilde ilgi odağı olma arzusu zanaatkarları sinirlendiriyor.",
+   "takeaway": ""
+  },
+  "554e48ad06ad": {
+   "headline": "İş yerindeki atmosfer: Çalışanlar neden işverenlerinden hayal kırıklığı yaşıyor?",
+   "summary": "İnsanların bir işten beklentileri ile günlük çalışma hayatlarının gerçekte nasıl olduğu genellikle birbirinden çok uzak. Bir araştırma, beklentilerin en sık hangi konuda karşılanmadığını gösteriyor.",
+   "takeaway": ""
+  },
+  "8a1fd58132de": {
+   "headline": "«Boşaltmak zorunda kalacağız»: Humboldt Üniversitesi'nde bir bina daha dökülüyor",
+   "summary": "Berlin-Mitte'deki temsil yeteneği olan bir bina yıllardır iskele altında ve cephesi dengesiz. Humboldt Üniversitesi şimdi binanın şimdilik onarılmayacağını söylüyor ve diğer tanınmış bir bilim kurumunu suçluyor.",
+   "takeaway": ""
+  },
+  "63f029aad524": {
+   "headline": "Berlin üniversite grevleri: Lecturers, Rusya yanlısı aktörler tarafından «sinsice ele geçirilmeye» karşı uyarıyor",
+   "summary": "Berlin'de haftalardır öğrenciler kesintilere karşı protesto düzenliyor. Şimdiye kadar küçük olan üniversite grevi hareketi büyümek istiyor. Ancak küresel politika hakkındaki mesajları -solcuları bile- ürkütüyor.",
+   "takeaway": ""
+  },
+  "18fa497d3331": {
+   "headline": "Eğitim ve daha fazla eğitim: «Dünyanın en eğitimli insanı»? Adam 14. üniversite diplomasını istiyor",
+   "summary": "Elite üniversitelerden aldığı 13 diplomayı şimdiden tamamlayan ve yan sıra bir şirket kuran Jamie Beaton, ders çalışmayı bırakmaktan çok uzak. Yeni Zelandalıyı motive eden şey ne?",
+   "takeaway": ""
+  },
+  "70b630408fdf": {
+   "headline": "AÇIKLANDI - Musluk suyunda ilaç kokteyli mi? Bunu önlemek için ne yapılıyor?",
+   "summary": "Çeşitli yollarla ilaç kalıntıları çevreye karışıyor. İki uzman, içme suyunu arıtmanın ne kadar çaba gerektirdiğini ve evde ek bir filtreye gerek olup olmadığını açıklıyor.",
+   "takeaway": ""
+  },
+  "8dd45188ffa4": {
+   "headline": "Lib Dems press UK government for “transitional arrangements” for BNU students",
+   "summary": "Two Liberal Democrats peers have called on the UK government to provide “transitional arrangements” for final-year international students at Buckinghamshire New University who are no longer eligible to apply for a Graduate Route visa. The post Lib Dems press UK government for &#8220;transitional arrangements&#8221; for",
+   "takeaway": ""
+  },
+  "62cdfc9a51b1": {
+   "headline": "Playing the long game: why investing in international education still makes sense in a difficult market",
+   "summary": "Policy shocks have made the UK a tougher sell for international students. But demand is structural, not cyclical, and the institutions that invest in quality now will be the ones left standing, argues Robert Niu. The post Playing the long game: why investing in international education still makes sense in a difficult m",
+   "takeaway": ""
+  },
+  "916395ca98b7": {
+   "headline": "UK sector urged to unite as BCA squeeze bites",
+   "summary": "Speakers on a PIE webinar called on universities to support students displaced by sponsor licence revocations, as institutions warned that tighter BCA thresholds and soaring visa refusals had changed the rules within a single recruitment cycle. The post UK sector urged to unite as BCA squeeze bites appeared first on Th",
+   "takeaway": ""
+  },
+  "67c546afac44": {
+   "headline": "Finland to tie student residence permits to language proficiency",
+   "summary": "Finland will tighten residence permit rules for international students in 2027, introducing a one-year wait for family reunification in April and requiring proof of proficiency in the language of instruction from October. The post Finland to tie student residence permits to language proficiency appeared first on The PI",
+   "takeaway": ""
+  },
+  "a3ca0fe93c93": {
+   "headline": "Efekta says AI platform reaches 5 million students, led by Brazil",
+   "summary": "Three years after launch, the EF spin-out’s growth has come largely from government contracts. The post Efekta says AI platform reaches 5 million students, led by Brazil appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "1eb6c6165318": {
+   "headline": "İktidar mücadelesi sonuçlandı: 1,5 milyon vergi ve AHV borcu vardı, ancak Alois Huber SVP Ulusal Konsey Üyesi olarak kalıyor",
+   "summary": "Aargau SVP, ulusal konsey üyesini istifaya zorlamak istedi. Şimdi ise faturalarını ödedi ve parti çevrelerinden gelen en üst düzey destek sayesinde de görevinde kalıyor.",
+   "takeaway": ""
+  },
+  "caf98cc93386": {
+   "headline": "Beslenme ipuçları: Kilo vermek isteyenlerin daha az yağ yemesi mi gerekiyor? Şart değil",
+   "summary": "Kızartmalar, krema sosları ve kurabiyeler Noel sezonunun bir parçasıdır: Uzmanlar, sağlık ve kilo için yemek ve sporda nelere dikkat etmemiz gerektiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "3242518a7e78": {
+   "headline": "ABD gümrük vergileri soruşturması: Trump ile yaşanan skandalın ardından: Milyarder Gantner'ın telefonda Keller-Sutter'ı «tehdit ettiği» iddia ediliyor",
+   "summary": "Partners Group kurucu ortağı, Trump ile yapılan gümrük vergisi müzakerelerinde merkezi bir rol oynadı. Yeni soruşturma raporu şunu gösteriyor: Federal Konsey'de bile «büyük endişeler» vardı.",
+   "takeaway": ""
+  },
+  "6994db8d2b16": {
+   "headline": "Amatör kardiyopulmoner resüsitasyon çağrısı: Huzurlu bir kutlama - ve ardından bir kalbin durması",
+   "summary": "Kontrol et, ara, bas: Tüm insanların en azından bu yeniden canlandırma yöntemini bilmesi hayat kurtarabilirdi. Özellikle tatil günlerinde aile trajedileri önlenebilirdi.",
+   "takeaway": ""
+  },
+  "86c71fbb3d93": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Zelenski, Trump'ı Rusya'dan yana olmakla suçluyor +++ Harkiv'deki Rus saldırısında çok sayıda ölü var",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
+   "takeaway": ""
+  },
+  "c3464e58d4a4": {
+   "headline": "2030 Dünya Kupası'nda ev sahibi 6 ülkenin tamamı kesinleşti +++ SCB, Moser'in forma numarasını emekliye ayırdı",
+   "summary": "watson Schweiz'den Life in Switzerland kategorisinde son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "5e8a67363c05": {
+   "headline": "Dünya prömiyerleri, Jö anları ve Pura Candela: Bunları kaçırdın",
+   "summary": "Candela, Bad Bunny ve Grittina ile The Hall'u bir partiye dönüştürdü, Francine Jordi sürpriz bir şekilde Stress ve Jule X ile rap yaptı – ve Muai ile Thomas, «Uuupassa, Thomas!» ile sosyal medyanın öne çıkan anına imza attı. 20 Minuten'ın «The Show» programında herkes için bir şeyler vardı.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-17T00:00:04Z",
+  "generatedAt": "2026-12-17T05:45:05Z",
   "items": {
+   "62cdfc9a51b1": {
+    "headline": "Uluslararası yükseköğretime yatırım yapmak",
+    "why": "Politika değişiklikleri bazı uluslararası pazarları zorlaştırıyor; bu da uzun vadeli talebin yapısal kaldığını ve geleceğin ekonomi ve işletme öğrencileri için kurumsal kaliteye bağlı olduğunu gösteriyor.",
+    "action": "Almanya ve İsviçre'deki hedef üniversitelerinizi kısa vadeli politika dalgalanmalarına göre değil, uzun vadeli akademik itibarlarına göre değerlendirin."
+   },
    "67c546afac44": {
-    "headline": "Finlandiya, Öğrenci Oturma İzinlerini Dil Yeterliliğine Bağlıyor",
-    "why": "Finlandiya, Ekim 2027'den itibaren eğitim dilinde dil yeterliliği zorunluluğu getirerek uluslararası öğrenci oturma izni kurallarını sıkılaştırıyor. Bu durum, Avrupa ülkelerinde göç ve eğitim haklarını yerel dil hakimiyetine sıkı sıkıya bağlayan artan düzenleme eğilimini doğrudan gözler önüne seriyor; bu da Almanca eğitimi almayı planlayan bir IB mezunu için çok önemlidir.",
-    "action": "Almanca konuşulan Avrupa'daki hedef üniversite programlarınız için dil yeterliliğinizi kolayca belgelendirebilmeniz adına Almanca hazırlığınızın titizlikle sürmesini sağlayın."
+    "headline": "Finlandiya, öğrenci oturma izinlerini dil yeterliliğine bağlıyor",
+    "why": "Dil yeterliliğini kanıtlamak, uluslararası öğrenciler için kritik bir düzenleyici zorunluluk haline geliyor ve bu durum, Almanya ve İsviçre'de ekonomi ve işletme okumak için gereken sıkı Almanca dil ön koşullarıyla paralellik gösteriyor.",
+    "action": "Almanca dilli lisans programlarının gerektirdiği katı yeterlilik eşiklerini karşılamak için Almanca dil hazırlığınızın planlandığı gibi ilerlediğinden emin olun."
    },
-   "33ce30a9e137": {
-    "headline": "AB Zirvesi, Hernández de Cos'u Yeni ECB Başkanı Olarak Atadı",
-    "why": "AB liderleri, Christine Lagarde'ın ardından Avrupa Merkez Bankası'nın (ECB) yeni Başkanı olarak resmi olarak Pablo Hernández de Cos'u atadı. Ekonomi ve işletme eğitimi almayı hedefleyen bir öğrenci için merkez bankası üst yönetici kademesindeki değişimler; Almanya ve İsviçre'deki para politikasını, makroekonomik istikrarı ve daha geniş finansal ortamı doğrudan etkiler.",
-    "action": "Temel ekonomi derslerine hazırlık yapmak için yeni atanan ECB yönetimini ve yaklaşan para politikası yönelimlerini okuma listenize ekleyin."
+   "34e93aac698a": {
+    "headline": "Ekonomist Hans-Joachim Voth, yapay zeka ve işten çıkarmalar hakkında",
+    "why": "Devam eden yapay zeka patlaması iş piyasalarını kökten dönüştürüyor ve geleneksel kariyer yollarını sekteye uğratıyor; bu da ekonomi ve işletme sektörlerindeki mezun alımlarının uzun vadeli görünümünü doğrudan etkiliyor.",
+    "action": "Üniversite çalışmalarınızı, rutin idari görevlerden ziyade gelişen teknolojileri tamamlayan analitik ve stratejik beceri setlerine odaklayın."
    },
-   "aeff21d27595": {
-    "headline": "AB ve Hindistan Tarihi Serbest Ticaret Anlaşması İmzaladı",
-    "why": "Avrupa Birliği ve Hindistan, ekonomik büyümeyi ve uluslararası ticareti artırmak amacıyla tasarlanan devasa bir serbest ticaret anlaşmasını resmi olarak imzaladı. Bu büyük makroekonomik gelişme, uluslararası işletme ve ekonomi lisans müfredatlarının temel direğini oluşturan küresel ticaret manzarasını değiştirmektedir.",
-    "action": "İkili ticaret çerçevelerinin çağdaş Avrupa ekonomi politikasında nasıl işlev gördüğünü anlamak için yeni imzalanan AB-Hindistan ticaret anlaşmasının temel bileşenlerini inceleyin."
-   },
-   "e6b3e0bb659a": {
-    "headline": "Alman Kabinesi Kamulaştırma Karşıtı Kılavuz İlkelerde Uzlaştı",
-    "why": "Alman federal hükümeti, gayrimenkul sektörü tarafından memnuniyetle karşılanan, olası mülk ve konut kamulaştırmalarına dar sınırlar getirecek temel kılavuz ilkeler üzerinde uzlaştı. Mülkiyet haklarını ve devlet müdahalesi sınırlarını anlamak, Alman işletmeciliği, gayrimenkul ekonomisi ve şirketler hukuku üzerine odaklanan öğrenciler için son derece önemlidir.",
-    "action": "Hükümetin kurumsal varlıklar ve mülkler üzerindeki düzenleyici sınırlarının, Alman gayrimenkul piyasasındaki kurumsal stratejiyi ve yatırım kararlarını nasıl etkilediğini inceleyin."
+   "8a1fd58132de": {
+    "headline": "Humboldt Üniversitesi'nin altyapı zorlukları",
+    "why": "Önemli Alman üniversitelerindeki sermaye kısıtlamaları ve kötüleşen kamusal altyapı, öğrenciler için kampüs imkanlarını ve olanaklarını etkileyebilir.",
+    "action": "Kabul planlamanız sırasında hedef üniversitelerinizin özel kampüs olanaklarını ve altyapı güncellemelerini gözden geçirin."
    }
   }
  }
