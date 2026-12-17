@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:56:44Z",
+ "generatedAt": "2026-12-17T22:00:44Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -2007,11 +2007,6 @@
    "summary": "Ekonomiden son haberler.",
    "takeaway": ""
   },
-  "87bb291e5810": {
-   "headline": "EN YENİ GELİŞMELER - Nvidia skandalı: Basın raporlarına göre Huang, yabancı kadınlarla başka ilişkileri de olduğunu kabul etti",
-   "summary": "Nvidia'nın CEO'su Jensen Huang'ın Çinli olduğu iddia edilen bir casusla ilişkisi vardı. Görevinden istifa etti, ancak daha sonra CEO olarak geri döndü. Vakayla ilgili son gelişmeler.",
-   "takeaway": ""
-  },
   "127f0c7f1fe6": {
    "headline": "Herzog & de Meuron'un Basel'de bir sorunu var: Biyoteknoloji şirketleri ofis binalarını beğenmiyor",
    "summary": "Aşırı arz nedeniyle Basel bölgesindeki ofisler ve laboratuvarlar giderek boş kalıyor. Bu durum kentin yıldız mimarları için de bir sorun teşkil ediyor.",
@@ -2582,16 +2577,6 @@
    "summary": "Avrupa Komisyonu, uygulamanın gençleri bağımlı hale getirdiği ve sağlık sorunlarına yol açtığı gerekçesiyle TikTok'a rekor bir para cezası veriyor.",
    "takeaway": ""
   },
-  "8a098cea73a4": {
-   "headline": "AB, Tiktok'un yeniden yapılandırılmasını talep ediyor ve 1,9 milyar euro ceza veriyor",
-   "summary": "Sonu gelmeyen kaydırma işlemleri, genellikle gece yarısına kadar: AB Komisyonu, Tiktok'un özellikle çocuklar için sağlığa zararlı olduğunu düşünüyor. Rekor bir ceza belirleyerek çevrimiçi devine bir süre tanıyor.",
-   "takeaway": ""
-  },
-  "d1f696b567c0": {
-   "headline": "EKONOMİ HABERLERİ - İspanyol Hernández de Cos, ECB'nin yeni başkanı oluyor",
-   "summary": "Ekonomiden son haberler.",
-   "takeaway": ""
-  },
   "384cad534bcd": {
    "headline": "Avrupa'nın SpaceX'e cevabı mı? Finlandiyalı bir girişim İtalyan roket üreticisi Avio'yu satın almak istiyor, ancak Roma tereddüt ediyor",
    "summary": "Giorgia Meloni hükümetinde, kilit öneme sahip bir teknolojinin elden çıkarılmasına karşı bir direnç yükseliyor. Ancak savunma devi Leonardo'nun daha güçlü bir katılımı, Avrupalı bir devin yolunu açabilir.",
@@ -2866,30 +2851,270 @@
    "headline": "Yapay zeka ajanları nedir? Neler yapabilirler? Ve birine güvenmeli miyim?",
    "summary": "En son yapay zeka dalgası hakkındaki acil soruların yanıtları.",
    "takeaway": ""
+  },
+  "c4294434b58a": {
+   "headline": "Relaxdays Şefi: \"Milliyet ve ten rengi bizim için tamamen önemsizdir\"",
+   "summary": "Martin Menz, dış yatırımcı olmadan Doğu Almanya'nın en büyük çevrimiçi mağazasını kurdu. Önümüzdeki yıllarda cirosunu üçe katlamayı neden mümkün gördüğünü ve ABD hakkında nasıl hayaller kurduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "ba47c861d2d3": {
+   "headline": "Başarıların arkası kesilmiyor: Uzman dergi: Matematikte yapay zeka yılın buluşu",
+   "summary": "Yapay zeka sistemleri, bugüne kadar çözülememiş matematiksel bulmacalar için kanıtlar sunuyor – ancak bunların birçoğunu insanların anlaması oldukça güç. \"Science\" dergisi buna rağmen neden bunu yılın buluşu olarak görüyor?",
+   "takeaway": ""
+  },
+  "72e36703bc85": {
+   "headline": "Humboldt Üniversitesi'nin mahkum edilen profesörü temyize başvurdu: Cinsel saldırı davası bir üst mahkemeye taşıınıyor",
+   "summary": "Tiergarten Sulh Hukuk Mahkemesi, Humboldt Üniversitesi'nden bir profesörü cinsel taciz suçundan mahkum etmişti. Şimdi sanık ve savcılık karara itiraz ederek temyize başvurdu.",
+   "takeaway": ""
+  },
+  "0a9b2becfc1d": {
+   "headline": "Çevrimiçi devine süre tanındı: AB'den TikTok'a 1,9 milyar euro rekor ceza",
+   "summary": "Sonu gelmeyen kaydırma işlemleri, genellikle gecenin geç saatlerine kadar sürüyor: AB Komisyonu, TikTok'u özellikle çocuklar için sağlığa zararlı buluyor. Rekor bir ceza keserek platformun yeniden yapılandırılmasını talep ediyor.",
+   "takeaway": ""
+  },
+  "4acbe14bf015": {
+   "headline": "College Transparency Act Passes the Senate",
+   "summary": "College Transparency Act Passes the Senate jessica.blake@… Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+   "takeaway": ""
+  },
+  "5ae05db2a497": {
+   "headline": "7 Student Success Predictions for 2027",
+   "summary": "7 Student Success Predictions for 2027 Joshua.Bay Thu, 12/17/2026 - 03:00 AM A look back at the trends that shaped student success in 2026 and what they could mean for higher education in 2027. Byline(s) Joshua Bay",
+   "takeaway": ""
+  },
+  "c958c5969c16": {
+   "headline": "College Sports Overhaul Passes the House",
+   "summary": "College Sports Overhaul Passes the House Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+   "takeaway": ""
+  },
+  "bb425c7bc13d": {
+   "headline": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
+   "summary": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+   "takeaway": ""
+  },
+  "613626c2d532": {
+   "headline": "UNC Aims to Decrease Number of Nonresident Freshmen",
+   "summary": "UNC Aims to Decrease Number of Nonresident Freshmen Johanna Alonso Thu, 12/17/2026 - 03:00 AM Byline(s) Johanna Alonso",
+   "takeaway": ""
+  },
+  "e7da7854a891": {
+   "headline": "Where FIRE and the AAUP Align on Academic Freedom",
+   "summary": "Where FIRE and the AAUP Align on Academic Freedom Emma Whitford Thu, 12/17/2026 - 03:00 AM The new FIRE statement on academic freedom splits with the AAUP’s legacy document in several key ways, including over tenure. Byline(s) Emma Whitford",
+   "takeaway": ""
+  },
+  "8a9bee72cd19": {
+   "headline": "Güney Kore, Korecesi zayıf olan öğrencilerin yarı zamanlı çalışmasını yasaklayabilir",
+   "summary": "Önerilen kural, İngilizce dilinde verilen derecelere kayıtlı uluslararası öğrencileri de kapsayacak; Korecesi zayıf olan mezunların iş bulması ise üç yıl yerine en fazla iki yıl sürebilecek. The post South Korea may bar students with limited Korean from part-time work appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "2cada7e3acc5": {
+   "headline": "Modi şube kampüslerini desteklerken Kanada ve Hindistan hareketlilik anlaşması imzaladı",
+   "summary": "Ottawa, Kanada ve Hindistan ortak dereceleri, araştırma değişimlerini ve mesleki eğitimi genişletirken seçilen kurumlardaki öğrenciler için daha hızlı bir çalışma izni sürecini test etmeyi planlıyor. The post Canada and India sign mobility pact as Modi backs branch campuses appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "b009497151e1": {
+   "headline": "British Council, Erasmus+'a dönüşün yurtdışında eğitimdeki sınıf uçurumunu kapatmak için bir fırsat olduğunu belirtiyor",
+   "summary": "İngiltere Erasmus+'a yeniden katılmaya hazırlanırken ve programın merkezine kapsayıcılık yerleştirilmeye çalışılırken, yeni bir araştırma dezavantajlı kız öğrencilerin yarısının uluslararası hareketlilik fırsatlarını hiç duymadığını ortaya koyuyor. The post Erasmus+ return a chance to close study abroad class gap, says British Council appeared fi",
+   "takeaway": ""
+  },
+  "ffb233842d9d": {
+   "headline": "Ralf Ludwig: »Biz bir hükümet kanalı değiliz ve asla da olmayacağız«",
+   "summary": "AfD'nin kamu yayıncılığını yalnızca reforme etmek istediği yönündeki iddialar konusunda MDR Genel Müdürü Ralf Ludwig'in ciddi şüpheleri var. Kanalını nasıl savunmak istediğini anlatıyor.",
+   "takeaway": ""
+  },
+  "ca95f575c348": {
+   "headline": "Audi'den Scout Motors: Audi ABD'ye 800 milyon dolar daha yatırıyor",
+   "summary": "Güney Carolina'da özellikle Kuzey Amerikalı müşteriler için bir arazi aracı üretilmesi planlanıyor. Audi, orada bir diğer VW iştirakinin fabrikasına yatırım yapmak istiyor.",
+   "takeaway": ""
+  },
+  "0dff0692b14b": {
+   "headline": "Avrupa Merkez Bankası: ECB politika faizini yüzde 2,75'e yükseltti",
+   "summary": "ECB, euro bölgesindeki kalıcı yüksek enflasyon nedeniyle bu yıl üçüncü kez politika faizini artırıyor. Faiz oranı yüzde 2,75'e çıkacak.",
+   "takeaway": ""
+  },
+  "161084e93d7d": {
+   "headline": "BGH kararı: Üçüncü taraf çerez sağlayıcıları da sorumlu tutulabilir",
+   "summary": "Çerezlere yalnızca kullanıcılar onay verirse izin verilir. Ancak bunlar genellikle web sitesi işletmecisi tarafından değil, üçüncü taraf bir sağlayıcı tarafından ve onaysız olarak depolanır. BGH'ye göre bunlar sorumlu tutulabilir. N. Vack'ın haberi.",
+   "takeaway": ""
+  },
+  "c4562bbe9344": {
+   "headline": "Piyasa raporu: DAX toparlanma eğiliminde",
+   "summary": "Avrupa Merkez Bankası'nın (ECB) beklentiler doğrultusunda faiz artırımına gitmesinin ardından DAX kazançlarını korudu. ABD borsalarından gelen güçlü sinyaller, sağlam bir toparlanma sağladı.",
+   "takeaway": ""
+  },
+  "623098a17935": {
+   "headline": "Vadesiz ve vadeli mevduat enflasyonu böyle alt ediyor",
+   "summary": "Bankalar artan politika faizlerini giderek tüketicilere yansıtıyor. Vadesiz ve vadeli mevduat faizleri uzun süredir olmadığı kadar yüksek. Ancak dikkat edilmesi gereken bazı hususlar var. Christian Sachsinger'in haberi.",
+   "takeaway": ""
+  },
+  "91a1c8398f1c": {
+   "headline": "ECB politika faizini üçüncü kez artırdı ve daha yüksek enflasyon bekliyor",
+   "summary": "Avrupa Merkez Bankası euro bölgesinde daha yüksek enflasyon bekliyor. Fiyat baskısını dizginlemek için bu yıl üçüncü kez politika faizini artırdı.",
+   "takeaway": ""
+  },
+  "dfa392d14fcd": {
+   "headline": "Yeni SPD yönetimi: Maviye karşı ikili – yoksa siyaha karşı mı?",
+   "summary": "SPD'nin liderliğindeki Manuela Schwesig ve Hubertus Heil ile birlikte Birlik (Union) ile reformlar konusunda anlaşmaya varmak daha kolay olmayacak.",
+   "takeaway": ""
+  },
+  "5b6c92919cad": {
+   "headline": "Fotoğrafçı kendini savunuyor: BGH, yapay zeka eğitimi ile ilgili anlaşmazlığı Lüksemburg'a gönderiyor",
+   "summary": "Bir fotoğrafçı yapay zeka sağlayıcısına değil, kendi fotoğrafını eğitim verileri için toplayan derneğe karşı dava açıyor. Şimdi sıra AET Adalet Divanı'nda.",
+   "takeaway": ""
+  },
+  "0aae7e3c7acb": {
+   "headline": "İş dünyası bülteni: Autobahn GmbH'nin kredi almasına izin verildi",
+   "summary": "Airbus ve OHB Alman ordusu için gözetim uyduları inşa ediyor +++ Hamburg televizyon kulesinin renovasyonu aksıyor +++ BayernLB'nin yeni bir başkanı oluyor +++ Demiryolu şirketi 2027 güzergah fiyatlarını 100 milyon euro düşürüyor +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "1213be26bced": {
+   "headline": "Çin'e çip sevkiyatı: \"Başkana ve ülkeye zarar veriyorsunuz\"",
+   "summary": "Amerika'nın Ticaret Bakanı Howard Lutnick, Çin'in yüksek performanslı çip tedarikine imkan sağladığı yönündeki suçlamalara karşı çıkıyor. Cumhuriyetçi senatörler de onu köşeye sıkıştırıyor.",
+   "takeaway": ""
+  },
+  "52c69de73221": {
+   "headline": "Yeni üst düzey personel: ECB yönetimindeki erken değişiklik şüphe uyandırıyor",
+   "summary": "Avrupa Merkez Bankası'nın yeni liderleri, euro bölgesi hükümetlerinin kamu maliyesini kendilerinin düzene koyması gerektiğini vurguluyor. Asıl sınav Fransa'nın sendelemesi durumunda gelecek.",
+   "takeaway": ""
+  },
+  "05ab93709273": {
+   "headline": "İçeriden öğrenenlerin ticareti artık hafif bir suç değil. Skan ilaç yan sanayi firmasının mali işler müdürü görevden ayrılıyor",
+   "summary": "Basel-Landschaft merkezli tesis üreticisi Skan'da üst düzey bir yöneticinin hisse alımında içeriden öğrenilen bilgileri kullandığı iddia ediliyor. Federal Ceza Mahkemesi onu ertelenmiş hapis cezasına çarptırdı. İçeriden öğrenilen ticarete dair vakaların çoğu ortaya çıkmıyor.",
+   "takeaway": ""
+  },
+  "e6f450a9e9db": {
+   "headline": "«Bir belirsizlik bulutu altında»: ECB politika faizini bu yıl üçüncü kez artırıyor",
+   "summary": "Euro bölgesi merkez bankası bu adım ile yüksek enflasyona tepki gösteriyor. İzleyeceği sonraki rota belirsiz. Bu rota, görevinden ayrılacak olan Başkan Christine Lagarde'ın halefi yönetiminde belirlenecek.",
+   "takeaway": ""
+  },
+  "6ad9c7d79ca2": {
+   "headline": "EN YENİ GELİŞMELER - Nvidia skandalı: ABD Ticaret Bakanı Lutnick'e göre Alice Huang yakında suçlanacak",
+   "summary": "Nvidia CEO'su Jensen Huang'ın Çinli olduğu iddia edilen bir casusla ilişkisi vardı. İstifasını sundu, ancak daha sonra CEO olarak geri döndü. Vakayla ilgili son gelişmeler.",
+   "takeaway": ""
+  },
+  "4996f10851a3": {
+   "headline": "Bağımlılık yaratan bir algoritma: AB, Tiktok'a karşı harekete geçerek 1,9 milyar euro para cezası kesti",
+   "summary": "AB Komisyonu'na göre platform, kurnazca teşviklerle çocukları cezbediyor. Tiktok bu nedenle sadece çok yüksek bir para cezası ödemek zorunda kalmayacak. AB ayrıca iş modelinde köklü değişiklikler talep ediyor.",
+   "takeaway": ""
+  },
+  "0a46d2f24997": {
+   "headline": "EKONOMİ HABERLERİ - Eski Wirecard CEO'su Markus Braun'un savunması Jan Marsalek'i başfail olarak suçluyor",
+   "summary": "Ekonomi dünyasından en son haberler.",
+   "takeaway": ""
+  },
+  "f15edc0d748d": {
+   "headline": "2027 yılında Almanya'yı ziyaret etmek için karşı konulamaz on neden",
+   "summary": "Beethoven'ın 200. doğum yıl dönümü ve Pergamon Museum'un yeniden açılışından on yılda bir düzenlenen heykel patikasına ve orta çağ kraliyet düğününe kadar, önümüzdeki yıl Almanya'da görülmeye değer büyük etkinliklerden on tanesi.",
+   "takeaway": ""
+  },
+  "4c56781bbd7b": {
+   "headline": "Eski Almanya Ulaştırma Bakanı'na yalan tanıklıktan ertelenmiş hapis cezası",
+   "summary": "Berlin mahkemesi Perşembe günü, binek otomobiller için başarısızlıkla sonuçlanan otoyol geçiş ücreti tasarısı hakkında yalan tanıklık yapan eski Almanya Ulaştırma Bakanı Andreas Scheuer'e altı ay ertelenmiş hapis cezası verdi.",
+   "takeaway": ""
+  },
+  "72ee9ac95057": {
+   "headline": "İsviçre, bazı yabancılara oturma izni verilmesini yavaşlatacak",
+   "summary": "İsviçre'de milletvekilleri, belgesiz göçmenlerin oturma izni başvurusunda bulunabilmeleri öncesindeki bekleme süresinin uzatılmasına karar verdi.",
+   "takeaway": ""
+  },
+  "a32682dc23ad": {
+   "headline": "Hangi İsviçre kantonları yabancı sakinlere en çok hak ve özgürlük sunuyor?",
+   "summary": "Yeni bir sıralama, sakinlerin en çok özgürlüğün tadını çıkardığı İsviçre kantonlarını ortaya koyuyor. Peki bu haklar yabancı uyrukluları da kapsıyor mu?",
+   "takeaway": ""
+  },
+  "3790b08711c1": {
+   "headline": "17 Aralık 2026: Günün Önemli Gelişmeleri",
+   "summary": "Epstein yasasına karşı Trump vetosu aşıldı | Val Gardena'da Odermatt'a ikincilik | Titlis teleferiği rüzgar alarmına rağmen çalıştı | Lutnick'e Çin'e yönelik Nvidia çipleri soruldu | Kabul oranı yüzde 1,4'e geriledi",
+   "takeaway": ""
+  },
+  "e1440fb8914a": {
+   "headline": "Wilder'da ICE baskını: «Politika hakkında konuşmak istiyorsan, buraya gelmesen iyi olur» – Amerikan köyüme bir ziyaret",
+   "summary": "Koyu Cumhuriyetçi Idaho'daki idil bir köy, büyük bir ICE baskınına sahne oluyor. Burası, ABD muhabirimizin 37 yıl önce değişim öğrencisi olduğu köy. Yeniden buluşma zamanı.",
+   "takeaway": ""
+  },
+  "7edf71230ac2": {
+   "headline": "ABD Podcast'i «Her şey yolunda mı, Amerika?» : Wilder'da Walser: Trump bir köyün huzurunu nasıl yok etti",
+   "summary": "ICE ajanları Wilder, Idaho'da bir baskın düzenledi. Muhabirimiz Charlotte Walser 37 yıl önce tam da bu 1500 nüfuslu köyde değişim öğrencisiydi. Bir sınıf buluşması için buraya geri döndü.",
+   "takeaway": ""
+  },
+  "6cbe90a321ce": {
+   "headline": "Rezervasyon sistemi yoluyla veri hırsızlığı: Michel Péclard Zürih restoranlarına düzenlenen siber saldırı hakkında: «Yeniden telefona güveniyoruz»",
+   "summary": "Bir veri sızıntısının ardından çok sayıda işletmenin müşterilerine binlerce sahte e-posta gönderildi. Michel Péclard ipi çekiyor – Kronenhalle sakinliğini koruyor.",
+   "takeaway": ""
+  },
+  "0ebe891a2b17": {
+   "headline": "Epstein Dosyaları: Kendi adamları bile Donald Trump'ı harcıyor",
+   "summary": "ABD Başkanı, Epstein dosyalarının açıklanmasına yönelik yeni bir yasayı veto etti. Ancak Temsilciler Meclisi ve Senato, neredeyse tüm Cumhuriyetçilerin de dahil olduğu ezici bir çoğunlukla onun itirazını geçersiz kıldı.",
+   "takeaway": ""
+  },
+  "a646b301d101": {
+   "headline": "Üzüm suyu için büyük para: Alkolsüz kırmızı şarap: Büyük hayal kırıklığı",
+   "summary": "Yazarımız uzun süredir alkolsüz biranın hayranı haline gelmişti. Şimdi de alkolsüz kırmızı şarabı denedi. Unutulmaz bir tadımın raporu.",
+   "takeaway": ""
+  },
+  "8192673d6cdf": {
+   "headline": "Basel yeni bir teknik direktöre çoktan sözleşme teklif etti mi? ++ YB yeteneği Rufener Vaduz'da",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "7847d50e7254": {
+   "headline": "Biel'in Säteri'si kadro dışı + Marsilya'ya puan silme cezası + Vingegaard 2027'de iki kez İsviçre'de",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "a51acc86b715": {
+   "headline": "Dijital karartma: Bu belgeler kağıt üzerinde olmalı",
+   "summary": "Çok sayıdaki siber saldırı göz önüne alındığında uzmanlar, tam bir dijital çökmeye karşı hazırlıklı olunmasını tavsiye ediyor. Bununla sadece acil durum malzemesi zulalamaktan bahsetmiyorlar. Önemli bilgilerin şimdi not edilmesini veya çıktısının alınmasını şiddetle tavsiye ediyorlar.",
+   "takeaway": ""
+  },
+  "4f80fc081e03": {
+   "headline": "Federal Konsey'de iki Ticinolu – Cassis'in sesi titriyor",
+   "summary": "Ticino, Marco Chiesa'nın Federal Konsey'e seçilmesini Perşembe günü Bellinzona'da kutladı. Ve aynı zamanda Ignazio Cassis'in Federal Başkan olmasını. Federal Konsey'de iki Ticinolu temsilcinin bulunması Cassis'i sarstı. Piazza Governo'daki konuşması sırasında iki kez gözyaşlarına boğuldu. Medyaya konuşurken b",
+   "takeaway": ""
+  },
+  "206dead916b6": {
+   "headline": "Koronavirüste Perijove varyantı giderek daha büyük bir rol oynuyor",
+   "summary": "Tatillerin hemen öncesinde giderek daha fazla insan grip veya Kovid-19 nedeniyle yatağa düşüyor. Her iki enfeksiyon eğrisi de açık bir şekilde yukarıyı gösteriyor. Bu süreçte PJ.2.1 de giderek daha fazla sahnede yer alıyor.",
+   "takeaway": ""
+  },
+  "9f41df349b69": {
+   "headline": "Ebeveynler belediyeden özel okul için 52’930 Frank talep ediyor",
+   "summary": "Bir Aargau belediyesi, otistik bir gencin okul eğitimi için zaten ayda 620 Frank ödenek tahsis etmişti. İdare Mahkemesi, ebeveynlerin daha fazla yönelttiği talebi reddetti.",
+   "takeaway": ""
+  },
+  "69310e62d759": {
+   "headline": "Her iki meclis de Trump'ın Epstein yasası vetosunu net bir şekilde reddetti",
+   "summary": "ABD Başkanı, vetosuyla daha fazla belgenin yayınlanmasını sağlayacak bir kanunu engellemek istemişti. Tasarı Kongre'de partiler üstü bir uzlaşıyla büyük bir çoğunlukla kabul edildi.",
+   "takeaway": ""
+  },
+  "ca667fbe7e46": {
+   "headline": "Sağlık sisteminde reformlar: Sayın Profesör, komisyonunuzda gerçekten sadece keyif kaçıranlar mı oturuyor?",
+   "summary": "Sağlık Komisyonu başkan yardımcısı Ferdinand Gerlach, gece alkol satışının mantıklı yasaklanması, gereksiz bonus programları ve Kassenärztliche Vereinigung'un şüpheli tekel hakkı hakkında konuştu",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-17T05:45:05Z",
+  "generatedAt": "2026-12-17T22:00:10Z",
   "items": {
-   "62cdfc9a51b1": {
-    "headline": "Uluslararası yükseköğretime yatırım yapmak",
-    "why": "Politika değişiklikleri bazı uluslararası pazarları zorlaştırıyor; bu da uzun vadeli talebin yapısal kaldığını ve geleceğin ekonomi ve işletme öğrencileri için kurumsal kaliteye bağlı olduğunu gösteriyor.",
-    "action": "Almanya ve İsviçre'deki hedef üniversitelerinizi kısa vadeli politika dalgalanmalarına göre değil, uzun vadeli akademik itibarlarına göre değerlendirin."
+   "8a9bee72cd19": {
+    "headline": "Güney Kore, Yetersiz Dil Bilgisine Sahip Öğrenciler İçin Yarı Zamanlı Çalışmayı Kısıtlamayı Düşünüyor",
+    "why": "Bu düzenleme güncellemesi, yerel dil yeterliliğine sahip olmayan uluslararası öğrencilerin çalışma haklarının daraltılmasına yönelik kritik küresel eğilimi öne çıkarırken, Almanya ve İsviçre'deki müstakbel öğrenciler için Almancada uzmanlaşmanın mutlak bir zorunluluk olduğunu vurgulamaktadır.",
+    "action": "Almanca eğitim veren lisans veya yüksek lisans programınıza başlamadan çok önce akıcı profesyonel iletişim sağlamak için günlük Almanca dil pratiğinizi yoğunlaştırın."
    },
-   "67c546afac44": {
-    "headline": "Finlandiya, öğrenci oturma izinlerini dil yeterliliğine bağlıyor",
-    "why": "Dil yeterliliğini kanıtlamak, uluslararası öğrenciler için kritik bir düzenleyici zorunluluk haline geliyor ve bu durum, Almanya ve İsviçre'de ekonomi ve işletme okumak için gereken sıkı Almanca dil ön koşullarıyla paralellik gösteriyor.",
-    "action": "Almanca dilli lisans programlarının gerektirdiği katı yeterlilik eşiklerini karşılamak için Almanca dil hazırlığınızın planlandığı gibi ilerlediğinden emin olun."
+   "f1c3121c3114": {
+    "headline": "Profesyonel Bağlamlarda Dil Kaygısının Üstesinden Gelmek",
+    "why": "Yüksek riskli kurumsal ortamlarda bir yabancı dile geri dönmek veya onda ustalaşmak, Almanca konuşulan Avrupa'daki gelecekteki iş sunumlarını ve kariyer hareketliliğini doğrudan etkileyen ciddi kaygılara yol açabilir.",
+    "action": "Üst düzey işletme eğitimi için gereken sohbet akıcılığını oluşturmak üzere ekonomik konularda doğaçlama Almanca konuşma pratiği yapın."
    },
-   "34e93aac698a": {
-    "headline": "Ekonomist Hans-Joachim Voth, yapay zeka ve işten çıkarmalar hakkında",
-    "why": "Devam eden yapay zeka patlaması iş piyasalarını kökten dönüştürüyor ve geleneksel kariyer yollarını sekteye uğratıyor; bu da ekonomi ve işletme sektörlerindeki mezun alımlarının uzun vadeli görünümünü doğrudan etkiliyor.",
-    "action": "Üniversite çalışmalarınızı, rutin idari görevlerden ziyade gelişen teknolojileri tamamlayan analitik ve stratejik beceri setlerine odaklayın."
+   "0dff0692b14b": {
+    "headline": "Avrupa Merkez Bankası Politika Faizini Yüzde 2.75'e Yükseltti",
+    "why": "Avro bölgesindeki kalıcı yüksek enflasyon, AMB'yi bu yıl üçüncü kez faiz artışına gitmeye zorlamış olup, bu durum Ekonomi çalışmalarınızla ilgili finansman koşullarını, yaşam maliyetlerini ve makroekonomik gerçeklikleri doğrudan değiştirmektedir.",
+    "action": "Güncel AMB para politikası gelişmelerini ve enflasyon metriklerini, üniversite ekonomi modülleri için yaptığınız ön okumalara dahil edin."
    },
-   "8a1fd58132de": {
-    "headline": "Humboldt Üniversitesi'nin altyapı zorlukları",
-    "why": "Önemli Alman üniversitelerindeki sermaye kısıtlamaları ve kötüleşen kamusal altyapı, öğrenciler için kampüs imkanlarını ve olanaklarını etkileyebilir.",
-    "action": "Kabul planlamanız sırasında hedef üniversitelerinizin özel kampüs olanaklarını ve altyapı güncellemelerini gözden geçirin."
+   "623098a17935": {
+    "headline": "Yüksek Banka Faizleri Kişisel Tasarruflar İçin Yeni Seçenekler Sunuyor",
+    "why": "Bankaların daha yüksek politika faizlerini tüketicilere yansıtmasıyla birlikte, vadeli ve vadesiz mevduat getirileri en yüksek seviyelere ulaşmakta olup, öğrenci bütçeleri ve sermaye yönetimi için önemli finansal planlama içgörüleri sunmaktadır.",
+    "action": "Öğrenci yaşam masrafı fonlarınızı ve acil durum rezervlerinizi etkili bir şekilde yönetmek için Almanya ve İsviçre'deki yüksek getirili tasarruf seçeneklerini araştırın."
    }
   }
  }
