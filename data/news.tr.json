@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:13:50Z",
+ "generatedAt": "2026-12-18T12:37:07Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -1527,11 +1527,6 @@
    "summary": "Son aylarda fiyatlardaki sürekli artışın ardından, İsviçre'deki sürücüler nihayet benzin istasyonlarında biraz rahatlama yaşıyor.",
    "takeaway": ""
   },
-  "499253ab02b0": {
-   "headline": "LİSTE: 2027 yılında İsviçre'de beklenen tüm değişiklikler",
-   "summary": "2027 yeni yılı İsviçre'deki yaşamda bir dizi değişikliği beraberinde getirecek; bazı aylarda diğerlerinden daha fazla olacak. İşte önümüzdeki döneme dair genel bir bakış.",
-   "takeaway": ""
-  },
   "a820931a2497": {
    "headline": "Neden bazı İsviçre araç plakaları yüz binlerce franka satılıyor?",
    "summary": "İsviçre'de araba satın aldığınızda veya kaydettirdiğinizde, yaşadığınız kantona bağlı olarak bu işlem için 50 ila 100 frank arasında bir ödeme yapmayı bekleyebilirsiniz. Ancak bazı insanlar çok daha fazlasını ödemekten çekinmiyor.",
@@ -2547,11 +2542,6 @@
    "summary": "ABD Ticaret Bakanı Howard Lutnick, Trump'ın en sadık bakanı. Bugün Nvidia skandalı nedeniyle Kongre'de ifade vermesi gerekiyor; bu durum onun düşüşüne yol açabilir.",
    "takeaway": ""
   },
-  "8c280bfb401b": {
-   "headline": "Ifo Endeksi: Ekonomide moral yeniden hafif yükseliyor",
-   "summary": "Alman ekonomisinde yıl sonuna doğru iyimserlik artmaya devam ediyor. Moral aralık ayında üst üste sekizinci kez yükseldi. ifo Endeksi, 2023 baharından bu yana en yüksek seviyesine ulaştı.",
-   "takeaway": ""
-  },
   "dbfbd115af15": {
    "headline": "Ford'un sonundan bir yıl sonra Saarlouis'nin durumu",
    "summary": "Köln'de duyurulan şey Saarlouis'de gerçek oldu: Ford bir yıl önce orada otomobil üretimini durdurdu. Bunun işgücü piyasası ve şehir için sonuçları nelerdir? Jimmy Both ve Lars Ohlinger'in haberi.",
@@ -2997,11 +2987,6 @@
    "summary": "AB Komisyonu'na göre platform, kurnazca teşviklerle çocukları cezbediyor. Tiktok bu nedenle sadece çok yüksek bir para cezası ödemek zorunda kalmayacak. AB ayrıca iş modelinde köklü değişiklikler talep ediyor.",
    "takeaway": ""
   },
-  "0a46d2f24997": {
-   "headline": "EKONOMİ HABERLERİ - Eski Wirecard CEO'su Markus Braun'un savunması Jan Marsalek'i başfail olarak suçluyor",
-   "summary": "Ekonomi dünyasından en son haberler.",
-   "takeaway": ""
-  },
   "f15edc0d748d": {
    "headline": "2027 yılında Almanya'yı ziyaret etmek için karşı konulamaz on neden",
    "summary": "Beethoven'ın 200. doğum yıl dönümü ve Pergamon Museum'un yeniden açılışından on yılda bir düzenlenen heykel patikasına ve orta çağ kraliyet düğününe kadar, önümüzdeki yıl Almanya'da görülmeye değer büyük etkinliklerden on tanesi.",
@@ -3047,11 +3032,6 @@
    "summary": "ABD Başkanı, Epstein dosyalarının açıklanmasına yönelik yeni bir yasayı veto etti. Ancak Temsilciler Meclisi ve Senato, neredeyse tüm Cumhuriyetçilerin de dahil olduğu ezici bir çoğunlukla onun itirazını geçersiz kıldı.",
    "takeaway": ""
   },
-  "a646b301d101": {
-   "headline": "Üzüm suyu için büyük para: Alkolsüz kırmızı şarap: Büyük hayal kırıklığı",
-   "summary": "Yazarımız uzun süredir alkolsüz biranın hayranı haline gelmişti. Şimdi de alkolsüz kırmızı şarabı denedi. Unutulmaz bir tadımın raporu.",
-   "takeaway": ""
-  },
   "8192673d6cdf": {
    "headline": "Basel yeni bir teknik direktöre çoktan sözleşme teklif etti mi? ++ YB yeteneği Rufener Vaduz'da",
    "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
@@ -3060,11 +3040,6 @@
   "7847d50e7254": {
    "headline": "Biel'in Säteri'si kadro dışı + Marsilya'ya puan silme cezası + Vingegaard 2027'de iki kez İsviçre'de",
    "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
-   "takeaway": ""
-  },
-  "a51acc86b715": {
-   "headline": "Dijital karartma: Bu belgeler kağıt üzerinde olmalı",
-   "summary": "Çok sayıdaki siber saldırı göz önüne alındığında uzmanlar, tam bir dijital çökmeye karşı hazırlıklı olunmasını tavsiye ediyor. Bununla sadece acil durum malzemesi zulalamaktan bahsetmiyorlar. Önemli bilgilerin şimdi not edilmesini veya çıktısının alınmasını şiddetle tavsiye ediyorlar.",
    "takeaway": ""
   },
   "4f80fc081e03": {
@@ -3220,6 +3195,341 @@
   "28f1b4d054bd": {
    "headline": "\"Üçüncü patlamayı atlatamazdık\": Patlayan patlayıcı fabrikasının komşuları ölümden kıl payı kurtuldu – ve yine de kalmak istiyorlar",
    "summary": "Sırbistan'daki Prva Iskra patlayıcı fabrikasındaki patlamaların şiddeti Baric köyünü harabeye çevirdi ve sakinlerini travmatize etti. Şimdi evlerini kurtarmak istiyorlar.",
+   "takeaway": ""
+  },
+  "6fe676bd4b32": {
+   "headline": "Sara Arslan: »Şangağanlığı bir lamba gibi kapatabiliyorum«",
+   "summary": "Mecliste sevişiliyor mu? Ve hiç hapse girdin mi? Späti podcast sunucusu Sara Arslan, başkasının sormaya cesaret edemediği soruları sorma sanatı hakkında konuşuyor",
+   "takeaway": ""
+  },
+  "5d0f6611f521": {
+   "headline": "Hayvanlar: Torf-Mosaikjungfer, 2027 yılının yusufçuğu seçildi",
+   "summary": "Torf-Mosaikjungfer türü yusufçuklar bataklıklarda yaşar. Ancak bu sulak alanların durumu kötüleşiyor. Bunun yusufçuk türü üzerinde doğrudan sonuçları var.",
+   "takeaway": ""
+  },
+  "862745015c15": {
+   "headline": "Noel'de gökyüzü şöleni: Yılın en büyük süper ayı Noel arifesindeki gecede parlıyor",
+   "summary": "24 Aralık sabah saatlerinde dolunay, 2026 yılındaki diğer tüm zamanlardan daha fazla dünyaya yaklaşacak. Neredeyse tarihi bir olay söz konusu.",
+   "takeaway": ""
+  },
+  "d0fa381ba4d4": {
+   "headline": "Psikoloji: Noel Baba yalanı ne kadar kötü?",
+   "summary": "Birçok küçük çocuk Noel hediyelerini Noel Baba'nın ya da İsa bebeğin getirdiğini öğrenir. Bir süre sonra ilk şüpheler baş gösterir. Ve sonunda ebeveynler yalancı durumuna düşer. Peki ya sonra?",
+   "takeaway": ""
+  },
+  "b18ff79e69f1": {
+   "headline": "DİZİ - Birçok hastaya göre psişenin Long Covid'de hiçbir rolü yok. Bir uzman kurulu bunu yanılgı olarak görüyor",
+   "summary": "Norveçli bilim insanları beyin sisi ve yorgunluk gibi belirtilerin yanlış yorumlanan vücut sinyallerinin bir sonucu olduğunu iddia ediyor. Psikosomatik bir tedavi yaklaşımıyla ilk hastalara şimdiden yardım ediyorlar.",
+   "takeaway": ""
+  },
+  "f073b0ada200": {
+   "headline": "Araştırmacılar istihbarat teşvikatlarına karşı: Yapay zeka nedeniyle eski bir çatışma yeniden alevleniyor",
+   "summary": "1976 yılında bilim insanları şifrelemedeki devlet tekelini kırdı ve böylece günümüze kadar internetin güvenliğini garanti eden bir araştırma kültürünün önünü açtı. Bu güç mücadelesinin günümüzdeki versiyonunun yeni aktörleri var.",
+   "takeaway": ""
+  },
+  "3ffd26f512c1": {
+   "headline": "PODCAST «NZZ QUANTENSPRUNG» - Yapay zeka ajanları: Bu kişisel asistanlar alışveriş yapıyor, web sitesi kuruyor, randevuları koordine ediyor",
+   "summary": "Meta'nın Muse ve OpenAI'ın Dots adlı dijital yardımcıları günlük yaşamımızı kolaylaştırmayı amaçlıyor. Ancak gerçek anlamda ancak tüm verilerimize erişim elde ettiklerinde faydalı oluyorlar. Buna değer mi?",
+   "takeaway": ""
+  },
+  "99a0e6bce426": {
+   "headline": "The Home Office has lost its RAG on compliance",
+   "summary": "The PIE editörü Beth Kennedy, İçişleri Bakanlığı'nın uyum baskınına yönelik pervasız yaklaşımının İngiltere'nin dünya standartlarında bir eğitim merkezi olarak itibarını riske attığını söylüyor. Yazının aslı The PIE News sitesinde yayınlanmıştır.",
+   "takeaway": ""
+  },
+  "dc0bdceb4de0": {
+   "headline": "Staying power, soft power and studying overseas",
+   "summary": "Ángel Gurría-Quintana, uluslararası yeteneklere kapıları kapatmanın daha az gelir ve daha az etki anlamına geleceğini söylüyor. Yazının aslı The PIE News sitesinde yayınlanmıştır.",
+   "takeaway": ""
+  },
+  "a25ad4941236": {
+   "headline": "ifo ihracat beklentileri belirgin şekilde düştü (Aralık 2026)",
+   "summary": "Alman ihracatçıların ruh hali yıl sonunda belirgin şekilde karardı. ifo ihracat beklentileri aralık ayında kasım ayındaki 9,1 puandan 2,1 puana geriledi. ifo Anketleri Yüksek Müdürü Klaus Wohlrabe, \"Alman ihracat ekonomisi yıl değişirken hissedilir ölçüde rüzgar kaybediyor\" diyor.",
+   "takeaway": ""
+  },
+  "756b80e3a75f": {
+   "headline": "Rheinmetall: »Bizim durumumuz FC Bayern gibidir«",
+   "summary": "Savunma sanayi yükselişte ancak Rheinmetall hisseleri çakılıyor. Neden mi? CEO Armin Papperger burada doğru ve yanlış silahlardan, AfD'den ve kendisine yönelik suikast planlarından bahsediyor.",
+   "takeaway": ""
+  },
+  "4e278f33494a": {
+   "headline": "Deutsche Post: Mektup ve paket gönderimi daha pahalı hale geliyor",
+   "summary": "Federal Ağ Ajansı, Deutsche Post'un şimdiye kadarki en büyük posta ücreti artışını onayladı. Şirket bu artışı artan personel ve enerji maliyetleriyle gerekçelendiriyor.",
+   "takeaway": ""
+  },
+  "b446f1397f10": {
+   "headline": "Doğum oranlarındaki düşüş: Erkekler olmadan olmaz",
+   "summary": "Doğum oranı düşüyor ve tartışmalar genellikle kadınlar etrafında dönüyor. Oysa günümüzde birçok baba aile kurmaya daha çok hevesli. Siyasetin şimdi onları cesaretlendirmesi gerekiyor.",
+   "takeaway": ""
+  },
+  "8f53180769f1": {
+   "headline": "Almanya'da tüketici iklimi: Ankete göre tüketici eğilimi yıl başında da baskı altında kalmaya devam edecek",
+   "summary": "Tüketici iklimi endeksi ocak ayında bir önceki aya kıyasla geriliyor. Piyasa araştırmacılarının değerlendirmesine göre yüksek enerji ve gıda fiyatları bunda pay sahibi.",
+   "takeaway": ""
+  },
+  "62816206a682": {
+   "headline": "Konut inşaatı: Yetkililer ekim ayında çok daha fazla inşaat projesine onay verdi",
+   "summary": "Federal İstatistik Ofisi'ne göre ekim ayında yaklaşık 22.500 inşaat projesine onay verildi. Böylece son dönemdeki düşüş eğilimli ruhsatların ardından sayı belirgin şekilde artıyor.",
+   "takeaway": ""
+  },
+  "bb3adfc26897": {
+   "headline": "Bundesbank 2029 yılına kadar sürekli ekonomik büyüme bekliyor",
+   "summary": "Alman ekonomisinin önümüzdeki yıllarda ılımlı bir şekilde büyümesi bekleniyor. Bundesbank, devlet yatırımları ve artan ihracat sayesinde sürekli bir canlanma öngörüyor. Aynı zamanda yapısal sorunlar devam ediyor.",
+   "takeaway": ""
+  },
+  "422d7a43cd7f": {
+   "headline": "Borsa skandalları: Yatırımcılar bundan ne öğrenebilir?",
+   "summary": "Yanlış rakamlar, yanlış vaatler: Borsaya kote şirketlerde her zaman her şey dürüstçe yürümüyor. Zarar gören yatırımcılar için mesele, kayıpları mümkün olduğunca az tutmaktır. Yazan: Sebastian Schreiber.",
+   "takeaway": ""
+  },
+  "95be11819b14": {
+   "headline": "Hükümetin tavizlerinin ardından Bundesrat akaryakıt fiyatı üst sınırını onayladı",
+   "summary": "Bundesrat, yeni yılda akaryakıt fiyatı üst sınırını onayladı. Federal hükümet daha önce eyaletlere tavizler vererek bir uzlaşma komitesini engellemişti. Saat 12 kuralının yürürlükten kaldırılması da onaylandı.",
+   "takeaway": ""
+  },
+  "06ecd99c427c": {
+   "headline": "Netflix, ABD'de 2034 yılına kadar Dünya Kupası yayın haklarını güvence altına aldı",
+   "summary": "Netflix, ABD'de önümüzdeki iki erkekler ve kadınlar Dünya Kupası'nın 2034 yılına kadar olan yayın haklarını güvence altına aldı. Konserçin bunun için birkaç milyar dolar teklif ettiği söyleniyor.",
+   "takeaway": ""
+  },
+  "873984f6edd4": {
+   "headline": "Yeni gökdelen: Üç milyar sterlinlik bir ofis piramidi",
+   "summary": "ABD bankası J.P. Morgan yeni bir genel merkez inşa ediyor; bu, Londra'daki en büyük ofis binası olacak. Thames Nehri kıyısındaki metropolde başka büyük projeler de planlanıyor.",
+   "takeaway": ""
+  },
+  "a785e5adbd40": {
+   "headline": "İş dünyası bülteni: Postanın standart mektubu ve kargo gönderimi pahalılaşıyor",
+   "summary": "Ryanair bilet fiyatları artıyor +++ Rekabet Kurumu, ARD ve ZDF'nin yayın projesine yeşil ışık yaktı +++ Portekiz Avusturya'dan tank satın alıyor +++ Şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "52fa666e59a4": {
+   "headline": "Mercedes ve Lufthansa'nın CEO'ları: Källenius: \"Yeni bir Alman olarak söylemeliyim ki, burada bir öz eleştiri eğilimi var\"",
+   "summary": "Mercedes'te otomotivin 140 yılı, Lufthansa'nın 100 yılı: CEO'lar Ola Källenius ve Carsten Spohr, Almanya'daki ruh halini, iklim politikasındaki hataları ve geleceğin hareketliliğini konuşuyor.",
+   "takeaway": ""
+  },
+  "b7efede12c22": {
+   "headline": "Teşvikler iptal edildi: Ekolojik çiftçilerin öfkesi",
+   "summary": "Brandenburg'da işletmelerini organik üretime geçirmek isteyen çiftçilerin teşvikleri iptal edildi. Çiftçiler dehşete düştüklerini belirterek bunu, organik tarımın geliştiği bir eyalet için yanlış bir sinyal olarak görüyor.",
+   "takeaway": ""
+  },
+  "fec800e551f1": {
+   "headline": "Japonya Merkez Bankası politika faizini 1995'ten bu yana en yüksek seviyeye çıkardı",
+   "summary": "Japonya'nın merkez bankası ABD Merkez Bankası (Fed) ile aynı çizgide ilerliyor. Haziran ayından bu yana üçüncü faiz artırımında politika faizini yüzde 1,5'e yükseltiyor. Yen'in zayıflığı, döviz piyasasında yeni müdahalelerle ilgili spekülasyonları körüklüyor.",
+   "takeaway": ""
+  },
+  "0ed80823f177": {
+   "headline": "EKONOMİ HABERLERİ - Hackerlar Galaxus müşterilerinin verilerini çaldı",
+   "summary": "Ekonomi dünyasından en son haberler.",
+   "takeaway": ""
+  },
+  "10c73fc6a955": {
+   "headline": "15 yıl boyunca Çin arabası yok: ABD, araç üreticilerini ucuz rekabetten korumak istiyor",
+   "summary": "Kongre bu yasakla aynı zamanda Çin'in otomobilleri ve yazılımları casusluk aracı olarak kullanmasını engellemeyi amaçlıyor. Amerikan pazarı giderek korumacı bir adaya dönüşüyor.",
+   "takeaway": ""
+  },
+  "88df02c989db": {
+   "headline": "UBS ve AB bankaları düzenlemeler nedeniyle daha da geride kalıyor",
+   "summary": "ABD Başkanı Donald Trump tarafından teşvik edilen finans sektörünün kuralsızlaştırılması, ABD bankalarına rekabet avantajı sağlıyor. İsviçre ve Avrupa'da yetkililer güvenliği önceliklendiriyor.",
+   "takeaway": ""
+  },
+  "82bb0d011063": {
+   "headline": "Peter Weber Spar marketler zincirini kurtarmak istiyor – bu başarılabilir mi? Yeni sahibi \"Biz hesap kitap yapabiliyoruz\" diyor",
+   "summary": "İsviçre'deki Spar mağazalarına yapılan yatırım, Güney Afrikalı eski sahipler için karşılığını vermemişti. Şimdi bir finans piyasası uzmanı, Basel'li ailelerin desteğiyle işleri daha iyi yapmayı amaçlıyor.",
+   "takeaway": ""
+  },
+  "c4d3964d84c6": {
+   "headline": "On, bir futbol cevherini daha kadrosuna katıyor",
+   "summary": "İster kayak değişimi, ister yeni reklam sözleşmesi veya tanınmış bir ortaklık olsun – spor dünyasından hiçbir önemli anlaşmayı burada kaçırmazsınız.",
+   "takeaway": ""
+  },
+  "135bf0f7c022": {
+   "headline": "Alman bağış kuruluşu İsviçre'nin Zewo mührünü eleştirdi",
+   "summary": "Effektiv Spenden kuruluşu, özellikle etkili yardım kuruluşlarından oluşan bir tavsiye listesi yayınladı. Listede İsviçre'den hiçbir kuruluş yer almıyor. Neden?",
+   "takeaway": ""
+  },
+  "f09bcba9bd3a": {
+   "headline": "Eski Emmi CEO'su Lindt & Sprüngli'ye yardım ediyor mu?",
+   "summary": "İki kâr uyarısının ardından Lindt & Sprüngli baskı altında. Ekim ayında CEO'nun ayrılması gerekmıştı. Lindt Başkanı Ernst Tanner baskı altına girdi. Şimdi kadroya sektörden iyi anlayan bir ismi, eski Emmi CEO'su Urs Riedener'i dahil ediyor.",
+   "takeaway": ""
+  },
+  "1107f74ca2e6": {
+   "headline": "Kredi kartı bilgilerim hâlâ güvende mi?",
+   "summary": "Hırsızlar İsviçre ekonomisine saldırıyor ve bu süreçte vatandaşların verilerini çalıyor. Bu durum otel ve restoran misafirlerini huzursuz ediyor. Kaydedilen kredi kartları ne kadar güvenli? Siber güvenlik uzmanı Marc Ruef, Blick için riskleri değerlendiriyor.",
+   "takeaway": ""
+  },
+  "d29039b9fff8": {
+   "headline": "Migros, Luzern merkezli büyük fırıncılık şirketi Hug'ı satıyor",
+   "summary": "Turuncu dev, endüstri bölümündeki portföyünü düzenlemeye devam ediyor. Endüstri Başkanı Matthias Wunderlin, Migros'un büyük fırıncılık şirketi Hug'daki çoğunluk hissesini elden çıkarıyor. İki şirket gelecekte nasıl birlikte çalışacak?",
+   "takeaway": ""
+  },
+  "c8b35c24eec6": {
+   "headline": "ECB wage tracker at 2.7% in 2027",
+   "summary": "Recent engineering update from ECB Press in Europe & Markets.",
+   "takeaway": ""
+  },
+  "f4f545daa7fd": {
+   "headline": "Tayland Ana Kraliçe'nin yasını tutuyor – bu aynı zamanda hem yurtiçinde hem de yurtdışında büyük saygı gören bir monarşiye veda niteliğinde",
+   "summary": "Ana Kraliçe Sirikit yakılıyor ve Tayland ulusal yas ilan etti. Ancak zaman değişti: Ülke artık kraliyet ailesi yüzünden durma noktasına gelmiyor.",
+   "takeaway": ""
+  },
+  "19e0aab5c8cc": {
+   "headline": "Alman Federal Konseyi, AfD kapatma davalarının incelenmesi için bir çalışma grubu kurulması yönünde oy kullandı",
+   "summary": "Eyaletler meclisindeki tartışma canlı yayında.",
+   "takeaway": ""
+  },
+  "1797a171817c": {
+   "headline": "«Karşılık vereceğiz!» New York'taki Çinliler daha fazla güvenlik talep ediyor – fakat onları kim dinliyor?",
+   "summary": "New York metrosunda Çinli bir aşçının öldürülmesinin ardından Asya kökenli Amerikalılar arasında öfke büyük. Bunun gerçek iyileştirmeleri zorlamak için yeterli olup olmayacağı ise şüpheli.",
+   "takeaway": ""
+  },
+  "062fcaa9341c": {
+   "headline": "AÇIKLANDI - Üst düzey yöneticiye suikast: Bu cuma Luigi Mangione hakkındaki karar bekleniyor",
+   "summary": "Önce kurşunlar, sonra kült: Amerika'nın en büyük sağlık sigortası şirketinin genel müdürünün 2024'ün sonlarında öldürülmesinin ardından Luigi Mangione pek çok kişi tarafından bir kahraman olarak görüldü. Karar duruşması öncesindeki en önemli soruların yanıtları.",
+   "takeaway": ""
+  },
+  "160259cd8446": {
+   "headline": "Rus dronlarına karşı koruma: Ukraynalı şirketler özel hava savunma birlikleri kuruyor",
+   "summary": "Rus hava saldırılarının savuşturulması Ukrayna için savaşın en büyük zorluklarından biri. Bir yıldır özel aktörler de dronlara karşı mücadeleye katkıda bulunabiliyor.",
+   "takeaway": ""
+  },
+  "8b444ac22760": {
+   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Kırım Köprüsü'ndeki trenler saldırıların ardından yeniden seferde",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
+   "takeaway": ""
+  },
+  "530dc785f98c": {
+   "headline": "Alman Federal Konseyi, Batı Balkan işçileri için kotaları yarı yarıya düşürme girişimini durdurdu",
+   "summary": "Almanya'nın muhafazakar liderliğindeki hükümeti, istihdam için göç edebilecek Batı Balkan işçilerinin sayısını kısıtlamak istiyor, ancak Bundesrat öneriyi gündeminden çıkardı.",
+   "takeaway": ""
+  },
+  "c39dc085806d": {
+   "headline": "Almanya'da grip sezonunun gelmesiyle 8 milyondan fazla insan hastalandı",
+   "summary": "Almanya'da bildirilen grip vakaları bir hafta içinde neredeyse iki katına çıktı ve milyonlar şimdiden hasta. Bu durum sizin için ne anlama geliyor ve olağan Ocak zirvesinden önce neden hâlâ grip aşısı yaptırmaya değer?",
+   "takeaway": ""
+  },
+  "da62dec4147c": {
+   "headline": "Bugün Almanya'da: Cuma gününün en son haberlerinden bir özet",
+   "summary": "İçişleri bakanı, eyaletlerin AfD yasağı baskısına rakip bir teklifle karşılık veriyor, Alman parlamentosu kira vurgunculuğuna yönelik daha sert cezaları onayladı, otomobil üreticisi Audi ABD fabrikasını genişletmek için 800 milyon dolar harcayacak ve 18 Aralık Cuma gününe ait diğer haberler.",
+   "takeaway": ""
+  },
+  "103f3d08b0f3": {
+   "headline": "İsviçre'deki göçmenler işgücü piyasasında 'büyüyen uçurumlar' yaşıyor",
+   "summary": "Yeni bir rapor, İsviçre'deki göçmen kökenli sakinlerin eğitimde bazı ilerlemeler kaydettiğini ancak işgücü piyasasında artan eşitsizliklerle karşı karşıya olduğunu gösterdi.",
+   "takeaway": ""
+  },
+  "09b0baefffa7": {
+   "headline": "Bugün İsviçre'de: Cuma gününün en son haberlerinden bir özet",
+   "summary": "İsviçre'deki göçmenler işgücü piyasasında 'büyüyen uçurumlar' yaşıyor; EasyJet Basel'den iki yeni destinasyona uçacak, Zürih'teki konutların yüzde 42'si az kullanılıyor ve bu Cuma günkü özetimizde daha fazla haber yer alıyor.",
+   "takeaway": ""
+  },
+  "db6e5d44b80a": {
+   "headline": "Kapsamlı Stan Wawrinka portresi: «Soyunma odasında ağlayarak oturduk»: Utangaç bir çiftçi çocuğundan dünya çapına nasıl bir yıldız doğdu",
+   "summary": "Babası Wolfram'dan antrenörleri Paganini ve Norman'a ve «büyük kardeş» Roger Federer'e kadar: En yakınları veda vesilesiyle «Stan the Man»in arkasındaki insanı anlatıyor.",
+   "takeaway": ""
+  },
+  "75e1474a87e4": {
+   "headline": "Zürih Oberland'daki hastane hizmetleri: Wetzikon Hastanesi iflas etti – en önemli soruların yanıtları",
+   "summary": "Hinwil Bölge Mahkemesi, GZO AG hakkında iflas süreci başlattı. Peki bu durum şimdi hastane, hastalar ve çalışanlar için ne anlama geliyor?",
+   "takeaway": ""
+  },
+  "a49a8de168d0": {
+   "headline": "İyileşme yolunda: Christoph Blocher zatürre nedeniyle hastanede",
+   "summary": "86 yaşındaki eski Federal Konsey Üyesi ağır bir zatürre geçirdi. «Teleblocher» sunucusu Matthias Ackeret'e göre durumu şimdiden daha iyi.",
+   "takeaway": ""
+  },
+  "621fb3385c6b": {
+   "headline": "Epstein Dosyaları: Donald Trump'ın bu rezaleti neden göze aldığı bir bilmece",
+   "summary": "Başkana duyulan koalisyonsuz sadakat dönemleri geride kaldı. Kongre'deki Epstein ve Nvidia tartışmaları bunun kanıtı. Ancak başkan bunu kabul etmek istemiyor.",
+   "takeaway": ""
+  },
+  "9780c5d15b31": {
+   "headline": "Litvanyalı kaleciden iyi haber +++ 2028 Olimpiyatları bir futbol maçıyla başlıyor",
+   "summary": "Wattson İsviçre'nin İsviçre'de Yaşam kategorisindeki son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "7cd3e5298b81": {
+   "headline": "Kadın cinayeti: Polis cephaneliğe ve dev bir baltaya el koydu",
+   "summary": "52 yaşındaki bir kişinin perşembe günü Walterswil SO'daki bir şirkette 35 yaşında bir kadını öldürdüğü iddia ediliyor. Polis cuma günü şüphelinin evindeki silahlara ve mühimmata el koydu.",
+   "takeaway": ""
+  },
+  "fcc77601e94a": {
+   "headline": "Zatürre: Blocher acil olarak hastaneye kaldırıldı",
+   "summary": "Christoph Blocher zatürre nedeniyle acil olarak hastaneye kaldırıldı. Ancak 86 yaşındaki ismin durumunun şimdiden iyiye gittiği belirtiliyor.",
+   "takeaway": ""
+  },
+  "3e1cce6acd7a": {
+   "headline": "Kağıda geri dönüş mü? «Yapay zeka bizi 80'lere geri fırlatıyor»",
+   "summary": "Önemli belgelerin çıktısını almak, nakit para bulundurmak ve stok yapmak. Toplulukta, acil bir durumda neyin yardımcı olacağı konusunda görüşler farklılık gösteriyor.",
+   "takeaway": ""
+  },
+  "44d6a9b30ac0": {
+   "headline": "«Kar yok»: Fenomen Christian Wolf Zürih'ten hayal kırıklığı duydu",
+   "summary": "Girişimci Christian Wolf günlerini ailesi ve arkadaşlarıyla Zürih'te geçiriyor, ancak özellikle bir konuda hayal kırıklığına uğramış durumda: karın olmaması.",
+   "takeaway": ""
+  },
+  "20208be1294b": {
+   "headline": "Ortaokuldaki yangının ardından: Polis beş şüpheliyi gözaltına aldı",
+   "summary": "15 yaşındaki Tom, gecenin bir yarısı eski ortaokulunda bir yangın fark etti ve bunun üzerine babası itfaiyeye haber verdi. Cuma sabahı okul, yangına rağmen normal şekilde açıldı.",
+   "takeaway": ""
+  },
+  "60be3fe0951d": {
+   "headline": "Kış gündönümü: Günler yeniden uzuyor – en azından minimum düzeyde",
+   "summary": "21 Aralık'ta güneş öğle vaktinde en alçak konumuna ulaşır. Ardından günler tekrar uzamaya başlar. Ancak bunun hissedilmesi için biraz daha zamana ihtiyaç var.",
+   "takeaway": ""
+  },
+  "dc84e2abefc6": {
+   "headline": "Dolunay gecesi: Noel, yılın en büyük süper ayını getiriyor",
+   "summary": "Noel arifesindeki gökyüzü şöleni: Ay, bu yıl başka hiçbir zamanda olmadığı kadar dünyaya yaklaşacak.",
+   "takeaway": ""
+  },
+  "73084194c90b": {
+   "headline": "İnternette satın alınan övgüler: Bir içeriden isim sırları açıkladı: Sahte Google değerlendirmeleri ticareti nasıl yürütülüyor",
+   "summary": "Norbert Weber aracılığıyla şirketler ucuz fiyata olumlu değerlendirmeler satın alabiliyor. Uydurma değerlendirmeler ticaretinin nasıl işlediğini ve avukatlar ile doktorların neden en iyi müşterileri arasında olduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "71afeb2afbe4": {
+   "headline": "Zürih Üniversitesi Hastanesi: Olası çıkar çatışmaları ve BT sorunları: Yeni USZ hastane konseyi etrafındaki anlaşmazlık",
+   "summary": "Maisano skandalı, Üniversite Hastanesinin en üst denetim organında boşluklar yarattı. Şimdi hükümet hastane konseyini tamamlamak istiyor ancak Kanton Meclisi'nde direnişle karşılaşıyor.",
+   "takeaway": ""
+  },
+  "d9f4996ed56e": {
+   "headline": "İnfeksiyon hastalıkları uzmanından grip koruması: Birçok kişi hasta – ancak ikili dalga henüz yeni başladı",
+   "summary": "Kovid haftalardır artış gösteriyor ve grip vakalarının sayısı da hızla yükseliyor. Zürih Üniversitesi'nden Jan Fehr, kimlerin aşı olması gerektiğini ve hastaneler için neyin belirleyici olacağını anlatıyor.",
+   "takeaway": ""
+  },
+  "91ba53404677": {
+   "headline": "Sizin orada beyaz bir yılbaşı olacak mı?: „Bunu tersine çevirmek için çok şeyin bir araya gelmesi gerekir“",
+   "summary": "Ova kesimlerinde son kar da eridi. Ancak tatil günlerinde bölgesel olarak yine kar yağabilir. Güncel tahminlerin ne gösterdiği ve bu kış mart başlarına kadar neden kutupsal hava akımlarının mümkün olduğu.",
+   "takeaway": ""
+  },
+  "303342121e5e": {
+   "headline": "Ifo Endeksi: Ekonomide moral hafifçe yükseliyor",
+   "summary": "Alman ekonomisinde yıl sonuna doğru iyimserlik artmaya devam ediyor. Aralık ayında moral üst üste sekizinci kez düzeldi. Ifo Endeksi 2023 baharından bu yana en yüksek seviyesine ulaştı.",
+   "takeaway": ""
+  },
+  "086d7819bbf3": {
+   "headline": "Üzüm suyu için çok para: Alkolsüz kırmızı şarap testte: Dehşet verici tadım",
+   "summary": "Yazarımız uzun süredir alkolsüz biranın hayranı haline geldi. Şimdi de alkolsüz kırmızı şarabı denedi. Akıllarda kalacak bir tadım seansının raporu.",
+   "takeaway": ""
+  },
+  "15f4229fe64a": {
+   "headline": "Saldırıların ardından: Evinizde ne kadar nakit paranız olmalı?",
+   "summary": "Çok sayıda siber saldırı göz önüne alındığında uzmanlar, tamamen dijital bir çöküşe hazırlıklı olunmasını tavsiye ediyor. Bununla sadece acil durum stoğu oluşturmaktan bahsetmiyorlar. Önemli bilgileri şimdiden not etmenizi veya çıktı almanızı şiddetle tavsiye ediyorlar.",
+   "takeaway": ""
+  },
+  "743ce5fd3b43": {
+   "headline": "Yüksek okullar: Okul pedagojisi derse girmiyor",
+   "summary": "Profesörler dersleri yalnızca ders kitaplarından bildikleri için bu alan soyut kavramlar arasında kaybolup gidiyor. Bu hatalı gelişimin sorumlusu, üniversite özerkliğinin aşırı genişletilmesidir.",
+   "takeaway": ""
+  },
+  "bebd97b17063": {
+   "headline": "„Hanks Welt“ Köşesi: Zarif bir çöküş sanatı",
+   "summary": "Ekonomi politikalarındaki gerçekliği inkar etme üzerine küçük bir teori. Ve neden Mercedes ile IG Metall'e bir göz atmaya değer.",
+   "takeaway": ""
+  },
+  "b4aa11adf350": {
+   "headline": "LİSTELENDİ: 2027 yılında İsviçre'de beklenen büyük değişiklikler",
+   "summary": "2027 yeni yılı İsviçre'deki yaşamda bir dizi değişikliği beraberinde getirecek; bazı aylarda diğerlerinden daha fazla olacak. İşte önümüzdakilere genel bir bakış.",
    "takeaway": ""
   }
  },
