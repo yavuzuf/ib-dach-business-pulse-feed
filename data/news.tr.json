@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:00:58Z",
+ "generatedAt": "2026-12-19T16:58:58Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -3802,11 +3802,6 @@
    "summary": "Tokyo, onlarca yılın en zorlu güvenlik durumundan bahsediyor ve savunma kapasitesini oluşturma sürecini hızlandırıyor. Çin, Kuzey Kore ve Rusya tarafından tehdit edildiğini hissediyor.",
    "takeaway": ""
   },
-  "d70e56c0b808": {
-   "headline": "«Bütün vücudumun titrediğini hala hatırlıyorum». Fahişeler Rebecca, Sandra ve Maryline'a ziyarette",
-   "summary": "Fransa'da on yıldır fahişeler değil müşteriler cezalandırılıyor. Yasa, para karşılığı seks ticaretini sınırlamayı ve kadınları şiddetten korumayı amaçlıyordu. Peki bunu başarıyor mu?",
-   "takeaway": ""
-  },
   "2b5a608875d9": {
    "headline": "CANLI BÜLTEN - Ara seçimler sonrası ABD: Trump Seul'ü birlikleri çekmekle tehdit ediyor ve Kim Jong Un ile görüşme planlıyor",
    "summary": "Başkan Donald Trump'ın ikinci başkanlık döneminden son haberler.",
@@ -3856,30 +3851,315 @@
    "headline": "2027'de Almanya'daki aileler için nerede değişiklikler oluyor?",
    "summary": "Planlanan çocuk parası artışından ebeveyn yardımlarında yapılacak düzenlemelere ve \"erken başlangıç emekliliği\"nin getirilmesine kadar, Almanya'daki ailelerin gelecek yıl için bilmesi gereken değişiklikler burada.",
    "takeaway": ""
+  },
+  "0e3d802d41bd": {
+   "headline": "„Nine to Five“ Köşesi: Gidiyorlar",
+   "summary": "Bazı ofis çalışanları, tatil günlerinden çok önce yılın geri kalanı için ışıkları söndürme ayrıcalığına sahip. Diğer mesleklerde ise bunu göze almak mümkün değil.",
+   "takeaway": ""
+  },
+  "ac37a4cc33d1": {
+   "headline": "Şüpheli mesleki eğitimler: İş bulma kurumu neden milyarları batırıyor?",
+   "summary": "İş bulma kurumu mesleki eğitime milyarlar harcıyor ancak kurslar genellikle vadedilenleri yerine getirmiyor. CDU bütçe uzmani Yannick Bury paranın nereye sızdığını ve neden özellikle büyük şirketlerin bundan yararlandığını biliyor.",
+   "takeaway": ""
+  },
+  "a17ffc27d80c": {
+   "headline": "Sendikalar: DGB Başkanı, işçilik maliyetlerini Almanya için bir cazibe merkezi dezavantajı olarak görmüyor",
+   "summary": "Sendika başkanı Yasmin Fahimi, yüksek işçilik maliyetleri nedeniyle ekonominin zayıfladığı iddiasının \"uydurma\" olduğunu düşünüyor. İşletmelerden taviz talep ediyor.",
+   "takeaway": ""
+  },
+  "7ae35ca304c7": {
+   "headline": "Gelsenkirchen Tasarruf Bankası: Hey soyguncular, buyurun!",
+   "summary": "Gelsenkirchen Tasarruf Bankası'ndaki soygunun üzerinden bir yıl geçti: Kasa dairesini inceleyen bir bilirkişi, bankaya özellikle bir şey atfediyor: Dikkatsizlik.",
+   "takeaway": ""
+  },
+  "ef32af6da8e3": {
+   "headline": "Lloyd’s Sigorta: „Bilim kurgu gibi geliyor ama ihtimal gerçek“",
+   "summary": "Saldırıya uğrayan petrol tankerleri, bombalı saldırılar: Lloyd’s sigorta şirketinin başkanı giderek artan yeni sorunlara çözümler bulmak zorunda. Uzaydan gelenler için bile.",
+   "takeaway": ""
+  },
+  "710b52a07f28": {
+   "headline": "VW krizi çalışanlar için nasıl bir fırsat sunabilir?",
+   "summary": "Otomotiv sektörü krizde. Sarsıntılı VW grubundan ötürü Aşağı Saksonya eyaleti bundan özellikle etkileniyor. Ancak bazı çalışanlar için kriz aynı zamanda bir fırsat barındırıyor. Helmut Eickhoff'un kaleminden.",
+   "takeaway": ""
+  },
+  "0b47954cb0e0": {
+   "headline": "Sağlık sistemi: Devrim 255. sayfada geliyor",
+   "summary": "Herkes büfeler ve benzin istasyonları için alkol yasağından bahsediyor. Oysa sağlık sistemi için çok daha önemli reform önerileri var.",
+   "takeaway": ""
+  },
+  "48efba552601": {
+   "headline": "Otomotiv krizi: Mercedes anlaşması sanayi merkezini neden kurtarmıyor?",
+   "summary": "Şirketler ve çalışanlar her iki taraf için de sancılı uzlaşmalara vardılar. Ancak bu anlaşma sorunları çözmüyor.",
+   "takeaway": ""
+  },
+  "ff0b4c8aecd3": {
+   "headline": "İş dünyası bülteni: Avustralya'da Aldi'ye hacker saldırısı",
+   "summary": "Haber: ABD havacılık otoritesi hava trafik kontrolörlerinin görevlerini yapay zekaya devretmek istiyor +++ Anthropic, Claude ile yapay zeka araştırmalarını kısıtlıyor +++ Federal hükümet yüzde 50 payla KNDS'e ortak oluyor +++ şirketlerle ilgili tüm gelişmeler canlı blogda",
+   "takeaway": ""
+  },
+  "7539e9a11a02": {
+   "headline": "Buz hokeyi: Amerikan NHL, büyük parayla Almanya'yı fethetmek istiyor",
+   "summary": "Almanya normal NHL sezon maçlarının oynandığı bir yer haline geliyor. Alman Buz Hokeyi Ligi, Alman pazarına yapılan milyonluk yatırımlara rağmen bunu neden eleştirel bir gözle izliyor.",
+   "takeaway": ""
+  },
+  "1fae34579125": {
+   "headline": "Fiyat patlamasının ardından: Hangi Noel ürünleri yeniden ucuzladı?",
+   "summary": "Geçtiğimiz yıllarda Noel Baba gibi çikolata ürünlerinin fiyatları keskin bir şekilde artmıştı. Bazıları şimdi düştü. Ancak Dominostein ve dolgulu zencefilli kurabiye kalpleri arasında farklar var.",
+   "takeaway": ""
+  },
+  "f739492aaab0": {
+   "headline": "SÖYLEŞİ - Asırlık bir tanık, «Yasalarımızı Brüksel'deki bürokratlara yazdıramayız» diyor",
+   "summary": "96 yaşındaki girişimci Tito Tettamanti, AB ile kurumsal bir bağ kurulmasına karşı uyarıda bulunuyor ve İsviçre'nin belirsiz zamanlarda neden hiçbir şey yapmamasının en iyisi olduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "b87e93873a93": {
+   "headline": "Güneş, kar ve siber suç",
+   "summary": "Çok sayıda hacker saldırısı İsviçre turizm sektörünü ağır bir şekilde vuruyor: Kış sezonunun ilk zirvesinden hemen önce, konuklarını hedef alan siber suçlularla mücadele etmek zorunda kalıyor.",
+   "takeaway": ""
+  },
+  "3564b08581db": {
+   "headline": "Eski futbolcu Rus hayalet uçaklarını satın aldı",
+   "summary": "Yıllardır Leipzig'de Antonov An-124 tipi üç dev Rus kargo uçağı çürümeye yüz tutmuş durumda. Şimdi Birleşik Arap Emirlikleri'nden eski bir futbol yıldızı bu gökyüzü efsanelerini satın aldı. Devlerin bir gün tekrar havalanmasına izin verilip verilmeyeceği ise belirsiz.",
+   "takeaway": ""
+  },
+  "def32d0d291a": {
+   "headline": "«İnsan bazen şunu da diyebilir: Teşekkürler Postane!»",
+   "summary": "Noel'e kısa bir süre kala postanede yoğunluk en üst seviyede. Härkingen SO dağıtım merkezinde de olağanüstü hal hakim. Postane CEO'su Pascal Grieder stresli dönemi anlatıyor. Ve müşterilerin gelecekte neye hazırlanması gerektiğine dair ipuçları veriyor.",
+   "takeaway": ""
+  },
+  "c428d8895257": {
+   "headline": "Swiss ve Pilotlar 430 bin Franka Varan Maaş Konusunda Açıkça Tartışıyor",
+   "summary": "Aylarca Swiss ve pilot sendikası müzakere masasında oturdu. Şimdi her iki taraf da anlaşmazlığı dışarı taşıyor. 1 Ocak'ta eski sözleşme sona eriyor. Bunun havayolu şirketi için olası sonuçları.",
+   "takeaway": ""
+  },
+  "f70b77de548b": {
+   "headline": "Zuglu Duolingo Kurucusu Günlük İşlerden Elini Çekiyor",
+   "summary": "Basit bir fikri milyarlık bir şirkete dönüştürdü. 15 yılın ardından İsviçreli Duolingo kurucu ortağı Severin Hacker görevden ayrılıyor. Şimdi ara vermek istiyor. Peki teknoloji yıldızı gelecekte ne yapacak?",
+   "takeaway": ""
+  },
+  "2795d2120dec": {
+   "headline": "3,5 Odalı Dairenin Aylık Kirası 10.000 Frank",
+   "summary": "Zürih'te 3,5 odalı bir daire piyasaya çıktı. Fiyatı oldukça yüksek, ilana göre konforu da öyle. Ancak hemen alt tarafında geceleri gürültülü olabiliyor.",
+   "takeaway": ""
+  },
+  "a1cd0faebc29": {
+   "headline": "«Bütün vücudumun nasıl titrediğini hâlâ hatırlıyorum.» Fahişeler Rebecca, Sandra ve Maryline'a Ziyaret",
+   "summary": "Fransa'da on yıldır fahişeler değil müşterileri cezalandırılıyor. Yasa, para karşılığı seks ticaretini sınırlamayı ve kadınları şiddetten korumayı amaçlıyordu. Peki bunu başarabiliyor mu?",
+   "takeaway": ""
+  },
+  "ffec2582e40b": {
+   "headline": "EN YENİ GELİŞMELER - Fransa'daki Protestolar: Yoğun Polis Varlığı, Ancak Sokaklarda Sadece Birkaç Gösterici Var",
+   "summary": "Haftalardır öğrenciler, öğretmenler ve sendikalar sokaklara dökülüyor ve çatışma ile şiddete yol açan ülke çapında bir hareketin fitilini ateşliyor. En yeni gelişmeler.",
+   "takeaway": ""
+  },
+  "c5a4620dddd1": {
+   "headline": "Merz, Noel Piyasalarını Koruma Sözüyle Saldırının Yıldönümünü Andı",
+   "summary": "IŞİD destekçisinin bir kamyonu Berlin'deki bir Noel pazarına sürmesinden on yıl sonra, Şansölye Friedrich Merz Cumartesi günü Almanya'nın en ölümcül cihatçı saldırısında hayatını kaybeden 13 kişiyi andı.",
+   "takeaway": ""
+  },
+  "2866fcc40728": {
+   "headline": "Almanya'dan İçeriden: 2027'de Beklediğimiz Başlıca Gelişmeler",
+   "summary": "2026'nın son Almanya İçeriden köşemizde, gazeteciler Paul Krantz ve Tom Pugh önümüzdeki yıl ele alacağımız bazı büyük haberleri tahmin etmeye çalışıyor.",
+   "takeaway": ""
+  },
+  "79181e5f19ec": {
+   "headline": "Almanya'da Otomobil ve Yüksek Hızlı Trenin Çarpışması Sonucu İki Kişi Hayatını Kaybetti",
+   "summary": "Alman polisinin Cumartesi günü yaptığı açıklamaya göre, Berlin yakınlarındaki Potsdam kenti yakınlarında bir hemzemin geçitte yüksek hızlı bir trenin otomobile çarpması sonucu iki kişi yaşamını yitirdi.",
+   "takeaway": ""
+  },
+  "d6243f36f0cc": {
+   "headline": "AB'nin 80.000 Mavi Kartını Kim Alıyor ve Kim Veriyor?",
+   "summary": "AB geçen yıl 80.000 mavi kart verdi, peki bunları en çok hangi ülke veriyor ve hangi milliyetler alıyor?",
+   "takeaway": ""
+  },
+  "54a0bacbb6db": {
+   "headline": "Noel: Her Şeyi Olan Birine Ne Hediye Edilir?",
+   "summary": "Her şeye sahipseniz, sahip olmadığınız bir şey vardır. Hediye vermenin küçük bir felsefesi.",
+   "takeaway": ""
+  },
+  "ff230c753afa": {
+   "headline": "Yasadışı Uygulanan Vergi Freni: Vaud Kantonunda Vergi Kaosu: Broulis ve Dittli Siyasi Gelecekleri İçin Mücadele Ediyor",
+   "summary": "Bir parlamento raporu kantonun işlevsiz vergi dairesine ışık tutuyor. Ulusal düzeyde tanınırlığı olan iki siyasi figür için de hukuki sonuçlar kapıda.",
+   "takeaway": ""
+  },
+  "bf50a489cdd3": {
+   "headline": "Pinheiro Braathen ile Düelloda Dezavantaj: Marco Odermatt İçin İşler Giderek Zorlaşıyor",
+   "summary": "Erkeklerde şimdiden iki Super-G ve bir iniş yarışı yapılamadı. Bu durum Dünya Kupası takvimindeki dengesizliği daha da artırıyor.",
+   "takeaway": ""
+  },
+  "1f5d5c341758": {
+   "headline": "Sportif Direktör de FC Aarau'dan Ayrılmak Zorunda Kalıyor +++ İsviçreli Kadınlar Avusturya ile Karşılaşıyor",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "8d2a2830c4a2": {
+   "headline": "Bu «Kurtarış» Bir Golle Sonuçlanıyor (Sadece Yanlış Kaleye)",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "c05506457af9": {
+   "headline": "«Özellikle çocukların gözlerinde ışıltı görmek istersiniz»",
+   "summary": "Hastalık, işsizlik ve artan maliyetler: Birkaç mağdur, bayram günlerinin onlar için neden ek bir stres anlamına geldiğini anlatıyor.",
+   "takeaway": ""
+  },
+  "5509fe35856b": {
+   "headline": "AfD şimdi yasaklanıyor mu? Gelişmelere genel bir bakış",
+   "summary": "«Alternative für Deutschland» partisinin yasaklanıp yasaklanmaması gerektiği sorusu Almanya'da büyük yankı uyandırıyor. Tartışmaların şu anki durumu bu.",
+   "takeaway": ""
+  },
+  "77790f4f2a75": {
+   "headline": "Lea (23): «Hayatım elimden alındı ama ölü değilim»",
+   "summary": "Bir kamera, saksafon kamışları, kışlık ayakkabılar: ME/CFS hastaları artık kullanamadıkları eşyaları Ricardo'da açık artırmaya çıkarıyor. Beş kadın bu eşyalarla neleri geride bıraktıklarını anlatıyor.",
+   "takeaway": ""
+  },
+  "d8e6ef29a5eb": {
+   "headline": "Hidrojen kamyonu yandı – A1 saatlerce kapatıldı",
+   "summary": "Payerne yakınlarındaki A1 otoyolunda Cumartesi sabahı hidrojenle çalışan bir kamyon tamamen yandı. Tahrik sistemi nedeniyle otoyol saatlerce ulaşıma kapalı kaldı.",
+   "takeaway": ""
+  },
+  "fd74573caaf5": {
+   "headline": "Kar fırtınasında 19 saat – şimdi dağ kurtarma ekipleri onu eleştiriyor",
+   "summary": "Yaralı bir dağcı İtalya'da 2700 metre yükseklikte bir kar fırtınasında 19 saat mahsur kaldı. 50'den fazla kurtarma görevlisi onu kurtardı ve şimdi kendisini tamamen sorumsuzlukla suçluyor.",
+   "takeaway": ""
+  },
+  "1d546f9944f4": {
+   "headline": "«Umarız annesinden sonra o da gelir»: EAZ'den Baschi'nin bebeğine övgü",
+   "summary": "Müzisyen Baschi bu yıl ilk kez baba oldu. «The Show» programında küçük Lennon, rapçi EAZ tarafından büyük sahnede onurlandırılırken, Baschi'ye küçük bir laf sokmayı da ihmal etmedi.",
+   "takeaway": ""
+  },
+  "018b09a3b2f8": {
+   "headline": "Verimliliği artırmak: Almanya'nın orta sıralarda yer aldığı alanlar",
+   "summary": "Almanya'daki şirketler arasındaki verimlilik farkları diğer Avrupa ülkelerindekine benzer şekilde büyük. Uzman Konseyi, burada kullanılmamış bir büyüme potansiyelinin saklı olduğunu düşünüyor.",
+   "takeaway": ""
+  },
+  "be534152f755": {
+   "headline": "DGB Başkanı Fahimi: Yüksek işçilik maliyetleri ekonomik zayıflığın nedeni değil",
+   "summary": "Pahalı çalışma saatleri Alman ekonomisine yük oluyor – birçok işveren bunu söylüyor. DGB başkanı ise bu argümanı «uydurma» olarak nitelendiriyor.",
+   "takeaway": ""
+  },
+  "0fb1e78f59de": {
+   "headline": "Yeni eş başkanlık: SPD, AfD'yi böyle alt edemez",
+   "summary": "Genellikle Manuela Schwesig'in sol sosyal politika ile AfD'yi yendiği söylenir. Yakından bakıldığında, bu hikayede gerçeklik payı pek azdır.",
+   "takeaway": ""
+  },
+  "8843c3eac642": {
+   "headline": "F.A.Z. Serisi Daha Hızlı Akıllı: Fransa olmadan lüks olmaz",
+   "summary": "Lüks pazar birkaç istisna dışında tamamen Fransızların kontrolünde. Özellikle Hermès, zamansızlığın, kalitenin ve nadirliğin simgesi olarak kabul ediliyor. Ancak Birkin Bag bile her trende karşı koruma sağlamıyor.",
+   "takeaway": ""
+  },
+  "dc743e460c13": {
+   "headline": "«Formül çılgınlığı»: Aile hekimlerinden kısmi istirahat raporuna gerçek dışı eleştirisi",
+   "summary": "Aile Hekimleri Derneği, kısmi istirahat raporuna yönelik yeni kuralların «muayenehanelerimiz için bir bürokrasi turbosu» olduğunu şikayet ediyor. Planların «en norm zaman harcayacağını» belirtiyor.",
+   "takeaway": ""
+  },
+  "a6592928c611": {
+   "headline": "Artık Rolex de etkilendi – Müşterilere uyarı e-postası gönderildi",
+   "summary": "Siber saldırı dalgası İsviçre'de devam ediyor. Kimliği belirsiz bir kişi Cenevreli saat devi Rolex'in sistemlerine erişti. Şirket yetkililere başvurdu ve oltalama (phishing) saldırılarına karşı uyarıda bulundu.",
+   "takeaway": ""
+  },
+  "4e10c763ec6d": {
+   "headline": "Misafirlerini seviyor ama artık «sadece tükenmiş durumda»",
+   "summary": "Uzun vardiyalar, az uyku, sürekli stres altında: Monika Gerster, St. Gallen'deki Candela restoranından ayrılıyor. Blick ile yaptığı söyleşide şöyle diyor: «En çok misafirleri ve onların hikayelerini özleyeceğim.» Ancak şu da var: İş onun için artık çok zorlaşmıştı.",
+   "takeaway": ""
+  },
+  "959cf75565bb": {
+   "headline": "Budliger skandalına Başsavcılık da dahil oldu",
+   "summary": "Seco Başkanı Helene Budliger Artieda'nın gizli belgeleri sızdırdığı iddia ediliyor. Federal Konsey şimdi Başsavcılık ile temas halinde.",
+   "takeaway": ""
+  },
+  "3f1be6f97e8c": {
+   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Rus füze saldırılarının ardından Ukrayna'da çok sayıda ölü var",
+   "summary": "Rusya neredeyse beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler bu özetle aktarılıyor.",
+   "takeaway": ""
+  },
+  "c8ac86f9957a": {
+   "headline": "Gümrük anlaşmazlığı başyazısı: Federal Konsey, Helene Budliger'e teşekkür etmeli",
+   "summary": "Ülke yönetimimiz Trump yönetimiyle hiçbir zaman bağ kuramadı. Seco başkanının alışılmışın dışındaki yöntemleri olmasaydı, İsviçre'deki yüzlerce çalışan muhtemelen işini kaybederdi.",
+   "takeaway": ""
+  },
+  "85fe9f369a8e": {
+   "headline": "İklim besin zincirini etkiliyor: El Niño yengeçleri, kuşları ve denizaslanlarını öldürüyor",
+   "summary": "Şu anda çok güçlü olan hava olayının Doğu Pasifik'teki deniz yaşamında toplu ölümlere yol açtığından şüpheleniliyor. Nedenleri ise şunlar.",
+   "takeaway": ""
+  },
+  "7d7668e4cd8d": {
+   "headline": "Zürih'teki Bellevue Noël: Dev Noel çelendinin arkasındaki tasarımcı",
+   "summary": "Ahşaptan yapılan tartışmalı çelenk fikri henüz 27 yaşında olan Timon Kiefer'e ait. Çelenkle ilgili başka neler yapmayı planlıyor ve eleştirilerle nasıl başa çıkıyor?",
+   "takeaway": ""
+  },
+  "2f6ed9ca68f9": {
+   "headline": "Rusya'dan gelen tehdit: Ukrayna'da barış bile Avrupa için tehlikeli ve pahalı olurdu",
+   "summary": "Elbette tüm AB hükümetleri savaşın bir an önce sona ermesini istiyor. Aynı zamanda şu gerçek de akıllarına yatıyor: Kyiv'in hâlâ çok paraya ihtiyacı olacak ve Rusya tehdidi devam edecek.",
+   "takeaway": ""
+  },
+  "d293965f77ab": {
+   "headline": "Wetzikon Hastanesi: Alıcı pazartesi günü 15 milyon peşinat ödeyecek",
+   "summary": "Infracore ve Swiss Medical Network, Wetzikon Hastanesinin satın alımında kararlı ve pazartesi günü 15 milyon peşinat ödeyecek. İflas masasının da onay vermesi gerekiyor.",
+   "takeaway": ""
+  },
+  "ce14eee99ab9": {
+   "headline": "Makarna, su, nakit para: Haneler acil durum stoğu yapsın",
+   "summary": "Merkez Parti Ulusal Konsey Üyesi Elisabeth Schneider-Schneiter, federal hükümet ve kantonların yardımıyla özel kriz hazırlığı için daha fazla önlem alınmasını talep ediyor. Ancak zorunlu bir acil durum stoğu zorunluluğu olmayacak.",
+   "takeaway": ""
+  },
+  "534e77db1406": {
+   "headline": "ABD Küba'ya saldıcak mı? Şimdiye kadar bilinenler",
+   "summary": "ABD medyasında yer alan haberlere göre Pentagon, Küba'ya yönelik bir operasyon seçeneklerini inceliyor. Havana olası hava saldırılarına hazırlanıyor. Şimdiye kadar bilinenler bunlar.",
+   "takeaway": ""
+  },
+  "759ac6d5f274": {
+   "headline": "Noel'de hava nasıl olacak?",
+   "summary": "Ovalarda beyaz bir Noel olmayacak. Yağış olasılığı var ancak bunun muhtemelen yağmur şeklinde olması bekleniyor.",
+   "takeaway": ""
+  },
+  "747ba6bf4b2a": {
+   "headline": "Donut adlı kedi hiçbir şey duymuyor ama elektrik süpürgesi gibi miyavlıyor",
+   "summary": "İngiltere'nin Nottingham şehrinden sağır kedi Donut, en gürültülü ev kedisi unvanına sahip. Kasım ayında 82,7 desibellik bir değerle dünya rekorunu kırdı. Bu, yakından gelen bir elektrik süpürgesinin ses yüksekliğine denk geliyor. Donut özellikle sahipleri Liam ve Petra'yı göremediğinde yüksek sesle miyavlıyor.",
+   "takeaway": ""
+  },
+  "e1218556a777": {
+   "headline": "Hannover Fabrikası: VW fabrikaları arasındaki en büyük sorunlu vaka",
+   "summary": "Hannover'deki fabrika, VW'nin en köklü lokasyonlarından biri. Yönetim verimsizlikten, IG Metall ise tutulmayan sözlerden şikayetçi. Siyaset ise kendi oyununu oynamaya devam ediyor.",
+   "takeaway": ""
+  },
+  "d75327f61c5f": {
+   "headline": "Pazardan profesyonel ipuçları: Kayak yıldızlarının kondisyoneri: Egzersizleriyle pistlere hızla hazır olacaksınız",
+   "summary": "Bir zamanlar kaslı bir futbolcu olan Stéphane Grichting, bugün Dünya Kupası madalyalısı Alexis Monney'i çalıştırıyor. Burada amatör sporcuların sezona nasıl hazırlanması gerektiğini gösteriyor.",
+   "takeaway": ""
+  },
+  "7fda7ceba43c": {
+   "headline": "Seiler bizim iyiliğimizi istiyor: Noel ağacının altında stres mi var? Bu 37 emir huzuru kurtaracak",
+   "summary": "Eyvah, neşe dolu olanlar: Noel kutlaması her zaman rahatlatıcı bir olay değildir. Kendinize bu şekilde yardımcı olabilirsiniz.",
+   "takeaway": ""
+  },
+  "6dfcfe8e7d01": {
+   "headline": "Kurtlar nerede kalıyor?: Almanya'daki popülasyon neredeyse hiç büyümiyor",
+   "summary": "Türlerin korunması açısından kurtların Almanya'ya dönüşü tam bir başarı öyküsü. Ancak artık sadece birkaç yeni kurt sürüsü bulunuyor. Bunun altında ne yatıyor?",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-19T05:03:34Z",
+  "generatedAt": "2026-12-19T16:58:38Z",
   "items": {
-   "a25ad4941236": {
-    "headline": "Alman İhracatçı Beklentileri Önemli Ölçüde Düştü",
-    "why": "Alman ihracatçıların hissiyatı yıl sonunda belirgin şekilde karamsarlaşırken, ifo ihracatçı beklentileri 9,1 puandan 2,1 puana geriledi. Bu durum, Alman ihracat ekonomisinin yıl sonunda ivme kaybettiğini göstermekte olup, daha geniş ekonomik koşulları ve yeni gelen işletme ve iktisat öğrencileri için mezuniyet sonrası iş piyasası dinamiklerini etkileyebilir.",
-    "action": "Alman kurumsal sektöründeki uzun vadeli staj ve mezuniyet istihdamı planlamanızda bu soğuyan ekonomik ivmeyi hesaba katın."
+   "710b52a07f28": {
+    "headline": "Almanya'daki Otomotiv Sektörü Krizini Aşmak",
+    "why": "Volkswagen'de ve Almanya'nın otomotiv sektörünün genelinde devam eden kriz, endüstriyel ekonomiyi, yerel iş piyasalarını ve işletme ile iktisat mezunlarının kariyere başlama seçeneklerini derinden etkilemektedir.",
+    "action": "Şirketlerin yeniden yapılandırma stratejilerini araştırın ve otomotivdeki dönüşümlerin Almanya'daki kademe başlangıcı işe alım süreçlerini nasıl değiştirdiğini analiz edin."
    },
-   "84013958f149": {
-    "headline": "Hükümetin Belirli Akademik Disiplinlere Yönelik Talebindeki Değişim",
-    "why": "Almanya'daki federal yetkililer işe alım önceliklerini değiştiriyor ve özellikle tarih mezunları kamu yönetimi rollerinde daha az aranır hale geliyor. Yeni gelecek bir iktisat ve işletme öğrencisi için bu durum, beşeri bilimler alanları yerine yüksek talebe sahip, niceliksel açıdan titiz ticari alanları seçmenin önemini vurgulamaktadır.",
-    "action": "Mevcut iş gücü piyasası talebiyle güçlü bir uyum sağlamak için İktisat ve İşletme dereceniz dahilindeki nicel ve veri odaklı modüllere kesin olarak odaklanın."
+   "c428d8895257": {
+    "headline": "İsviçre Havayolu Çalışma Uyuşmazlıkları ve Ücret Müzakereleri",
+    "why": "İsviçreli havayolları ile pilot sendikaları arasındaki kamuoyuna yansıyan ücret uyuşmazlıkları, İsviçre'deki karmaşık toplu iş sözleşmelerini ve iş gücü piyasası maliyet baskılarını gözler önüne sermektedir.",
+    "action": "Mezuniyet kariyeri araştırmanızın bir parçası olarak, yüksek maliyetli İsviçre endüstrilerindeki ücret eğilimlerindeki gelişmeleri ve iş sözleşmesi müzakerelerini takip edin."
    },
-   "ecabef5cbf44": {
-    "headline": "Yapay Zeka Temsilcileri Yükseköğretim Sınıflarını Altüst Ediyor",
-    "why": "Üniversite ders ödevlerini başarıyla tamamlama yeteneğine sahip gelişmiş yapay zeka temsilcilerinin yükselişi, yükseköğretimdeki öğretim tasarımı ve akademik dürüstlük politkalarını değiştirmektedir. Dijital otomasyon ve yapay zeka araçlarının akademik ortamları nasıl etkilediğini anlamak, modern işletme ve iktisat çalışmaları için çok önemlidir.",
-    "action": "Üniversite eğitiminiz boyunca akademik uyumluluğu korumak için yapay zeka araçlarının kullanımına ilişkin kurumsal yönergeleri yakından tanıyın."
+   "2795d2120dec": {
+    "headline": "Başlıca İsviçre Öğrenci Merkezlerinde Aşırı Konut Maliyetleri",
+    "why": "Zürih gibi önemli İsviçre kentsel merkezlerindeki yüksek kira fiyatları, üniversiteye yeni başlayacak öğrenciler için yaşam maliyetini ve konut bulunabilirliğini doğrudan etkilemektedir.",
+    "action": "Eğitim programınızın başlangıç tarihinden çok önce İsviçre'de öğrenci konaklaması aramaya başlayın ve yüksek yaşam giderleri için bütçe planlaması yapın."
    },
-   "1e928b35eb2a": {
-    "headline": "Baden-Württemberg'de Büyük Pil Depolama Enerji Santrali Projesi",
-    "why": "Baden-Württemberg'de 2027 yılına kadar bir nükleer santresin gücüne denk güç çıkışına sahip devasa bir Avrupa pil depolama enerji santralinin inşa edilmesi planlanmaktadır. Bu endüstriyel altyapı gelişimi, gelecekteki öğrenciler için önemli bir merkez olan güneybatı Almanya'daki bölgesel ekonomik değişimleri ve enerji sektörü yatırımlarını vurgulamaktadır.",
-    "action": "Yaklaşan işletme ve iktisat dersleriniz için potansiyel vaka çalışmaları olarak Baden-Württemberg'deki bölgesel enerji piyasası gelişmelerini araştırın."
+   "d6243f36f0cc": {
+    "headline": "AB Mavi Kart Dağılımı ve Nitelikli Göçmenlik Eğilimleri",
+    "why": "AB Mavi Kartlarının dağılımı gibi göçmenlik yollarını anlamak, eğitimlerini tamamladıktan sonra Avrupa iş gücü piyasasına geçiş yapmayı planlayan uluslararası mezunlar için çok önemlidir.",
+    "action": "Mezuniyet sonrasındaki oturum seçeneklerinizi planlamak için AB Mavi Kartı'na ilişkin yasal gereklilikleri ve ülkeye özel kotaları inceleyin."
    }
   }
  }
