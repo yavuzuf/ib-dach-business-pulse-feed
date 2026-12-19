@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:58:58Z",
+ "generatedAt": "2026-12-19T21:17:26Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -3947,11 +3947,6 @@
    "summary": "Fransa'da on yıldır fahişeler değil müşterileri cezalandırılıyor. Yasa, para karşılığı seks ticaretini sınırlamayı ve kadınları şiddetten korumayı amaçlıyordu. Peki bunu başarabiliyor mu?",
    "takeaway": ""
   },
-  "ffec2582e40b": {
-   "headline": "EN YENİ GELİŞMELER - Fransa'daki Protestolar: Yoğun Polis Varlığı, Ancak Sokaklarda Sadece Birkaç Gösterici Var",
-   "summary": "Haftalardır öğrenciler, öğretmenler ve sendikalar sokaklara dökülüyor ve çatışma ile şiddete yol açan ülke çapında bir hareketin fitilini ateşliyor. En yeni gelişmeler.",
-   "takeaway": ""
-  },
   "c5a4620dddd1": {
    "headline": "Merz, Noel Piyasalarını Koruma Sözüyle Saldırının Yıldönümünü Andı",
    "summary": "IŞİD destekçisinin bir kamyonu Berlin'deki bir Noel pazarına sürmesinden on yıl sonra, Şansölye Friedrich Merz Cumartesi günü Almanya'nın en ölümcül cihatçı saldırısında hayatını kaybeden 13 kişiyi andı.",
@@ -4136,30 +4131,45 @@
    "headline": "Kurtlar nerede kalıyor?: Almanya'daki popülasyon neredeyse hiç büyümiyor",
    "summary": "Türlerin korunması açısından kurtların Almanya'ya dönüşü tam bir başarı öyküsü. Ancak artık sadece birkaç yeni kurt sürüsü bulunuyor. Bunun altında ne yatıyor?",
    "takeaway": ""
+  },
+  "09d46333c3db": {
+   "headline": "«Komşularımın yüksek sesli seks yapması uykumu haram etti»",
+   "summary": "Yüksek sesle konuşmalar, kahkahalar ve seks sesleri komşularla bir arada yaşamayı zorlaştırabilir. Okurlar, gürültüye karşı ne yaptıklarını anlatıyor.",
+   "takeaway": ""
+  },
+  "eebaf198ba6c": {
+   "headline": "«Sen benim bir numaramsın»: 46 yaşındaki Katrin, FCSG kalecisi Zigi ile buluşuyor",
+   "summary": "Katrin, Lawrence Ati Zigi ile buluşacağından başta habersizdir. Ardından FCSG kalecisinin kişisel bir video mesajını görür.",
+   "takeaway": ""
+  },
+  "2ebaeeee2571": {
+   "headline": "İsviçre 3. sırada: Devlet ehliyet için ne kadar ücret talep ediyor",
+   "summary": "70 ülkeyi kapsayan bir karşılaştırma gösteriyor ki İsviçre, sürücü belgesi resmi harçlarında 3. sırada yer alıyor. Direksiyon dersleri buna henüz dahil değil.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-19T16:58:38Z",
+  "generatedAt": "2026-12-19T21:17:20Z",
   "items": {
+   "a17ffc27d80c": {
+    "headline": "DGB sendika lideri, işçilik maliyetlerinin Almanya için ekonomik bir dezavantaj oluşturduğu görüşünü reddetti",
+    "why": "İşçilik maliyetleri üzerindeki bu tartışma, Alman iş dünyası ve ekonomisindeki gelecekteki kariyer planlamanız açısından büyük önem taşıyan makroekonomik iklimi ve ücret beklentilerini doğrudan etkilemektedir. İşveren-sendika dinamiklerini anlamak, mezun iş gücü piyasasını ve kurumsal ücret trendlerini değerlendirmenize yardımcı olur.",
+    "action": "Mevcut toplu iş sözleşmesi trendlerinin ve işçilik maliyeti tartışmalarının Alman şirketlerindeki mezun başlangıç maaşlarını nasıl etkileyebileceğini araştırın."
+   },
    "710b52a07f28": {
-    "headline": "Almanya'daki Otomotiv Sektörü Krizini Aşmak",
-    "why": "Volkswagen'de ve Almanya'nın otomotiv sektörünün genelinde devam eden kriz, endüstriyel ekonomiyi, yerel iş piyasalarını ve işletme ile iktisat mezunlarının kariyere başlama seçeneklerini derinden etkilemektedir.",
-    "action": "Şirketlerin yeniden yapılandırma stratejilerini araştırın ve otomotivdeki dönüşümlerin Almanya'daki kademe başlangıcı işe alım süreçlerini nasıl değiştirdiğini analiz edin."
+    "headline": "Volkswagen'deki otomotiv krizi profesyoneller için kariyer fırsatları sunuyor",
+    "why": "Otomotiv sektörü ciddi yapısal ayarlamalardan geçerken, Almanya genelinde ve özellikle Aşağı Saksonya'da geleneksel kariyer yolları ile kurumsal ekonomi değişmektedir. Bu yeniden yapılandırma, büyük Alman sanayi firmalarındaki mezun işe alım stratejilerini ve fırsatlarını değiştirmektedir.",
+    "action": "Geleneksel Alman imalat sektörlerindeki yeniden yapılandırmanın, ekonomi mezunları için giriş seviyesi yönetim stajyerliği pozisyonlarını nasıl etkilediğini inceleyin."
+   },
+   "48efba552601": {
+    "headline": "Mercedes'teki uzlaşmalar daha geniş kapsamlı endüstriyel Standort zorluklarını tam anlamıyla çözemiyor",
+    "why": "Almanya'nın amiral gemisi otomotiv sektöründeki devam eden yapısal uzlaşmalar, iç ekonominin karşı karşıya olduğu sistemik rekabet gücü sorunlarını gözler önüne sermektedir. Bu durum, uzun vadeli kurumsal istikrarı ve Alman pazarına giren işletme mezunlarının stratejik görünümünü etkilemektedir.",
+    "action": "Gelecekteki işletme stajlarınız için dirençli sektörleri belirlemek amacıyla Almanya'nın ekonomik rekabet gücüne ilişkin sektör analizlerini gözden geçirin."
    },
    "c428d8895257": {
-    "headline": "İsviçre Havayolu Çalışma Uyuşmazlıkları ve Ücret Müzakereleri",
-    "why": "İsviçreli havayolları ile pilot sendikaları arasındaki kamuoyuna yansıyan ücret uyuşmazlıkları, İsviçre'deki karmaşık toplu iş sözleşmelerini ve iş gücü piyasası maliyet baskılarını gözler önüne sermektedir.",
-    "action": "Mezuniyet kariyeri araştırmanızın bir parçası olarak, yüksek maliyetli İsviçre endüstrilerindeki ücret eğilimlerindeki gelişmeleri ve iş sözleşmesi müzakerelerini takip edin."
-   },
-   "2795d2120dec": {
-    "headline": "Başlıca İsviçre Öğrenci Merkezlerinde Aşırı Konut Maliyetleri",
-    "why": "Zürih gibi önemli İsviçre kentsel merkezlerindeki yüksek kira fiyatları, üniversiteye yeni başlayacak öğrenciler için yaşam maliyetini ve konut bulunabilirliğini doğrudan etkilemektedir.",
-    "action": "Eğitim programınızın başlangıç tarihinden çok önce İsviçre'de öğrenci konaklaması aramaya başlayın ve yüksek yaşam giderleri için bütçe planlaması yapın."
-   },
-   "d6243f36f0cc": {
-    "headline": "AB Mavi Kart Dağılımı ve Nitelikli Göçmenlik Eğilimleri",
-    "why": "AB Mavi Kartlarının dağılımı gibi göçmenlik yollarını anlamak, eğitimlerini tamamladıktan sonra Avrupa iş gücü piyasasına geçiş yapmayı planlayan uluslararası mezunlar için çok önemlidir.",
-    "action": "Mezuniyet sonrasındaki oturum seçeneklerinizi planlamak için AB Mavi Kartı'na ilişkin yasal gereklilikleri ve ülkeye özel kotaları inceleyin."
+    "headline": "İsviçreli havayolu şirketi yıl sonu son tarihi öncesinde pilotlarla ücret sözleşmeleri konusunda anlaşmazlık yaşıyor",
+    "why": "Önemli ücret paketleri üzerindeki iş uyuşmazlıkları, büyük İsviçre şirketlerindeki devam eden yaşam maliyeti ve tazminat baskılarını vurgulamaktadır. Bu tür müzakereler, İsviçre iş ortamıyla ilgili kurumsal yönetim ve çalışma ekonomisi üzerine pratik bir vaka çalışması sunmaktadır.",
+    "action": "Yüksek maliyetli operasyonel merkezlerin yetenek tutma ve çalışan tazminatlarını nasıl yönettiğini anlamak için İsviçre'deki kurumsal iş müzakerelerini takip edin."
    }
   }
  }
