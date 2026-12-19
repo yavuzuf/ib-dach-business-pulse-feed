@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:03:45Z",
+ "generatedAt": "2026-12-19T12:00:58Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -3382,11 +3382,6 @@
    "summary": "Rus hava saldırılarının savuşturulması Ukrayna için savaşın en büyük zorluklarından biri. Bir yıldır özel aktörler de dronlara karşı mücadeleye katkıda bulunabiliyor.",
    "takeaway": ""
   },
-  "8b444ac22760": {
-   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Kırım Köprüsü'ndeki trenler saldırıların ardından yeniden seferde",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
-   "takeaway": ""
-  },
   "530dc785f98c": {
    "headline": "Alman Federal Konseyi, Batı Balkan işçileri için kotaları yarı yarıya düşürme girişimini durdurdu",
    "summary": "Almanya'nın muhafazakar liderliğindeki hükümeti, istihdam için göç edebilecek Batı Balkan işçilerinin sayısını kısıtlamak istiyor, ancak Bundesrat öneriyi gündeminden çıkardı.",
@@ -3792,11 +3787,6 @@
    "summary": "2026 yılı için küresel kömür tüketiminde aslında bir düşüş bekleniyordu. Ancak Orta Doğu çatışması ve pahalı sıvılaştırılmış doğalgaz (LNG), iklime zararlı enerji kaynağına planlanmamış bir rekor yıl kazandırdı.",
    "takeaway": ""
   },
-  "dbc4e87e57b6": {
-   "headline": "Tito Tettamanti: «Yasalarımızı Brüksel'deki bürokratların yazmasına izin veremeyiz»",
-   "summary": "96 yaşındaki girişimci, AB ile kurumsal bir bağ kurmaya karşı uyarıyor ve İsviçre'nin belirsiz zamanlarda neden hiçbir şey yapmamasının en iyisi olduğunu açıklıyor.",
-   "takeaway": ""
-  },
   "aa5b470351fc": {
    "headline": "Trump kendine sabotaj yapıyor: Epstein vetosuyla kendi partisini neredeyse son neferine kadar karşısına",
    "summary": "Amerikalı başkan, cinsel suçlu hakkındaki diğer bilgilerin yayınlanmasını engellemek istiyordu. Ancak tamamen yanlış hesap yaptı. Ve Cumhuriyetçiler arasında sadece Epstein yüzünden değil, başka nedenlerle de huzursuzluk hakim.",
@@ -3860,6 +3850,11 @@
   "5eaa198e993f": {
    "headline": "Edelweiss yaz uçuşlarını iptal ediyor: Yaklaşık 1100 yolcu etkilendi",
    "summary": "Edelweiss 2027 yazında ilk kez Kerpe'ye (Karpathos) uçacak ve aynı zamanda diğer hatlardaki hali hazırda rezervasyon yapılmış uçuşları iptal edecek.",
+   "takeaway": ""
+  },
+  "98bf0a4b819c": {
+   "headline": "2027'de Almanya'daki aileler için nerede değişiklikler oluyor?",
+   "summary": "Planlanan çocuk parası artışından ebeveyn yardımlarında yapılacak düzenlemelere ve \"erken başlangıç emekliliği\"nin getirilmesine kadar, Almanya'daki ailelerin gelecek yıl için bilmesi gereken değişiklikler burada.",
    "takeaway": ""
   }
  },
