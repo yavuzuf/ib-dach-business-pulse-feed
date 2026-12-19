@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:55:21Z",
+ "generatedAt": "2026-12-19T05:03:45Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -3602,11 +3602,6 @@
    "summary": "Çevrimiçi perakendeci, New York'taki paket teslimatlarını daha sıkı bir şekilde düzenleyen bir yasa tasarısına karşı başarısız bir mücadele yürüttü. Güçlenen teknoloji karşıtı duygu dalgasının ortasında bu muhtemelen münferit bir olay olmayacak.",
    "takeaway": ""
   },
-  "c44ecb87a6ab": {
-   "headline": "İş dünyası özeti: Federal hükümet, tank üreticisi KNDS'e yüzde 50 hisse ile ortak oluyor",
-   "summary": "Karlsberg Bira Fabrikası hatalı etiketlenen biraları geri çağırıyor +++ Mektup posta ücretleri artıyor +++ Rekabet Kurumu, ARD ve ZDF'nin yayın projesine yeşil ışık yaktı +++ şirketler canlı blogundaki tüm gelişmeler",
-   "takeaway": ""
-  },
   "cc05832d1b23": {
    "headline": "Wirecard davası: Tüm dikkatler itirafçı tanığın üzerinde",
    "summary": "Wirecard davasındaki savcılık iddialarını itirafçı tanık Bellenhaus'a dayandırıyor. Ancak savcılık onun için altı yıl hapis cezası talep etti. Avukatları, diğer itirafçı tanıklara yanlış bir mesaj verileceği konusunda uyarıda bulunarak hafif bir ceza talep ediyor.",
@@ -3776,30 +3771,120 @@
    "headline": "Almanya'da insanlar nerede en iyi İngilizce konuşuyor?",
    "summary": "Almanya, İngilizce konusunda dünya genelinde dördüncü sırada yer aldı. Peki ülkenin hangi bölgeleri önderlik ediyor ve Berlin şehirler arasında neden bu kadar düşük puan alıyor?",
    "takeaway": ""
+  },
+  "5f7c4be5310a": {
+   "headline": "Tartışmalı matematik dâhisi: Levent Alpöge yeni yapay zekâ kanıtını gizliyor ve meslektaşlarını öfkelendiriyor",
+   "summary": "Anthropic bünyesindeki matematikçi neredeyse haftada bir kez bir başka büyük bilmecenin çözümünü sunuyor. Son zamanlarda konu, sayı teorisinin birkaç problemiydi. Ancak meslektaşları şimdi onu bilim dışı davranışla ve ihanetle suçluyor.",
+   "takeaway": ""
+  },
+  "c8010d01cf9e": {
+   "headline": "26 kemik ve sayısız sinir: Ayaklarımız neden basit birer hareket aracından çok daha fazlasıdır?",
+   "summary": "Her adımı yumuşatıyorlar, bizi dengede tutuyorlar ve yüzyıllardır dar korselere sıkıştırılıyorlar: Ayaklarımız evrimsel bir başyapıt. Ancak ağrıdıklarında onlara ne kadar çok şeyin bağlı olduğunu fark ediyoruz. «Sağlık her şeyden önemlidir» köşesi.",
+   "takeaway": ""
+  },
+  "0d5e1a3d711a": {
+   "headline": "İş Dünyası Bülteni: Anthropic, Claude ile yapay zekâ araştırmalarını kısıtlıyor",
+   "summary": "Federal hükümet yüzde 50 payla tank üreticisi KNDS'e ortak oluyor +++ Karlsberg bira fabrikası yanlış etiketlenmiş birayı geri çağırıyor +++ Posta ücretleri artıyor +++ Şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "a3bb8e4b467a": {
+   "headline": "Kömür her zamankinden daha çok talep görüyor. Bunun nedeni İran Savaşı",
+   "summary": "2026 yılı için küresel kömür tüketiminde aslında bir düşüş bekleniyordu. Ancak Orta Doğu çatışması ve pahalı sıvılaştırılmış doğalgaz (LNG), iklime zararlı enerji kaynağına planlanmamış bir rekor yıl kazandırdı.",
+   "takeaway": ""
+  },
+  "dbc4e87e57b6": {
+   "headline": "Tito Tettamanti: «Yasalarımızı Brüksel'deki bürokratların yazmasına izin veremeyiz»",
+   "summary": "96 yaşındaki girişimci, AB ile kurumsal bir bağ kurmaya karşı uyarıyor ve İsviçre'nin belirsiz zamanlarda neden hiçbir şey yapmamasının en iyisi olduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "aa5b470351fc": {
+   "headline": "Trump kendine sabotaj yapıyor: Epstein vetosuyla kendi partisini neredeyse son neferine kadar karşısına",
+   "summary": "Amerikalı başkan, cinsel suçlu hakkındaki diğer bilgilerin yayınlanmasını engellemek istiyordu. Ancak tamamen yanlış hesap yaptı. Ve Cumhuriyetçiler arasında sadece Epstein yüzünden değil, başka nedenlerle de huzursuzluk hakim.",
+   "takeaway": ""
+  },
+  "34a3717f68e2": {
+   "headline": "Lordlar Kamprı'nın sonu gelebilir – geleneklerin aksine şimdi Kral Charles bile devreye giriyor",
+   "summary": "İngiliz başbakanının köklü üst kamarayı seçilmiş bir senato ile değiştireceği yönündeki açıklaması büyük yankı uyandırıyor. Ancak bu planlar halk arasında popüler olabilir.",
+   "takeaway": ""
+  },
+  "ef04103e8234": {
+   "headline": "Japonya pasifizmden uzaklaşıyor: Savunma bütçesi yarıdan fazla artırılıyor",
+   "summary": "Tokyo, onlarca yılın en zorlu güvenlik durumundan bahsediyor ve savunma kapasitesini oluşturma sürecini hızlandırıyor. Çin, Kuzey Kore ve Rusya tarafından tehdit edildiğini hissediyor.",
+   "takeaway": ""
+  },
+  "d70e56c0b808": {
+   "headline": "«Bütün vücudumun titrediğini hala hatırlıyorum». Fahişeler Rebecca, Sandra ve Maryline'a ziyarette",
+   "summary": "Fransa'da on yıldır fahişeler değil müşteriler cezalandırılıyor. Yasa, para karşılığı seks ticaretini sınırlamayı ve kadınları şiddetten korumayı amaçlıyordu. Peki bunu başarıyor mu?",
+   "takeaway": ""
+  },
+  "2b5a608875d9": {
+   "headline": "CANLI BÜLTEN - Ara seçimler sonrası ABD: Trump Seul'ü birlikleri çekmekle tehdit ediyor ve Kim Jong Un ile görüşme planlıyor",
+   "summary": "Başkan Donald Trump'ın ikinci başkanlık döneminden son haberler.",
+   "takeaway": ""
+  },
+  "85914e64fa03": {
+   "headline": "Cenaze levazımatçısı Nicolay (28): «Ölümün randevusu yoktur»",
+   "summary": "28 yaşındaki Nicolay her gün ölümle iç içe yaşıyor. 20 Minuten, Lucerne kantonundan cenaze levazımatçısına bir gün boyunca eşlik etti; mezarlığa bir urna götürdü, külleri başka bir kaba aktardı ve ölüm vakalarının onun planlanamaz çalışma gününü nasıl belirlediğine tanık oldu.",
+   "takeaway": ""
+  },
+  "d41110ed7397": {
+   "headline": "«Artık sorumluluğunu taşıyamazdım»: Basel'li estetik doktoru her şeyi anlatıyor",
+   "summary": "Dermatolog Lukas Pindur 20 yıldır hastalarını botoks ve dolgu maddeleriyle tedavi ediyordu. Bu işten vazgeçti ve kendisini buna yönlendiren karşılaşmaları anlatıyor.",
+   "takeaway": ""
+  },
+  "21a60b7fae6f": {
+   "headline": "İşte dünyanın en genç kadın ve erkek milyarderleri",
+   "summary": "Çoğu insanın hayatları boyunca kazanabileceğinden daha fazla paraya sahipler. Ancak başkaları lükslerini Instagram'da sergilerken, bu genç milyarderler büyük ölçüde görünmez kalıyor.",
+   "takeaway": ""
+  },
+  "1c722513213e": {
+   "headline": "Guyana'dan bir diplomat, BM'nin geçici başkanı olarak gündemde",
+   "summary": "Aylarca BM Güvenlik Konseyi'ndeki ülkeler yeni bir BM Genel Sekreteri üzerinde anlaşmaya çalıştı. Şimdi anlaşılan o ki sadece geçici bir çözüme varılabiliyor.",
+   "takeaway": ""
+  },
+  "b563dbfbd4de": {
+   "headline": "Kot pantolon nedeniyle: Parlamenterden salonu terk etmesi istendi",
+   "summary": "İngiliz Avam Kamarası'nda meclis başkan yardımcısı, İşçi Partisi milletvekili Adam Jogee'yi azarladı. Uygun giyinmediğini ve salonu terk etmesi gerektiğini söyledi. İngiliz medyasına göre 35 yaşındaki vekil koyu renk kot pantolon giyiyordu. Sosyal medyada kendini savundu.",
+   "takeaway": ""
+  },
+  "a27e01308ca9": {
+   "headline": "Coop.ch müşterlerinin siparişlerini paketliyorlar – ta ki bedenleri bile dayanmayana kadar",
+   "summary": "Aşırı mesai, baskı ve eksik iş kıyafeti: İki dağıtım merkezinden çalışma arkadaşları Coop'a karşı ağır suçlamalarda bulunuyor. Çalışma arkadaşlarının yazdığı uyarı mektubu nedeniyle artık yetkililer de harekete geçti.",
+   "takeaway": ""
+  },
+  "42bab1c467d6": {
+   "headline": "Yeni TIS (GAV) görüşmeleri: Bir kaptan pilot için yılda 430’000 Frank mı? Swiss ve pilotları arasındaki anlaşmazlık tırmanıyor",
+   "summary": "Swiss operasyon direktörü, \"Bu istek listesini yerine getirmemiz imkansız\" diyerek dert yandı. Sendika ise karşılık olarak, \"Personelin başarı uğruna mağdur olmasını engellemek istiyoruz\" dedi.",
+   "takeaway": ""
+  },
+  "5eaa198e993f": {
+   "headline": "Edelweiss yaz uçuşlarını iptal ediyor: Yaklaşık 1100 yolcu etkilendi",
+   "summary": "Edelweiss 2027 yazında ilk kez Kerpe'ye (Karpathos) uçacak ve aynı zamanda diğer hatlardaki hali hazırda rezervasyon yapılmış uçuşları iptal edecek.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-18T21:55:00Z",
+  "generatedAt": "2026-12-19T05:03:34Z",
   "items": {
    "a25ad4941236": {
-    "headline": "ifo İhracat Beklentileri Aralık ayında düştü",
-    "why": "Alman ihracat beklentilerinin 2,1 puana gerilemesi, çalışmayı planladığınız daha geniş Alman ekonomik ve iş ortamı için kritik bir bağlam oluşturan ihracat sektöründeki ivme kaybına işaret etmektedir. Bu makroekonomik değişimleri takip etmek, Almanya'daki iş gücü piyasası dinamiklerini ve ekonomik döngüleri anlamaya yardımcı olur.",
-    "action": "ifo endeksi gibi makroekonomik göstergelerin Almanya'daki ekonomik tahminleri ve iş dünyası duyarlılığını nasıl etkilediğini inceleyin."
+    "headline": "Alman İhracatçı Beklentileri Önemli Ölçüde Düştü",
+    "why": "Alman ihracatçıların hissiyatı yıl sonunda belirgin şekilde karamsarlaşırken, ifo ihracatçı beklentileri 9,1 puandan 2,1 puana geriledi. Bu durum, Alman ihracat ekonomisinin yıl sonunda ivme kaybettiğini göstermekte olup, daha geniş ekonomik koşulları ve yeni gelen işletme ve iktisat öğrencileri için mezuniyet sonrası iş piyasası dinamiklerini etkileyebilir.",
+    "action": "Alman kurumsal sektöründeki uzun vadeli staj ve mezuniyet istihdamı planlamanızda bu soğuyan ekonomik ivmeyi hesaba katın."
    },
-   "bb3adfc26897": {
-    "headline": "Bundesbank, 2029'a Kadar Ilımlı Ekonomik Büyüme Bekliyor",
-    "why": "Bundesbank'ın yatırımlar ve ihracata dayalı ılımlı büyüme öngörüsü, Almanya için 2029'a kadar orta vadeli bir ekonomik görünüm sunmaktadır. Bu büyüme yörüngesi; kurumsal gelişmeleri, mezunlar için istihdam fırsatlarını ve geleceğin İktisat ve İşletme mezunlarını ilgilendiren piyasa koşullarını doğrudan etkilemektedir.",
-    "action": "Gelecekteki Alman iş dünyasını daha iyi anlamak için Bundesbank tarafından vurgulanan yapısal sorunları ve yatırım sektörlerini araştırın."
+   "84013958f149": {
+    "headline": "Hükümetin Belirli Akademik Disiplinlere Yönelik Talebindeki Değişim",
+    "why": "Almanya'daki federal yetkililer işe alım önceliklerini değiştiriyor ve özellikle tarih mezunları kamu yönetimi rollerinde daha az aranır hale geliyor. Yeni gelecek bir iktisat ve işletme öğrencisi için bu durum, beşeri bilimler alanları yerine yüksek talebe sahip, niceliksel açıdan titiz ticari alanları seçmenin önemini vurgulamaktadır.",
+    "action": "Mevcut iş gücü piyasası talebiyle güçlü bir uyum sağlamak için İktisat ve İşletme dereceniz dahilindeki nicel ve veri odaklı modüllere kesin olarak odaklanın."
    },
-   "222ce502bbff": {
-    "headline": "Döngüsel Ekonomi ve Atık Hukukuna İlişkin AB Yasa Paketi",
-    "why": "AB'nin atık yasalarını basitleştirme ve malzemelerin hammadde olarak yeniden sınıflandırılmasını hızlandırma girişimi, Avrupa işletmeleri için yasal çerçeveyi değiştirmektedir. Bu stratejik düzenlemeleri anlamak, Avrupa pazarlarındaki modern kurumsal tedarik zincirlerini ve sürdürülebilirlik stratejilerini analiz etmek için esastır.",
-    "action": "İkincil hammaddelere ilişkin spesifik AB yasal değişikliklerini ve bunların işletme operasyonlarını nasıl etkilediğini inceleyin."
+   "ecabef5cbf44": {
+    "headline": "Yapay Zeka Temsilcileri Yükseköğretim Sınıflarını Altüst Ediyor",
+    "why": "Üniversite ders ödevlerini başarıyla tamamlama yeteneğine sahip gelişmiş yapay zeka temsilcilerinin yükselişi, yükseköğretimdeki öğretim tasarımı ve akademik dürüstlük politkalarını değiştirmektedir. Dijital otomasyon ve yapay zeka araçlarının akademik ortamları nasıl etkilediğini anlamak, modern işletme ve iktisat çalışmaları için çok önemlidir.",
+    "action": "Üniversite eğitiminiz boyunca akademik uyumluluğu korumak için yapay zeka araçlarının kullanımına ilişkin kurumsal yönergeleri yakından tanıyın."
    },
    "1e928b35eb2a": {
-    "headline": "Baden-Württemberg'de Büyük Pil Depolama Enerji Santrali",
-    "why": "Baden-Württemberg'de devasa bir pil depolama enerji santralinin planlanan inşası, Almanya'daki büyük bölgesel altyapı ve enerji piyasası gelişmelerini gözler önüne sermektedir. Bu tür endüstriyel projeler, Alman ekonomisinde büyük ölçekli enerji çözümlerine doğru devam eden kurumsal ve stratejik değişimleri yansıtmaktadır.",
-    "action": "Alman enerji ve iş sektörlerindeki trendleri takip etmek için Baden-Württemberg'deki bölgesel endüstriyel yatırımları araştırın."
+    "headline": "Baden-Württemberg'de Büyük Pil Depolama Enerji Santrali Projesi",
+    "why": "Baden-Württemberg'de 2027 yılına kadar bir nükleer santresin gücüne denk güç çıkışına sahip devasa bir Avrupa pil depolama enerji santralinin inşa edilmesi planlanmaktadır. Bu endüstriyel altyapı gelişimi, gelecekteki öğrenciler için önemli bir merkez olan güneybatı Almanya'daki bölgesel ekonomik değişimleri ve enerji sektörü yatırımlarını vurgulamaktadır.",
+    "action": "Yaklaşan işletme ve iktisat dersleriniz için potansiyel vaka çalışmaları olarak Baden-Württemberg'deki bölgesel enerji piyasası gelişmelerini araştırın."
    }
   }
  }
