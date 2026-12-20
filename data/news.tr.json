@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T17:17:14Z",
+ "generatedAt": "2026-12-20T21:31:18Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -4477,11 +4477,6 @@
    "summary": "Kurtların Almanya'ya dönüşü tür koruma açısından bir başarı olarak kabul ediliyor. Ancak neredeyse hiç yeni sürü oluşmuyor. Bunun nedeni ne?",
    "takeaway": ""
   },
-  "f743c6a8216c": {
-   "headline": "Yaşlarına rağmen güvenli: Gösgen ve Leibstadt nükleer santralleri 80 yıl faaliyette kalabilir",
-   "summary": "Gösgen 1979'dan, Leibstadt ise 1984'ten beri faaliyette. Aslında 60 yıl sonra kapatılmaları gerekiyordu. Uzmanlar, her iki santralin de İsviçre'deki katı güvenlik yönetmeliklerini daha uzun süre yerine getirmeye devam edeceğini öngörüyor.",
-   "takeaway": ""
-  },
   "2c1f4faca748": {
    "headline": "Finansal bağımlılık: \"Birçok kişi finansal bağımlılığını ancak kriz anında fark ediyor\"",
    "summary": "Kristina Herrmann önce aile hakimi, ardından arabulucu olarak boşanma süreçlerinde yer aldı. Kadınların bir ayrılığa finansal olarak nasıl hazırlanması gerektiğini anlatıyor.",
@@ -4596,30 +4591,115 @@
    "headline": "Putin'in zamanı mı daralıyor?: „Kremlin'de son dakika paniğinin patlak vermesi hesaba kat dígılmalı”",
    "summary": "Zamanı daraldığında Putin tehlikeli bir hâle mi geliyor? Peter Sloterdijk son derece tartışmalı bir tez öne sürüyor. Üç Rusya uzmanı Gerhard Mangott, Ricarda Vulpius ve Herfried Münkler bu tezi değerlendiriyor. Değerlendirmeleri birbirinden farklılık gösteriyor.",
    "takeaway": ""
+  },
+  "97d19519757b": {
+   "headline": "2012 ile 2015 yılları arasında yaygındı: WHO, Çin'de sıklıkla ölümcül olan Mers koronavirüsü vakası bildirildiğini açıkladı",
+   "summary": "Çinli yetkililer Urumçi'de üç Mers koronavirüsü vakası kaydetti; bunlardan biri ölümle sonuçlandı. Enfeksiyon kaynağı henüz net değil.",
+   "takeaway": ""
+  },
+  "72b08ca0e3d1": {
+   "headline": "Yaşlarına rağmen güvenli: Gösgen ve Leibstadt nükleer santralleri 80 yıl boyunca faaliyette kalabilir",
+   "summary": "Gösgen 1979'dan, Leibstadt ise 1984'ten beri faaliyette. Aslında 60 yıl sonunda kapatılmaları gerekiyordu. Uzmanlar, her iki santralin de İsviçre'deki katı güvenlik düzenlemelerini daha uzun süre karşılamaya devam edeceğini öngörüyor.",
+   "takeaway": ""
+  },
+  "1d83b18fa7bf": {
+   "headline": "Kolej Sporları Reformu Kongre'den Geçerek Yeni Bir Dönemin Kapısını Araladı",
+   "summary": "Kolej Sporları Reformu Kongre'den Geçerek Yeni Bir Dönemin Kapısını Araladı Katherine Knott Sun, 12/20/2026 - 12:23 PM Byline(s) Katherine Knott",
+   "takeaway": ""
+  },
+  "f6bb9d34ba63": {
+   "headline": "Küresel Isınma: İklim felaketinin maliyeti tam olarak ne kadar?",
+   "summary": "Önde gelen araştırmalar, küresel ısınmanın maliyetinin trilyonlarca doları bulduğunu belirtiyor. Yapılan yeniden hesaplamalar ciddi hataları ortaya çıkarıyor. Bilim dünyası bu durumun altından kalkamıyor mu?",
+   "takeaway": ""
+  },
+  "fd33624d248d": {
+   "headline": "İş Dünyası Panoraması: Google'ın çatı şirketi Alphabet, Avrupa'da İrlanda haricinde neredeyse hiç vergi ödemiyor",
+   "summary": "Şirketin ilk halka açık ülkeye özgü AB vergi raporundan rakamlar +++ Trumpf Yöneticisi Leibinger: SPD gerçekten büyük bir sorun +++ Avustralya'daki Aldi'ye siber saldırı düzenlendi +++ Şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "7e7b6a0ab5d3": {
+   "headline": "Loire Şatoları: Loire'da ışıl ışıl ihtişam",
+   "summary": "Noel sezonunda Fransa'nın en ünlü şatoları masal ve efsaneler için şenlikli bir arka plana dönüşüyor. Bir keşif turu.",
+   "takeaway": ""
+  },
+  "85989857a11c": {
+   "headline": "Bu ikili yılbaşı ağacı süsleri için can atıyor",
+   "summary": "Zanaatları yok olma tehlikesiyle karşı karşıya: René Burri ve kızı Katja, Wila ZH'deki Burri cam üfleme atölyesinde kırılgan malzemeden benzersiz nesneler üretiyor. Nelere dikkat edilmesi gerekiyor ve hangi Amerikalı politikacının evinde atölyelerinden çıkma cam bir tavuk var.",
+   "takeaway": ""
+  },
+  "a68c30dee14c": {
+   "headline": "Kayak merkezleri arasındaki en büyük kazananlar ve kaybedenler",
+   "summary": "Realadvisor'a göre İsviçre'deki kayak merkezlerinde tatil evlerinin fiyatları bu yıl ortalama yüzde 3,8 arttı. Son yıllarda neredeyse tüm kayak merkezlerinde fiyatlar yükseldi; şimdi ise pazar ayrışıyor. Hangi yerlerin en büyük kazananlar ve kaybedenler olduğu.",
+   "takeaway": ""
+  },
+  "118e4bc91f6c": {
+   "headline": "Alman polisi, saldırının yıl dönümünde şüpheli cihatçıyı tedbir amaçlı gözaltına aldı",
+   "summary": "Berlin polisi, ülkenin başkentindeki en ölümcül saldırısının üzerinden on yıl geçmesinin ardından, Noel pazarına yönelik bir saldırı hazırlığında olabileceğinden şüphelenilen radikal bir İslamcıyı Cuma'yı Cumartesi'ye bağlayan gece gözaltına aldıklarını açıkladı.",
+   "takeaway": ""
+  },
+  "ac9be778a798": {
+   "headline": "Uluslararası Ceza Mahkemesi: Bloke edilen kredi kartları, hesaplar, Apple Kimliği: UCM hakimi ABD yaptırımlarının ardından yaşadığı şoku anlatıyor",
+   "summary": "Beti Hohler, yürüttüğü çalışmalar nedeniyle yaptırıma uğradı ve «dijital olarak fişi çekildi». Bu durum hayatı değiştiren bir olay. Ancak şu an için daha önemli olan şey mahkemeyi kurtarmak.",
+   "takeaway": ""
+  },
+  "5218af031673": {
+   "headline": "Bölünmüş Cumhuriyetçiler: Genç Maga destekçileri neden Vance'i protesto etti?",
+   "summary": "ABD başkan yardımcısı yakında başkan adaylığı için yarışıp yarışmayacağına karar verecek. Şimdi kendi kampındaki eleştirmenler «Asla Vance» sloganları atarak şansını azaltıyor.",
+   "takeaway": ""
+  },
+  "34b5503294e4": {
+   "headline": "İş ve aile yaşamının uyumu: İki çocuk, iki tam zamanlı iş – bunu ayda 7000 franga bir dadı mümkün kılıyor",
+   "summary": "Her iki ebeveyn de çalışıyor, kreş kapasitesi sınıra ulaşıyor ancak tesadüfler bir kurtarıcı oluyor. Limmattal'daki bir aile bu zorlu dengeyi nasıl kuruyor ve klasik yarı zamanlı çalışma modeli yerine neden bunu seçtiler.",
+   "takeaway": ""
+  },
+  "1a1c358905d7": {
+   "headline": "Tıkalı kariyer: «İş piyasası kesinlikle annelere göre tasarlanmamış»",
+   "summary": "Nora Steinegger sorumluluk gerektiren yarı zamanlı bir iş arıyor. Sadece sorumluluk gerektirmeyen işler bulabiliyor ve iş başvuruları için kalan son boş dakikalarını feda ediyor. Uzmanlar bunu emekliliğe kadar sonuçları olan bir model olarak görüyor.",
+   "takeaway": ""
+  },
+  "16ebb0e6cd2b": {
+   "headline": "Almanya'da Nasyonal Sosyalizm: Hitler'in diktatörlüğüne giden yolda on adım",
+   "summary": "Tarihten günümüz hakkında bir şeyler öğrenilebilir mi? 1933'te Adolf Hitler liderliğindeki nazi iktidarı devleti birkaç ay içinde kontrolü altına aldı.",
+   "takeaway": ""
+  },
+  "bf69b03296a0": {
+   "headline": "Bebek kamerası veya süpürge yoluyla gözetlenebilir misiniz?",
+   "summary": "İster bebek kamerası, robot süpürge veya kapı kilidi olsun: Hacker'lar ev aletlerinize erişim sağlayarak sizi evde izleyebilir. Siber güvenlik uzmanı Candid Wüest tehlikenin ne kadar büyük olduğunu ve buna karşı neler yapılabileceğini açıklıyor.",
+   "takeaway": ""
+  },
+  "03935351b286": {
+   "headline": "«Hackerlar kendilerini polis veya resmi makam olarak polisten daha iyi gösterebilir»",
+   "summary": "Valais'de hâkimler ve polisler dahil olmak üzere devlet memurlarının kişisel verilerinin çalınmış olabileceği belirtiliyor. İki uzman, olayın neden özellikle ciddi olduğunu ve artık ne gibi tehlikelerin beklediğini açıklıyor.",
+   "takeaway": ""
+  },
+  "af4c86da3351": {
+   "headline": "Fast food gece saat ikide iki kat daha lezzetli geliyor – sebebi bu",
+   "summary": "Alkol, öz kontrolü zayıflatabilir ve tuzlu/yağlı yiyecekleri daha cazip hale getirebilir. Bu nedenle eğlence sonrası birçok kişi protein barı yerine patates kızartmasını tercih ediyor; araştırmalar bunun ipuçlarını veriyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-20T17:17:02Z",
+  "generatedAt": "2026-12-20T21:31:04Z",
   "items": {
-   "c4ee60edb720": {
-    "headline": "Tesla, Grünheide'deki fabrika genişletmesi için binlerce yeni iş imkanı planlıyor",
-    "why": "Tesla, Grünheide'deki fabrika genişletmesi yoluyla önemli sayıda yeni istihdam yaratmayı planlıyor; bu durum Almanya'daki bölgesel ekonomiyi ve gelecekteki mezunların istihdam olanaklarını doğrudan etkiliyor. Bu tür endüstriyel gelişmeleri takip etmek, öğrencilerin büyük üretim merkezlerindeki ekonomi ve işletme mezunu talebini ölçmelerine yardımcı olur.",
-    "action": "Grünheide genişleme projesinin zaman çizelgesini araştırın ve yaklaşan stajlar için şirketin bölgesel işe alım portallarını hedefleyin."
+   "77adada6ac21": {
+    "headline": "Alman Ekonomisinin Büyümesi Benzerlerinin Gerisinde Kalıyor",
+    "why": "Son ekonomik değerlendirmeler, Almanya'da ABD, İsviçre, İsveç ve Japonya'ya kıyasla uzun süren bir refah kaybı ve düşük sanayi üretimi dönemine işaret ediyor; bu durum iç piyasadaki mezun iş gücü piyasasını ve işletme ile ekonomi profesyonellerinin başlangıç maaşlarını doğrudan etkiliyor.",
+    "action": "Hedef bölgenizi finansal hedeflerinizle uyumlu hale getirmek için hem Alman hem de İsviçreli işverenler nezdindeki giriş seviyesi maaş trendlerini ve mezun yerleştirme oranlarını araştırın."
    },
    "3b66ac53372e": {
-    "headline": "Anthropic İsviçre'ye açılıyor ve yapay zeka araştırmalarını büyütüyor",
-    "why": "Çok milyar dolarlık yapay zeka firması Anthropic, önde gelen bir yapay zeka araştırmacısının liderliğinde İsviçre'deki varlığını genişletiyor ve ülkenin bir teknoloji merkezi olarak artan çekiciliğini gözler önüne seriyor. Teknoloji devlerinin İsviçre iş dünyasına nasıl entegre olduğunu anlamak, modern kurumsal stratejileri analiz eden öğrenciler için değerlidir.",
-    "action": "Anthropic'in İsviçre ofisi faaliyetlerini inceleyin ve yapay zekanın İsviçre'deki iş modellerini nasıl dönüştürdüğünü keşfedin."
+    "headline": "Anthropic Faaliyetlerini İsviçre'ye Genişletiyor",
+    "why": "Çok milyar dolarlık yapay zeka firması Anthropic, yeni ofisinin başına geçen üst düzey yapay zeka araştırmacılarının liderliğinde İsviçre'deki varlığını büyütüyor. Bu gelişme, İsviçre'nin ileri teknoloji ve veri odaklı iş modelleri için bir Avrupa merkezi olarak artan önemini vurgulamaktadır.",
+    "action": "Teknoloji destekli müfredatlara hazırlık yapmak için İsviçre üniversitelerinin yapay zeka araçlarını işletme ve ekonomi programlarına nasıl entegre ettiğini inceleyin."
+   },
+   "c4ee60edb720": {
+    "headline": "Tesla Grünheide İçin Büyük Bir İşe Alım Girişimi Planlıyor",
+    "why": "Tesla, Almanya'nın Grünheide kentindeki üretim tesisinin genişletilmesi için çok sayıda yeni çalışanı işe almaya hazırlanıyor. Binlerce kişilik bu istihdam yaratma hamlesi, Berlin-Brandenburg bölgesinde aktif kurumsal büyümenin sinyalini veriyor.",
+    "action": "Doğu Almanya'da büyüme gösteren büyük sanayi işverenlerinin sunduğu staj ve mezun stajyer programlarını gözden geçirin."
    },
    "098219d31a33": {
-    "headline": "Lindt & Sprüngli ve Emmi'de kişisel bağlantı",
-    "why": "Urs Riedener'in Lindt & Sprüngli yönetim kuruluna aday gösterilmesi, halka açık iki büyük İsviçre işletmesi arasında nadir ve önemli bir kişisel bağlantı yaratıyor. Bu kurumsal yönetim değişimi, işletme öğrencileri için stratejik yönetim ve yönetim kurulu yapıları konusunda pratik bir vaka çalışması sunmaktadır.",
-    "action": "Paylaşılan yönetim kurulu liderliğinin etkilerini anlamak için hem Lindt & Sprüngli hem de Emmi'nin kurumsal yönetim profillerini inceleyin."
-   },
-   "c08023ec77b9": {
-    "headline": "Zürih Üniversitesi'nde davranışsal ekonomi borsa tahminlerine ışık tutuyor",
-    "why": "Zürih Üniversitesi'nden davranışsal ekonomist Stefan Zeisberger, piyasa öngörülebilirliğinin sınırlarını ve Swiss Market Index'i (SMI) alt etmenin neden son derece zor olduğunu açıklıyor. Bu akademik iç görü, İsviçre yükseköğretim kurumlarında öğretilen temel finans ve ekonomi kavramlarıyla doğrudan bağlantılıdır.",
-    "action": "Üniversite düzeyindeki ekonomi derslerine hazırlanmak için davranışsal finans ve piyasa etkinliği üzerine giriş niteliğindeki literatürü okuyun."
+    "headline": "Emmi ve Lindt & Sprüngli Arasında Üst Düzey Yönetim Kurulu Bağlantısı Kuruldu",
+    "why": "Urs Riedener'in Lindt & Sprüngli yönetim kuruluna aday gösterilmesi, halka açık iki büyük İsviçre tüketim malı şirketi arasında nadir ve önemli bir kurumsal yönetim bağı oluşturuyor. Bu tür kurumsal yönetim yapılarını anlamak, işletme ve kurumsal strateji alanındaki ileri düzey çalışmalar için kilit önem taşımaktadır.",
+    "action": "İşletme yönetimi lisans modüllerine hazırlanmak için İsviçre kurumsal yönetimi ve yönetim kurulu yapıları üzerine vaka çalışmalarını inceleyin."
    }
   }
  }

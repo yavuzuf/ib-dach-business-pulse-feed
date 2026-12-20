@@ -1,159 +1,159 @@
 {
-  "generatedAt": "2026-12-20T17:16:59+00:00",
+  "generatedAt": "2026-12-20T21:31:00+00:00",
   "sources": {
     "20 Minuten / Life in Switzerland": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Blick Wirtschaft / Swiss Economy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Deutschlandfunk Campus & Karriere / Study & Campus": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Deutschlandfunk Wirtschaft / Europe & Markets": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "ECB Press / Europe & Markets": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "FAZ Karriere & Hochschule / Study & Campus": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "FAZ Wirtschaft / Germany Economy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Inside Higher Ed / Research & Policy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "NZZ International / Europe & Markets": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "NZZ Wirtschaft / Swiss Economy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "NZZ Wissenschaft / Research & Policy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "SPIEGEL Karriere / Careers": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Tages-Anzeiger / Life in Switzerland": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Tagesschau Wirtschaft / Germany Economy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "Tagesspiegel Wissen / Research & Policy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "The Local Germany / Life in Germany": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "The Local Switzerland / Life in Switzerland": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "The PIE News / International Students": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "ZEIT Campus / Study & Campus": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "ZEIT Wirtschaft / Germany Economy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "ifo Institut / Germany Economy": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     },
     "watson Schweiz / Life in Switzerland": {
       "ok": true,
       "items": 6,
       "error": null,
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-20T17:16:59+00:00"
+      "lastSuccess": "2026-12-20T21:31:00+00:00"
     }
   }
 }
