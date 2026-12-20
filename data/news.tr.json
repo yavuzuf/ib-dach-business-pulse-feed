@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:05:12Z",
+ "generatedAt": "2026-12-20T17:17:14Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -4147,11 +4147,6 @@
    "summary": "Keklik, 2019 yılından bu yana İsviçre'de nesli tükenmiş bir tür. Gösterişsiz kuşun sonunu getiren şey, giderek yoğunlaşan tarım oldu. \"Vahşi ve Harika\" köşesi.",
    "takeaway": ""
   },
-  "aab9c3051cd3": {
-   "headline": "İsviçre'deki iki nükleer reaktör 80 yıl boyunca çalışmaya devam edebilir. Bilim insanları, yaşlanmaya rağmen güvenliğin garanti edilebileceğini söylüyor",
-   "summary": "Yıllanmış reaktörlerde pek çok bileşenin kademeli olarak değiştirilmesi gerekiyor. Ancak merkezi basınçlı kap için bu mümkün değil. Onun çok yakından izlenmesi gerekiyor.",
-   "takeaway": ""
-  },
   "c09c881840f0": {
    "headline": "Doğaüstünün rönesansı: Mucizeler gözde",
    "summary": "Çolakları iyileştirmek, suyu şaraba dönüştürmek: İsa böyle şeyler yaptı. Dünya artık büyüden arındırıldı mı? Hayır. Katolik Kilisesi 20. yüzyılda hiç olmadığı kadar çok mucize kaydetti.",
@@ -4407,11 +4402,6 @@
    "summary": "Noel artık sadece dini bir bayram olmaktan çıkıp, kullan-at ve tüketim toplumunun ellerine tamamen geçmiş durumda. Peki noel zamanı kitlesel tüketim dürtüsü ne zaman başladı – ve çoklu kriz ortamında bir şeyler değişiyor mu?",
    "takeaway": ""
   },
-  "f94c6aaafc9f": {
-   "headline": "Yeni hükümete karşı protestolar: İsrail'de şimdiden iç savaştan bahsediliyor",
-   "summary": "Yanan polis araçları, siyasetçilere saldırılar ve Arap vatandaşlara yönelik neföyleştirme: Benjamin Netanyahu, halefi Gadi Eisenkot'un hükümetini düşürmek istiyor. Destekçileri Tel Aviv'i felç ediyor.",
-   "takeaway": ""
-  },
   "bf99f5265c15": {
    "headline": "Ukraynalı bir savaş kahramanının dönüşü erken seçim tartısmalarını alevlendiriyor",
    "summary": "Eski genelkurmay başkanı ve mevcut Londra büyükelçisi Valeri Saluschni, gelecekteki bir devlet başkanlığı seçiminde Başkan Zelenski'nin en güçlü rakibi olarak görülüyor. Şimdi ise sürpriz bir şekilde Ukrayna'ya döneceğini açıkladı.",
@@ -4457,11 +4447,6 @@
    "summary": "Watson Schweiz'in İsviçre'deki yaşam konusundaki son mühendislik güncellemesi.",
    "takeaway": ""
   },
-  "33b0079f9684": {
-   "headline": "«Karısına şimdiden bir araba ve bir iPhone hediye ettim»",
-   "summary": "Noel'e dört gün kala: Alışveriş yapanlar Glattzentrum'da son Noel hediyelerini alıyor. Sevdikleri için ne arıyorlar ve stres ne kadar büyük? 20 Minuten olay yerinde.",
-   "takeaway": ""
-  },
   "834fead8934c": {
    "headline": "«Kırmızı-Yeşil seçtiğinizde olanlar budur» – «Tüm yıl bisiklete biniyorum»",
    "summary": "Luzern'de yeni bir çevre şeridi trafik sıkışıklığına yol açarken, Winterthur'da bir fırın diğer nedenlerin yanı sıra park yeri eksikliği nedeniyle kapanıyor. Topluluk, kentsel trafik politikasının sonuçlarını tartışıyor.",
@@ -4491,30 +4476,150 @@
    "headline": "Kurtlar nerede kalıyor?: Almanya'daki popülasyon neredeyse hiç büyümiyor",
    "summary": "Kurtların Almanya'ya dönüşü tür koruma açısından bir başarı olarak kabul ediliyor. Ancak neredeyse hiç yeni sürü oluşmuyor. Bunun nedeni ne?",
    "takeaway": ""
+  },
+  "f743c6a8216c": {
+   "headline": "Yaşlarına rağmen güvenli: Gösgen ve Leibstadt nükleer santralleri 80 yıl faaliyette kalabilir",
+   "summary": "Gösgen 1979'dan, Leibstadt ise 1984'ten beri faaliyette. Aslında 60 yıl sonra kapatılmaları gerekiyordu. Uzmanlar, her iki santralin de İsviçre'deki katı güvenlik yönetmeliklerini daha uzun süre yerine getirmeye devam edeceğini öngörüyor.",
+   "takeaway": ""
+  },
+  "2c1f4faca748": {
+   "headline": "Finansal bağımlılık: \"Birçok kişi finansal bağımlılığını ancak kriz anında fark ediyor\"",
+   "summary": "Kristina Herrmann önce aile hakimi, ardından arabulucu olarak boşanma süreçlerinde yer aldı. Kadınların bir ayrılığa finansal olarak nasıl hazırlanması gerektiğini anlatıyor.",
+   "takeaway": ""
+  },
+  "c07567e1a5a7": {
+   "headline": "Belediye enerji şirketleri arasındaki iş birliğinin artması elektrik maliyetlerini düşürür mü?",
+   "summary": "Almanya'da 850'den fazla şebeke işletmecisi elektriği her haneye ulaştırıyor; bu yapı tarihsel olarak gelişti ve genellikle verimsiz. İş birlikleri ve birleşmeler tüketicilerin maliyetlerini düşürebilir. Ancak bazı endişeler de mevcut. Steffen Clement'in haberi.",
+   "takeaway": ""
+  },
+  "689dc5dfebea": {
+   "headline": "Perakende sektörü bilançosu: Noel alışverişi yine hayal kırıklığı yarattı",
+   "summary": "Perakende sektörü için yılın en önemli dönemi olan Noel alışverişi, bu sefer de pek çok esnafı hayal kırıklığına uğrattı. Bununla birlikte, bazıları hâlâ son dakika alışverişlerinden umutlu.",
+   "takeaway": ""
+  },
+  "946c05510a6f": {
+   "headline": "Otto Graf Lambsdorff: Daha fazla piyasa, daha az devlet",
+   "summary": "Eski ekonomi bakanı ve ilk dönüşüm belgesinin (Wendepapier) yazarı, 20 Aralık'ta 100 yaşına girecekti. Otto Graf Lambsdorff'u neden hatırlamalıyız?",
+   "takeaway": ""
+  },
+  "58726a3c5621": {
+   "headline": "Konut alanı tartışması: Baby boomer kuşağı neden taşınmıyor?",
+   "summary": "Baby boomer kuşağından insanlar, sevdikleri konut alanlarını boşaltma zorunluluğu hissetmiyor. Taşınmak isteyenler ise sıklıkla çeşitli sorunlarla karşılaşıyor.",
+   "takeaway": ""
+  },
+  "3f056116347a": {
+   "headline": "Sistem değişikliği kararı: Otoyollar için alınan yeni borçların arkasında ne var?",
+   "summary": "Gelecekte Autobahn GmbH kendi borçlanmalarını yapabilecek. Muhalefet yeni bir \"gölge bütçe\" kurulmasından şüpheleniyor. Konunun detayları neler?",
+   "takeaway": ""
+  },
+  "4464fbfc9147": {
+   "headline": "\"Megalomani cezalandırılmalı, hem de can yakacak şekilde\"",
+   "summary": "UBS, Zürih-Oerlikon'daki üç çatı katı dairenin (penthouse) kirasını yaklaşık 7000 franktan 5000 franga düşürüyor. Blick topluluğunda da yeni kira seviyesi sert eleştirilere yol açıyor.",
+   "takeaway": ""
+  },
+  "c08023ec77b9": {
+   "headline": "\"İnsanlar, SMI'dan daha iyi olabileceğinizi sanmaktan vazgeçin\"",
+   "summary": "Borsayı önceden tahmin etmek mümkün mü? Zürih Üniversitesi'nden davranışsal ekonomist Stefan Zeisberger, finans piyasalarında tahminlerin neden zor olduğunu açıklıyor. Ve yatırımcıların daha iyi yatırım kararları almak için neler yapabileceğini anlatıyor.",
+   "takeaway": ""
+  },
+  "098219d31a33": {
+   "headline": "Emmi başkanı bir atılım yapıyor",
+   "summary": "Urs Riedener'in Lindt &amp; Sprüngli yönetim kurulu için aday gösterilmesiyle, İsviçre'de neredeyse benzeri görülmemiş bir şekilde borsaya kote iki şirketin personel yapıları birbirine bağlanmış oluyor.",
+   "takeaway": ""
+  },
+  "262cea6f012c": {
+   "headline": "Alışveriş merkezinde kaosa neden olan gençler",
+   "summary": "Noel öncesi dönemdeki alışveriş çılgınlığı bu yıl Londra'da aşırı boyutlara ulaştı. Gençler hafta sonu birçok alışveriş merkezinde kaosa neden oldu.",
+   "takeaway": ""
+  },
+  "821830be8a55": {
+   "headline": "Alışveriş merkezlerinde kavgalar, stokçuluk ve genç çeteleri",
+   "summary": "Hediye telaşının son düzlüğünde olağanüstü hal: ABD'de ebeveynler oyun hamurları için kavga ediyor, Londra'da genç çeteleri alışveriş merkezlerini felç ediyor ve başka yerlerde ise temizlik malzemeleri Noel ağacının altında bitiyor. Beş çılgın vaka.",
+   "takeaway": ""
+  },
+  "04533a9bd6a0": {
+   "headline": "Yeni hükümete karşı protestolar: İsrail'de şimdiden iç savaş korkusu yaşanıyor",
+   "summary": "Yanan polis otoları, siyasilere saldırılar ve Arap vatandaşlara yönelik kışkırtmalar: Binyamin Netanyahu, halefi Gadi Eisenkot'un hükümetini düşürmek istiyor. Destekçileri Tel Aviv'i felç ediyor.",
+   "takeaway": ""
+  },
+  "69680c3aa9ba": {
+   "headline": "İsviçre'nin bir bölgesinde gerçekleştirilen siber saldırı polis ve hakimlerin verilerini çaldı",
+   "summary": "Kamu sektörü çalışanları sendikası ve bu tür ihlalleri izleyen bir siteye göre, İsviçre'nin güneybatısındaki bir bölgeye düzenlenen siber saldırıda polis memurlarının, hakimlerin ve diğer kamu görevlilerinin kişisel verileri çalındı.",
+   "takeaway": ""
+  },
+  "659d38e173ef": {
+   "headline": "Neşeli çocukla ciddi bir röportaj: Ölüme hazır mısın, Hausi Leutenegger?",
+   "summary": "Olimpiyat şampiyonu, oyuncu, kendi servetini kendi yapmış milyoner: \"Ulusal Hausi\" her şeyi başardı. Ama her şey güllük gülistanlık mı, yoksa daha fazlası var mı? Ölüm ve günah, başarı ve para, korku ve yalnızlık üzerine bir sohbet.",
+   "takeaway": ""
+  },
+  "677d64e4b67d": {
+   "headline": "İsviçreli kayakçılardan göz dolduran performans +++ Blatty yine Annen'in önünde",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "e10e7719e97f": {
+   "headline": "«Her zaman biraz karmaşa»: Brezilyalı sporcu İsviçreli kayak yıldızlarını kızdırıyor",
+   "summary": "Pinheiro Braathen şu sıralar İsviçreli kayak yıldızlarının önünü kapatıyor – eğer ortada hiç güneş varsa tabi.",
+   "takeaway": ""
+  },
+  "7b6663d3d72f": {
+   "headline": "Sürpriz isim podyum derecesini kendi isteğiyle geri verdi",
+   "summary": "Antoine Azzolin artık bir podyum sürücüsü değil. Kapı kaçırması nedeniyle 2. sıradan vazgeçti.",
+   "takeaway": ""
+  },
+  "f5e663de93b4": {
+   "headline": "Basel'li sürücü trafik düzenine karşı çıktı: Para cezası iptal edildi",
+   "summary": "Birsfelden BL'de bir yılı aşkın süredir geçiş kontrolü (ADK) uygulanıyor. Bu uygulama belediyenin kasasına milyonlar akıttı. Şimdi ilk kez bir ADK para cezası vakası mahkemeye taşındı.",
+   "takeaway": ""
+  },
+  "288c7bf2a713": {
+   "headline": "«Kocam ödüyor»: Kadın 8000 Frank değerinde Cartier bileklik alıyor",
+   "summary": "Glattzentrum ve Bahnhofstrasse'de yılbaşı alışverişi: 20 Minuten olay yerinde.",
+   "takeaway": ""
+  },
+  "38e7a6ac3411": {
+   "headline": "Evinde ölü bulunan 67 yaşında erkek – 59 yaşında İsviçreli gözaltına alındı",
+   "summary": "Basel-Stadt Savcılığı Kriminalpolisi, Cuma günü keşfedilen bir cinayet suçunun şüphelisini tespit etmeyi başardı. 59 yaşındaki İsviçreli için tutuklama talep edildi.",
+   "takeaway": ""
+  },
+  "cd273ff897f2": {
+   "headline": "Hırsız canlı yayındaki muhabirin telefonunu çaldı – ve kendini ele verdi",
+   "summary": "Rio de Janeiro merkezindeki canlı yayın sırasında motosikletli bir kişi televizyon muhabiri Bruna Carvalho'nun cep telefonunu çaldı. Yayın devam ediyordu ve hırsızın yüzünü gösterdi. Kısa süre sonra durdu ve telefonu kapattı. Carvalho, kr üyeleri için sözde bir yılbaşı ikramiyesi hakkında haber yapacaktı",
+   "takeaway": ""
+  },
+  "0509130c8759": {
+   "headline": "Bu kez beyaz yılbaşı hayal mi olacak?: Almanya'nın uzak bir köşesinde yine de kar yağabilir",
+   "summary": "Beyaz bir yılbaşı olasılığı azalıyor gibi görünüyor. Yine de nerede kar yağabileceği, güncel tahminin ne gösterdiği ve bu kışın neden farklı olduğu.",
+   "takeaway": ""
+  },
+  "b05defffe77b": {
+   "headline": "Putin'in zamanı mı daralıyor?: „Kremlin'de son dakika paniğinin patlak vermesi hesaba kat dígılmalı”",
+   "summary": "Zamanı daraldığında Putin tehlikeli bir hâle mi geliyor? Peter Sloterdijk son derece tartışmalı bir tez öne sürüyor. Üç Rusya uzmanı Gerhard Mangott, Ricarda Vulpius ve Herfried Münkler bu tezi değerlendiriyor. Değerlendirmeleri birbirinden farklılık gösteriyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-20T12:04:58Z",
+  "generatedAt": "2026-12-20T17:17:02Z",
   "items": {
-   "77adada6ac21": {
-    "headline": "Alman Ekonomik Büyümesi Akranlarının Gerisinde Kalıyor",
-    "why": "Alman endüstrisinin daha az üretmesi ve akran ülkelerin daha hızlı büyümesinden ötürü, Alman ekonomi programlarını hedefleyen öğrencilerin yapısal ekonomik durgunluğu ve değişen makroekonomi politikası tartışmalarını yakından incelemesi gerekmektedir.",
-    "action": "Üniversite mülakatları için sağlam argümanlar hazırlamak üzere Almanya'daki güncel ekonomi politikası tartışmalarını araştırın."
-   },
-   "8ab716fc4d35": {
-    "headline": "Zürih Lüks Konut Piyasasında Kiralar Düzenleniyor",
-    "why": "İsviçre'deki üst segment kentsel kiralık konut piyasaları boşluk baskısıyla karşı karşıya kalmakta; bu durum UBS gibi önde gelen kurumsal ev sahiplerini Oerlikon gibi bölgelerdeki premium dairelerin fiyatlarını düşürmeye yöneltmektedir.",
-    "action": "Zürih'teki yaşam maliyetlerini doğru bir şekilde bütçelendirmek için İsviçre öğrenci konut portallarını ve büyük emlak güncellemelerini erkenden takip edin."
-   },
-   "d6181a4c22ea": {
-    "headline": "Almanya'nın Aşırı Yüklenen Elektrik Şebekesindeki Gerilim",
-    "why": "Yapay zeka ve yeşil enerji dönüşümünün tetiklediği artan talep, Almanya'nın yaşlanan elektrik şebekesini zorlamakta ve ticari ile endüstriyel bağlantılar için yıllar süren gecikmelere yol açmaktadır.",
-    "action": "İşletme çalışmaları temel bilginize enerji dönüşümü darboğazlarını ve altyapı finansmanı tartışmalarını dahil edin."
-   },
    "c4ee60edb720": {
-    "headline": "Tesla'nın Grünheide'deki Genişleme Planları",
-    "why": "Tesla'nın Grünheide'de planlanan fabrika genişletmesi, hatırı sayılır sayıda yeni istihdam yaratmayı ve Berlin-Brandenburg bölgesindeki yerel iş gücü piyasası ile endüstriyel manzarayı etkilemeyi amaçlamaktadır.",
-    "action": "Mezuniyet sonrası istihdam fırsatlarını değerlendirmek için Doğu Almanya'daki bölgesel iş gücü piyasası trendlerini ve mezun işe alım süreçlerini takip edin."
+    "headline": "Tesla, Grünheide'deki fabrika genişletmesi için binlerce yeni iş imkanı planlıyor",
+    "why": "Tesla, Grünheide'deki fabrika genişletmesi yoluyla önemli sayıda yeni istihdam yaratmayı planlıyor; bu durum Almanya'daki bölgesel ekonomiyi ve gelecekteki mezunların istihdam olanaklarını doğrudan etkiliyor. Bu tür endüstriyel gelişmeleri takip etmek, öğrencilerin büyük üretim merkezlerindeki ekonomi ve işletme mezunu talebini ölçmelerine yardımcı olur.",
+    "action": "Grünheide genişleme projesinin zaman çizelgesini araştırın ve yaklaşan stajlar için şirketin bölgesel işe alım portallarını hedefleyin."
+   },
+   "3b66ac53372e": {
+    "headline": "Anthropic İsviçre'ye açılıyor ve yapay zeka araştırmalarını büyütüyor",
+    "why": "Çok milyar dolarlık yapay zeka firması Anthropic, önde gelen bir yapay zeka araştırmacısının liderliğinde İsviçre'deki varlığını genişletiyor ve ülkenin bir teknoloji merkezi olarak artan çekiciliğini gözler önüne seriyor. Teknoloji devlerinin İsviçre iş dünyasına nasıl entegre olduğunu anlamak, modern kurumsal stratejileri analiz eden öğrenciler için değerlidir.",
+    "action": "Anthropic'in İsviçre ofisi faaliyetlerini inceleyin ve yapay zekanın İsviçre'deki iş modellerini nasıl dönüştürdüğünü keşfedin."
+   },
+   "098219d31a33": {
+    "headline": "Lindt & Sprüngli ve Emmi'de kişisel bağlantı",
+    "why": "Urs Riedener'in Lindt & Sprüngli yönetim kuruluna aday gösterilmesi, halka açık iki büyük İsviçre işletmesi arasında nadir ve önemli bir kişisel bağlantı yaratıyor. Bu kurumsal yönetim değişimi, işletme öğrencileri için stratejik yönetim ve yönetim kurulu yapıları konusunda pratik bir vaka çalışması sunmaktadır.",
+    "action": "Paylaşılan yönetim kurulu liderliğinin etkilerini anlamak için hem Lindt & Sprüngli hem de Emmi'nin kurumsal yönetim profillerini inceleyin."
+   },
+   "c08023ec77b9": {
+    "headline": "Zürih Üniversitesi'nde davranışsal ekonomi borsa tahminlerine ışık tutuyor",
+    "why": "Zürih Üniversitesi'nden davranışsal ekonomist Stefan Zeisberger, piyasa öngörülebilirliğinin sınırlarını ve Swiss Market Index'i (SMI) alt etmenin neden son derece zor olduğunu açıklıyor. Bu akademik iç görü, İsviçre yükseköğretim kurumlarında öğretilen temel finans ve ekonomi kavramlarıyla doğrudan bağlantılıdır.",
+    "action": "Üniversite düzeyindeki ekonomi derslerine hazırlanmak için davranışsal finans ve piyasa etkinliği üzerine giriş niteliğindeki literatürü okuyun."
    }
   }
  }

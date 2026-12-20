@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-20T12:04:58Z",
+  "generatedAt": "2026-12-20T17:17:02Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "8be71c94cb2de22a",
+  "inputHash": "ba36450f24a692f6",
   "items": [
     {
-      "id": "77adada6ac21",
-      "headline": "German Economic Growth Lagging Behind Peers",
-      "why": "With German industry producing less and peer nations growing faster, students targeting German economics programs must closely analyze structural economic stagnation and shifting macroeconomic policy debates.",
-      "action": "Research current economic policy debates in Germany to prepare robust arguments for university admissions interviews.",
-      "category": "Germany Economy",
-      "sourceName": "FAZ Wirtschaft",
-      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/deka-chefvolkswirt-ulrich-kater-es-geht-nicht-voran-accg-201784445.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "8ab716fc4d35",
-      "headline": "Zurich Luxury Housing Market Adjusts Rents",
-      "why": "High-end urban rental markets in Switzerland face vacancy pressures, prompting prominent institutional landlords like UBS to lower prices for premium apartments in areas like Oerlikon.",
-      "action": "Monitor Swiss student housing portals and major real estate updates early to budget accurately for living costs in Zurich.",
-      "category": "Swiss Economy",
-      "sourceName": "Blick Wirtschaft",
-      "sourceUrl": "https://www.blick.ch/wirtschaft/luxuswohnungen-bleiben-leer-miete-sinkt-um-2000-franken/gy8rmgf",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "d6181a4c22ea",
-      "headline": "Germany's Overloaded Power Grid Strain",
-      "why": "Surging demand driven by artificial intelligence and the green energy transition is straining Germany's ageing power grid, creating multi-year delays for commercial and industrial connections.",
-      "action": "Include discussions of energy transition bottlenecks and infrastructure funding in your foundational knowledge for business studies.",
-      "category": "Life in Germany",
-      "sourceName": "The Local Germany",
-      "sourceUrl": "https://www.thelocal.de/20261220/power-struggle-germanys-ageing-grid-feels-the-strain",
-      "cveId": null,
-      "isKev": false
-    },
-    {
       "id": "c4ee60edb720",
-      "headline": "Tesla Expansion Plans in Grünheide",
-      "why": "Tesla's planned factory expansion in Grünheide aims to create a substantial number of new jobs, impacting the local labor market and industrial landscape in the Berlin-Brandenburg region.",
-      "action": "Track regional labor market trends and graduate hiring pipelines in Eastern Germany to evaluate post-graduation employment opportunities.",
+      "headline": "Tesla plant Tausende neue Jobs für Werkserweiterung in Grünheide",
+      "why": "Tesla plans to create a substantial number of new jobs through its factory expansion in Grünheide, which directly impacts the regional economy and future graduate employment opportunities in Germany. Monitoring such industrial developments helps students gauge the demand for economics and business graduates in major manufacturing hubs.",
+      "action": "Research the timeline of the Grünheide expansion and target the company's regional recruitment portals for upcoming internships.",
       "category": "Germany Economy",
       "sourceName": "ZEIT Wirtschaft",
       "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "3b66ac53372e",
+      "headline": "Anthropic expandiert in die Schweiz und baut KI-Forschung aus",
+      "why": "The multi-billion-dollar AI firm Anthropic is expanding its presence in Switzerland under the leadership of a top AI researcher, highlighting the country's growing appeal as a tech hub. Understanding how tech giants integrate into the Swiss business landscape is valuable for students analyzing modern corporate strategies.",
+      "action": "Examine Anthropic's Swiss office activities and explore how artificial intelligence is transforming business models in Switzerland.",
+      "category": "Swiss Economy",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/wird-anthropic-das-neue-google-die-ki-firma-hat-in-der-schweiz-grosse-plaene-ld.10092915",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "098219d31a33",
+      "headline": "Personelle Verflechtung bei Lindt & Sprüngli und Emmi",
+      "why": "The nomination of Urs Riedener to the board of directors of Lindt & Sprüngli creates a rare and significant personal interconnection between two major publicly traded Swiss enterprises. This corporate governance shift offers a practical case study in strategic management and board structures for business students.",
+      "action": "Review the corporate governance profiles of both Lindt & Sprüngli and Emmi to understand the implications of shared board leadership.",
+      "category": "Swiss Economy",
+      "sourceName": "Blick Wirtschaft",
+      "sourceUrl": "https://www.blick.ch/wirtschaft/emmi-praesident-urs-riedener-kritik-an-mandat-bei-lindt/c64cj7n",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "c08023ec77b9",
+      "headline": "Verhaltensökonomie an der Universität Zürich beleuchtet Börsenprognosen",
+      "why": "Behavioral economist Stefan Zeisberger from the University of Zurich explains the limits of market predictability and why beating the Swiss Market Index (SMI) is extremely difficult. This academic insight connects directly to core financial and economic concepts taught at Swiss higher education institutions.",
+      "action": "Read introductory literature on behavioral finance and market efficiency to prepare for university-level economics coursework.",
+      "category": "Swiss Economy",
+      "sourceName": "Blick Wirtschaft",
+      "sourceUrl": "https://www.blick.ch/wirtschaft/verhaltensoekonom-ordnet-die-irrtuemer-von-anlegern-ein/el5vl02",
       "cveId": null,
       "isKev": false
     }
