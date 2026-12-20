@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:17:26Z",
+ "generatedAt": "2026-12-20T04:53:24Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -715,11 +715,6 @@
   "1b32d3e0c488": {
    "headline": "Ruh sağlığı: »Hastalık ve normal stres arasındaki sınır bulanıklaşıyor«",
    "summary": "TikTok'un yarısı ruh sağlığından bahsediyor. Bu iyi bir şey, ancak tehlikesiz değil diyor bir psikiyatrist. Ve kötü içeriğin nasıl tanınacağını açıklıyor.",
-   "takeaway": ""
-  },
-  "f52a86974033": {
-   "headline": "Almanya'da işten çıkarılmak gerçekten 'imkansız' mı?",
-   "summary": "Almanya güçlü işçi koruma yasalarıyla tanınır. Belki de bu yüzden kalıcı bir iş sözleşmesi elde ettiğinizde işvereninizin sizden kurtulmasının neredeyse imkansız olduğuna dair bir efsane gelişmiştir. Bu doğru mu?",
    "takeaway": ""
   },
   "83b3848970c0": {
@@ -4146,30 +4141,230 @@
    "headline": "İsviçre 3. sırada: Devlet ehliyet için ne kadar ücret talep ediyor",
    "summary": "70 ülkeyi kapsayan bir karşılaştırma gösteriyor ki İsviçre, sürücü belgesi resmi harçlarında 3. sırada yer alıyor. Direksiyon dersleri buna henüz dahil değil.",
    "takeaway": ""
+  },
+  "b9b39ef67688": {
+   "headline": "En güzel, en zorlu bayram: Stres ve kavga: Bayram genellikle sevinç yerine hayal kırıklığı getiriyor",
+   "summary": "\"Neşe içinde kaz yanıyor\" - Bir uzman tavsiyesi, tatil günlerinde yaşanan mini felaketlere gülmek gerektiğini söylüyor. Mükemmeliyetçilik, kutlamanın hayal edilenden daha kötü geçmesinin bir nedeni olabilir.",
+   "takeaway": ""
+  },
+  "8facf320fb76": {
+   "headline": "Kamuflaj, çok sayıda yumurta ve hızlı bir çocukluk: Keklik bir strateji krizinde",
+   "summary": "Keklik, 2019 yılından bu yana İsviçre'de nesli tükenmiş bir tür. Gösterişsiz kuşun sonunu getiren şey, giderek yoğunlaşan tarım oldu. \"Vahşi ve Harika\" köşesi.",
+   "takeaway": ""
+  },
+  "aab9c3051cd3": {
+   "headline": "İsviçre'deki iki nükleer reaktör 80 yıl boyunca çalışmaya devam edebilir. Bilim insanları, yaşlanmaya rağmen güvenliğin garanti edilebileceğini söylüyor",
+   "summary": "Yıllanmış reaktörlerde pek çok bileşenin kademeli olarak değiştirilmesi gerekiyor. Ancak merkezi basınçlı kap için bu mümkün değil. Onun çok yakından izlenmesi gerekiyor.",
+   "takeaway": ""
+  },
+  "c09c881840f0": {
+   "headline": "Doğaüstünün rönesansı: Mucizeler gözde",
+   "summary": "Çolakları iyileştirmek, suyu şaraba dönüştürmek: İsa böyle şeyler yaptı. Dünya artık büyüden arındırıldı mı? Hayır. Katolik Kilisesi 20. yüzyılda hiç olmadığı kadar çok mucize kaydetti.",
+   "takeaway": ""
+  },
+  "91b6a127d26d": {
+   "headline": "Bilimde devrimler: Gelecekte büyük keşifleri kim yapacak ve bize ne kalacak?",
+   "summary": "İster Einstein ister Darwin olsun: Bulgularının dünyayı altüst ettiği ancak sonradan anlaşıldı. Bugün hangi bilimsel değişimlerin içinde olduğumuzu neye dayanarak anlarız?",
+   "takeaway": ""
+  },
+  "4a50cea6ac95": {
+   "headline": "Jeff Bezos'un cömert eski eşi: MacKenzie Scott ile \"kasa boşalana kadar\" bağış yapmak",
+   "summary": "Bezos'tan ayrıldıktan sonra MacKenzie Scott, onun Amazon hisselerinin dört bir yanında sahip oldu. Bu durum onu dünyanın en zengin kadınlarından biri haline getirdi.",
+   "takeaway": ""
+  },
+  "6bafcf06b276": {
+   "headline": "Herkese karşı Gantner",
+   "summary": "Bir yıl önce özel sermaye yatırımcısı Alfred Gantner İsviçre'yi gümrük krizinden kurtarmıştı. Şimdi Washington'da kongre tarafından ifadeye çağrılma tehlikesiyle karşı karşıya ve borsa açığa satışçıları hayatının eserini hedef almış durumda.",
+   "takeaway": ""
+  },
+  "c01a334bac5c": {
+   "headline": "Yapı bloğundan eğlence imparatorluğuna: Lego nasıl ikinci bir Disney olmak istiyor",
+   "summary": "Danimarkalı Lego ailesi lunaparklarını geri satın alıyor. Milyarlık aile ofisinin İsviçre'de ofisleri ve şirket hisseleri bulunuyor, ayrıca Grisons'daki bir otele Lego odaları inşa ediyor.",
+   "takeaway": ""
+  },
+  "3b66ac53372e": {
+   "headline": "Anthropic yeni Google mı olacak? Yapay zeka şirketinin İsviçre planları neler?",
+   "summary": "Milyarlık yapay zeka şirketinin ofis müdürü, en iyi yapay zeka araştırmacıları arasında yer alıyor. Anthropic'in genişlemesi hakkında ilk kez açıklamalarda bulunuyor.",
+   "takeaway": ""
+  },
+  "e762432cd05d": {
+   "headline": "Yeni yıl kararından ziyade daha fazla kararlılık",
+   "summary": "Yapay zeka sayesinde kestirme yollar genellikle sadece bir tıklama uzağınızda. Tam da bu nedenle sebat etmek önem kazanabilir.",
+   "takeaway": ""
+  },
+  "7fe1260cdbe0": {
+   "headline": "Pekin'in beyaz fili: Dünyanın en pahalı köprüsünden neredeyse hiç araba geçmiyor",
+   "summary": "Çin hükümeti, 55 kilometre uzunluğundaki Hong Kong-Zhuhai-Makao Köprüsü ile iki eski koloninin Çin anakarasıyla entegrasyonunu hızlandırmayı amaçlıyordu. Ancak proje bir sembolden öteye gidemedi.",
+   "takeaway": ""
+  },
+  "57950928c48a": {
+   "headline": "Epstein destanı bir zamanlar Trump'ı siyasi başarıya taşımıştı, şimdi ise iktidarının temelini yok ediyor",
+   "summary": "Amerikan başkanı, Epstein belgeleriyle ilgili yeni bir yasayı engellemeye çalıştı. Buna sadece kendi partisi değil, aynı zamanda Maga tabanı da tepki gösteriyor. Tek bir hamleyle hareketi darmadağın etti.",
+   "takeaway": ""
+  },
+  "fa33789b882a": {
+   "headline": "Rusya düşünülemezi düşünüyor ve çok yakında NATO'ya saldırabilir",
+   "summary": "Putin'in artan risk alma eğilimi, Trump yönetimindeki Amerikan ihtiyat stratejisinin ve Avrupa'nın eksik savunma kapasitesinin doğrudan bir sonucu. Birçok gösterge, ABD başkanının bile yakın bir saldırıdan korktuğuna işaret ediyor.",
+   "takeaway": ""
+  },
+  "c131edb5b71e": {
+   "headline": "Cannes belediye başkanı Fransa cumhurbaşkanlığı seçim yarışının yeni parlayan yıldızı: Ancak vaatlerini gerçekleştirebilir mi? Fransız Rivierası'nda bir ziyaret",
+   "summary": "Fransa cumhurbaşkanlığı seçimlerinin gizli favorisi olmayı başardı. David Lisnard, Arjantin'deki rol modeli Javier Milei'ye benzer şekilde devleti temizlemek istiyor. Kendi şehrinde bunu yapabileceğine inanıyorlar. Ama asıl sorun da tam olarak bu.",
+   "takeaway": ""
+  },
+  "65d50de2fe43": {
+   "headline": "Nayib Bukele dünyanın en havalı diktatörü olmakla övünüyor. Otoriter yöntemi şimdi Latin Amerika'yı kasıp kavuruyor",
+   "summary": "El Salvador'da çete suçlarını sert bir şekilde bastırdı ve bunun için on binlerce insanı hukuki denetim olmaksızın hapse attırdı. Demir yumruk modeli kıtada örnek alınıyor. Şimdi Haiti'de temizlik yapıyor.",
+   "takeaway": ""
+  },
+  "e9ce5205962c": {
+   "headline": "Granada'nın konuştuğu konu: Noel zamanı bir doğuş sahnesi (krippe) halkı neşelendirmeliydi. Endülüs şehrinde tam tersi yaşandı",
+   "summary": "Bir şirket 25 yıldır güncel olaylarla bağlantılı halka açık doğuş sahneleri inşa ediyor. Bu yıl iki tren kazası canlandırıldı. Birçok İspanyol bunu zevksiz buldu.",
+   "takeaway": ""
+  },
+  "f8a8085d8f96": {
+   "headline": "«Devlet daha aktif olmalı»: Siyasetten siber saldırılara tepki çağrısı",
+   "summary": "Neredeyse her saat başı İsviçreli şirketler siber saldırıların kurbanı oluyor. Bu durum şimdi Parlamento binasında da tedirginliğe yol açıyor. Hem SVP hem de sol kanat federal hükümeti göreve çağırıyor.",
+   "takeaway": ""
+  },
+  "f85d5a320caa": {
+   "headline": "«Yeni çevre şeridi yüzünden trafik her gün çöküyor»",
+   "summary": "Kanton, Luzern şehrinde bir trafik denemesi başlattı. Ancak şimdiye kadar yapılan değişiklikler daha az trafikten ziyade daha çok trafik sıkışıklığına yol açtı.",
+   "takeaway": ""
+  },
+  "d7bda732bb97": {
+   "headline": "Noemi 19, Kevin 32 yaşında: Senin adını taşıyan insanlar kaç yaşında?",
+   "summary": "Noemi adı yıllardır düzenli olarak veriliyor, Kevin ise kısa ama şiddetli bir zirve yaşamıştı. Senin durumun nasıl? Aracımız, İsviçre'de senin adını taşıyan insanların kaç yaşında olduğunu gösteriyor.",
+   "takeaway": ""
+  },
+  "645459883563": {
+   "headline": "«Müşterilerin yüzde 90'ı şişeleri bandın üzerine yanlış koyuyor»",
+   "summary": "Uzunlamasına, enlemesine veya dik duracak şekilde mi? İnternette şişelerin kasadaki banda nasıl yerleştirilmesi gerektiği konusunda fikir ayrılığı var. İsviçreli perakendeciler, şişelerin hareket yönünde uzunlamasına yatırılmasını tavsiye ediyor.",
+   "takeaway": ""
+  },
+  "472efe393bff": {
+   "headline": "Federal Konsey fiyaskosunun ardından: Amaudruz'dan SVP yönetimine sert eleştiri",
+   "summary": "Cenevreli Ulusal Konsey üyesi, Federal Konsey seçimleri etrafında yaşanan süreçleri eleştiriyor ve Christoph Blocher'i çifte standart uygulamakla suçluyor.",
+   "takeaway": ""
+  },
+  "8e697b0f0c4d": {
+   "headline": "«Küçük bir çocukken hep hediye olarak bebek istemiştim»",
+   "summary": "Şimdiden dördüncü Advent (Noel öncesi dördüncü Pazar) – İsviçreli ünlü simalar Reto Hanselmann, Adela Smajic ve Cyrill Carter anıları tazeleyerek çocukken Noel'i nasıl yaşadıklarını anlatıyor.",
+   "takeaway": ""
+  },
+  "a757cda86e7b": {
+   "headline": "Otobüslerde dizel yerine hidrojen - buna değer mi?",
+   "summary": "Yüksek yakıt fiyatları toplu taşımadaki maliyetleri de yukarı çekiyor. Brandenburg'daki bir kırsal bölge idaresi, yeni ve iklim dostu hidrojen otobüslerinden umutlu. Peki bu değişime gerçekten değer mi? Tom Garus ve Phillip Manske'nin haberi.",
+   "takeaway": ""
+  },
+  "39f04c4ad6f1": {
+   "headline": "Seçici haber mi?: Ekonomistlerin gizledikleri",
+   "summary": "Araştırma sonuçları sıklıkla rafa kaldırılıyor. Muhtemelen bunun sorunlu nedenleri var.",
+   "takeaway": ""
+  },
+  "df7b0eed696b": {
+   "headline": "Uzak Doğu'dan ortak: Çinli bir otomobil üreticisi Opel'i nasıl ele geçiriyor",
+   "summary": "Bu yıl Avrupa'da hiçbir Çinli otomobil markası Leapmotor kadar hızlı büyümedi. Bu başarıda Opel'in çatı şirketi Stellantis ile yapılan ittifak büyük pay sahibi oldu.",
+   "takeaway": ""
+  },
+  "e6c69f2ed470": {
+   "headline": "Swiss pilotları Atina'ya iniş öncesi «Pan Pan» sinyali gönderdi",
+   "summary": "Uçağın mutfağında olağandışı koku, solunum maskeli mürettebat: Zürih'ten Atina'ya uçan bir Swiss seferinde cumartesi günü inişe kısa süre kala bir olay meydana geldi. Pilotlar «Pan Pan» acil durum kodunu iletti.",
+   "takeaway": ""
+  },
+  "1eec536c74af": {
+   "headline": "İsviçre'nin en iyi aşçılarından biri, Christian Constantins'in prestij projesinde işe başlıyor",
+   "summary": "Hafta başında Stéphane Décotterd, Glion VD'deki görevinden ayrıldığını duyurmuştu. Salı günü ise Blick'e yaptığı açıklamada geleceği konusunda kapıyı açık bırakmıştı. Şimdi sonraki durduğu yer belli oldu. Baş aşçıyı şaşırtıcı bir konsept bekliyor.",
+   "takeaway": ""
+  },
+  "bec5f19ab1fd": {
+   "headline": "Süper zenginler arasındaki en gencler bunla",
+   "summary": "2026 yılındaki «Forbes» milyarderler listesinde 30 yaşın altındaki insan sayısı daha önce hiç bu kadar yüksek olmamıştı. Toplamda 35 genç süper zengin sıralamaya girdi. Ancak listede hiç İsviçre pasaportu bulunmuyor. Blick, listenin başında kimin olduğunu ve İsviçre'de kimin buna çok yaklaştığını gösteriyor.",
+   "takeaway": ""
+  },
+  "ba507848d1a6": {
+   "headline": "EN YENİ GELİŞMELER - Fransa'da protestolar: On binlerce gösterici yeniden sokaklara dökülüyor",
+   "summary": "Eylül ortasından bu yana öğrenciler, öğretmenler ve sendikalar protesto düzenliyor ve ülke çapında kargaşa ile şiddete yol açan bir hareketi tetikliyor. En yeni gelişmeler.",
+   "takeaway": ""
+  },
+  "3c4baf660e00": {
+   "headline": "Bir başarısızlık kronolojisi: Von der Leyen Trump'ın golf kulübüne gitti – o sırada Bern'de Federal Konsey tatili vardı",
+   "summary": "Uyarılar erken yapılmıştı ancak Bern kritik anlara hazırlıklı değildi. ABD ile gümrük anlaşmazlığı, sadece bir milyarder yardım edene kadar işte böyle tırmandı.",
+   "takeaway": ""
+  },
+  "da896aa8525a": {
+   "headline": "Trump ile İsviçre Gümrük Anlaşması: Rolex CEO'su en tanınmış ABD'li kadın siyasetçilerden birini kandırdı mı?",
+   "summary": "Jean-Frédéric Dufour, Trump'ı ABD Açık finaline davet etti, böylece gümrük anlaşmasını ayarladı ve muhtemelen istihdamı kurtardı. Ancak görünüşe göre önde gelen bir ABD'li senatörü yanıltmıştı.",
+   "takeaway": ""
+  },
+  "4a2f5b07e384": {
+   "headline": "Cenevre'de duygusal veda: Federer'den Wawrinka'ya övgü: «Seni tanıdığımdan gurur duyuyorum»",
+   "summary": "Tamamen dolu Palexpo Salonu'nda Stan Wawrinka veda ediyor. Gülüşmeler, müstehcen bir şaka, arka el vuruşu kazananları ve Roger Federer'in emekliliğinden bu yana ilk İsviçre tenis maçı gösterisi var.",
+   "takeaway": ""
+  },
+  "6f172944b418": {
+   "headline": "Vefat eden TeleZüri Genel Yayın Yönetmeni: Zürih, Markus Gilli'ye böyle veda etti",
+   "summary": "Büyük bir yüreğe ve gazetecilik mükemmeliyetine sahip bir insan: Medya ve siyaset dünyasından temsilciler Gilli'yi insan olarak hatırlıyor.",
+   "takeaway": ""
+  },
+  "c167dba16093": {
+   "headline": "Deschwanden podyumu kıl payı kaçırdı +++ Spor direktörünün de FC Aarau'dan ayrılması gerekiyor",
+   "summary": "Life in Switzerland kapsamında watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "5962ebd99cae": {
+   "headline": "Federal Hükümetin yeni araştırması ortaya çıkardı: İsviçreli sürücüler son dönemde benzin için 270 milyon franka varan tutarda fazla ödeme yaptı",
+   "summary": "İsviçreli yakıt ithalatçıları pompa fiyatına litre başına yaklaşık 3 Rappen fazladan yansıttı. Siyasetçiler öfkeyle tepki gösteriyor ancak sektör yine de bunun yanına kar kalmasını sağlayabilir.",
+   "takeaway": ""
+  },
+  "78bc7faad726": {
+   "headline": "Bebek maması skandalı: Müller eczaneleri toplatılan süt tozunu aylar sonra bile sattı",
+   "summary": "Kontamine bebek maması skandalı İsviçreli ebeveynlerin peşini bırakmıyor. Ticaret zinciri Müller, kasım ayında bile geri çağırmaya rağmen raflarında bir Danone ürünü bulunduruyordu. Şirket hatayı kabul ediyor.",
+   "takeaway": ""
+  },
+  "689af4a0bc66": {
+   "headline": "Finma'nın yetki artırımına direniş: Yeni belgeler, Başsavcılığın merkezi bir önlem konusunda büyük çekinceleri olduğunu gösteriyor",
+   "summary": "Finansal Piyasa Denetleme Kurumu gelecekte bankalara para cezası verebilmek istiyor. Ceza kovuşturması makamları bunun kendi çalışmaları üzerinde kısıtlamalara yol açmasından korkuyor.",
+   "takeaway": ""
+  },
+  "973e9e172b61": {
+   "headline": "Sırp patlayıcı fabrikasında patlama: Bir rapora göre Amerikan istihbaratı Rusya'yı sabotajla suçluyor",
+   "summary": "Amerikalı yetkililer ve bir istihbarat çalışanı, patlayıcı fabrikasındaki patlamalardan Rus istihbaratını sorumlu tutuyor. Bu durum «New York Times» gazetesinde yer aldı.",
+   "takeaway": ""
+  },
+  "198ad7416abc": {
+   "headline": "Kloten/Bassersdorf çevre yolları: 50 yıl önce burada son anda bir otoyolu nasıl engelledi?",
+   "summary": "Üst ve alt vadi otoyolu arasında doğrudan bir bağlantı planlanmıştı. 1976 yılında Hükümet Konseyi Kloten çevre yolunu onaylamış, ardından protestolar büyümüştü. Christian Cunier hatıralarını anlatıyor.",
+   "takeaway": ""
+  },
+  "619d681c0318": {
+   "headline": "Hakem maçı neden başlattı ki?",
+   "summary": "Basel'deki şiddetli yağış nedeniyle FCB ile FC Zürich arasındaki klasik maç tatil edilmek zorunda kalınıyor. Kaptan Lindrit Kamberi nasıl hissettiğini anlatıyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-19T21:17:20Z",
+  "generatedAt": "2026-12-20T04:53:09Z",
   "items": {
-   "a17ffc27d80c": {
-    "headline": "DGB sendika lideri, işçilik maliyetlerinin Almanya için ekonomik bir dezavantaj oluşturduğu görüşünü reddetti",
-    "why": "İşçilik maliyetleri üzerindeki bu tartışma, Alman iş dünyası ve ekonomisindeki gelecekteki kariyer planlamanız açısından büyük önem taşıyan makroekonomik iklimi ve ücret beklentilerini doğrudan etkilemektedir. İşveren-sendika dinamiklerini anlamak, mezun iş gücü piyasasını ve kurumsal ücret trendlerini değerlendirmenize yardımcı olur.",
-    "action": "Mevcut toplu iş sözleşmesi trendlerinin ve işçilik maliyeti tartışmalarının Alman şirketlerindeki mezun başlangıç maaşlarını nasıl etkileyebileceğini araştırın."
+   "5f7c4be5310a": {
+    "headline": "Yapay Zeka Destekli Matematiksel Kanıtlar Akademik Dünyada Tartışma Yarattı",
+    "why": "Gelecek vadeden bir iktisat ve işletme öğrencisi olarak, gelişmiş yapay zeka araçlarının katı analitik araştırma süreçlerini nasıl yeniden şekillendirdiğini ve geleneksel akademik akran değerlendirmesine nasıl meydan okuduğunu anlamak giderek daha büyük bir önem taşımaktadır. Bu durum, yapay zekanın Alman ve İsviçre üniversitelerindeki nicel disiplinler üzerindeki yıkıcı etkisini gözler önüne sermektedir.",
+    "action": "Hedef üniversitelerinizin yapay zeka araçlarını nicel iktisat ve veri analizi müfredatına nasıl entegre ettiğini araştırın."
    },
    "710b52a07f28": {
-    "headline": "Volkswagen'deki otomotiv krizi profesyoneller için kariyer fırsatları sunuyor",
-    "why": "Otomotiv sektörü ciddi yapısal ayarlamalardan geçerken, Almanya genelinde ve özellikle Aşağı Saksonya'da geleneksel kariyer yolları ile kurumsal ekonomi değişmektedir. Bu yeniden yapılandırma, büyük Alman sanayi firmalarındaki mezun işe alım stratejilerini ve fırsatlarını değiştirmektedir.",
-    "action": "Geleneksel Alman imalat sektörlerindeki yeniden yapılandırmanın, ekonomi mezunları için giriş seviyesi yönetim stajyerliği pozisyonlarını nasıl etkilediğini inceleyin."
+    "headline": "Temel Alman Endüstrilerindeki Yapısal Krizlerle Başa Çıkmak",
+    "why": "Otomotiv gibi başat Alman endüstriyel sektörlerindeki devam eden dönüşümler ve krizler, geleceğin mezun iş gücü piyasasını ve kurumsal işe alım modellerini doğrudan etkilemektedir. Bu değişimlerin farkına varmak, gelecekteki stajlarınız ve kariyerinize ilk adımınız için dirençli sektörleri belirlemenize yardımcı olur.",
+    "action": "Staj hedeflerinizi çeşitlendirmek amacıyla Almanya ve İsviçre'de geleneksel imalat sanayi dışındaki yükselen istihdam trendlerini araştırın."
    },
-   "48efba552601": {
-    "headline": "Mercedes'teki uzlaşmalar daha geniş kapsamlı endüstriyel Standort zorluklarını tam anlamıyla çözemiyor",
-    "why": "Almanya'nın amiral gemisi otomotiv sektöründeki devam eden yapısal uzlaşmalar, iç ekonominin karşı karşıya olduğu sistemik rekabet gücü sorunlarını gözler önüne sermektedir. Bu durum, uzun vadeli kurumsal istikrarı ve Alman pazarına giren işletme mezunlarının stratejik görünümünü etkilemektedir.",
-    "action": "Gelecekteki işletme stajlarınız için dirençli sektörleri belirlemek amacıyla Almanya'nın ekonomik rekabet gücüne ilişkin sektör analizlerini gözden geçirin."
+   "a17ffc27d80c": {
+    "headline": "İş Gücü Maliyetleri ve Ekonomik Rekabet Edebilirlik Üzerine Tartışmalar",
+    "why": "Almanya'daki ücret yapıları ve üretim maliyetleri etrafındaki tartışmalar, eğitim alacağınız makroekonomik ortamı ve iş dünyasının iklimini doğrudan etkilemektedir. Bu iş gücü piyasası tartışmalarını kavramak, Almanca işletme ve iktisat dersleri için gerekli arka planı sağlar.",
+    "action": "Giriş niteliğindeki iktisat modülleriniz için sağlam bir temel oluşturmak amacıyla Alman iş gücü maliyetleri hakkındaki güncel makroekonomik yorumları inceleyin."
    },
-   "c428d8895257": {
-    "headline": "İsviçreli havayolu şirketi yıl sonu son tarihi öncesinde pilotlarla ücret sözleşmeleri konusunda anlaşmazlık yaşıyor",
-    "why": "Önemli ücret paketleri üzerindeki iş uyuşmazlıkları, büyük İsviçre şirketlerindeki devam eden yaşam maliyeti ve tazminat baskılarını vurgulamaktadır. Bu tür müzakereler, İsviçre iş ortamıyla ilgili kurumsal yönetim ve çalışma ekonomisi üzerine pratik bir vaka çalışması sunmaktadır.",
-    "action": "Yüksek maliyetli operasyonel merkezlerin yetenek tutma ve çalışan tazminatlarını nasıl yönettiğini anlamak için İsviçre'deki kurumsal iş müzakerelerini takip edin."
+   "39f04c4ad6f1": {
+    "headline": "İktisadi Araştırmalarda Yayın Önyargı Ele Alınıyor",
+    "why": "İktisadi araştırmalar genellikle seçici raporlamadan ve yayınlanmamış bulgulardan muzdariptir; bu durum üniversite seminerlerinde öğretilen deneysel literatürü çarpıtabilir. Bu metodolojik tuzakların farkında olmak, akademik çalışmalara ve deneysel verilere eleştirel bir gözle yaklaşmanızı sağlar.",
+    "action": "Akademik yazım örneklerinizi hazırlarken olası yayın önyargısına karşı deneysel araştırma makalelerini eleştirel bir şekilde değerlendirme pratikleri yapın."
    }
   }
  }
