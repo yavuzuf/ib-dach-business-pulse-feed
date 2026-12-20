@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:53:24Z",
+ "generatedAt": "2026-12-20T12:05:12Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -4057,11 +4057,6 @@
    "summary": "Seco Başkanı Helene Budliger Artieda'nın gizli belgeleri sızdırdığı iddia ediliyor. Federal Konsey şimdi Başsavcılık ile temas halinde.",
    "takeaway": ""
   },
-  "3f1be6f97e8c": {
-   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Rus füze saldırılarının ardından Ukrayna'da çok sayıda ölü var",
-   "summary": "Rusya neredeyse beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler bu özetle aktarılıyor.",
-   "takeaway": ""
-  },
   "c8ac86f9957a": {
    "headline": "Gümrük anlaşmazlığı başyazısı: Federal Konsey, Helene Budliger'e teşekkür etmeli",
    "summary": "Ülke yönetimimiz Trump yönetimiyle hiçbir zaman bağ kuramadı. Seco başkanının alışılmışın dışındaki yöntemleri olmasaydı, İsviçre'deki yüzlerce çalışan muhtemelen işini kaybederdi.",
@@ -4341,30 +4336,185 @@
    "headline": "Hakem maçı neden başlattı ki?",
    "summary": "Basel'deki şiddetli yağış nedeniyle FCB ile FC Zürich arasındaki klasik maç tatil edilmek zorunda kalınıyor. Kaptan Lindrit Kamberi nasıl hissettiğini anlatıyor.",
    "takeaway": ""
+  },
+  "b47a13cf13f3": {
+   "headline": "Haftanın Bilmecesi: Dört Atış – Bir Onluk",
+   "summary": "Bir zarı ard arda dört kez atıyor ve gelen sayıların çarpımını hesaplıyorsunuz. Bu sayının 10'a tam bölünebilme olasılığı nedir?",
+   "takeaway": ""
+  },
+  "4a59dce5dddf": {
+   "headline": "Bu plastik CO₂ ve havadan üretiliyor: Dayanıklılığı araştırmacıları bile şaşırtıyor",
+   "summary": "Japon bir araştırma ekibi, havadaki karbondioksiti emen ve büyük bir enerji harcamadan üretilebilen bir plastik geliştirdi. Çekiçle vurulduğunda yaşananlar ise özellikle şaşırtıcı.",
+   "takeaway": ""
+  },
+  "971c846f0467": {
+   "headline": "Kongo'da Ebola: WHO Şefi Ebola bölgesinde: Barış en iyi ilaçtır",
+   "summary": "Kongo'da devam eden güvensizlik ortamı ve silahlı çatışmalar Ebola salgınıyla mücadeleyi zorlaştırıyor. Bunu WHO Şefi Tedros da bölgeye yaptığı ziyarette belirtti.",
+   "takeaway": ""
+  },
+  "ab1ee18acdac": {
+   "headline": "Doğalgaz Depoları: Sektör derneği bu kış için gaz tedarikini güvence altında görüyor",
+   "summary": "Alman doğalgaz depoları şu anda yarı yarıya bile dolu değil. Ancak sektör derneğine göre Almanya –aşırı soğuk bir kış ihtimaline karşı bile– iyi hazırlanmış durumda.",
+   "takeaway": ""
+  },
+  "c4ee60edb720": {
+   "headline": "Otomotiv endüstrisi: Tesla, fabrika genişletme çalışmaları için binlerce yeni personel almak istiyor",
+   "summary": "Grünheide'deki fabrikasının genişletilmesi kapsamında Tesla, \"hatırı sayılır dört haneli sayıda\" yeni iş imkanı yaratmak istiyor. Ancak henüz yapım ruhsatı alınmış değil.",
+   "takeaway": ""
+  },
+  "f49e1e83de0a": {
+   "headline": "Trias Vakfı: Ev senin, kira benim",
+   "summary": "Wolfgang Heiermann'ın çocukları yok, buna karşılık kiracılarla dolu bir evi var. Kendisi öldükten sonra onların taşınmak zorunda kalacağından korkuyordu ve olağanüstü bir çözüm buldu.",
+   "takeaway": ""
+  },
+  "ff19c1832315": {
+   "headline": "Noel pazarları artık ne kadar karlı?",
+   "summary": "Sıcak şarap, zencefilli kurabiye ve sosis, Noel pazarlarında kasaların neşeyle dolmasını sağlıyor. Ancak kar marjları küçülüyor. Bu iş artık ne kadar karlı? Oliver Bemelmann ve Christoph Mautes yazdı.",
+   "takeaway": ""
+  },
+  "77adada6ac21": {
+   "headline": "Alman ekonomisi: Bunlar kaybedilen refah yıllarıdır",
+   "summary": "Alman sanayisi gittikçe daha az üretim yapıyor. ABD, İsviçre, İsveç ve Japonya'da ise ekonomi uzun süredir çok daha hızlı büyüyor.",
+   "takeaway": ""
+  },
+  "8d01e31aa158": {
+   "headline": "İş Dünyası Canlı Akışı: Trumpf Şefi Leibinger: SPD gerçekten büyük bir sorun",
+   "summary": "Avustralya'da Aldi'ye siber saldırı +++ Anthropic, Claude ile yapay zeka araştırmalarını kısıtlıyor +++ şirketler canlı bloğundaki tüm haberler",
+   "takeaway": ""
+  },
+  "26c70e29dd14": {
+   "headline": "Leo'dan Frank Zander'e: Bu hafta dikkat etmeniz gereken beş isim",
+   "summary": "Pazartesiden pazara kim hangi rolde yer alıyor – ve neden? Bunlar arasında: Papa Leo ve Schlager efsanesi Frank Zander de var.",
+   "takeaway": ""
+  },
+  "d5842322f94b": {
+   "headline": "Ekonomi Düzeni: Kanıt düzen gerektirir",
+   "summary": "Ampirik bulgular ekonomi politikasında vazgeçilmezdir. Ancak devletin hangi görevleri üstlenmesi gerektiğine tek başlarına karar vermezler.",
+   "takeaway": ""
+  },
+  "076dd4c1a08e": {
+   "headline": "ABD gümrük anlaşmasının çok sayıdaki kaybedeni",
+   "summary": "Federal Konsey'de tansiyon yüksek. Nedeniyse ABD gümrük anlaşmasının ele alınış biçimi.",
+   "takeaway": ""
+  },
+  "8ab716fc4d35": {
+   "headline": "Lüks daireler boş kalıyor – UBS kiraları 2000フラン (Franken) indirdi",
+   "summary": "Zürih'teki pahalı yeni yapım daireler, konut sıkıntısına rağmen elde kalıyor: Mülkler yarım aya varan sürelerle boş duruyor. Oerlikon'daki UBS şimdi üç dairenin kirasında ciddi indirime gitti.",
+   "takeaway": ""
+  },
+  "993443749a23": {
+   "headline": "Noel – Kapitalizm, Alışveriş Çılgınlığı ve Kriz",
+   "summary": "Noel artık sadece dini bir bayram olmaktan çıkıp, kullan-at ve tüketim toplumunun ellerine tamamen geçmiş durumda. Peki noel zamanı kitlesel tüketim dürtüsü ne zaman başladı – ve çoklu kriz ortamında bir şeyler değişiyor mu?",
+   "takeaway": ""
+  },
+  "f94c6aaafc9f": {
+   "headline": "Yeni hükümete karşı protestolar: İsrail'de şimdiden iç savaştan bahsediliyor",
+   "summary": "Yanan polis araçları, siyasetçilere saldırılar ve Arap vatandaşlara yönelik neföyleştirme: Benjamin Netanyahu, halefi Gadi Eisenkot'un hükümetini düşürmek istiyor. Destekçileri Tel Aviv'i felç ediyor.",
+   "takeaway": ""
+  },
+  "bf99f5265c15": {
+   "headline": "Ukraynalı bir savaş kahramanının dönüşü erken seçim tartısmalarını alevlendiriyor",
+   "summary": "Eski genelkurmay başkanı ve mevcut Londra büyükelçisi Valeri Saluschni, gelecekteki bir devlet başkanlığı seçiminde Başkan Zelenski'nin en güçlü rakibi olarak görülüyor. Şimdi ise sürpriz bir şekilde Ukrayna'ya döneceğini açıkladı.",
+   "takeaway": ""
+  },
+  "3bb24af89377": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Kırım Köprüsü'ne drone ve füzelerle saldırı düzenlendi",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler toplu halde bu yazıda.",
+   "takeaway": ""
+  },
+  "d6181a4c22ea": {
+   "headline": "Güç mücadelesi: Almanya'nın yaşlanan şebekesi zorlanıyor",
+   "summary": "Yapay zeka patlaması ve yeşil enerji dönüşümü ortasında talep artarken, Alman işletmeleri ve toplulukları, yaşlanan ve aşırı yüklenen bir elektrik şebekesine yeni bağlantılar için yıllar süren bekleyişlerle karşı karşıya kalıyor.",
+   "takeaway": ""
+  },
+  "107a609a9793": {
+   "headline": "Tiktok'ta Anisa Imhof: Milyonluk villanın kapısını açıyor ve yüz binler izliyor",
+   "summary": "Emlak sektöründe gizlilik yerine tıklamalar: İsviçreli influencer, internette lüks evleri gezdirerek villa voyeurizmine hitap ediyor. Bu durum şaşkınlık ve hoşnutsuzluk yaratıyor.",
+   "takeaway": ""
+  },
+  "2126050b340f": {
+   "headline": "Migros tasfiyesinin bilançosu: Ex Libris: sona erdi. Micasa: zorda. Bike World: kurtarıldı. Toplam: 148 şube gitti",
+   "summary": "Migros radikal bir küçülmeye gitti. Elden çıkarılan formatlara ne oldu? Ya çalışanlara? Büyük genel bakış.",
+   "takeaway": ""
+  },
+  "17aac474c738": {
+   "headline": "Federal Konsey seçiminin ardından ilk röportaj: Céline Amaudruz SVP'yi eleştiriyor: «Tüm adaylara eşit derecede sadık davranılmadı»",
+   "summary": "Cenevreli ulusal konsey üyesi sessizliğini bozarak SVP kulislerinde yaşananları anlatıyor. Eleştirilere karşı kendini savunuyor ve 2027 yılındaki senato adaylığı hakkında konuşuyor.",
+   "takeaway": ""
+  },
+  "89a6fb4b47c3": {
+   "headline": "Partners Group açıklama yapmak zorunda: Fredy Gantner'ın dayanma çağrıları neden artık işe yaramıyor",
+   "summary": "Haziran ayında «daha proaktif iletişim» ve yeni bir başlangıç sözü vermişti. Yarım yıl sonra hisse senedi uzun yılların en düşük seviyesinde. Güven tamamen kayboldu.",
+   "takeaway": ""
+  },
+  "56c2f84d867f": {
+   "headline": "Seco müdürüne yönelik suçlamalar: Hassas belgeler sızdırıldı – yeni bulgular Budliger'i aklayabilir",
+   "summary": "Seco müdürünün gizli bilgileri Trump'ın iki yakınına ilettiği iddia ediliyor. Ekonomi departmanının dahili bir önergesi, onun hareket tarzını şimdi farklı bir ışık altında gösteriyor.",
+   "takeaway": ""
+  },
+  "b889167078ee": {
+   "headline": "Blatty yeniden Annen'in önünde +++ Deschwanden podyumu kıl payı kaçırdı",
+   "summary": "Watson Schweiz'in İsviçre'deki yaşam konusundaki son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "33b0079f9684": {
+   "headline": "«Karısına şimdiden bir araba ve bir iPhone hediye ettim»",
+   "summary": "Noel'e dört gün kala: Alışveriş yapanlar Glattzentrum'da son Noel hediyelerini alıyor. Sevdikleri için ne arıyorlar ve stres ne kadar büyük? 20 Minuten olay yerinde.",
+   "takeaway": ""
+  },
+  "834fead8934c": {
+   "headline": "«Kırmızı-Yeşil seçtiğinizde olanlar budur» – «Tüm yıl bisiklete biniyorum»",
+   "summary": "Luzern'de yeni bir çevre şeridi trafik sıkışıklığına yol açarken, Winterthur'da bir fırın diğer nedenlerin yanı sıra park yeri eksikliği nedeniyle kapanıyor. Topluluk, kentsel trafik politikasının sonuçlarını tartışıyor.",
+   "takeaway": ""
+  },
+  "0ba77814217a": {
+   "headline": "Görev sürüşü sırasında: Polis arabasının şiddetli kazası",
+   "summary": "Chur'da görev seyahatindeki bir polis aracı ile bir binek otomobil çarpıştı. Sürücü hastaneye kaldırıldı, kavşak iki saat süreyle trafiğe kapatıldı.",
+   "takeaway": ""
+  },
+  "fbb26cae82ff": {
+   "headline": "Federal Konsey yenilgisi sonrası: Amaudruz SVP yönetiminden hesap soruyor",
+   "summary": "Cenevreli ulusal konsey üyesi, Federal Konsey seçimi sürecindeki olayları eleştiriyor ve Christoph Blocher'i çifte standart uygulamakla suçluyor.",
+   "takeaway": ""
+  },
+  "9c107f0b07ea": {
+   "headline": "TV şovunda çıplak protesto: İki kadın futbol tartışma programını bastı",
+   "summary": "«Doppelpass» futbol sohbet programı pazar günü özel bir konuk ağırladı. İki kadın protesto eylemi düzenledi.",
+   "takeaway": ""
+  },
+  "36ac56d78d9e": {
+   "headline": "«Müşterilerin yüzde 90'ı şişeleri bandın üzerine yanlış koyuyor»",
+   "summary": "Uzunlamasına, enlemesine mi yoksa dik duracak şekilde mi? İnternette şişelerin kasa bandına nasıl yerleştirilmesi gerektiği konusunda fikir birliği yok. İsviçreli perakendeciler, şişelerin hareket yönünde uzunlamasına yatırılmasını tavsiye ediyor.",
+   "takeaway": ""
+  },
+  "9d8141a2c086": {
+   "headline": "Kurtlar nerede kalıyor?: Almanya'daki popülasyon neredeyse hiç büyümiyor",
+   "summary": "Kurtların Almanya'ya dönüşü tür koruma açısından bir başarı olarak kabul ediliyor. Ancak neredeyse hiç yeni sürü oluşmuyor. Bunun nedeni ne?",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-20T04:53:09Z",
+  "generatedAt": "2026-12-20T12:04:58Z",
   "items": {
-   "5f7c4be5310a": {
-    "headline": "Yapay Zeka Destekli Matematiksel Kanıtlar Akademik Dünyada Tartışma Yarattı",
-    "why": "Gelecek vadeden bir iktisat ve işletme öğrencisi olarak, gelişmiş yapay zeka araçlarının katı analitik araştırma süreçlerini nasıl yeniden şekillendirdiğini ve geleneksel akademik akran değerlendirmesine nasıl meydan okuduğunu anlamak giderek daha büyük bir önem taşımaktadır. Bu durum, yapay zekanın Alman ve İsviçre üniversitelerindeki nicel disiplinler üzerindeki yıkıcı etkisini gözler önüne sermektedir.",
-    "action": "Hedef üniversitelerinizin yapay zeka araçlarını nicel iktisat ve veri analizi müfredatına nasıl entegre ettiğini araştırın."
+   "77adada6ac21": {
+    "headline": "Alman Ekonomik Büyümesi Akranlarının Gerisinde Kalıyor",
+    "why": "Alman endüstrisinin daha az üretmesi ve akran ülkelerin daha hızlı büyümesinden ötürü, Alman ekonomi programlarını hedefleyen öğrencilerin yapısal ekonomik durgunluğu ve değişen makroekonomi politikası tartışmalarını yakından incelemesi gerekmektedir.",
+    "action": "Üniversite mülakatları için sağlam argümanlar hazırlamak üzere Almanya'daki güncel ekonomi politikası tartışmalarını araştırın."
    },
-   "710b52a07f28": {
-    "headline": "Temel Alman Endüstrilerindeki Yapısal Krizlerle Başa Çıkmak",
-    "why": "Otomotiv gibi başat Alman endüstriyel sektörlerindeki devam eden dönüşümler ve krizler, geleceğin mezun iş gücü piyasasını ve kurumsal işe alım modellerini doğrudan etkilemektedir. Bu değişimlerin farkına varmak, gelecekteki stajlarınız ve kariyerinize ilk adımınız için dirençli sektörleri belirlemenize yardımcı olur.",
-    "action": "Staj hedeflerinizi çeşitlendirmek amacıyla Almanya ve İsviçre'de geleneksel imalat sanayi dışındaki yükselen istihdam trendlerini araştırın."
+   "8ab716fc4d35": {
+    "headline": "Zürih Lüks Konut Piyasasında Kiralar Düzenleniyor",
+    "why": "İsviçre'deki üst segment kentsel kiralık konut piyasaları boşluk baskısıyla karşı karşıya kalmakta; bu durum UBS gibi önde gelen kurumsal ev sahiplerini Oerlikon gibi bölgelerdeki premium dairelerin fiyatlarını düşürmeye yöneltmektedir.",
+    "action": "Zürih'teki yaşam maliyetlerini doğru bir şekilde bütçelendirmek için İsviçre öğrenci konut portallarını ve büyük emlak güncellemelerini erkenden takip edin."
    },
-   "a17ffc27d80c": {
-    "headline": "İş Gücü Maliyetleri ve Ekonomik Rekabet Edebilirlik Üzerine Tartışmalar",
-    "why": "Almanya'daki ücret yapıları ve üretim maliyetleri etrafındaki tartışmalar, eğitim alacağınız makroekonomik ortamı ve iş dünyasının iklimini doğrudan etkilemektedir. Bu iş gücü piyasası tartışmalarını kavramak, Almanca işletme ve iktisat dersleri için gerekli arka planı sağlar.",
-    "action": "Giriş niteliğindeki iktisat modülleriniz için sağlam bir temel oluşturmak amacıyla Alman iş gücü maliyetleri hakkındaki güncel makroekonomik yorumları inceleyin."
+   "d6181a4c22ea": {
+    "headline": "Almanya'nın Aşırı Yüklenen Elektrik Şebekesindeki Gerilim",
+    "why": "Yapay zeka ve yeşil enerji dönüşümünün tetiklediği artan talep, Almanya'nın yaşlanan elektrik şebekesini zorlamakta ve ticari ile endüstriyel bağlantılar için yıllar süren gecikmelere yol açmaktadır.",
+    "action": "İşletme çalışmaları temel bilginize enerji dönüşümü darboğazlarını ve altyapı finansmanı tartışmalarını dahil edin."
    },
-   "39f04c4ad6f1": {
-    "headline": "İktisadi Araştırmalarda Yayın Önyargı Ele Alınıyor",
-    "why": "İktisadi araştırmalar genellikle seçici raporlamadan ve yayınlanmamış bulgulardan muzdariptir; bu durum üniversite seminerlerinde öğretilen deneysel literatürü çarpıtabilir. Bu metodolojik tuzakların farkında olmak, akademik çalışmalara ve deneysel verilere eleştirel bir gözle yaklaşmanızı sağlar.",
-    "action": "Akademik yazım örneklerinizi hazırlarken olası yayın önyargısına karşı deneysel araştırma makalelerini eleştirel bir şekilde değerlendirme pratikleri yapın."
+   "c4ee60edb720": {
+    "headline": "Tesla'nın Grünheide'deki Genişleme Planları",
+    "why": "Tesla'nın Grünheide'de planlanan fabrika genişletmesi, hatırı sayılır sayıda yeni istihdam yaratmayı ve Berlin-Brandenburg bölgesindeki yerel iş gücü piyasası ile endüstriyel manzarayı etkilemeyi amaçlamaktadır.",
+    "action": "Mezuniyet sonrası istihdam fırsatlarını değerlendirmek için Doğu Almanya'daki bölgesel iş gücü piyasası trendlerini ve mezun işe alım süreçlerini takip edin."
    }
   }
  }

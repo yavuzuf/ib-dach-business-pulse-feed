@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-20T04:53:09Z",
+  "generatedAt": "2026-12-20T12:04:58Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "3b716608ad2e5455",
+  "inputHash": "8be71c94cb2de22a",
   "items": [
     {
-      "id": "5f7c4be5310a",
-      "headline": "AI-Driven Mathematical Proofs Spark Controversy in Academia",
-      "why": "As an aspiring economics and business student, understanding how advanced AI tools reshape rigorous analytical research and challenge traditional academic peer review is increasingly vital. It highlights the disruptive impact of AI across quantitative disciplines in German and Swiss universities.",
-      "action": "Investigate how your target universities integrate AI tools into quantitative economics and data analysis curricula.",
-      "category": "Research & Policy",
-      "sourceName": "NZZ Wissenschaft",
-      "sourceUrl": "https://www.nzz.ch/wissenschaft/absichtliche-verschleierung-levant-alpoege-und-sein-raetselhafter-ki-beweis-ld.10096525",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "710b52a07f28",
-      "headline": "Navigating Structural Crises in Core German Industries",
-      "why": "The ongoing transformations and crises within major German industrial sectors, such as automotive, directly impact the future graduate labor market and corporate recruiting patterns. Recognizing these shifts helps you identify resilient sectors for your future internships and career entry.",
-      "action": "Research emerging employment trends in Germany and Switzerland outside of traditional manufacturing to diversify your internship targets.",
-      "category": "Germany Economy",
-      "sourceName": "Tagesschau Wirtschaft",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "a17ffc27d80c",
-      "headline": "Debating Labor Costs and Economic Competitiveness",
-      "why": "Discussions surrounding wage structures and production costs in Germany directly affect the macroeconomic environment and business climate you will study. Grasping these labor market debates provides essential context for German-language business and economics coursework.",
-      "action": "Review current macroeconomic commentaries on German labor costs to build a strong foundation for your introductory economic modules.",
-      "category": "Germany Economy",
-      "sourceName": "ZEIT Wirtschaft",
-      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "39f04c4ad6f1",
-      "headline": "Addressing Publication Biases in Economic Research",
-      "why": "Economic research often suffers from selective reporting and unpublished findings, which can distort empirical literature taught in university seminars. Being aware of these methodological pitfalls ensures you approach academic studies and empirical data with critical scrutiny.",
-      "action": "Practice critically evaluating empirical research papers for potential publication bias when preparing your academic writing samples.",
+      "id": "77adada6ac21",
+      "headline": "German Economic Growth Lagging Behind Peers",
+      "why": "With German industry producing less and peer nations growing faster, students targeting German economics programs must closely analyze structural economic stagnation and shifting macroeconomic policy debates.",
+      "action": "Research current economic policy debates in Germany to prepare robust arguments for university admissions interviews.",
       "category": "Germany Economy",
       "sourceName": "FAZ Wirtschaft",
-      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/arm-und-reich/was-oekonomen-verschweigen-studie-von-edward-miguel-deckt-schwaechen-auf-201775135.html",
+      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/deka-chefvolkswirt-ulrich-kater-es-geht-nicht-voran-accg-201784445.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "8ab716fc4d35",
+      "headline": "Zurich Luxury Housing Market Adjusts Rents",
+      "why": "High-end urban rental markets in Switzerland face vacancy pressures, prompting prominent institutional landlords like UBS to lower prices for premium apartments in areas like Oerlikon.",
+      "action": "Monitor Swiss student housing portals and major real estate updates early to budget accurately for living costs in Zurich.",
+      "category": "Swiss Economy",
+      "sourceName": "Blick Wirtschaft",
+      "sourceUrl": "https://www.blick.ch/wirtschaft/luxuswohnungen-bleiben-leer-miete-sinkt-um-2000-franken/gy8rmgf",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "d6181a4c22ea",
+      "headline": "Germany's Overloaded Power Grid Strain",
+      "why": "Surging demand driven by artificial intelligence and the green energy transition is straining Germany's ageing power grid, creating multi-year delays for commercial and industrial connections.",
+      "action": "Include discussions of energy transition bottlenecks and infrastructure funding in your foundational knowledge for business studies.",
+      "category": "Life in Germany",
+      "sourceName": "The Local Germany",
+      "sourceUrl": "https://www.thelocal.de/20261220/power-struggle-germanys-ageing-grid-feels-the-strain",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "c4ee60edb720",
+      "headline": "Tesla Expansion Plans in Grünheide",
+      "why": "Tesla's planned factory expansion in Grünheide aims to create a substantial number of new jobs, impacting the local labor market and industrial landscape in the Berlin-Brandenburg region.",
+      "action": "Track regional labor market trends and graduate hiring pipelines in Eastern Germany to evaluate post-graduation employment opportunities.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/tesla-gruenheide-werk-ausbau-produktionshalle-mitarbeiter-cybercab-gxe",
       "cveId": null,
       "isKev": false
     }
