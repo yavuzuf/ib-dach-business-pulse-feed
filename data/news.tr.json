@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:31:18Z",
+ "generatedAt": "2026-12-21T05:29:06Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -710,11 +710,6 @@
   "7dd97f11b3e3": {
    "headline": "Anthropic ve Diğerleri Çevresindeki Hype: Yapay Zeka Balonu Patlıyor mu?",
    "summary": "Devasa maliyetler, riskli finansman, Çin'den ucuz rekabet: ABD'li yapay zeka şirketlerinin patlaması ne kadar istikrarlı? Ekonomistler fikir ayrılığı içinde.",
-   "takeaway": ""
-  },
-  "1b32d3e0c488": {
-   "headline": "Ruh sağlığı: »Hastalık ve normal stres arasındaki sınır bulanıklaşıyor«",
-   "summary": "TikTok'un yarısı ruh sağlığından bahsediyor. Bu iyi bir şey, ancak tehlikesiz değil diyor bir psikiyatrist. Ve kötü içeriğin nasıl tanınacağını açıklıyor.",
    "takeaway": ""
   },
   "83b3848970c0": {
@@ -4676,30 +4671,100 @@
    "headline": "Fast food gece saat ikide iki kat daha lezzetli geliyor – sebebi bu",
    "summary": "Alkol, öz kontrolü zayıflatabilir ve tuzlu/yağlı yiyecekleri daha cazip hale getirebilir. Bu nedenle eğlence sonrası birçok kişi protein barı yerine patates kızartmasını tercih ediyor; araştırmalar bunun ipuçlarını veriyor.",
    "takeaway": ""
+  },
+  "c39d562d6498": {
+   "headline": "Petrolden çıkış: İçten yanmalı araçlara ve mazotlu ısıtma sistemlerine son: Yeşiller'den girişim",
+   "summary": "Lisa Mazzone, İsviçre'de yeni içten yanmalı araçlara ve fosil yakıtlı ısıtma sistemlerine karşı bir halk oylaması duyurdu. Burjuva siyasetçiler, «Bu yeşil yasak politikasından bıktık» diyor.",
+   "takeaway": ""
+  },
+  "2008ade51a22": {
+   "headline": "4 yaşındaki çocuğun ifadeleri «muğlak»mış: Zürih Savcılığı sanık kreş bakucusuna karşı neden harekete geçmedi",
+   "summary": "En az 15 küçük çocuğa cinsel istismarda bulunduğu iddia edilen eski kreş bakucusu ocak ayında hakim karşısına çıkıyor. Yapılan araştırmalar, küçük bir çocuğun 33 yaşındaki şahsı çok erken bir aşamada suçladığını ortaya koyuyor.",
+   "takeaway": ""
+  },
+  "3810ad228034": {
+   "headline": "«Sokuşturmacı» – Kayak dünyasından hikayeler: İsviçre iniş takımında sürtüşme – ve Rast'ın özel Super-G yasağı",
+   "summary": "Kayak hafta sonuna hava taşkınlıkları ve iptaller damga vurdu. Yine de çok konuşulan olaylar yaşandı. Kulak kabarttık.",
+   "takeaway": ""
+  },
+  "5a6debe2a7b8": {
+   "headline": "Wermuth, Arslan ve diğerleri bu yüzden Köppel'e konuk oluyor",
+   "summary": "Birkaç haftadır «Weltwoche» genel yayın yönetmeni Roger Köppel günde dört saatten fazla canlı yayın yapıyor. Konuklar arasında solcu ünlüler de yer alıyor. Cédric Wermuth (SP) ve Sibel Arslan (Yeşiller) programlara katılmalarını açıklıyor.",
+   "takeaway": ""
+  },
+  "6ac6c42810e7": {
+   "headline": "Jérôme: «Kız kardeşim için her şeyi yaparım»",
+   "summary": "«The Show» programında arkadaşlar ve aileler birini yılın günlük kahramanı olarak aday gösterebildi. Çok sayıda başvuru arasından Jérôme öne çıktı. Kız kardeşi tekerlekli sandalyeye bağımlı olduğu için onu bazen omuzlarında taşıyarak bir konsere götürüyor.",
+   "takeaway": ""
+  },
+  "c15367f5d5cc": {
+   "headline": "Tabu mu deliniyor? Genel Dünya Kupası'nda Odi dezavantajlı durumda",
+   "summary": "Kayak sirkesindeki zaten yoğun olan takvimin daha da sıkıştırılması gerekiyor – aksi takdirde Genel Dünya Kupası'nda Marco Odermatt için haksız bir rekabet ortaya çıkacak.",
+   "takeaway": ""
+  },
+  "8668bd70acd7": {
+   "headline": "Neredeyse hiç görüş mesafesi yok: Bir uçak siste böyle güvenli bir şekilde iner",
+   "summary": "Pilotlar yoğun siste bile pisti bulabiliyor. Telsiz sinyalleri yolu gösteriyor. Swiss ve Skyguide, düşük görüş mesafesinde bir uçağın yine de güvenli bir şekilde nasıl yere indiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "7455fdc1c7dd": {
+   "headline": "Fransa'da bir adam bıçaklandı – İsviçreli olduğu için mi?",
+   "summary": "İsviçre sınırı yakınlarında şok: Saint-Genis-Pouilly'de genç bir İsviçreli, bir grup genç tarafından bıçakla yaralandı.",
+   "takeaway": ""
+  },
+  "1d060cbb471b": {
+   "headline": "Yolun açtığı obruk sokağı yuttu – Bina yana doğru eğiliyor",
+   "summary": "New York'un Brooklyn semtinde aniden bir krater oluştu. Nedeni: Patlayan 130 yıllık bir boru.",
+   "takeaway": ""
+  },
+  "61ddf32278cb": {
+   "headline": "Uzay yolculuğu: Starship deneme uçuşu iptal edildi – Yerde sorun var",
+   "summary": "Elon Musk Mars'ı kolonileştirmek istiyor. Şimdi Starship roketinin yeniden bir deneme uçuşuna çıkması gerekiyordu. Ancak planlar suya düştü.",
+   "takeaway": ""
+  },
+  "efb2f3a52d8c": {
+   "headline": "College Sports Overhaul Passes Congress, Ushering in New Era",
+   "summary": "College Sports Overhaul Passes Congress, Ushering in New Era Katherine Knott Sun, 12/20/2026 - 12:23 PM Byline(s) Katherine Knott",
+   "takeaway": ""
+  },
+  "2009c2fa04c8": {
+   "headline": "Google: Google'ın ana şirketi Alphabet Avrupa'da çok düşük vergi ödüyor",
+   "summary": "100 milyar dolarlık gelire rağmen Alphabet 2025 yılında AB'de İrlanda dışındaki ülkelerde neredeyse hiç kurumlar vergisi ödemedi. Google, işgücü piyasasındaki yatırımlara işaret ediyor.",
+   "takeaway": ""
+  },
+  "1d03bdc49c5c": {
+   "headline": "Emeklilik fonları yaşlılık sermayesine şu anda bu oranda faiz veriyor",
+   "summary": "Emeklilik fonları iyi bir yatırım yılını geride bıraktı. Çok sayıda sigortalı, biriken yaşlılık sermayelerine uygulanan ortalamanın üzerindeki faiz getirisiyle bundan yararlanıyor. Ancak emekliler de birçok yerde ek bir ödeme almayı dört gözle bekleyebilir. Blick listeyi sunuyor.",
+   "takeaway": ""
+  },
+  "14c9aa64533c": {
+   "headline": "Tzimpoukakis'ten üçlü axel ile İsviçre'de bir ilk",
+   "summary": "Recent engineering update from watson Schweiz in Life in Switzerland.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-20T21:31:04Z",
+  "generatedAt": "2026-12-21T05:28:55Z",
   "items": {
-   "77adada6ac21": {
-    "headline": "Alman Ekonomisinin Büyümesi Benzerlerinin Gerisinde Kalıyor",
-    "why": "Son ekonomik değerlendirmeler, Almanya'da ABD, İsviçre, İsveç ve Japonya'ya kıyasla uzun süren bir refah kaybı ve düşük sanayi üretimi dönemine işaret ediyor; bu durum iç piyasadaki mezun iş gücü piyasasını ve işletme ile ekonomi profesyonellerinin başlangıç maaşlarını doğrudan etkiliyor.",
-    "action": "Hedef bölgenizi finansal hedeflerinizle uyumlu hale getirmek için hem Alman hem de İsviçreli işverenler nezdindeki giriş seviyesi maaş trendlerini ve mezun yerleştirme oranlarını araştırın."
+   "ac23c0c9169e": {
+    "headline": "İsviçre İş Gücü Piyasasında Yapay Zeka Kesintisi",
+    "why": "Yapay zeka araçları İsviçre istihdam piyasasını aktif olarak yeniden şekillendiriyor; bu durum geleceğin mezunlarının kariyer beklentilerini, giriş seviyesi iş imkanlarını ve iş ve iktisat profesyonelleri için işveren beklentilerini doğrudan etkiliyor.",
+    "action": "Yapay zekanın yönlendirdiği iş yeri değişimlerine karşı rekabetçi kalabilmek için akademik odağınızın dijital yetkinlikleri ve pratik veri analitiğini içermesini sağlayın."
    },
-   "3b66ac53372e": {
-    "headline": "Anthropic Faaliyetlerini İsviçre'ye Genişletiyor",
-    "why": "Çok milyar dolarlık yapay zeka firması Anthropic, yeni ofisinin başına geçen üst düzey yapay zeka araştırmacılarının liderliğinde İsviçre'deki varlığını büyütüyor. Bu gelişme, İsviçre'nin ileri teknoloji ve veri odaklı iş modelleri için bir Avrupa merkezi olarak artan önemini vurgulamaktadır.",
-    "action": "Teknoloji destekli müfredatlara hazırlık yapmak için İsviçre üniversitelerinin yapay zeka araçlarını işletme ve ekonomi programlarına nasıl entegre ettiğini inceleyin."
+   "39d7db3b9792": {
+    "headline": "İsviçre Enerji Altyapısı Yatırımları",
+    "why": "Kışın yaşanan elektrik kesintileri ve İsviçreli kurumsal yatırımcılar tarafından yeni gaz santrallerinin finanse edilmesi etrafındaki tartışmalar, İsviçre enerji piyasasındaki devam eden değişimleri yansıtarak bölgesel ekonomik istikrarı ve kamu hizmetleri yönetimini etkiliyor.",
+    "action": "Bölgesel ekonomik planlama ve kurumsal finans dersleriniz için potansiyel vaka çalışmaları olarak İsviçre enerji politikası gelişmelerini takip edin."
    },
-   "c4ee60edb720": {
-    "headline": "Tesla Grünheide İçin Büyük Bir İşe Alım Girişimi Planlıyor",
-    "why": "Tesla, Almanya'nın Grünheide kentindeki üretim tesisinin genişletilmesi için çok sayıda yeni çalışanı işe almaya hazırlanıyor. Binlerce kişilik bu istihdam yaratma hamlesi, Berlin-Brandenburg bölgesinde aktif kurumsal büyümenin sinyalini veriyor.",
-    "action": "Doğu Almanya'da büyüme gösteren büyük sanayi işverenlerinin sunduğu staj ve mezun stajyer programlarını gözden geçirin."
+   "c39d562d6498": {
+    "headline": "Fosil Yakıtların Kademeli Olarak Kaldırılmasına İlişkin İsviçre Siyasi Girişimi",
+    "why": "İsviçre'de içten yanmalı motorları ve mazotlu ısıtma sistemlerini hedefleyen yeni halk girişimleri, yeşil politikalara yönelik katı düzenleyici eğilimleri göstererek ticari uyumu, bölgesel iş ortamlarını ve sürdürülebilirlik çerçevelerini doğrudan etkiliyor.",
+    "action": "Bölgedeki kurumsal strateji üzerindeki gelecekteki etkilerini anlamak için yaklaşan İsviçre federal oylama yönergelerini ve çevresel uyum düzenlemelerini inceleyin."
    },
-   "098219d31a33": {
-    "headline": "Emmi ve Lindt & Sprüngli Arasında Üst Düzey Yönetim Kurulu Bağlantısı Kuruldu",
-    "why": "Urs Riedener'in Lindt & Sprüngli yönetim kuruluna aday gösterilmesi, halka açık iki büyük İsviçre tüketim malı şirketi arasında nadir ve önemli bir kurumsal yönetim bağı oluşturuyor. Bu tür kurumsal yönetim yapılarını anlamak, işletme ve kurumsal strateji alanındaki ileri düzey çalışmalar için kilit önem taşımaktadır.",
-    "action": "İşletme yönetimi lisans modüllerine hazırlanmak için İsviçre kurumsal yönetimi ve yönetim kurulu yapıları üzerine vaka çalışmalarını inceleyin."
+   "72b08ca0e3d1": {
+    "headline": "İsviçre Nükleer Santralleri İçin Uzatılmış Ömür",
+    "why": "Gösgen ve Leibstadt gibi İsviçre nükleer santrallerinin 80 yıla kadar güvenli bir şekilde çalışabileceğini gösteren değerlendirmeler, uzun vadeli bölgesel sanayi maliyetlerini ve enerji güvenliğini etkileyen kritik altyapı kararlarının altını çizmektedir.",
+    "action": "İsviçre endüstriyel iktisadı hazırlık okumalarınıza uzun vadeli altyapı varlık yönetimi ilkelerini dahil edin."
    }
   }
  }
