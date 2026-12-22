@@ -1,24 +1,35 @@
 {
-  "generatedAt": "2026-12-22T13:55:13Z",
+  "generatedAt": "2026-12-22T23:00:29Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "56a7b6089c4b231b",
+  "inputHash": "d2610ce303cebf4a",
   "items": [
     {
-      "id": "fbeff16187a0",
-      "headline": "Cybersecurity Incident at DAAD",
-      "why": "A cyberattack compromising email addresses at the German Academic Exchange Service highlights potential risks for international students whose data is managed by central higher education bodies.",
-      "action": "Ensure that your personal contact details registered with academic institutions are closely monitored for any suspicious phishing activities.",
-      "category": "Research & Policy",
-      "sourceName": "Tagesspiegel Wissen",
-      "sourceUrl": "https://www.tagesspiegel.de/wissen/dpa-unbekannte-erbeuten-beim-daad-vermutlich-e-mail-adressen-16443770.html",
+      "id": "4678aa05dac9",
+      "headline": "Professional Workplace Etiquette and Formal Addressing",
+      "why": "Understanding professional German communication standards, such as the distinction between the formal 'Sie' and informal 'Du', is essential for future internships and business interactions in Germany.",
+      "action": "Practice utilizing formal 'Sie' communication when reaching out to university admissions offices or potential employers.",
+      "category": "Study & Campus",
+      "sourceName": "FAZ Karriere & Hochschule",
+      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/richtige-anrede-im-job-wann-darf-ich-ein-du-ablehnen-201776036.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "f7e9d3c44516",
+      "headline": "Germany Stagnates in Digitalization Progress",
+      "why": "An ifo Institute study highlights Germany's slow progress in digitalization since 2021, which impacts the technology infrastructure and digital tools utilized across German higher education and business programs.",
+      "action": "Ensure your academic toolkit includes strong digital competencies to bridge any gaps highlighted by Germany's slow technological integration.",
+      "category": "Germany Economy",
+      "sourceName": "ifo Institut",
+      "sourceUrl": "https://www.ifo.de/pressemitteilung/2026-12-22/deutschland-bei-digitalisierung-seit-2021-kaum-vorangekommen",
       "cveId": null,
       "isKev": false
     },
     {
       "id": "935c2fe25d83",
-      "headline": "Rental Cost Stabilization and Housing Shortages",
-      "why": "While average rental expenditures for households have stabilized, finding affordable housing when moving to a new study location remains scarce and highly competitive.",
-      "action": "Begin searching for student accommodation well in advance of your university semester start date to secure affordable housing.",
+      "headline": "Rental Cost Stabilization Amid Ongoing Housing Shortages",
+      "why": "While overall rental expenditure proportions have stabilized, finding affordable housing when moving remains extremely challenging for students and new residents in university cities.",
+      "action": "Begin researching student accommodation options and applying for university dormitories months in advance of your relocation.",
       "category": "Germany Economy",
       "sourceName": "ZEIT Wirtschaft",
       "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/mietbelastung-mieten-bestandsmieten-angebotsmieten-einkommen",
@@ -26,24 +37,13 @@
       "isKev": false
     },
     {
-      "id": "0b0803a193fd",
-      "headline": "Corporate Leadership Shift at Commerzbank",
-      "why": "Top executives offering their resignation amid takeover pressures from UniCredit signals major restructuring in Germany's prominent banking sector, which is a key employer for finance graduates.",
-      "action": "Monitor major German banking and corporate developments to understand shifting employer landscapes and recruitment trends for business graduates.",
+      "id": "9702a70b34b7",
+      "headline": "Moderate Increases Projected for Rents and Property Prices",
+      "why": "Economic researchers forecast continued moderate increases in rents and housing costs, directly impacting living expenses for students budgeting for their studies in Germany.",
+      "action": "Factor a projected increase in local housing and living costs into your financial planning for university.",
       "category": "Germany Economy",
-      "sourceName": "ZEIT Wirtschaft",
-      "sourceUrl": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/commerzbank-unicredit-uebernahme-bettina-orlopp-vorstaende-ruecktritt-angeboten",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "b9ad45932f56",
-      "headline": "Structural Change and Future Growth Sectors in Germany",
-      "why": "Understanding which industries are projected to grow amidst Germany's structural economic transformation is crucial for targeting future career opportunities in economics and business.",
-      "action": "Research the identified growth industries in the NZZ series to align your academic focus and internship targets with upcoming market demand.",
-      "category": "Swiss Economy",
-      "sourceName": "NZZ Wirtschaft",
-      "sourceUrl": "https://www.nzz.ch/wirtschaft/welche-branchen-werden-in-deutschland-in-zukunft-noch-wachsen-die-nzz-wagt-einen-blick-in-die-glaskugel-ld.10095970",
+      "sourceName": "Tagesschau Wirtschaft",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
       "cveId": null,
       "isKev": false
     }
