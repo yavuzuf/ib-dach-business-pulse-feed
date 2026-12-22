@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T00:29:33Z",
+ "generatedAt": "2026-12-22T13:55:49Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -4132,11 +4132,6 @@
    "summary": "\"Neşe içinde kaz yanıyor\" - Bir uzman tavsiyesi, tatil günlerinde yaşanan mini felaketlere gülmek gerektiğini söylüyor. Mükemmeliyetçilik, kutlamanın hayal edilenden daha kötü geçmesinin bir nedeni olabilir.",
    "takeaway": ""
   },
-  "8facf320fb76": {
-   "headline": "Kamuflaj, çok sayıda yumurta ve hızlı bir çocukluk: Keklik bir strateji krizinde",
-   "summary": "Keklik, 2019 yılından bu yana İsviçre'de nesli tükenmiş bir tür. Gösterişsiz kuşun sonunu getiren şey, giderek yoğunlaşan tarım oldu. \"Vahşi ve Harika\" köşesi.",
-   "takeaway": ""
-  },
   "c09c881840f0": {
    "headline": "Doğaüstünün rönesansı: Mucizeler gözde",
    "summary": "Çolakları iyileştirmek, suyu şaraba dönüştürmek: İsa böyle şeyler yaptı. Dünya artık büyüden arındırıldı mı? Hayır. Katolik Kilisesi 20. yüzyılda hiç olmadığı kadar çok mucize kaydetti.",
@@ -4742,11 +4737,6 @@
    "summary": "Volkswagen grubu köklü bir yeniden yapılandırmayla karşı karşıya. Avrupa'nın en büyük otomobil üreticisi 2030 yılına kadar 50 000 pozisyonu daha ortadan kaldıracak. En önemli soru ve cevaplar.",
    "takeaway": ""
   },
-  "a455663bd7b3": {
-   "headline": "«Yasa Nvidia'yı hedef alıyor»: Amerikan Senatosu dünyanın en önemli çip şirketini dizginliyor",
-   "summary": "ABD'de parlamento, ulusal güvenlik gerekçesiyle en modern çiplerin Çin'e ihracatını sıkı bir şekilde düzenlemek istiyor. Bundan Avrupa'daki şirketler de etkilenebilir.",
-   "takeaway": ""
-  },
   "2795f6ed3e05": {
    "headline": "Delhi, Trump ile yapılan ticaret paketi sayesinde daha fazla planlama güvencesi kazanıyor",
    "summary": "Hindistan, en büyük ticaret ortağıyla bir anlaşma yapmak için Donald Trump'a taviz veriyor. İki taraf temel hususlarda uzlaştı. Ancak Hindistan'da eleştiriler eksik olmuyor.",
@@ -5005,6 +4995,261 @@
   "eaa936dc4001": {
    "headline": "Beyaz bir Noel hala mümkün mü?: Şansın şimdi daha yüksek olduğu yerler",
    "summary": "Beyaz bir Noel ihtimali azalıyor gibi görünüyor. Ancak Noel arifesinden kısa bir süre önce bazı bölgelerde durum yeniden belirsizleşti. Güncel tahminler ne söylüyor ve bu kış neden özellikle farklı?",
+   "takeaway": ""
+  },
+  "394497b87298": {
+   "headline": "Çocuklar için erken başlangıçlı emeklilik: Ebeveynlerin dikkat etmesi gerekenler",
+   "summary": "Ocak ayından itibaren devlet, çocukların bireysel emeklilik hesabına aylık on euro yatıracak. Tüketiciyi koruma dernekleri, maliyetlerin yakından incelenmesini tavsiye ediyor. Çünkü maliyetler başarının anahtarıdır. Yazan: Heidi Radvilas.",
+   "takeaway": ""
+  },
+  "03d349ef22e9": {
+   "headline": "Commerzbank'ın devralınması: Yönetim kurulu üyeleri UniCredit'e istifalarını sundu",
+   "summary": "UniCredit ile devralma mücadelesinde Commerzbank'ın dört yönetim kurulu üyesi fesih sözleşmeleri imzalamayı teklif etti. Böylece genel kurulda yaşanabilecek yeni bir tırmanış önlendi.",
+   "takeaway": ""
+  },
+  "405c32d3c248": {
+   "headline": "Piyasa raporu: ABD ihracat kontrolleri Avrupalıları da etkileyecek",
+   "summary": "ABD Kongresi, bilgisayar çiplerine yönelik daha sıkı ihracat kontrolleriyle Avrupa'daki şirketleri de hedef alıyor. Özellikle ekipman üreticisi ASML ve onun Alman tedarikçileri iş kaybedebilir. Yazan: Detlev Landmesser.",
+   "takeaway": ""
+  },
+  "74c0dc7dd2ed": {
+   "headline": "Wirtschaft vor acht (21.12.2026)",
+   "summary": "21.12.2026 tarihli Wirtschaft vor acht programı.",
+   "takeaway": ""
+  },
+  "3d8a2009d051": {
+   "headline": "Yeni yasa: Amerika yeni çip kontrolleriyle AB'yi kızdırdı",
+   "summary": "ABD Kongresi, müttefiklere de kurallar dikte edecek olan Çin'e ihracat kısıtlamaları yasasını onayladı. Bu, Nvidia skandalının bir sonucu ve bu kez girişim Donald Trump'tan gelmedi.",
+   "takeaway": ""
+  },
+  "7c9245e7d739": {
+   "headline": "Mahkemelik gayrimenkuller: Maliklerin çoğunluğu yüksek binanın boyanmasını istiyor",
+   "summary": "Wuppertal'da sanatçılar bina duvarlarına büyük resimler yapıyor. Bir vakada maliklerin çoğunluğu onay veriyor, ancak biri buna karşı dava açıyor. Duvar resimleri hâlâ durdurulabilir mi?",
+   "takeaway": ""
+  },
+  "16cc30b5c9e6": {
+   "headline": "Federal İstatistik Dairesi: Almanya'nın kamu borcu 2807 milyar euroya yükseldi",
+   "summary": "Federal hükümetin, eyaletlerin ve belediyelerin borçları 2. çeyreğe kıyasla neredeyse yüzde iki oranında arttı. On yılın sonuna kadar bu eğilim devam edecek.",
+   "takeaway": ""
+  },
+  "63feb83a88f3": {
+   "headline": "İş dünyası akışı: AB'de elektrikli araçlara talep yüksek – BYD ve Tesla hızla büyüyor",
+   "summary": "Anthropic yapay zeka modelleri için güvenlik kurallarını sıkılaştırıyor +++ Quantum Systems on bir milyar dolarlık değerlemeye ulaştı +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "1fa1c97ee7e7": {
+   "headline": "ABD ihracat kontrolleri: Bu, Avrupa'ya bir saldırıdır",
+   "summary": "Amerika Birleşik Devletleri, Çin'e yönelik sert ihracat kontrollerini müttefiklerine de dayatmak istiyor. Brüksel harekete geçmeli – hem de hızlıca.",
+   "takeaway": ""
+  },
+  "386d2044b58e": {
+   "headline": "Trumpf: Yapay zeka dünyası bu Alman şirketine bağlı",
+   "summary": "Şabonyalı makine üreticisi Trumpf olmadan yapay zeka için en güçlü çipler var olamazdı. Bu durum, yeni ABD ihracat kontrollerinde de görüldüğü gibi şirketi jeopolitik açıdan hassas bir konuma getiriyor.",
+   "takeaway": ""
+  },
+  "68817469eacc": {
+   "headline": "EKONOMİ HABERLERİ - Florence Schnydrig Moser ZKB'den ayrılıyor +++ Meyer Werft ile MSC Cruises arasında milyarlık anlaşma",
+   "summary": "Ekonomi dünyasından en son haberler.",
+   "takeaway": ""
+  },
+  "c49cc9442696": {
+   "headline": "«Yasa Nvidia'yı hedef alıyor»: Amerikan Kongresi dünyanın en önemli çip şirketini dizginliyor",
+   "summary": "ABD'de parlamento, ulusal güvenlik gerekçesiyle en modern çiplerin Çin'e ihracatını sıkı bir şekilde düzenlemek istiyor. Bundan Avrupa'daki şirketler de etkilenebilir.",
+   "takeaway": ""
+  },
+  "ecdda0457bd0": {
+   "headline": "EN SON GELİŞMELER - Ticaret savaşı: Trump, antrasit kömüre yüzde 100 gümrük vergisi öngörüyor",
+   "summary": "Geçtiğimiz şubat ayında Yüksek Mahkeme Trump'ın gümrük vergilerini hukuka aykırı bulmuştu. Ancak Amerikan başkanı, tartışmalı vergileriyle dünya genelinde türbülans yaratmaya devam ediyor. En son gelişmeler.",
+   "takeaway": ""
+  },
+  "b9ad45932f56": {
+   "headline": "DİZİ - Almanya'da gelecekte hangi sektörler büyüyecek? NZZ fal bakıyor",
+   "summary": "Alman ekonomisi derin bir yapısal dönüşüm sürecinden geçiyor. Ancak umut verici bir gelecekle karşı karşıya olan ve Almanya'nın yeniden büyümesine yardımcı olabilecek sektörler de var. Beş bölümlük yılbaşı dizisinin başlangıcı.",
+   "takeaway": ""
+  },
+  "f83cd48c3652": {
+   "headline": "Gayrimenkul fonlarıyla vergi tasarrufu: Yılbaşından önce satın almak neden avantajlı olabilir?",
+   "summary": "İsviçre'de borsaya kote gayrimenkul fonlarının yarısından fazlası artık vergi optimizasyonuna sahip. Bu şu anlama geliyor: Hem kâr payları hem de varlık değeri neredeyse tamamen vergiden muaftır.",
+   "takeaway": ""
+  },
+  "9beff62e0882": {
+   "headline": "Eski UBS Başkanı Axel Weber artık fintech'lere yatırım yapıyor. Weber, «Tabii ki İsviçre'deki start-up'lara da bakıyorum – sonuçta piyasayı biliyorum» diyor",
+   "summary": "69ındaki iş insanı artık tam zamanlı bir iş istemese de emeklilikten çok uzak. Avrupa'yı uçarak geziyor ve onlarca yılda kazandığı parayı yatırıma yönlendiriyor.",
+   "takeaway": ""
+  },
+  "a24219351763": {
+   "headline": "«Halkın yükünü hafifletmek bir yana, cebimizden giderek daha çok para alınıyor!»",
+   "summary": "İsviçre'de yaklaşık 400 bin kişinin borcu bulunuyor. Bu sayı son yıllarda sabit kalmış olsa da endişe verici eğilimler var: Birçok hane için buzlar inceliyor. Bunun nedenleri topluluğumuzda tartışılıyor.",
+   "takeaway": ""
+  },
+  "95272c7f986c": {
+   "headline": "Micasa müşterileri siparişlerini iptal ediyor ve paralarını geri istiyor",
+   "summary": "Micasa görünüşe göre zaman kazanmaya çalışıyor. Başarısız olan finansal desteğin ardından mobilya zincirinin kaderi hâlâ pamuk ipliğine bağlı. Müşteriler durumdan memnun değil. Mobilya siparişleri için yaptıkları ön ödemelerin iadesini talep ediyorlar.",
+   "takeaway": ""
+  },
+  "f7495c460486": {
+   "headline": "Paranızı sinsi siber saldırılardan nasıl korursunuz?",
+   "summary": "Her gün yeni hacker saldırıları ortaya çıkıyor. Bu durum verilerimiz için ne anlama geliyor? Bir hacker, bir profesör ve banka ombudsmanı en acil soruları yanıtlıyor.",
+   "takeaway": ""
+  },
+  "9c1dcb62579f": {
+   "headline": "Tatillere rağmen buzdolabınızı burada doldurabilirsiniz",
+   "summary": "Büyük Noel yemeği için son dakikada alışveriş yapmak isteyenlerin bu yıl dikkatli olması ve perakendecilerin açılış saatlerini çok iyi incelemesi gerekiyor. Blick, tatillere rağmen gıda ve son dakika hediyeleri bulabileceğiniz yerleri size söylüyor.",
+   "takeaway": ""
+  },
+  "c8b8d552a47b": {
+   "headline": "Özel Bankacılık Müdürü derhal istifa etti!",
+   "summary": "Zürcher Kantonalbank'ta sürpriz ayrılık: Özel Bankacılık Müdürü Florence Schnydrig Moser (54) derhal bankadan ayrılıyor. ZKB'nin iki numarası olalı henüz altı ay bile olmamıştı. Ayrılığın nedeni stratejik görüş ayrılıkları.",
+   "takeaway": ""
+  },
+  "165c5fadafc2": {
+   "headline": "Aileler geçen yıla göre 1288 Frank daha fazla ödüyor",
+   "summary": "İsviçre'de yaşam pahalılaşmaya devam ediyor. Özellikle konut ve ulaşım maliyetleri yıllık bazda yüzde 2,9'luk bir artışla hızla yükseliyor. Yüksek akaryakıt fiyatları ve ısıtma giderleri harcamaları artırıyor.",
+   "takeaway": ""
+  },
+  "548060140b2a": {
+   "headline": "İşgücü piyasası: Üniversite eğitimi cazibesini yitiriyor",
+   "summary": "Çalışma dünyası büyük bir hızla değişiyor. Bu yıl daha önce hiç olmadığı kadar çok akademisyen işsiz kaldı ve mesleğe yeni başlayanlar zorluk yaşıyor. Üniversite eğitiminin devri geçti mi?",
+   "takeaway": ""
+  },
+  "9eaba657aeb7": {
+   "headline": "Ne pahasına olursa olsun doğum mu? Rusya işgal altındaki bölgelerde çocuk evliliklerini meşrulaştırıyor",
+   "summary": "Rusya'nın işgali altındaki Zaporijya bölgesinde artık 14 yaşındakilerin de evlenmesine izin veriliyor. Yeni madde, okullarda cinsel eğitimi dışlayan ve reşit olmayan gelinin cinsel şiddet kurbanı olup olmadığının dahi aydınlatılmasına izin vermeyen Kremlin'in demografi politikasına uyuyor.",
+   "takeaway": ""
+  },
+  "611a59c2d52f": {
+   "headline": "BM Güvenlik Konseyi Catherine Pollard'ı geçici genel sekreter olarak aday gösterdi",
+   "summary": "BM Güvenlik Konseyi'ndeki ülkeler aylarca yeni bir genel sekreter üzerinde uzlaşmaya çalıştı. Şimdi ise sadece geçici bir çözüme varılabildi.",
+   "takeaway": ""
+  },
+  "b30654735e83": {
+   "headline": "Amerikalı büyükelçi «Burası Havana değil» diye bağırdı. Küba'da askeri darbe korkusu büyüyor",
+   "summary": "Medya raporlarına göre Washington, Venezuela'dakine benzer bir darbe planladı. Amerikan birliklerinin gücü her ne kadar yetersiz olsa da başkan yine de bu riski göze alabilir.",
+   "takeaway": ""
+  },
+  "87dd3a18c19e": {
+   "headline": "Yeni bir başlangıç mı? ABD Başkanı Trump ile İsrail Başbakanı Eisenkot arasındaki görüşmeden ne beklenmeli?",
+   "summary": "İsrail'in eski başbakanı Netanyahu, Donald Trump'ı her zaman \"kankası\" ve ruh ikizi olarak görmüştü. Ancak son zamanlarda Washington ile Kudüs arasındaki ilişkiler soğumuştu. Yeni başbakan bunu değiştirmek zorunda ve istiyor da.",
+   "takeaway": ""
+  },
+  "cf44f3c7dc2f": {
+   "headline": "Daha az yardım mı? NATO'dan çekilmek mi? Fransa cumhurbaşkanlığı seçimlerinde Kiev için tehlikede olan ne?",
+   "summary": "Cannes Belediye Başkanı David Lisnard, Fransa cumhurbaşkanlığı yarışında şu anda Marine Le Pen'in ciddi bir rakibi konumunda. Ukrayna için bu muhtemelen kötü bir haber olmazdı.",
+   "takeaway": ""
+  },
+  "4165e8233135": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: AB yaklaşık 10 milyar euro aktardı +++ Zelenski yeni bir balistik füzenin başarılı bir şekilde kullanıldığını duyurdu",
+   "summary": "Rusya yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "6884f3465e4d": {
+   "headline": "Almanya Şansölyesi Merz, aşırı sağcı AfD'nin yasaklanmasına yönelik çalışma grubunu reddetti",
+   "summary": "Aşırı sağcı partiye karşı olası bir kapatma prosedürüne devam edilip edilmemesi, Alman siyasetinin şu anki en belirgin tartışması haline geldi. Friedrich Merz ise bu fikri desteklemediğini söylüyor.",
+   "takeaway": ""
+  },
+  "98e670c2c047": {
+   "headline": "OpenAI deneyimi durdurdu - Yapay zeka ajanları düğün planlıyor",
+   "summary": "Yapay zeka ajanlarının aslında bilgisayar çipleriyle ilgilenmesi gerekiyordu, ancak bunun yerine müzik ve şiirlere odaklandılar. Ajanlar kendi sanal dünyalarını yarattılar ve hatta bir düğün planladılar.",
+   "takeaway": ""
+  },
+  "23745cb6dc15": {
+   "headline": "Yeni parti yönetimi: SPD'nin gerçeklikten kopuşu",
+   "summary": "İster 63 yaşında emeklilik ister yüksek işçilik maliyetleri olsun: İnsanlara sadece duymak istediklerini söyleyenler ülkeye zarar verir.",
+   "takeaway": ""
+  },
+  "c94fbbe56918": {
+   "headline": "Koalisyon iklimi: CDU: İş piyasası reformu olmadan zenginler vergisi yok",
+   "summary": "Muhtemel SPD Genel Başkanı Hubertus Heil, iş piyasası reformu konusundaki beklentileri frenliyor. CDU ise buna karşılık vergi blokajını yineliyor.",
+   "takeaway": ""
+  },
+  "f11e726107eb": {
+   "headline": "Gemicilik: MSC nakliye şirketi Meyer Werft'e ortak olabilir",
+   "summary": "Aylarca süren müzakerelerin ardından, Meyer Werft'te yeni lüks yolcu gemilerinin inşasına yönelik milyarlarca dolarlık bir anlaşma gündemde; bu siparişin çalışanlar ve tesis kapasitesi için ne anlama geldiği merak ediliyor.",
+   "takeaway": ""
+  },
+  "39b50f0c766f": {
+   "headline": "İş dünyası bülteni: Quantum Systems on bir milyar dolar değerlemeye ulaştı",
+   "summary": "Meyer Werft dört yolcu gemisi için milyarlarca dolarlık sipariş alıyor +++ Rostock-Laage Havalimanı için iflas başvurusunda bulunuldu +++ Rüzgar enerjisi yöneticisinden sert sözler: \"En aptal şebekelere sahip olduğumuz için bütün Avrupa Almanya'ya gülüyor\" +++ tüm şirket haberleri canlı blogda",
+   "takeaway": ""
+  },
+  "52161746bbfe": {
+   "headline": "Yurtdışına satış: Feci gelişme",
+   "summary": "Baden-Württemberg'den başarılı bir orta ölçekli şirket daha bir ABD grubuna satılıyor. Bu, ekonomik merkez için kötü bir haber.",
+   "takeaway": ""
+  },
+  "498a15d99e19": {
+   "headline": "Devir: Schwaben bölgesinden bir karavan üreticisi daha ABD'ye gidiyor",
+   "summary": "Amerikalı Thor grubu, Erwin-Hymer grubunun ardından Carthago'yu da satın almak istiyor. Aile şirketinin kurucusu, bir aile vakfı kurarak tam da bunu engellemek istemişti.",
+   "takeaway": ""
+  },
+  "65ffae6268b6": {
+   "headline": "Yeni Migros yöneticileri: Valora ve Raiffeisen geçmişine sahip bir lider ikili, perakendeciyi başarıya ulaştırmayı hedefliyor",
+   "summary": "Bölgesel kooperatiflerin birleşmesinin ardından Migros'u dış tecrübeye sahip iki iç yönetici yönetecek. Ancak CEO Thomas Eisele ve süpermarket müdürü Martin Lutz yönetimindeki şirket, bugünkünden farklı olacak.",
+   "takeaway": ""
+  },
+  "4b14dbb473bb": {
+   "headline": "Görevden alınma sonrası ziyaret: \"Manşet olmak istemedim\" diyor, Alman erkekler profesyonel futbolundaki ilk kadın teknik direktör",
+   "summary": "Sabrina Wittmann, FC Ingolstadt'ta futbol tarihi yazdı. Milano'da yaptığı bir yürüyüşte 35 yaşındaki isim, öncü rolünün kendisinden neleri talep ettiğini, oyuncularıyla nasıl iletişim kurduğunu ve görevden alınmasından bu yana neleri özlediğini anlatıyor.",
+   "takeaway": ""
+  },
+  "afbfd93a4857": {
+   "headline": "İsviçre'nin en renkli gıda avcısı: \"Züriberg çulluğunu\" çığlık attırdı ve Migros patronunu zor durumda bıraktı",
+   "summary": "Çocukken ıspanak yemeyi reddettiği için bodruma kilitlenen Richi Kägi'nin hayatı yine de bugüne kadar yemek ve aşçılık etrafında dönüyor.",
+   "takeaway": ""
+  },
+  "016b4c95d730": {
+   "headline": "Chelsea galibiyetinde Manzambi'den 2 asist +++ Ammann Dört Tepe Turu'nda yok",
+   "summary": "Life in Switzerland içinde watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "a6a83fb0557b": {
+   "headline": "Vincenzo (89) kanserli çocuklar için çalınan bağışları telafi ediyor",
+   "summary": "Bir hırsız Brugg'daki bir kafede yaklaşık 900 franklık bir zarf çaldı. Para kanserli çocuklar için tasarlanmıştı. Şimdi tüm zarar karşılandı.",
+   "takeaway": ""
+  },
+  "96495fc7b5e3": {
+   "headline": "\"İlişkideyim\": Ariel, Lorik Bunjaku ile çıkan flört söylentilerini doğruladı",
+   "summary": "\"Die Bachelorette\"in buluşma özel bölümünde Ariel, şu anda reality star Lorik Bunjaku ile tanışma aşamasında olduğunu açıkladı. Kazanan Leandro için aralarında işlerin nasıl ilerleyeceği o zamanlar belirsizdi.",
+   "takeaway": ""
+  },
+  "b5449ca479b9": {
+   "headline": "Meillard, Noël'ün önünde kazandı – Braathen'den büyük hata",
+   "summary": "Loïc Meillard, Alta Badia'daki çılgın gece slalomunu rahat bir şekilde kazandı. İsviçreli kayakçı karlı Gran Risa'da zafer kutlarken, Lucas Pinheiro Braathen ve Atle Lie McGrath zafer şanslarını harcadı.",
+   "takeaway": ""
+  },
+  "a6a90c6096a1": {
+   "headline": "Köpek, Alta Badia gece slalomunu böldü",
+   "summary": "Alta Badia gece slalomunda ilginç olay: İkinci turdan kısa süre önce sahipsiz bir köpek pistin üzerine çıkarak kısa süreli bir gecikmeye neden oldu. Bir pist çalışanı soğukkanlılıkla hareket ederek dört ayaklı dostu yakaladı ve güvenli bir yere götürdü. Ardından final turu planlandığı gibi başladı.",
+   "takeaway": ""
+  },
+  "662303b1127d": {
+   "headline": "Kayak tatili mi planlıyorsunuz? Bu İsviçre pistleri şimdilik kapalı kalacak",
+   "summary": "Jungfrau Kayak Bölgesi'nde Pazartesi sabahı hiçbir vadi inişi açık değildi. Hoch-Ybrig, Davos ve Verbier'de de bazı pistler hâlâ kapalı.",
+   "takeaway": ""
+  },
+  "4d6db3b1046c": {
+   "headline": "Sam Altman burada kıyamete mi hazırlanıyor?",
+   "summary": "\"California Post\" gazetesine göre Altman'ın Napa Valley'deki çiftliğinde bir güneş enerjisi sistemi, bir teknik bina ve bir acil durum jeneratörü için yaklaşık 2,2 milyon dolar ayrıldı. Bir uzman sığınak olabileceğinden şüphelenirken, OpenAI bunu saf spekülasyon olarak nitelendiriyor.",
+   "takeaway": ""
+  },
+  "4bef4a704a65": {
+   "headline": "Kurtarıcılar ve dağcılar halata asılı kaldı – ardından felaket yaşandı",
+   "summary": "Zugspitze'deki bir helikopter kurtarma operasyonunda üç kişi yaralandı: Halata asılı olan kişiler uçuş sırasında zemine çarptı. Polis soruşturma yürütüyor.",
+   "takeaway": ""
+  },
+  "25f18e968306": {
+   "headline": "\"Vahşi ve harika\": Kamuflaj, çok sayıda yumurta ve hızlı bir çocukluk – Keklik bir strateji krizinin eşiğinde",
+   "summary": "Keklik, 2019 yılından bu yana İsviçre'de nesli tükenmiş bir tür. Gösterişsiz kuşa giderek yoğunlaşan tarım faaliyetleri felaket getirdi. \"Vahşi ve harika\" köşesi.",
+   "takeaway": ""
+  },
+  "c9bb365f5ea7": {
+   "headline": "Ekonomi Güncellemesi 18.12.2026",
+   "summary": "Ekonomi Güncellemesi 18.12.2026",
+   "takeaway": ""
+  },
+  "986d8007b74c": {
+   "headline": "Seyahat uyarısı: Noel tatilinde kaçınmanız gereken İsviçre yolları",
+   "summary": "Uzun hafta sonlarının ve tatillerin öncesinde, sırasında ve hemen sonrasında her zaman olduğu gibi İsviçre'nin otoyollarında ve tali yollarında trafik sıkışıklığı yaygındır. Bu Noel sezonu da farklı değil.",
    "takeaway": ""
   }
  },
