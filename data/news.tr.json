@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T05:29:06Z",
+ "generatedAt": "2026-12-22T00:29:33Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -3302,11 +3302,6 @@
    "summary": "Japonya'nın merkez bankası ABD Merkez Bankası (Fed) ile aynı çizgide ilerliyor. Haziran ayından bu yana üçüncü faiz artırımında politika faizini yüzde 1,5'e yükseltiyor. Yen'in zayıflığı, döviz piyasasında yeni müdahalelerle ilgili spekülasyonları körüklüyor.",
    "takeaway": ""
   },
-  "0ed80823f177": {
-   "headline": "EKONOMİ HABERLERİ - Hackerlar Galaxus müşterilerinin verilerini çaldı",
-   "summary": "Ekonomi dünyasından en son haberler.",
-   "takeaway": ""
-  },
   "10c73fc6a955": {
    "headline": "15 yıl boyunca Çin arabası yok: ABD, araç üreticilerini ucuz rekabetten korumak istiyor",
    "summary": "Kongre bu yasakla aynı zamanda Çin'in otomobilleri ve yazılımları casusluk aracı olarak kullanmasını engellemeyi amaçlıyor. Amerikan pazarı giderek korumacı bir adaya dönüşüyor.",
@@ -4402,11 +4397,6 @@
    "summary": "Eski genelkurmay başkanı ve mevcut Londra büyükelçisi Valeri Saluschni, gelecekteki bir devlet başkanlığı seçiminde Başkan Zelenski'nin en güçlü rakibi olarak görülüyor. Şimdi ise sürpriz bir şekilde Ukrayna'ya döneceğini açıkladı.",
    "takeaway": ""
   },
-  "3bb24af89377": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Kırım Köprüsü'ne drone ve füzelerle saldırı düzenlendi",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler toplu halde bu yazıda.",
-   "takeaway": ""
-  },
   "d6181a4c22ea": {
    "headline": "Güç mücadelesi: Almanya'nın yaşlanan şebekesi zorlanıyor",
    "summary": "Yapay zeka patlaması ve yeşil enerji dönüşümü ortasında talep artarken, Alman işletmeleri ve toplulukları, yaşlanan ve aşırı yüklenen bir elektrik şebekesine yeni bağlantılar için yıllar süren bekleyişlerle karşı karşıya kalıyor.",
@@ -4740,6 +4730,281 @@
   "14c9aa64533c": {
    "headline": "Tzimpoukakis'ten üçlü axel ile İsviçre'de bir ilk",
    "summary": "Recent engineering update from watson Schweiz in Life in Switzerland.",
+   "takeaway": ""
+  },
+  "857b41c834fe": {
+   "headline": "Çığırından çıkan yapay zeka modeli: Open AI'ın deneysel ajanları alt yapay zeka eğitiyor ve sanal düğün organize ediyor",
+   "summary": "Dahili yapay zeka modelinin kontrolden çıkması, yapay zekanın doğru yönlendirilmesine ilişkin tartışmaları körüklüyor.",
+   "takeaway": ""
+  },
+  "0a541fc1e505": {
+   "headline": "EN YENİ GELİŞMELER - Volkswagen'de kriz: IG Metall uyarı grevlerinin önünü açıyor",
+   "summary": "Volkswagen grubu köklü bir yeniden yapılandırmayla karşı karşıya. Avrupa'nın en büyük otomobil üreticisi 2030 yılına kadar 50 000 pozisyonu daha ortadan kaldıracak. En önemli soru ve cevaplar.",
+   "takeaway": ""
+  },
+  "a455663bd7b3": {
+   "headline": "«Yasa Nvidia'yı hedef alıyor»: Amerikan Senatosu dünyanın en önemli çip şirketini dizginliyor",
+   "summary": "ABD'de parlamento, ulusal güvenlik gerekçesiyle en modern çiplerin Çin'e ihracatını sıkı bir şekilde düzenlemek istiyor. Bundan Avrupa'daki şirketler de etkilenebilir.",
+   "takeaway": ""
+  },
+  "2795f6ed3e05": {
+   "headline": "Delhi, Trump ile yapılan ticaret paketi sayesinde daha fazla planlama güvencesi kazanıyor",
+   "summary": "Hindistan, en büyük ticaret ortağıyla bir anlaşma yapmak için Donald Trump'a taviz veriyor. İki taraf temel hususlarda uzlaştı. Ancak Hindistan'da eleştiriler eksik olmuyor.",
+   "takeaway": ""
+  },
+  "acda050da221": {
+   "headline": "Valais kantonu yeni restore edilmiş SAC kulübesini kapattı – derhal!",
+   "summary": "100. doğum gününe kısa bir süre kala, Valais'deki Cabane de l’A Neuve SAC kulübesi resmi emirle kapatılıyor. Çünkü inşaat ruhsatı alınmadan çalışmalar yürütüldü. Ve yangın güvenliği sorunları nedeniyle. Kulübe henüz 2025 yılında yüz binlerce franka restore edilmişti.",
+   "takeaway": ""
+  },
+  "1bd557cbd979": {
+   "headline": "«Tschugger» yıldızı Brig VS'deki meyhanesini kapatmak zorunda",
+   "summary": "«Tschugger» yıldızı Arsène Junior Page (30) Valais'deki kült bir meyhaneyi henüz 2024 yılında devralmıştı. Şimdi fişi çekiyor. Veda için son bir parti düzenleniyor. Hızlı kapanışa neyin yol açtığını Blick'e anlatıyor.",
+   "takeaway": ""
+  },
+  "cbe9a17168cf": {
+   "headline": "«Migros müşteriyle bağını koparma riskiyle karşı karşıya»",
+   "summary": "1 Temmuz'dan itibaren Thomas Eisele Migros grubunun liderlik koltuğunu devralıyor. Peki bu görevin altından kalkabilecek mi? Blick sektörde soruşturdu.",
+   "takeaway": ""
+  },
+  "c164dc33c1b0": {
+   "headline": "TCS kamp hizmet sağlayıcısında yine veri hırsızlığı",
+   "summary": "TCS rezervasyon hizmet sağlayıcısının bir tedarikçisine yönelik yeni bir siber saldırıda yaklaşık 14'000 müşteri etkilendi. TCS'ye göre veri sızıntısı kapatıldı. Kredi kartı numaraları çalınmadı.",
+   "takeaway": ""
+  },
+  "6f54c1a5c911": {
+   "headline": "Yeni Migros patronu Thomas Eisele'yi bekleyen en büyük şantiyeler",
+   "summary": "Yeni Migros patronu Thomas Eisele'yi büyük zorluklar bekliyor. Turuncu devi 100 yılı aşkın tarihinin en büyük yeniden yapılanması sürecinde devralıyor. Püf noktalarını Blick biliyor.",
+   "takeaway": ""
+  },
+  "9992a5e06146": {
+   "headline": "İşten çıkarılan Just Eat kuryeleri sonunda bir sosyal plan elde ediyor",
+   "summary": "Ekim ayı sonunda Just Eat işten çıkarmaları kamuoyuna duyurdu. Sonraki haftalarda kuryeler yüksek sesle protesto etti. Şimdi teslimat hizmeti bir sosyal plan sundu. İlgililerin bundan memnun olup olmadığı belirsiz.",
+   "takeaway": ""
+  },
+  "2943075d975c": {
+   "headline": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "summary": "Recent engineering update from ECB Press in Europe & Markets.",
+   "takeaway": ""
+  },
+  "078b7fb330fa": {
+   "headline": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "summary": "Recent engineering update from ECB Press in Europe & Markets.",
+   "takeaway": ""
+  },
+  "7e46d87d6481": {
+   "headline": "Philip R. Lane: The December 2026 monetary policy decision",
+   "summary": "Recent engineering update from ECB Press in Europe & Markets.",
+   "takeaway": ""
+  },
+  "b3c08b65208d": {
+   "headline": "Kreşler: Eğitim iddiası ile bakım sıkıntısı arasında",
+   "summary": "Doğuda anaokulu yerleri boş kalırken, batıda küçük çocuklar için bakım imkanları hâlâ eksik. Uzmanlar kreşlerin kalitesinin de artırılması gerektiği konusunda hemfikir. Ancak para ve uzman personel eksikliği var.",
+   "takeaway": ""
+  },
+  "7a2a531cc3ec": {
+   "headline": "Devrilen Meryem Ana heykelleri, tahrip edilmiş mezarlar: Fransa'da Hristiyanlar da din karşıtı olaylardan nasibini alıyor",
+   "summary": "Korsika'da kutsal mertebesinden düşürülen bir Meryem Ana heykeli sonbaharda pek çok dindarı öfkelendirmişti. Bu daha büyük bir olgunun parçası: İçişleri Bakanlığı 2025 yılında toplam 843 Hristiyan karşıtı eylem saydı; bu sayı Avrupa'daki diğer tüm ülkelerden daha fazla.",
+   "takeaway": ""
+  },
+  "48a89e9df113": {
+   "headline": "İran, savaşın başlangıcından bu yana Hürmüz Boğazı'nda en fazla gemiye saldırıyor – bunun bir nedeni de ülkede enerjinin kıtlaşması",
+   "summary": "İran hükümeti gaz kıtlığı nedeniyle üniversiteleri ve okulları kapatıyor. Tahran aynı zamanda tankerlere yönelik saldırılarını yoğunlaştırıyor. Rejimin başka pek bir seçeneği kalmadı. Ancak strateji şu ana kadar sınırlı bir başarı sağladı.",
+   "takeaway": ""
+  },
+  "7a76afb6e725": {
+   "headline": "Avusturya hükümeti reformlarını övüyor – ancak seçmenler sırt çeviriyor",
+   "summary": "Viyana'da iktidarda olan üçlü koalisyon sağlam bir şekilde çalışıyor, ancak birçok alanda kendi hedeflerinin gerisinde kalıyor. Bu durum, anketlerde yükselişte olan bir FPÖ'ye karşı sonuç vermiyor.",
+   "takeaway": ""
+  },
+  "6948bd98120f": {
+   "headline": "Japon üst düzey siyasetçi Taro Kono, «Çin somut ve elle tutulur bir tehdittir» diyor",
+   "summary": "Çin ve ABD'yi eleştiren, Japon geleneklerine karşı çıkan ve faks makineleriyle mücadele eden Kono, dik başlılığına rağmen siyasi bir kariyer yapıyor; ancak bugüne kadar kendisine sadece bir makam verilmedi.",
+   "takeaway": ""
+  },
+  "d58bb55139d2": {
+   "headline": "Dört adam Ruslara karşı Baltık savunma hattını inşa ediyor. Bunun için korumak istedikleri şeyleri feda etmek zorundalar",
+   "summary": "Baltık Savunma Hattı, Avrupa'yı Ruslara karşı korumayı amaçlıyor. Estonya'da bu hat büyük ölçüde gönüllüler tarafından kendi masraflarıyla ve kendi topraklarında inşa ediliyor.",
+   "takeaway": ""
+  },
+  "ec6dbccf0320": {
+   "headline": "EN YENİ GELİŞMELER - İsrail'de iktidar değişimi: Eisenkot'tan daha fazla tırmanış uyarısı",
+   "summary": "İsrail'deki hükümet değişikliğinin ardından görevden alınan Başbakan Binyamin Netanyahu, destekçilerini Gadi Eisenkot'un yeni hükümetine karşı harekete geçiriyor. Ülke genelinde neredeyse her gün sokak kapatma eylemleri ve polisle çatışmalar yaşanıyor.",
+   "takeaway": ""
+  },
+  "d53f9aeb738c": {
+   "headline": "Volkswagen'de ücret anlaşmazlığı: Sendika Ocak ayı başından itibaren uyarı grevleri çağrısı yapacak",
+   "summary": "IG Metall sendikasının toplu pazarlık komitesinin pazartesi günü ocak ayı başından itibaren iş bırakma eylemi çağrısı yapılması yönünde oy birliğiyle karar almasının ardından, otomobil üreticisi Volkswagen'deki ücret anlaşmazlığının grevlere yol açması bekleniyor.",
+   "takeaway": ""
+  },
+  "e75c4df4bf94": {
+   "headline": "Tek duraklı bürodan 'kozmetik reform'a: Almanya'nın Çalışma ve Kalma Ajansı'na ne oldu?",
+   "summary": "Almanya geçen yıl nitelikli yabancı işçilere vize gecikmeleri ve bürokratik karmaşaya karşı tek duraklı bir çözüm sözü vermişti. Şimdi ise aynı yetkili kurum karışımının yine vakaları karara bağlayacağı anlaşılıyor ve kimse yeni platformun ne zaman hazır olacağını söyleyemiyor.",
+   "takeaway": ""
+  },
+  "2c0952f3e4ba": {
+   "headline": "Günün Almanca kelimesi: Wintersonnenwende",
+   "summary": "Bu Almanca kelime, mevsimlerin değişimini ve aynı zamanda yılın en kısa gününü ifade eder.",
+   "takeaway": ""
+  },
+  "05efd2e6caaf": {
+   "headline": "2027'de Almanya'da bilmeniz gereken büyük para ve vergi değişiklikleri",
+   "summary": "İster üniversite öğrencisi, ister çalışan bir ebeveyn, ister emekli olun ya da Almanya'da günlük yaşam için bütçe yapan biri olun, işte önümüzdeki yıl cüzdanınızı etkileyecek büyük değişikliklere bir bakış.",
+   "takeaway": ""
+  },
+  "2f5d9cf40b53": {
+   "headline": "Berlin'de vatandaşlık reddi artarken, yeni başvuranlardaki ani artış yavaşlıyor",
+   "summary": "Berlin bu yıl vatandaşlığa kabul başvurularında yaklaşık yüzde 50 daha fazla ret kararı görürken, yeni başvuru sahiplerinin sayısı geçen yılın zirvesinden geriliyor.",
+   "takeaway": ""
+  },
+  "10ef4d85f3ac": {
+   "headline": "ABD'de ICE tarafından gözaltına alınan İsviçreli kadın Zürih'e döndü",
+   "summary": "Aslen au pair olarak çalışmak üzere ABD'ye giden 23 yaşındaki kadın, Dallas Havalimanı'nda gözaltına alınmış ve bir ay süresince bir ICE tesisinde kaldıktan sonra geri gönderilmişti.",
+   "takeaway": ""
+  },
+  "ddfd732dd6b9": {
+   "headline": "İsvirze'deki yangın felaketinin üzerinden bir yıl geçmesine rağmen duygular hâlâ taze",
+   "summary": "Lüks İsviçre kayak merkezi Crans-Montana'daki bir barda kasıp kavuran ölümcül Yılbaşı yangınının birinci yıl dönümü yaklaşırken duygular hâlâ tazeliğini koruyor.",
+   "takeaway": ""
+  },
+  "84bc16cff1da": {
+   "headline": "Bugün İsviçre: Pazartesi gününün en son haberlerinden bir derleme",
+   "summary": "Hükümet kısa süreli çalışma tazminatının süresini uzatıyor; Federal Konsey İsviçre otoyollarında daha düşük hız sınırı getirilmesini inceliyor ve pazartesi derlememizdeki diğer haberler.",
+   "takeaway": ""
+  },
+  "e7f20c2e5faf": {
+   "headline": "İnteraktif Araç: Beyaz bir yılbaşı nerede olacak? Her İsviçre adresi için tahmini burada bulabilirsiniz",
+   "summary": "Önümüzdeki günlerde bazı yerlerde yine kar yağacak. Tatilinizi geçirdiğiniz yerde hava nasıl olacak? Buradan öğrenebilirsiniz.",
+   "takeaway": ""
+  },
+  "62dfe52b40f9": {
+   "headline": "Thomas Eisele portresi: «Havuç ve sopayı iyi kullanıyor»: İşte yeni Migros CEO'su",
+   "summary": "52 yaşındaki yönetici, bölgesel kooperatiflerin birleşmesine öncülük etti. Perakende sektöründeki zorlu zanaatı Brezelkönig'de öğrendi. Ancak Migros'un onun yönetimi altında nasıl bir görünüme bürüneceği yaz aylarındaki genel oylamaya bağlı.",
+   "takeaway": ""
+  },
+  "146baddaf666": {
+   "headline": "Yatılı Bakım: Bir araştırmaya göre bakım evi masrafları 2024'ten bu yana önemli ölçüde artıyor",
+   "summary": "Bakım evi masrafları için 2024 yılına kıyasla ortalama 461 Euro daha fazla cep dışı ödeme yapılması gerekiyor. En yüksek ödeme Baden-Württemberg'de, en düşük ödeme ise Saksonya-Anhalt'ta yapılıyor.",
+   "takeaway": ""
+  },
+  "b7f64eacae90": {
+   "headline": "Wirecard Davası: Wirecard'ın baş tanığı Bellenhaus'un avukatlarından hafif ceza talebi",
+   "summary": "Savcılık, yardımlarına rağmen Wirecard'ın baş tanığı Oliver Bellenhaus için altı yıl hapis cezası talep etti. Savunma tarafı ise daha hafif bir ceza talep ediyor.",
+   "takeaway": ""
+  },
+  "7cba6007c17b": {
+   "headline": "Ebeveynlerin gayrimenkulü: Ebeveynlerin evini satın almak neden akıllıca olabilir?",
+   "summary": "Normalde size miras bırakabilecekleri veya hibe edebilecekleri bir mülk için ebeveynlere neden para ödemeli? Ve bundan nasıl kazanç sağlanır? Bir vergi danışmanıyla zorlu bir örneği inceliyoruz.",
+   "takeaway": ""
+  },
+  "2b28816784f3": {
+   "headline": "Tatiller: Almanya'da her dört kişiden biri Noel arifesinde çalışıyor",
+   "summary": "24 Aralık sabahı hediye almak veya ağacı süslemek - birçok çalışan bunu başaramıyor. Özellikle perakende ve lojistik sektörlerinde çalışmaya devam ediliyor.",
+   "takeaway": ""
+  },
+  "b16871f3306b": {
+   "headline": "BT sistemlerine saldırılar: Microsoft CEO'su ortak yapay zeka araştırmalarıyla daha fazla güvenlik talep ediyor",
+   "summary": "Siber suçlular yapay zeka yardımıyla güvenlik açiklarini ortaya çıkarabiliyor. Bu nedenle Microsoft CEO'su Nadella, önde gelen yapay zeka modeli sağlayıcılarının birleşmesini öneriyor.",
+   "takeaway": ""
+  },
+  "6eeb3f616229": {
+   "headline": "Yükselen borsalar kendiliğinden olmuyor",
+   "summary": "Finans piyasalarında her yıl yıl sonuna doğru borsaların bir ralli başlatıp başlatmayacağı tartışması başlar. 2026'da bu durum şu ana kadar gerçekleşmedi. Geriye çok fazla zaman kalmadı. Stefan Wolff'un kaleminden.",
+   "takeaway": ""
+  },
+  "bc2c5b5a3780": {
+   "headline": "Telekom'dan dev yapay zeka veri merkezi planı",
+   "summary": "Avrupa'da da şirketler ve siyaset, yapay zeka söz konusu olduğunda artık daha büyük boyutlarda düşünüyor. Deutsche Telekom şimdi Bavyera'da ilk \"Yapay Zeka Gigafabrikası\"nı kurmak istiyor.",
+   "takeaway": ""
+  },
+  "cb9e17c3c9aa": {
+   "headline": "Bakım: Bakım evi masrafları durmaksızın artıyor",
+   "summary": "Geçtiğimiz yıl bir sakinin ayda ortalama 3361 Euro kişisel katkı payı ödemesi gerekiyordu. Bu, birçok yaşlı insan için üstesinden gelinebilecek bir durum değil. Durumun iyileşmesine dair bir işaret de görünmüyor.",
+   "takeaway": ""
+  },
+  "54fe78c8fcd1": {
+   "headline": "Esas savunma: Eski Wirecard baş muhasebecisi için beraat talep edildi",
+   "summary": "Wirecard davasında savcılık ve savunmanın tüm esas savunmaları artık masada: Üçüncü sanığın avukatları da mahkumiyet için yeterli kanıt bulunmadığını düşünüyor.",
+   "takeaway": ""
+  },
+  "171b0d59c170": {
+   "headline": "Uyarı grevleri: VW çalışanları Ocak ayında iş bırakacak",
+   "summary": "Volkswagen çalışanlarından büyük kesintiler talep ediyor. IG Metall ise buna karşı çıkıyor ve köklü kesintileri engellemek istiyor. Şimdi ise tırmandırma aşamasının bir sonraki adımı kapıda.",
+   "takeaway": ""
+  },
+  "2a2bdb2c6578": {
+   "headline": "İş dünyası bülteni: Rostock-Laage Havalimanı için iflas başvurusu yapıldı",
+   "summary": "Rüzgar enerjisi yöneticisinden sert sözler: \"En aptal şebekelere sahip olduğumuz için bütün Avrupa Almanya'ya gülüyor\" +++ Telekom Aşağı Bavyera'da yapay zeka \"Gigafabrikası\" kurmak istiyor +++ Ifo: Şirketler daha fazla istihdamı azaltmak istiyor +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "c17cc5ad8712": {
+   "headline": "Deutsche Telekom: Eski kışla arazisinde bir yapay zeka \"Gigafabrikası\"",
+   "summary": "Telekom ve Bavyera eyaleti harekete geçiyor: Eski bir askeri kışlanın arazisinde büyük bir veri merkezi kurulacak - ve en uygun senaryoda AB fonlarından yararlanacak.",
+   "takeaway": ""
+  },
+  "7b44405d7abb": {
+   "headline": "ASML, Nexperia ve NXP: Hollanda ve Çin ile ilgili üçlü çip anlaşmazlığı",
+   "summary": "ABD, ASML'in önemli çip makinelerinin Çin'e ihracatını kısıtlamak istiyor. Hollanda hükümeti buna karşı çıkıyor. Ancak arka planda bambaşka bir anlaşmazlık daha mayalanıyor.",
+   "takeaway": ""
+  },
+  "39d7db3b9792": {
+   "headline": "İsviçreli enerji yatırımcısından doğalgaz santralleri inşası için baskı",
+   "summary": "Energy Infrastructure Partners'ın yöneticisi Roland Dörig, İsviçre'nin kışın elektriksiz kalacağı konusunda uyarıda bulunuyor. Emeklilik fonlarını yöneten şirketi bu nedenle yeni doğalgaz santrallerinin finansmanına ortak olmak istiyor.",
+   "takeaway": ""
+  },
+  "cd2b238d1598": {
+   "headline": "Banyolarda standart çılgınlığı: Endüstri nasıl para kazanıyor ve konutları pahalılaştırıyor",
+   "summary": "Yeni konut sitelerinde banyolar aniden on binlerce Frank daha pahalıya mal oluyor. Bunun suçlusu zanaatkarlar değil, özel bina standartları ve üretici çıkarlarından oluşan bir ağ.",
+   "takeaway": ""
+  },
+  "0f87ef934f9e": {
+   "headline": "Yamal Instagram üzerinden yürüdü: Aşk hikayesi böyle başladı",
+   "summary": "Instagram'daki özel bir mesaj ikiliyi diyaloga soktu. Inés García, Yamal ile nasıl tanıştığını ve ilk buluşmada onda neyi beğendiğini anlatıyor.",
+   "takeaway": ""
+  },
+  "c333bf1d9cb5": {
+   "headline": "«Çocuk sahibi olmak baba olmak demek değildir»: Jennifer Bosshard'ın tavsiyesi",
+   "summary": "Jennifer Bosshard için baba olmak ve baba kalmak iki farklı şeydir. Michel Birri ile birlikte sunduğu podcast'inde buradan hareketle ebeveyn olacaklara bir tavsiyede bulunuyor: Hiçbir şeyi şansa bırakmayın.",
+   "takeaway": ""
+  },
+  "fa3b6ae8d3ed": {
+   "headline": "Okuldaki şiddet olayında 3 yaralı – 17 yaşında bir şüpheli gözaltına alındı",
+   "summary": "Pazartesi günü Mühlhausen'deki Forstbergschule'de büyük bir operasyon düzenlendi. 17 yaşındaki bir kişinin kesici alet ve biber gazıyla en az üç kişiyi yaraladığı belirtiliyor.",
+   "takeaway": ""
+  },
+  "b0247c658323": {
+   "headline": "Noel ağaçları: Daha küçük ve daha pahalı mı? Almanya'nın en sevilen köknar ağacı baskı altında",
+   "summary": "Nordmann köknarı, Kafkasya'daki nemli dağlık bölgelerden gelmektedir. Almanya'da çok popülerdir ancak artan kuraklık ağaçları olumsuz etkilemektedir. Veda etme zamanı mı?",
+   "takeaway": ""
+  },
+  "3c303efdf945": {
+   "headline": "ABD ve Çin: ABD Senatosu yüksek performanslı çipler için daha katı ihracat kurallarını onayladı",
+   "summary": "Nvidia'daki casusluk skandalının ardından ABD Senatosu, yapay zeka çipleri için daha sert ihracat kısıtlamaları içeren üç yasa tasarısını onayladı. Temsilciler Meclisi Pazartesi günü oylama yapmayı planlıyor.",
+   "takeaway": ""
+  },
+  "81591f8a0269": {
+   "headline": "Yapay zeka: Model garip bir yaşam biçimi geliştirdi – OpenAI yapay zeka deneyi durdurdu",
+   "summary": "Aslında bilgisayar çipiyle ilgilenmesi gereken OpenAI'daki yapay zeka, birdenbire müzik ve şiir yazdı. Ve bu, ChatGPT üreticisindeki olayla ilgili en garip şey bile değildi.",
+   "takeaway": ""
+  },
+  "cab279ffbf5a": {
+   "headline": "Yerde sorun: SpaceX planlanan Starship test uçuşunu erteledi",
+   "summary": "Elon Musk Mars'ı kolonileştirmek istiyor. Bu nedenle şirketi SpaceX'in Starship roketi bir kez daha test uçuşuna çıkacaktı ancak bu gerçekleşmedi.",
+   "takeaway": ""
+  },
+  "ac23c0c9169e": {
+   "headline": "İş görünümü: Yapay zeka şimdiden on binlerce kişiyi işsiz bıraktı: 2027 yılında bizi ne bekliyor",
+   "summary": "ChatGPT ve benzerleri İsviçre iş piyamasını altüst ediyor. Yapay zeka araçları önümüzdeki yıl da birçok çalışanın yerini alacak mı? Bunu destekleyen üç neden ve karşı çıkan üç neden.",
+   "takeaway": ""
+  },
+  "235c5827441c": {
+   "headline": "Uzay yolculuğu: Starship test uçuşunda yakalama denemesi başarılı oldu",
+   "summary": "Elon Musk Mars'ı kolonileştirmek istiyor. Şimdi Starship yeniden bir test uçuşuna çıktı ve ilk başarı elde edildi.",
+   "takeaway": ""
+  },
+  "eaa936dc4001": {
+   "headline": "Beyaz bir Noel hala mümkün mü?: Şansın şimdi daha yüksek olduğu yerler",
+   "summary": "Beyaz bir Noel ihtimali azalıyor gibi görünüyor. Ancak Noel arifesinden kısa bir süre önce bazı bölgelerde durum yeniden belirsizleşti. Güncel tahminler ne söylüyor ve bu kış neden özellikle farklı?",
    "takeaway": ""
   }
  },
