@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:43:17Z",
+ "generatedAt": "2026-12-23T22:53:24Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -5042,11 +5042,6 @@
    "summary": "ABD'de parlamento, ulusal güvenlik gerekçesiyle en modern çiplerin Çin'e ihracatını sıkı bir şekilde düzenlemek istiyor. Bundan Avrupa'daki şirketler de etkilenebilir.",
    "takeaway": ""
   },
-  "ecdda0457bd0": {
-   "headline": "EN SON GELİŞMELER - Ticaret savaşı: Trump, antrasit kömüre yüzde 100 gümrük vergisi öngörüyor",
-   "summary": "Geçtiğimiz şubat ayında Yüksek Mahkeme Trump'ın gümrük vergilerini hukuka aykırı bulmuştu. Ancak Amerikan başkanı, tartışmalı vergileriyle dünya genelinde türbülans yaratmaya devam ediyor. En son gelişmeler.",
-   "takeaway": ""
-  },
   "b9ad45932f56": {
    "headline": "DİZİ - Almanya'da gelecekte hangi sektörler büyüyecek? NZZ fal bakıyor",
    "summary": "Alman ekonomisi derin bir yapısal dönüşüm sürecinden geçiyor. Ancak umut verici bir gelecekle karşı karşıya olan ve Almanya'nın yeniden büyümesine yardımcı olabilecek sektörler de var. Beş bölümlük yılbaşı dizisinin başlangıcı.",
@@ -5260,11 +5255,6 @@
   "a5099ee385be": {
    "headline": "İNTERAKTİF - Alkol, sosis, tatlandırıcı: Neler kanserojendir ve yaşam tarzınızdaki kanser riskiniz ne kadar yüksek?",
    "summary": "İnteraktif hesap makinemiz ile öğrenin.",
-   "takeaway": ""
-  },
-  "5e6e51733db4": {
-   "headline": "Mahkeme, Belgesiz Öğrenciler İçin Maryland Eğitim-Eşitliği Politikalarını Onayladı",
-   "summary": "Mahkeme, Belgesiz Öğrenciler İçin Maryland Eğitim-Eşitliği Politikalarını Onayladı Johanna Alonso Sal, 22.12.2026 - 14:00 Yazar(lar) Johanna Alonso",
    "takeaway": ""
   },
   "f7e9d3c44516": {
@@ -5887,11 +5877,6 @@
    "summary": "Giderek daha fazla kış sporları merkezi pistlerini suni olarak karlamak zorunda kalıyor. Bu hem pahalı hem de yalnızca düşük sıcaklıklarda mümkün. İspanyol araştırmacılar bunu değiştirmenin bir yolunu buldu.",
    "takeaway": ""
   },
-  "441c8f9409ff": {
-   "headline": "\"Ceketimi asla rüzgara göre çevirmem\": Saksonya-Anhalt'taki okul yönetimleri nasıl devam edeceklerini anlatıyor",
-   "summary": "Saksonya-Anhalt Eğitim Bakanı Michael Reichardt yönetiminde, AfD'nin halkçı-nasyonal değerlerinin sınıflara girmesi bekleniyor. Çeşitlilik ve kapsayıcılığı savunmaya devam eden eğitimcilerle konuştuk.",
-   "takeaway": ""
-  },
   "4c112e17797c": {
    "headline": "Uzay Araştırmaları: Starship testinde ilk kez her iki roket kademesi de yakalandı",
    "summary": "Elon Musk Mars'ı kolonileştirmek istiyor. Starship şimdi yeni bir test uçuşunu başarıyla tamamladı; ilk kez hem roket hem de itici güç (booster) yakalanabildi.",
@@ -5982,11 +5967,6 @@
    "summary": "«Wall Street Journal» gazetesi Schwab hakkında yeni suçlamalar yayınladı. Bunlar, forumdaki tarafların birbirine karşı ne kadar düşmanca tutum sergilemeye devam ettiğini gösteriyor.",
    "takeaway": ""
   },
-  "6e9ca0585f37": {
-   "headline": "EKONOMİ HABERLERİ - DKSH, Maurice Lacroix saat markasını Türkiye'ye satıyor +++ Florence Schnydrig Moser ZKB'den ayrılıyor",
-   "summary": "Ekonomi dünyasından en son haberler.",
-   "takeaway": ""
-  },
   "fff625c6ea32": {
    "headline": "EN SON GELİŞMELER - Nvidia skandalı: Çip üreticisi, Huang yönetiminde halen atanmış bir haleften kaçınıyor",
    "summary": "Nvidia CEO'su Jensen Huang'ın Çinli olduğu iddia edilen bir casusla ilişkisi olduğu ortaya çıkmıştı. İstifasını sunmuş ancak daha sonra CEO olarak geri dönmüştü. Vakayla ilgili son gelişmeler.",
@@ -6015,11 +5995,6 @@
   "7f61ecc06da7": {
    "headline": "Afganistan: Pakistan'ın hava saldırısında çok sayıda kişi öldü",
    "summary": "Aralık başında Pakistan'da bir madencilik projesine yönelik şiddetli bir terör saldırısı gerçekleşmişti. Şimdi İslamabad, Afganistan'ı havadan vuruyor.",
-   "takeaway": ""
-  },
-  "9c29a155d49d": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Rusya ateşkes öncesi Ukrayna şehirlerine saldırıyor – en az on iki ölü",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
    "takeaway": ""
   },
   "0f13e8b2467a": {
@@ -6126,30 +6101,235 @@
    "headline": "Beyaz bir yılbaşı?: Noelde nerede kar yağacak",
    "summary": "Beyaz bir yılbaşı ihtimali artık neredeyse sıfıra yakın. Alplerde ise durum tamamen farklı: Bölgesel olarak çok fazla kar bekleniyor, çığ tehlikesi artıyor. Güncel tahminler ne söylüyor ve bu kış neden farklı?",
    "takeaway": ""
+  },
+  "5c467504c257": {
+   "headline": "Sachsen-Anhalt'taki Gençler: Bu 30 Kişi 2027 İçin Heyecan Uyandırıyor!",
+   "summary": "Bir aktivist Sachsen-Anhalt'a geri dönüyor. Bir hukuk öğrencisi podcast ikonu oluyor. Bir rapçi eşcinsel seksi şarkılarında anlatıyor. 30 genç insanın cesaretin ne anlama geldiğini gösteriyor.",
+   "takeaway": ""
+  },
+  "d8278c0d9b42": {
+   "headline": "„Kararım“ Köşesi: Tüm Yıllık İzinlerimi Tek Seferde Kullanabilir miyim?",
+   "summary": "Federal İzin Yasası'na göre uzun tatil değil, tatilin bölünmesi istisnadır. Ancak bu, tatil planlaması konularında işverenlerin ellerinin kolları tamamen bağlı olduğu anlamına gelmez.",
+   "takeaway": ""
+  },
+  "2f82433b0b7b": {
+   "headline": "Kıdem Tazminatı: Masada 200.000 Euro mu Var? Dikkat, Kulağa Olduğundan Daha Fazla Geliyor",
+   "summary": "Kıdem tazminatındaki hatalar size on binlerce Euro'ya mal olabilir. Vergi danışmanı Klaus Viehbacher; doğru ödeme günü, şirket emekliliğiniz veya sağlık sigortanız ile nasıl para tasarrufu yapabileceğinizi – veya kaybedebileceğinizi – açıklıyor.",
+   "takeaway": ""
+  },
+  "14ad818e9825": {
+   "headline": "İşten Çıkarmalar: Şirketten Ayrılmak İnsanlara Ne Yapıyor?",
+   "summary": "Rebecca Davis, dünya turundayken işvereninin işten çıkarma kararını öğrendi, bugün ebeveynler için yapay zeka kursları satıyor. Herkesin şirketten ayrılma süreci o kadar iyi geçmedi. Otomotiv sektöründen dört kişi, tazminat sonrası yaşamlarını anlatıyor.",
+   "takeaway": ""
+  },
+  "e19ea4b836a8": {
+   "headline": "Çin'de Koronavirüs: Drosten, Kliniklerde Keşfedilmemiş Mers Vakalarının Olabileceğini Düşünüyor",
+   "summary": "Çin, 2015'ten bu yana ilk kez yeniden Mers koronavirüsünü bildirdi. 2027'de yeni bir korona pandemisi mi tehlikesi var? En önemli dört soru ve cevap.",
+   "takeaway": ""
+  },
+  "988500ed0ea2": {
+   "headline": "Grip Dalgasına Paralel Olarak: Almanya'da Korona Vakalarının Sayısı Önemli Ölçüde Artıyor",
+   "summary": "Robert Koch Enstitüsü, 100.000 sakin başına yaklaşık 900 Covid-19 vakası bildirdi – bu rakam bir önceki haftaya göre oldukça fazla. Şu anda hangi varyantlar dolaşımda ve araştırmacılar bunları nasıl değerlendiriyor.",
+   "takeaway": ""
+  },
+  "c027cd2cc3f6": {
+   "headline": "Uzayda Noel Arifesi: ISS Astronautları Sıcaklık Sistemini Onarmak Zorunda",
+   "summary": "Uluslararası Uzay İstasyonu'nda Noel zaten pek de rahat geçmiyor. Şimdi bir de soğutma devresindeki sorunlar buna ekleniyor.",
+   "takeaway": ""
+  },
+  "4f3e40d5f459": {
+   "headline": "Kuzey Çin'de Üç Mers Enfeksiyonu Vakası Tespit Edildi. Bu Durum Endişe Yaratıyor, Çünkü Patojen Koronavirüsün Bir Akrabası",
+   "summary": "Mers virüsü develer arasında dolaşıyor. Üç kişinin virüsü nereden kaptığı hâlâ belirsiz. En azından: Şu ana kadar daha büyük bir yerel salgına dair hiçbir bulgu yok.",
+   "takeaway": ""
+  },
+  "15f2dfed70ce": {
+   "headline": "YORUM - Eksiksiz Bir Roketin Yakalanması: SpaceX Bir Kez Daha Rekabetin Bir Adım Önünde",
+   "summary": "Elon Musk'ın şirketi uzay yolculuğundaki hakim konumunu genişletiyor. Bu, diğer şirketler için bir uyarı zarı olmalı.",
+   "takeaway": ""
+  },
+  "bf8bbbef5b96": {
+   "headline": "EN YENİ GELİŞMELER - Orta Afrika'da Ebola Salgını: Kenya'da Hiç Vaka Kalmadı – Kongo Demokratik Cumhuriyeti'nde Durum Kritikliğini Koruyor",
+   "summary": "Dünya Sağlık Örgütü (WHO) sağlık acil durumu ilan etti. Enfeksiyon sayıları artmaya devam ediyor. Ebola virüsü hakkında en önemli yanıtlar.",
+   "takeaway": ""
+  },
+  "62558ba8eb16": {
+   "headline": "Bir Kadın 30 Yıl Boyunca Düzenli Olarak Bir Tür Kış Uykusuna Yattı",
+   "summary": "Hastanın durumu kısmen hayvanların kış uykusunu andırıyordu. Beyninin ölüm sonrası analizi, ağır hastaların yanı sıra astronotlara da fayda sağlayabilir. Özellikle özel bir beyin bölgesi birkaç anomali gösterdi.",
+   "takeaway": ""
+  },
+  "097b05aa3323": {
+   "headline": "YORUM - Maske Konusu Toplumu İkiye Böldü – Hâlâ Çok Nadir Takılıyorlar",
+   "summary": "Bilim için hiçbir şüphe yok: Soğuk algınlığı olan insanlar maske taktığında, daha az insanı enfekte ediyorlar. Bu yüzden onları takmak kibarlık olurdu. O halde neden neredeyse hiç kimse takmıyor?",
+   "takeaway": ""
+  },
+  "5f49969850df": {
+   "headline": "ED Restricts APA Accreditation Arm",
+   "summary": "ED Restricts APA Accreditation Arm Josh Moody Wed, 12/23/2026 - 05:00 PM Citing concerns about antisemitism, the Education Department barred the psychology accreditor from approving new programs and imposed new reporting requirements. Byline(s) Josh Moody",
+   "takeaway": ""
+  },
+  "50099e39ded3": {
+   "headline": "Kimya Sektöründe İş İklimi Hafifçe İyileşiyor",
+   "summary": "Kimya endüstrisindeki iş iklimi aralık ayında hafif bir iyileşme gösterdi. Endeks, kasım ayındaki -4,4* puandan -2,2 puana yükseldi. İyileşme sadece mevcut iş durumuna ilişkin daha olumlu değerlendirmelerden kaynaklanıyor. Gösterge, kasım ayındaki -3,5* puandan 4,2 puana yükseldi",
+   "takeaway": ""
+  },
+  "f561ce787806": {
+   "headline": "Sachsen-Anhalt'ta AfD: Şimdi Batı'dan Gelen Para Yardım Etmek Zorunda",
+   "summary": "AfD Sachsen-Anhalt'ta iktidara geldiğinden beri birçok dernek finansmanları adına endişe duyuyor. Şimdi Batı Alman vakıfları, aynı zamanda kurtarmak amacıyla eyaleti gezgin olarak ziyaret ediyor.",
+   "takeaway": ""
+  },
+  "3b15aca3d36f": {
+   "headline": "Şebeke Ücretleri: Federal Ağ Ajansı, 2029'dan itibaren elektrik üreticilerini şebeke maliyetlerine ortak ediyor",
+   "summary": "2029 yılından itibaren elektrik üreticileri ve pil depolama sistemi işletmecileri elektrik şebekelerinin maliyetlerine katkıda bulunacak. Kendi güneş enerjisi sistemlerine sahip hane halkları için taban fiyat artıyor.",
+   "takeaway": ""
+  },
+  "e64854724531": {
+   "headline": "Federal Kartel Dairesi: Tesla'nın Swabyalı makine üreticisi Emag'ı satın almasına izin verildi",
+   "summary": "Kartel Dairesi, makine üreticisi Emag'ın Tesla tarafından satın alınmasına onay verdi. ABD'li otomobil üreticisi bu makineleri halihazırda insansı robotların üretiminde kullanıyor.",
+   "takeaway": ""
+  },
+  "48f36a995677": {
+   "headline": "Saksonya-Anhalt'ta AfD: AfD'nin rüzgâr türbinlerine karşı mücadelesi",
+   "summary": "Saksonya-Anhalt'taki AfD, yenilenebilir enerjilerin yaygınlaştırılmasını durdurmak istiyor. Eyaletin az sayıdaki büyüme sektörlerinden birini nasıl felç etmek istediği.",
+   "takeaway": ""
+  },
+  "ca1ccf0d2db0": {
+   "headline": "DAX hissedarları rekor temettü umudu taşıyabilir",
+   "summary": "DekaBank'a göre DAX şirketleri gelecek yıl hissedarlarına yaklaşık 58,4 milyar euro dağıtabilir; bu şimdiye kadarki en yüksek rakam. Temettülerde zirvenin sahibi Allianz kalmaya devam ediyor.",
+   "takeaway": ""
+  },
+  "0a3601b1716f": {
+   "headline": "Göç politkası: Trump, Amerika'yı işte böyle yeniden büyük yapamayacak",
+   "summary": "Aslında Donald Trump Amerika'yı yeniden büyük yapmak istiyordu. Bu pek de işe yaramıyor. Trump, Amerika'yı küçültüyor: demografik ve ahlaki açıdan.",
+   "takeaway": ""
+  },
+  "26ad42345856": {
+   "headline": "Ekonomi kitapları: 2026 yılındaki favori kitaplarımız",
+   "summary": "F.A.S. yazı işleri ekibi ekonomi ve finans dünyasından altı kitap öneriyor. Bu yıl bu eserler öne çıktı.",
+   "takeaway": ""
+  },
+  "c5b3f424ef6a": {
+   "headline": "ABD yaptırımları: Tek bir finans kurumunun gücü yetmiyor",
+   "summary": "Amerika, Lahey'deki Uluslararası Ceza Mahkemesi'ne yönelik yaptırımlarla gücünü gösteriyor. ABN Amro Bankası, yaptırım endişesiyle hesap tasfiye etmeyi planlıyor. Burada ancak siyaset karşı koyabilir.",
+   "takeaway": ""
+  },
+  "75eb42464fb5": {
+   "headline": "İş Dünyası Biti: Savunma şirketi Quantum Systems'in yeni bir patronu var",
+   "summary": "Helaba, risk yöneticisi kadın müdürle sürpriz şekilde yollarını ayırdı +++ ADAC: Akaryakıt fiyatları büyük ölçüde istikrarlı +++ Signal Iduna, tatil dönemlerinde siber saldırı korkusuyla müşteri portallarını kapatıyor +++ şirketlerden tüm son gelişmeler canlı blogda",
+   "takeaway": ""
+  },
+  "276622d92705": {
+   "headline": "Büyüme hayali: Savunma sektöründe satın alma ateşi",
+   "summary": "Devlet savunma bütçesini artırıyor, şirketler de silahsızlanmaya ve savunmaya daha fazla yatırım yapıyor. Ancak tanklar ve uydular etrafındaki bu sektör son zamanlarda tamamen farklı bir açıdan da dikkat çekiyor.",
+   "takeaway": ""
+  },
+  "e50799d2cb2d": {
+   "headline": "Fraunholz Zencefilli Kurabiye Fırını: Nürnberg zencefilli kurabiyeleri tehlike altında mı?",
+   "summary": "Almanların en sevdiği Noel hamur işlerinden biri, alanının en iyilerinden biri olarak kabul edilen Fraunholz zencefilli kurabiye fırınından da çıkıyor. Ancak satış rakamları ciddi şekilde düştü.",
+   "takeaway": ""
+  },
+  "79044f882a4a": {
+   "headline": "EKONOMİ HABERLERİ - Yapay zeka çipleri için ihracat kontrolleri: Trump, Çin ile olası yeni bir ticaret savaşından endişe duyuyor",
+   "summary": "Ekonomi dünyasından en son haberler.",
+   "takeaway": ""
+  },
+  "696b9861e05d": {
+   "headline": "Peter Spuhler, krizdeki bir makine üreticisine ortak oluyor – SVP parti arkadaşı Thomas Matter ile birlikte",
+   "summary": "Büyük sanayici ve banker, diğer yatırımcılarla birlikte Klingelnberg şirketini devralmak istiyor. Köklü şirket, Avrupa otomotiv endüstrisindeki kriz nedeniyle zarar görüyor.",
+   "takeaway": ""
+  },
+  "bf2f4f1fc135": {
+   "headline": "EN SON GELİŞMELER - Ticaret savaşı: ABD ve Çin ateşkes anlaşmasını altı ay daha uzattı",
+   "summary": "Amerikan başkanı, tartışmalı gümrük vergileriyle dünya çapında çalkantılara neden oluyor. En son gelişmeler.",
+   "takeaway": ""
+  },
+  "a2e983a14d03": {
+   "headline": "Cenevre Migros'u isim etiketlerine bayraklar koyuyor – Almanca konuşan İsviçreliler nasıl tepki veriyor?",
+   "summary": "Cenevre Migros'unda isim etiketindeki küçük ülke bayrakları personelin hangi dilleri konuştuğunu gösteriyor. Bu durum eleştirilere yol açıyor. Almanca konuşan İsviçre Migros kooperatiflerinin çoğu bunu reddediyor – ancak biri uygulamaya geçilmesini dışlamıyor.",
+   "takeaway": ""
+  },
+  "bc5c54613e97": {
+   "headline": "Bernli fındık kavurma atölyesi kapanıyor – çalışanların iş korkusu",
+   "summary": "122 yılın ardından sonuna gelindi: Bernli fındık kavurma atölyesi Nobs yıl sonunda faaliyetlerini durduruyor. Solothurnlü bir rakip markayı, tarifleri ve makineleri devralıyor. Yaklaşık bir düzine çalışan için mesleki gelecekte belirsizlik hakim.",
+   "takeaway": ""
+  },
+  "446a4eb1906f": {
+   "headline": "Tanguy Nef slalom podyumunda – Fransız sporcu kazandı",
+   "summary": "Madonna di Campiglio'daki gece slalomunda Tanguy Nef İsviçre'ye podyum sevinci yaşattı. Cenevreli sporcu üçüncü oldu.",
+   "takeaway": ""
+  },
+  "4edf8b6f9fa9": {
+   "headline": "Çocukların neden alkol tatmasına izin verilmemelidir",
+   "summary": "Birçok çocuğun Noel'de aile çevrelerinde ilk yudum alkolü tatmasına izin verilir. Bu masum gibi görünse de ilerleyen yıllarda pahalıya mal olabilir.",
+   "takeaway": ""
+  },
+  "5d439ee4f816": {
+   "headline": "Patlama bir çifti evsiz bıraktı: Şimdi köy yardım topluyor",
+   "summary": "Oberhünigen'deki çiftlik evi yaşanılamaz halde. Mülkün sahibi olan çift, geçici olarak boş bir daireye taşınabildi. Belediye ikisi için bir bağış hesabı açtı.",
+   "takeaway": ""
+  },
+  "fa7e84472adf": {
+   "headline": "«Ağzını tıkarım»: Polis memurundan tutuklama sırasında adama tehdit",
+   "summary": "Bern kantonuna bağlı Rubigen'de çarşambayı perşembeye bağlayan gece, iki polis memurunun yaralandığı çılgın bir kovalamaca yaşandı. Ardından agresif bir çatışma çıktı.",
+   "takeaway": ""
+  },
+  "6466a247ddbf": {
+   "headline": "Diş hekiminden Chris'e yeni diş hediyesi – aynanın karşısında ağlıyor",
+   "summary": "Avusturyalı diş hekimi Christian Hammerer, üst üste yaşadığı talihsizlikler sonucu evini kaybeden Chris'i bir Instagram videosunda gördü. Onun dişlerini ücretsiz olarak tedavi etti.",
+   "takeaway": ""
+  },
+  "bed2c2534e52": {
+   "headline": "«Kararım» Köşesi: Tüm yıllık izinlerimi aralıksız olarak alabilir miyim?",
+   "summary": "Federal İzin Yasası'na göre uzun tatil değil, tatilin bölünmesi istisnadır. Ancak bu, tatil planlaması konularında işverenlerin ellerinin tamamen bağlı olduğu anlamına gelmez.",
+   "takeaway": ""
+  },
+  "fd3ba60c7231": {
+   "headline": "Ebola'ya karşı başarı: Kenya Ebola'dan arınmış ilan edildi",
+   "summary": "Kenya'da rahatlama: Son hastanın hastaneden taburcu edilmesinden 42 gün sonra Doğu Afrika ülkesi resmi olarak Ebola'dan arınmış ilan edildi. Ancak uyanık olunmaya devam edilmeli.",
+   "takeaway": ""
+  },
+  "60b84aa242bf": {
+   "headline": "Manchester VC makes the case for civic universities",
+   "summary": "At a QS conference in London, university and business leaders said universities must organise around the needs of their cities. They warned that Manchester's model took decades to build and can't simply be copied. The post Manchester VC makes the case for civic universities appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "83de05704c30": {
+   "headline": "2026 in review: The stories that shaped international education in Canada",
+   "summary": "It's been a rocky year for international education in Canada, with new study permit approvals hitting a ten-year low, ELT organisations closing and students protesting over work permit refusals. But there are signs the government may be trying to reverse the trend, with several new agreements aimed at attracting intern",
+   "takeaway": ""
+  },
+  "f3866e29fb52": {
+   "headline": "«Rüzgara göre yön değiştirmem»: Saksonya-Anhalt'taki okul müdürleri nasıl devam edeceklerini anlatıyor",
+   "summary": "Saksonya-Anhalt Eğitim Bakanı Reichardt döneminde AfD'nin halkçı-milliyetçi değerleri sınıflara girecek. Çeşitlilik ve kapsayıcılığı savunmaya devam eden eğitimcilerle görüştük.",
+   "takeaway": ""
+  },
+  "1a83118af5cd": {
+   "headline": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students",
+   "summary": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-23T05:54:22Z",
+  "generatedAt": "2026-12-23T22:53:06Z",
   "items": {
-   "4678aa05dac9": {
-    "headline": "İş yeri görgü kuralları: Alman profesyonel ortamlarında 'Du' veya 'Sie' kullanmanın sonuçları",
-    "why": "Resmi ('Sie') ve resmi olmayan ('Du') hitap biçimleri arasındaki ayrımı yönetmek, Alman kurumsal ve akademik dünyasına uyum sağlamak için esastır; çünkü yanlış kullanım profesyonellik dışı veya aşırı samimi olarak algılanabilir.",
-    "action": "Gelecekteki akademik ve kurumsal çevre oluşturma süreçlerinde resmi ve resmi olmayan hitap biçimlerinin ne zaman uygulanacağını anlamak için standart Alman profesyonel görgü kuralları kılavuzlarını inceleyin."
+   "73aaf8f9ddf0": {
+    "headline": "Konut mülkleri hafifçe ucuzluyor",
+    "why": "Almanya'da konut mülkiyeti fiyatları üçüncü çeyrekte hafif bir düşüş gösterdi; kırsal bölgelere kıyasla büyük metropol bölgelerinde daha büyük fiyat düşüşleri yaşandı. Bu durum, Alman üniversite şehirlerine taşınırken öğrenci konaklama maliyetlerini ve bütçelendirmeyi doğrudan etkilemektedir.",
+    "action": "Hedef üniversite şehriniz için yaşam gideri hesaplamalarınızı ayarlamak üzere bölgesel öğrenci konut piyasalarını ve ortalama kira değişimlerini erkenden araştırın."
    },
-   "87231832a6a1": {
-    "headline": "Almanya'da önleyici sağlık ve iş gücü sürdürülebilirliği",
-    "why": "Alman sosyal ve sağlık altyapısındaki kronik hastalıkların ve sistemik yüklerin ele alınması, bölgedeki uzun vadeli iş gücü piyasası istikrarı ve kariyer planlaması açısından hayati önem taşımaktadır.",
-    "action": "Ulusal sağlık politikalarının ve önleyici bakım çerçevelerinin Almanya'daki uzun vadeli çalışan refahını ve kurumsal yapıları nasıl etkilediğini araştırın."
+   "50099e39ded3": {
+    "headline": "Kimya sektöründe iş iklimi hafifçe iyileşiyor",
+    "why": "Alman kimya endüstrisindeki iş iklimi endeksi, mevcut iş değerlendirmelerinin iyileşmesinin etkisiyle hafif bir artış gösterdi. Bu durum, Alman sanayi sektörlerindeki gelecekteki kariyer fırsatları açısından ilgili mikroekonomik değişimleri yansıtmaktadır.",
+    "action": "Olası stajlar veya mezuniyet sonrası işe alımlar için önde gelen Alman kimya ve sanayi firmalarının mevcut mali sağlığını ve işveren çekiciliğini inceleyin."
    },
-   "f3d91debf21d": {
-    "headline": "Almanya'da kurumsal hayırseverlik ve gönüllü sosyal katkılar",
-    "why": "Alman şirketleri gönüllü sosyal amaçlara her yıl önemli miktarda fon ayırmakta olup, bu durum yerel iş ekosisteminde kurumsal sosyal sorumluluğa verilen güçlü önemi vurgulamaktadır.",
-    "action": "Kariyer değerlerinizi gelecekteki firmalarla uyumlu hale getirmek için Almanya'daki hedef işverenlerin kurumsal sosyal sorumluluk stratejilerini araştırın."
+   "ca1ccf0d2db0": {
+    "headline": "DAX hissedarları rekor temettü umudu taşıyabilir",
+    "why": "DAX'ta işlem gören şirketlerin toplamda yaklaşık 58,4 milyar euro tutarında rekor temettü dağıtması öngörülüyor. Bu durum, kurumsal finans çalışmalarına uygun olarak büyük Alman şirketlerinin devam eden sermaye gücünü ve finansal piyasa dinamiklerini göstermektedir.",
+    "action": "Avrupa sermaye piyasalarına yönelik pratik anlayışınızı derinleştirmek için Allianz gibi büyük Alman temettü ödeyen şirketler hakkındaki kurumsal finans vaka çalışmalarını inceleyin."
    },
-   "f7aefa6fcf06": {
-    "headline": "Almanya'da belediye bakım masrafları ve aile yardımları üzerine federal mahkeme kararı",
-    "why": "Aile bakım masraflarını çevreleyen yasal ve finansal yapılar, kamu harcamalarını ve belediye bütçelerini etkilemekte, bu da dolaylı olarak bölgesel vergilendirmeyi ve yaşam giderlerini etkilemektedir.",
-    "action": "Gelecekteki yaşam maliyetinizi doğru bir şekilde tahmin etmek için Alman belediye mali yüklerindeki ve sosyal refah katkılarındaki değişiklikleri izleyin."
+   "3b15aca3d36f": {
+    "headline": "Şebeke ücretleri: Federal Şebeke Ajansı elektrik üreticilerini 2029'dan itibaren şebeke maliyetlerine ortak ediyor",
+    "why": "Federal Şebeke Ajansı, elektrik üreticilerinin ve pil depolama operatörlerinin 2029'dan itibaren şebeke maliyetlerine katkıda bulunması gerektiğini duyurarak Alman enerji sektörünün düzenleyici ve ekonomik çerçevesini değiştirdi.",
+    "action": "Enerji ekonomisi dersleri için bilgi tabanınızı güçlendirmek amacıyla Alman enerji piyasası düzenlemeleri ve altyapı fiyatlandırma modelleri hakkında bilgi edinin."
    }
   }
  }
