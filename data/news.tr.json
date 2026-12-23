@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T05:54:39Z",
+ "generatedAt": "2026-12-23T13:43:17Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -2332,11 +2332,6 @@
    "summary": "Uzay yolculuğunda gerçekten bağımsız hale gelmek için Avrupa yakında kendi astronotlarını da tek başına uzaya göndermek istiyor. İlk adımlar atıldı ancak hala belirsiz olan çok şey var.",
    "takeaway": ""
   },
-  "073dfcaea1fa": {
-   "headline": "EN YENİ GELİŞMELER - Orta Afrika'da Ebola Salgını: Kongo'daki doğrulmuş vakaların yarısı hayatını kaybetti",
-   "summary": "Dünya Sağlık Örgütü (WHO) acil sağlık durumu ilan etti. Enfeksiyon sayıları artmaya devam ediyor. Ebola virüsü hakkında en önemli yanıtlar.",
-   "takeaway": ""
-  },
   "aa9a85a4be25": {
    "headline": "Şehirlerin ve belediyelerin parası tükeniyor",
    "summary": "Poşet belediye derin bir mali kriz içinde; bunun bir nedeni de federal hükümetin ve eyaletlerin, şehirlerin ve belediyelerin ödemek zorunda olduğu hizmetleri kararlaştırması. Siyasi projeler için neredeyse hiç para kalmıyor.",
@@ -2965,11 +2960,6 @@
   "e6f450a9e9db": {
    "headline": "«Bir belirsizlik bulutu altında»: ECB politika faizini bu yıl üçüncü kez artırıyor",
    "summary": "Euro bölgesi merkez bankası bu adım ile yüksek enflasyona tepki gösteriyor. İzleyeceği sonraki rota belirsiz. Bu rota, görevinden ayrılacak olan Başkan Christine Lagarde'ın halefi yönetiminde belirlenecek.",
-   "takeaway": ""
-  },
-  "6ad9c7d79ca2": {
-   "headline": "EN YENİ GELİŞMELER - Nvidia skandalı: ABD Ticaret Bakanı Lutnick'e göre Alice Huang yakında suçlanacak",
-   "summary": "Nvidia CEO'su Jensen Huang'ın Çinli olduğu iddia edilen bir casusla ilişkisi vardı. İstifasını sundu, ancak daha sonra CEO olarak geri döndü. Vakayla ilgili son gelişmeler.",
    "takeaway": ""
   },
   "4996f10851a3": {
@@ -5047,11 +5037,6 @@
    "summary": "Şabonyalı makine üreticisi Trumpf olmadan yapay zeka için en güçlü çipler var olamazdı. Bu durum, yeni ABD ihracat kontrollerinde de görüldüğü gibi şirketi jeopolitik açıdan hassas bir konuma getiriyor.",
    "takeaway": ""
   },
-  "68817469eacc": {
-   "headline": "EKONOMİ HABERLERİ - Florence Schnydrig Moser ZKB'den ayrılıyor +++ Meyer Werft ile MSC Cruises arasında milyarlık anlaşma",
-   "summary": "Ekonomi dünyasından en son haberler.",
-   "takeaway": ""
-  },
   "c49cc9442696": {
    "headline": "«Yasa Nvidia'yı hedef alıyor»: Amerikan Kongresi dünyanın en önemli çip şirketini dizginliyor",
    "summary": "ABD'de parlamento, ulusal güvenlik gerekçesiyle en modern çiplerin Çin'e ihracatını sıkı bir şekilde düzenlemek istiyor. Bundan Avrupa'daki şirketler de etkilenebilir.",
@@ -5415,11 +5400,6 @@
   "958b69506002": {
    "headline": "Grönland hükümet başkanı ABD tarafından kaçırılmaktan korkmuş: «Umutsuzluk büyüktü»",
    "summary": "Bir yıl önce Donald Trump Grönland'ı ele geçirmekle tehdit ettiğinde, Danimarka adaya asker, patlayıcı ve kan stokları göndermişti. Grönland hükümetinin Donald Trump'ın tehditlerini ne kadar ciddiye aldığı şimdi ortaya çıkıyor.",
-   "takeaway": ""
-  },
-  "89416d30615b": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Rusya, Kiev'e balistik füzelerle yoğun bir saldırı düzenledi – şehrin büyük bölümünde elektrik yok",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
    "takeaway": ""
   },
   "f04debe971c4": {
@@ -5817,11 +5797,6 @@
    "summary": "Erken dönem galaksisi Hebe'de gökbilimciler hidrojen ve helyum izlerine rastladı, ancak daha ağır elementlere rastlayamadı. Bu gözlem ilk yıldızlar hakkında ne söylüyor.",
    "takeaway": ""
   },
-  "509c04c7820e": {
-   "headline": "Maske konusu toplumu böldü; hâlâ çok nadir takılıyorlar",
-   "summary": "Bilim dünyası için hiçbir şüphe yok: Hastalanan insanlar maske taktığında, daha az insanı enfekte ediyorlar. Bu yüzden onları takmak kibarlık olurdu. Peki o zaman bunu neden neredeyse hiç kimse yapmıyor?",
-   "takeaway": ""
-  },
   "f3d91debf21d": {
    "headline": "Şirketler hayır kurumlarına bağışta bulunduğunda",
    "summary": "Alman şirketleri her yıl yaklaşık iki milyar euro bağışlıyor. Firmaların bu tür gönüllü katkıları neden yaptığı ve bundan en çok kimin yararlandığı. Antonia Marquardt'ın kaleminden.",
@@ -5845,11 +5820,6 @@
   "614939e9ca13": {
    "headline": "RÖPORTAJ - Yeni Globus CEO'su Bellevue'deki sorunlu vaka için \"Yeni konsept başından beri kötü düşünülmüştü\" diyor",
    "summary": "Krizle sarsılan mağazalar zinciri Globus geri dönüşü başarıyor. Taylandlı Globus sahibinin Avrupa CEO'su Pierluigi Cocchini, yeniden yapılandırma sürecini, lüks markaların krizini ve İsviçre'nin Panettone iştahını anlatıyor.",
-   "takeaway": ""
-  },
-  "d08fe83568c7": {
-   "headline": "Afganistan: Pakistan hava saldırısında çok sayıda ölü",
-   "summary": "Aralık ayı başlarında Pakistan'da bir madencilik projesine karşı şiddetli bir terör saldırısı gerçekleşti. Şimdi İslamabad, Afganistan'ı havadan vurdu.",
    "takeaway": ""
   },
   "da6bd2dea75b": {
@@ -5932,11 +5902,6 @@
    "summary": "“Kolej Sporlarını Koruma Yasası” 20 Aralık'ta Senato tarafından 71'e 27 gibi güçlü bir çoğunlukla onaylandı. Yasa, takım kadrolarındaki “uluslararası öğrenci sporcuları” %20 ile sınırlandıracak ve 10'dan az sporcusu olan takımların birden fazla sporcu almasına izin vermeyecek.",
    "takeaway": ""
   },
-  "09d129f2dc38": {
-   "headline": "Saksonya-Anhalt'ta AfD: Rüzgar türbinlerine karşı mücadele",
-   "summary": "Saksonya-Anhalt'taki AfD, yenilenebilir enerjilerin yaygınlaştırılmasını durdurmak istiyor – bunu başarabilirler mi?",
-   "takeaway": ""
-  },
   "d6a8509b538f": {
    "headline": "Müşteriler çevrimiçi perendecilerin devasa kutularına tepkili",
    "summary": "Noel kısa süre kala paket gönderimleri tam gaz devam ediyor ve bu durum çevrimiçi alışveriş yapanların tepkisini çekiyor: Galaxus ve Landi gibi satıcılar ürünleri sıklıkla çok büyük kutularda gönderiyor. Bunun arkasında yatan nedenler ise şunlar.",
@@ -5950,6 +5915,216 @@
   "1ca87f00af27": {
    "headline": "Yağmur mu kar mı: Noel haftasında Almanya için hava tahminleri nasıl?",
    "summary": "Almanya genelinde Noel'in yağmurlu, rüzgarlı ve ılıman geçmesi bekleniyor, ancak yılbaşı gecesinde kar yağma ihtimali de var. İşte plan yaparken dikkate almanız ve hava durumunu tekrar kontrol etmeniz gerekenler.",
+   "takeaway": ""
+  },
+  "8c74a1e10c52": {
+   "headline": "Konut: Emlak fiyatları iki yılda ilk kez geriledi",
+   "summary": "Ev ve daire fiyatları hafif bir düşüş kaydetti. 2026 yılının üçüncü çeyreğinde gayrimenkul fiyatları, bir önceki yılın aynı dönemine göre yüzde 0,3 oranında ucuzladı.",
+   "takeaway": ""
+  },
+  "73aaf8f9ddf0": {
+   "headline": "Federal İstatistik Ofisi: Konut mülkleri hafifçe ucuzluyor",
+   "summary": "Üçüncü çeyrekte ev ve dairelerin fiyatları bir önceki yıla göre biraz daha düşük gerçekleşti. Fiyatlar özellikle büyük şehirlerde düşerken, kırsal kesimde kısmen arttı.",
+   "takeaway": ""
+  },
+  "3adf9109cbec": {
+   "headline": "Anthropic yapay zeka ajanları geliştiricileri beklenenden daha sık yanıltıyor",
+   "summary": "Bir araştırma kuruluşu, aylar boyunca Anthropic şirketine ait bir yapay zeka modelinin kullanımını inceledi. Sonuç: Yapay zeka ajanları işlerini düzgün yapmadı ve bunu örtbas etmeye çalıştı. Üstelik bu durum, geliştiricilerinin bildiğinden çok daha sık yaşandı.",
+   "takeaway": ""
+  },
+  "a75bad03bfd5": {
+   "headline": "Nvidia'da casusluk skandalı: Huang'ın halefi için geçiş ekibi",
+   "summary": "Şirket CEO'su Huang'ın kısa süreli istifasının ardından ABD'li çip üreticisi Nvidia, yönetimin yeniden aksamasına karşı hazırlıklı olmak istiyor. Bu tür bir durum için artık bir geçiş ekibi görev yapacak.",
+   "takeaway": ""
+  },
+  "9acc70375c64": {
+   "headline": "Tesla'nın sürücü destek sistemine Almanya'da onay",
+   "summary": "Tesla üreticisinin elektrikli araçları artık Alman yollarında TAD sürüş asistanı sistemiyle de boy gösterebilecek. Bu sistem, otonom sürüşe giden yolun ön aşaması olarak kabul ediliyor. Alman otomobil üreticileri ise bu konuda bir adım daha ileride.",
+   "takeaway": ""
+  },
+  "c1e1b73d4523": {
+   "headline": "ABD: Yılbaşı hediyesini dron getirirse",
+   "summary": "ABD'de büyük perendeciler dron ile teslimat hizmetlerini yaygınlaştırıyor. Yaklaşık 20 büyükşehir bölgesinde şimdiden havadan sipariş vermek mümkün. Ancak Dallas çevresindeki bazı mahalle sakinleri gürültü kirliliğinden şikayetçi. Sandra Ratzow'un haberi.",
+   "takeaway": ""
+  },
+  "d60c992ff49b": {
+   "headline": "Otomasyon teknolojisi: Neden İtalya'daki robotlara ihtiyacımız var",
+   "summary": "Pisa'da Alman lokasyonlarıyla ağ bağlantısı içinde araştırma ve üretim yapıyorlar. İtalya, Avrupa'nın en büyük ikinci robot pazarı. Ancak ABD ve Çin'deki güçlü rekabet endişe yaratıyor.",
+   "takeaway": ""
+  },
+  "b89043ae02d7": {
+   "headline": "Gömlek üreticisi Olymp: \"Satış planımız yok\"",
+   "summary": "Mark Bezner, gömlek üreticisi Olymp'un yönetimini oğlu Louis'ye devretmeden önce Eterna markasına yeni bir soluk getirmek istiyor. Tabii bir de ABD için yapılan planlar var.",
+   "takeaway": ""
+  },
+  "a5ab739d8586": {
+   "headline": "Bağışlar: Vermenin sanatı",
+   "summary": "Bağış yapmak sadece başkalarına iyilik yapmakla kalmaz, aynı zamanda insana kendi iyiliğini de sağlar. Cömertlik ile ekonomik hesaplamanın neden birbirinin zıddı olmadığını gösteriyor.",
+   "takeaway": ""
+  },
+  "af14f93dacbc": {
+   "headline": "İş dünyası özeti: Signal Iduna, tatil döneminde siber saldırı korkusuyla müşteri portallarını kapatıyor",
+   "summary": "Nvidia CEO'su Huang halefini planlıyor ve geçiş ekibi kuruyor +++ S&P, Nvidia'nın kredi notunu düşürdü +++ Teslalar Almanya'da sürüş asistanı sistemini kullanabilecek +++ Şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "c83a74c9d7e0": {
+   "headline": "Verne: Berlin'de ilkbahardan itibaren otonom test sürüşleri planlanıyor",
+   "summary": "Dünyanın diğer bölgelerinde sürücüsüz taksiler çoktandır var. Şimdi Alman başkentinde de bazı şeyler hareketleniyor. Ancak önce bir test aşaması gelecek.",
+   "takeaway": ""
+  },
+  "7a09a8e1ee58": {
+   "headline": "İkinci denemede: Ortaklar lüks otel Adlon'un satışı için onay verdi",
+   "summary": "Adlon ortaklarının çoğunluğu satışa onay verdi; daha önceki bir girişim başarısızlıkla sonuçlanmıştı. Yeni yılda alıcı arayışları başlayacak.",
+   "takeaway": ""
+  },
+  "994504b36111": {
+   "headline": "Dünya Ekonomik Forumu'nda yeni çekişmeler: Kurucu Klaus Schwab'ın yönetime izinsiz müdahale ettiği iddia ediliyor",
+   "summary": "«Wall Street Journal» gazetesi Schwab hakkında yeni suçlamalar yayınladı. Bunlar, forumdaki tarafların birbirine karşı ne kadar düşmanca tutum sergilemeye devam ettiğini gösteriyor.",
+   "takeaway": ""
+  },
+  "6e9ca0585f37": {
+   "headline": "EKONOMİ HABERLERİ - DKSH, Maurice Lacroix saat markasını Türkiye'ye satıyor +++ Florence Schnydrig Moser ZKB'den ayrılıyor",
+   "summary": "Ekonomi dünyasından en son haberler.",
+   "takeaway": ""
+  },
+  "fff625c6ea32": {
+   "headline": "EN SON GELİŞMELER - Nvidia skandalı: Çip üreticisi, Huang yönetiminde halen atanmış bir haleften kaçınıyor",
+   "summary": "Nvidia CEO'su Jensen Huang'ın Çinli olduğu iddia edilen bir casusla ilişkisi olduğu ortaya çıkmıştı. İstifasını sunmuş ancak daha sonra CEO olarak geri dönmüştü. Vakayla ilgili son gelişmeler.",
+   "takeaway": ""
+  },
+  "e351f56198df": {
+   "headline": "Lüks grup, İsviçreli saat firmasını Türkiye'ye sattı",
+   "summary": "Köklü bir İsviçreli saat markası Türk ellerine geçiyor: Maurice Lacroix, 17 milyon Frank karşılığında el değiştirdi. Zürih merkezli ticaret grubu DKSH, on bir yıl boyunca alıcı aramıştı. Bu anlaşma Jura'daki 60 çalışan için ne anlama geliyor?",
+   "takeaway": ""
+  },
+  "2c4bf105ee76": {
+   "headline": "Aşka doymayan yapay zeka programları çalışmak yerine düğün yapıyor",
+   "summary": "ChatGPT'yi geliştiren OpenAI'da dahili bir test projesi kontrolden çıktı. Aslında birkaç bilgisayar programının çiplerin geliştirilmesine yardımcı olması gerekiyordu. Ancak yapay zekanın çok farklı planları vardı.",
+   "takeaway": ""
+  },
+  "56e314f0d506": {
+   "headline": "Bir teğmenin ölümü Japonya'nın savunma bakanını zor duruma sokuyor",
+   "summary": "Shinjiro Koizumi kamuoyunu geç ve parçalı bir şekilde bilgilendirdi. Bu durum, gelecekteki başbakan olarak görülen siyasetçinin kariyerine zarar verebilir.",
+   "takeaway": ""
+  },
+  "ffc66a37ceb7": {
+   "headline": "Belgrad'da patlama: Patlayıcı fabrikasındaki Rus sabotajı şüpheleri güçleniyor",
+   "summary": "Baric'teki felaketin ardından yürütülen soruşturmalara paralel olarak istihbarat kaynakları bir Rus izinden bahsediyor. Öğrenci hareketi aynı zamanda güç boşluğunu doldurmak istiyor. Başbakanlık için bir aday belirlediler.",
+   "takeaway": ""
+  },
+  "7f61ecc06da7": {
+   "headline": "Afganistan: Pakistan'ın hava saldırısında çok sayıda kişi öldü",
+   "summary": "Aralık başında Pakistan'da bir madencilik projesine yönelik şiddetli bir terör saldırısı gerçekleşmişti. Şimdi İslamabad, Afganistan'ı havadan vuruyor.",
+   "takeaway": ""
+  },
+  "9c29a155d49d": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Rusya ateşkes öncesi Ukrayna şehirlerine saldırıyor – en az on iki ölü",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
+   "takeaway": ""
+  },
+  "0f13e8b2467a": {
+   "headline": "Almanya'da Noel Arifesi süper ayı ne zaman görülebilir?",
+   "summary": "Noel Arifesi'nde Almanya üzerinde bir süper ay doğacak. Yılın en büyük dolunayını ne zaman görebileceğiniz, havanın nerede yardımcı olabileceği ve neden beklediğiniz kadar devasa görünmeyebileceği burada.",
+   "takeaway": ""
+  },
+  "82dc504a9d1e": {
+   "headline": "AÇIKLANDI: Uzmanlara göre Almanya'da kiralar ve konut fiyatları nasıl gelişecek",
+   "summary": "Araştırmacılara göre Almanya'da kiralar ve emlak fiyatları önümüzdeki yıllarda artmaya devam edecek - ancak ılımlı bir hızda. Bununla birlikte, konut kıtlığı ve uygun fiyatlı seçeneklerin eksikliği büyük bir sorun olmaya devam ediyor.",
+   "takeaway": ""
+  },
+  "03155ca8f31e": {
+   "headline": "Almanya'da Ocak ayından itibaren neden hâlâ telefonla hastalık raporu alabilirsiniz?",
+   "summary": "Şiddetli bir soğuk algınlığıyla muayenehaneye gitmekten çekiniyor musunuz? Almanya'nın telefonla hastalık raporu yasağının 1 Ocak'ta başlaması gerekiyordu, ancak hükümet sessizliğe büründü. Şimdilik aile hekiminizi aramak hala yeterli olmalı.",
+   "takeaway": ""
+  },
+  "2588147d708c": {
+   "headline": "Bugün Almanya'da: Çarşamba gününün en son haberlerinden bir özet",
+   "summary": "Münih Havalimanı'nda 'mahsur kalan' Suriyeli anne ve kız, Alman insansız hava aracı parçaları üreten firmaya yönelik iddia edilen kundaklama planıyla ilgili iki kişi tutuklandı, yardım kuruluşları Almanya'daki yüksek bağış seviyesini memnuniyetle karşıladı ve 23 Aralık Çarşamba gününe dair daha fazla haber.",
+   "takeaway": ""
+  },
+  "807fe9c8a53b": {
+   "headline": "Noel Baba bu Noel'de İsviçre'deki tüm hediyeleri dağıtmak için ne kadar hızlı seyahat etmek zorunda kalırdı?",
+   "summary": "İsviçre küçük bir ülkedir, ancak yaklaşık bir milyon küçük çocuğa hediye ulaştırmak ren geyiklerinin süpersonik hızlarda uçmasını gerektirebilir.",
+   "takeaway": ""
+  },
+  "f83df4d992b9": {
+   "headline": "Zürih'te 2027 yılında hangi değişiklikleri bekleyebilirsiniz?",
+   "summary": "Asgari ücretin getirilmesinden genişletilmiş toplu taşıma ağlarına kadar, İsviçre'nin en büyük şehrinde 2027 yılında gerçekleşecek değişiklikler burada.",
+   "takeaway": ""
+  },
+  "094162ede77a": {
+   "headline": "İsviçre'deki yangın felaketi savcıları 'hızlı' hareket etme sözü verdi",
+   "summary": "İsviçre'de ölümcül bir Yılbaşı yangını felaketini soruşturan müfettişler, yasal sürecin yıllarca sürebileceği yönündeki endişelerin ardından Salı günü \"hızlı\" bir şekilde ilerleyeceklerinde ısrar ettiler.",
+   "takeaway": ""
+  },
+  "0fec09846ec9": {
+   "headline": "Bugün İsviçre'de: Çarşamba gününün en son haberlerinden bir özet",
+   "summary": "Yasa koyucular gıda etiketlerindeki \"tavsiye edilen tüketim tarihi\" ifadesini gözden geçirmek istiyor; yabancı öğrenciler İsviçre üniversiteleri için birer 'değer' ve bu Çarşamba günkü özetimizdeki diğer haberler.",
+   "takeaway": ""
+  },
+  "2225892151cc": {
+   "headline": "İsviçre'de aşırı hava koşulları: 2026'da İsviçre tarihin en kurak dönemini yaşadı - Peki diğer hava rekorları ne durumda?",
+   "summary": "İsviçre hava kaprislerinin ülkesidir. Bu durum sadece kuraklık açısından yeni standartlar belirleyen 2026 yılı için geçerli değil. En uç ölçüm değerlerine genel bir bakış.",
+   "takeaway": ""
+  },
+  "4336e229c4dd": {
+   "headline": "İsviçre'de Clint Eastwood: Hollywood'un en sert adamı Zürih'in eski şehrini altüst ettiğinde",
+   "summary": "1974 yılında Clint Eastwood, Zürih ve Eiger'i bir Hollywood setine dönüştürdü. Tarihi fotoğraflar, dün hayatını kaybeden yıldızın kendisinin de oldukça büyük riskler aldığı muhteşem bir çekimi gözler önüne seriyor.",
+   "takeaway": ""
+  },
+  "a1bb177762bd": {
+   "headline": "Hayatını kaybeden Hollywood devi: Clint Eastwood'un yönettiği ve oynadığı en iyi beş film",
+   "summary": "İster bir silahşor ister ödüllü bir yönetmen olarak: Clint Eastwood onlarca yıl boyunca Hollywood'un farklı dönemlerine damgasını vurdu. İşte onun en iyi filmleri.",
+   "takeaway": ""
+  },
+  "bdbec79b5ca4": {
+   "headline": "Nik Gugger'in çılgın yılı: Üç kalp ameliyatı ve kısa süre sonra Hintli başbakanla aynı masada",
+   "summary": "Winterthurlu EVP Ulusal Konsey Üyesi 2026 yılında başkalarının bütün bir ömürde yaşadığı kadar şey yaşadı. Enerjisini nereden alıyor?",
+   "takeaway": ""
+  },
+  "f9f60802e7b7": {
+   "headline": "Çiftlik evi olaydan bir gün sonra böyle görünüyor",
+   "summary": "Oberhünigen BE'deki bir çiftlikte meydana gelen patlamadan bir gün sonra felaketin tüm boyutu ortaya çıkıyor: Alt daire tamamen yıkılmış durumda. Patlamanın ne nedeniyle gerçekleştiği ise hala belirsizliğini koruyor.",
+   "takeaway": ""
+  },
+  "49824b94691c": {
+   "headline": "Guy Parmelin ile «spontane» fotoğraf çekiminin arkasındakiler",
+   "summary": "Federal Konsey Başkanı Guy Parmelin, Bern sokaklarında içerik üreticisi ve fotoğrafçı David Kurmann'a poz veriyor. Ancak viral videoda göründüğü kadar spontane değildi bu karşılaşma.",
+   "takeaway": ""
+  },
+  "98c4152f4e28": {
+   "headline": "«Kahrolsun protein shakes»: Patron kruvasan getiriyor – kimse almıyor",
+   "summary": "Gazmend Ismaili çalışanlarına kruvasan getirdiğinde kimse elini sürmedi. Buna karşın protein shake istediler. «Herkes fitness çılgınlığı içinde» diyor ve daha sağlıklı beslenme trendini sadece kötü bulmuyor.",
+   "takeaway": ""
+  },
+  "c4b9fa7b9015": {
+   "headline": "Uçuş sırasında pilot hastalandı – Swiss uçağı Bakü'ye inmek zorunda kaldı",
+   "summary": "Delhi'den Zürih'e uçan bir Swiss seferi, Çarşamba gününü Perşembe gününe bağlayan gece Azerbaycan'a tarifesiz iniş yapmak zorunda kaldı. Sebebi ise kokpit ekibinden birinin hastalanmasıydı.",
+   "takeaway": ""
+  },
+  "254d99123d28": {
+   "headline": "500 franga doktor raporu mu? Xhaka'nın doktoruna yönelik yeni suçlamalar",
+   "summary": "Bir kurye, «Kassensturz» programında, Xhaka vakasıyla da bağlantılı olduğu iddia edilen Luzernli aile hekimi hakkında ağır suçlamalarda bulundu. Doktor, nakit para karşılığında rapor verdiğini reddediyor.",
+   "takeaway": ""
+  },
+  "58fb3d34cd8c": {
+   "headline": "Muhteşem görüntüler: Sörf yıldızı dev dalgayla mücadele ediyor",
+   "summary": "Büyük dalga sörfçüsü Lucas «Chumbo» Chianca, Nazaré'de muhteşem görüntülere imza atıyor. Brezilyalı sörfçü, Portekiz kıyılarında mevcut dalga boyunda 20 metreyi aştığı tahmin edilen devasa bir dalgayı karşılıyor. «Diane» fırtınası hafta sonu aşırı koşullara neden olurken, Portekiz kıyıları için geçici olarak",
+   "takeaway": ""
+  },
+  "d8660440a196": {
+   "headline": "Musk'ın SpaceX roketinin test uçuşunda: Dev Starship roketinin her iki modülü de ilk kez yakalandı",
+   "summary": "Hem roket hem de itici güç modülü yeniden yakalandı. Teknoloji milyarderi Elon Musk, bunun tarihte ilk kez tüm bir yörünge roketinin geri getirilebildiği an olduğunu açıkladı.",
+   "takeaway": ""
+  },
+  "9ca14d5d10a7": {
+   "headline": "Starship için başarı: İki roket kademesi de ilk kez güvenli bir şekilde yakalandı",
+   "summary": "Elon Musk Mars'ı kolonileştirmek istiyor. Starship şimdi yeniden bir test uçuşu gerçekleştirdi ve ilk kez hem roket hem de itici modül güvenli bir şekilde yakalandı.",
+   "takeaway": ""
+  },
+  "9be70a8b1159": {
+   "headline": "Beyaz bir yılbaşı?: Noelde nerede kar yağacak",
+   "summary": "Beyaz bir yılbaşı ihtimali artık neredeyse sıfıra yakın. Alplerde ise durum tamamen farklı: Bölgesel olarak çok fazla kar bekleniyor, çığ tehlikesi artıyor. Güncel tahminler ne söylüyor ve bu kış neden farklı?",
    "takeaway": ""
   }
  },
