@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:45:09Z",
+ "generatedAt": "2026-12-24T22:49:31Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -6337,11 +6337,6 @@
    "summary": "Çinli öğrenciler, genişletilmiş ve yayımlanmamış bir ABD vize kısıtlamasının kurbanı olduklarını, yüzlerce kişinin yanıt almak için aylardır beklediğini ve ne Washington ne de Pekin'in net bir yardım sunmadığını belirtiyor. The post Chinese students say expanded US visa restriction has left hundreds in limbo appeared first on The PIE News .",
    "takeaway": ""
   },
-  "24e68d276c93": {
-   "headline": "EKONOMİ HABERLERİ - Sam Altman'dan yapay zekayı denetlemek için yeni ABD kurumu çağrısı",
-   "summary": "Ekonomiden son haberler.",
-   "takeaway": ""
-  },
   "fec3b6351789": {
    "headline": "«Tabaklarımla ocakta yemek pişirebilirsiniz»",
    "summary": "Noel sezonunda Melanie Kohler için yoğun bir dönem yaşanıyor: Emaile mutfak eşyaları sıklıkla Noel ağacının altında hediye olarak yer alıyor. Kohler, Blick'e emailenin ne anlama geldiğini ve neden giderek daha popüler hale geldiğini anlatıyor.",
@@ -6627,11 +6622,6 @@
    "summary": "Her yıl olduğu gibi krallıklar, prensimsi hanedanlar ve (eski) başkanlar geleneksel Noel kartlarını gönderiyor. Hepsi aynı özeni göstermiyor.",
    "takeaway": ""
   },
-  "90d90a5872ad": {
-   "headline": "Chanton Spengler Kupası için Davos'u güçlendiriyor +++ Güçlü George Wizards'ın galibiyetine yetmedi",
-   "summary": "Switzerland'daki yaşamda watson Schweiz'dan son mühendislik güncellemesi.",
-   "takeaway": ""
-  },
   "a604e6dae385": {
    "headline": "«Oturup ölümün gelmesini bekledim»",
    "summary": "Le Constellation barındaki yangın felaketinin yıl dönümüne kısa bir süre kala kurtulanlar ve yakınları o dakikaları nasıl yaşadıklarını ve bugünkü günlük hayatlarının nasıl olduğunu anlatıyor.",
@@ -6676,30 +6666,140 @@
    "headline": "Kalmaya Geldi: Ne Kadar İstersek İsteyelim Covid Gitmedi",
    "summary": "\"Covid'e mi yakalandın? Hala var mı öyle bir şey?\" Pandemi dönemindeki gibi olmasa da, koronavirüs artık grip gibi kış mevsiminin bir parçası haline geldi. Ve enfekte etmeye, hatta öldürmeye devam edecek. Onu görmezden gelmemeliyiz.",
    "takeaway": ""
+  },
+  "d43eab867b92": {
+   "headline": "„NIne To Five“ Köşesi: Daha yüksek, daha hızlı, daha parlak",
+   "summary": "Noel temalı şakalar yalnızca çocukları sevindirmekle kalmaz, yetişkinler arasında da oldukça popülerdir. Ancak özellikle bu şakalarda süperlatifler istendiğinde, bazen bunları farklı şekilde yorumlamak gerekir.",
+   "takeaway": ""
+  },
+  "fe66f6ef09d5": {
+   "headline": "Trende Noel: Trende Noel nasıl kutlanır?",
+   "summary": "ICE treni açık arazide saatlerce mahsur mu kaldı yoksa Noel arifesini trende geçirmenize neden olacak kadar çok gecikti mi? Bu ipuçları sayesinde yine de harika bir kutlama geçirebilirsiniz.",
+   "takeaway": ""
+  },
+  "536b7e36fad7": {
+   "headline": "Ekonomist Schnitzer: Alman Ekonomi Konseyi Başkanı'ndan daha sert bakım sigortası reformu çağrısı: «Ev satmak makul bir beklentidir»",
+   "summary": "Münihli ekonomist Monika Schnitzer, bakım sigortasının «mirası koruma programı olmadığını» söylüyor. Tavsiyesi ise şu: Yaşlılıkta evini korumak isteyen biri ek sigorta yaptırabilir.",
+   "takeaway": ""
+  },
+  "539580a743ad": {
+   "headline": "EKONOMİ HABERLERİ - Mahkeme, Hollanda'da Meta gözlüklerini yasakladı",
+   "summary": "Ekonomi dünyasından en son haberler.",
+   "takeaway": ""
+  },
+  "42f587c079dc": {
+   "headline": "Dünyanın en zengin on ailesi",
+   "summary": "Kısa süre önce İsviçre'nin en zenginleri belirlendi, şimdi de sıra küresel sıralamada. En varlıklı aileler 2,6 trilyon dolardan fazla servetin üzerinde oturuyor; bu rakam İsviçre'nin ekonomik performansının iki katından fazla. İsviçre bağlantılı bazı aileler de üst sıralarda yer alıyor. Yarışı kim kazanıyor?",
+   "takeaway": ""
+  },
+  "74f7fd4f0aca": {
+   "headline": "Ostermundigen BE, 2027'de çöp ücretlerini artırıyor – yüzde 50 oranında!",
+   "summary": "Yeni yıldan itibaren Ostermundigen BE'de çöp ve çöp torbası ücretleri belirgin şekilde artıyor. Mağazalarda torbalar tükeniyor. Belediye, Blick'e bu kararın gerekçelerini anlatıyor.",
+   "takeaway": ""
+  },
+  "98d5896e8c89": {
+   "headline": "«İnsanlar herhangi bir pahalı tablodan daha önemlidir»",
+   "summary": "Robert Landau, İsviçre'nin en az dikkat çeken milyarderlerinden biridir. Eski kürk tüccarı olan servetini Picasso ve Giacometti'nin başyapıtlarıyla yaptı. Bugün sanat dünyasının önde gelen isimlerinden biri. Ancak her şey başarısızlıkla sonuçlanan bir anlaşmayla başladı.",
+   "takeaway": ""
+  },
+  "2145c61a73e1": {
+   "headline": "Ebeveynlerin internette çocuklarının fotoğraflarını paylaşmaya hakkı var mı?",
+   "summary": "Eskiden aile fotoğrafları albümlerde saklanırdı. Bugün ise ebeveynler bunları sosyal medyada paylaşıyor. Ancak suçlular bunu utanç verici bir şekilde kötüye kullanıyor. Bu yüzden uzmanlar artık uyarıda bulunuyor. Bu haklı bir ihtiyat mı yoksa fail ile mağdurun yer değiştirmesi mi?",
+   "takeaway": ""
+  },
+  "7e4d86302a85": {
+   "headline": "Peter Spuhler, Zürihli krizdeki makine üreticisi Klingelnberg'e ortak oluyor",
+   "summary": "Zürihli makine üreticisi Klingelnberg yıllardır derin bir krizin içinde. Şimdi iki tanınmış SVP'li siyasetçi Zürihli makine üreticisine ortak olma adımı atıyor. Diğer yatırımcılarla birlikte büyük planları var.",
+   "takeaway": ""
+  },
+  "b914d5d55c7f": {
+   "headline": "2027'de kaçırmamanız gereken bu önemli finansal tarihler",
+   "summary": "Vergi beyannamesi, 3a Sütunu, sağlık sigortası, ipotek: Her alanda zaman farklı işliyor. Bunun için fazladan para harcamak istemiyorsanız, süreklere uysanız iyi olur.",
+   "takeaway": ""
+  },
+  "b4f616f1d2ff": {
+   "headline": "Fransa'da alışveriş: Galeries Lafayette'in doğru yaptığı şeyler",
+   "summary": "Büyük mağazalar çevrimiçi ticaretle mücadele ediyor. Fransa'da Galeries Lafayette veya Le Bon Marché gençleri bile cezbediyor. Bunu nasıl başarıyorlar? Paris'te bir Noel alışverişi gezisi.",
+   "takeaway": ""
+  },
+  "a1d5b994a225": {
+   "headline": "Zürih'te Advent dönemi: Merkez Trendeki manevi rehberlik: «Yalnızlık Noel'de daha çok hissediliyor»",
+   "summary": "Zürih Merkez Tren İstasyonu'ndaki istasyon kilisesi, sessiz bir an veya bir sohbet için tüm dinlere açık. Manevi rehber Jürgen Rotne, Noel öncesinde zor durumda olan insanların sayısının arttığını söylüyor.",
+   "takeaway": ""
+  },
+  "c60146e1b0a8": {
+   "headline": "Eksik reformlar: Ukrayna'nın para sıkıntısı",
+   "summary": "Ukrayna'da birçok insan kayıt dışı çalışıyor, devasa bir yolsuzluk ve vergi kaçakçılığı var. Ülke bununla mücadele etmekte zorlanıyor ve Avrupalı dayanışması zayıflıyor.",
+   "takeaway": ""
+  },
+  "0b41643c1fd0": {
+   "headline": "Yazar çizgiyi çekti: «Yetti artık»: Caroline Wahl, Chat-GPT'yi siliyor",
+   "summary": "Çok satan yazar yapay zekayı günlük sorular için kullanıyordu ancak yapay zekanın ailesinin hayatındaki varlığından giderek rahatsız oluyor. Ayrılık kararında nihayetinde tek bir kelime etkili oluyor.",
+   "takeaway": ""
+  },
+  "610141f59581": {
+   "headline": "Contini, FC Aarau'nun yeni teknik direktörü oldu ++ Tiger Woods, PGA Tour'da oynamaya hak kazandı",
+   "summary": "Watson İsviçre'den İsviçre'de Yaşam kategorisinde güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "a8654c2b505a": {
+   "headline": "Kalp krizi riski bugün en yüksek seviyede – İşte uyarı işaretleri",
+   "summary": "Noel pek çok kişi için yılın en güzel günü olarak kabul edilir, ancak bazen tam da Noel arifesinde mesele hayatta kalma mücadelesine dönüşebilir. Yılın başka hiçbir gününde bu kadar çok insan kalp krizi geçirmiyor.",
+   "takeaway": ""
+  },
+  "27190150bf99": {
+   "headline": "29 yaşındaki Liz yönetici: \"İlk iş olarak çıplak takvimleri attım\"",
+   "summary": "29 yaşındaki Liz ve 27 yaşındaki Kim inşaat sektöründe yönetici pozisyonlarında çalışıyor. Sadece tarihleri, maliyetleri ve projeleri tartışmak yerine, sürekli olarak cinsiyetçi yorumlara ve sınır ihlallerine karşı kendilerini savunmak zorunda kalıyorlar.",
+   "takeaway": ""
+  },
+  "a1c03f49daad": {
+   "headline": "Erkekler orgazmsız geçen günleri sayıyor – Bu akıntı kapılmasanız iyi olur",
+   "summary": "Daha fazla kas, daha fazla enerji ve daha güçlü çekicilik: Erkekler boşalmadan kaçınarak bunları vadettiklerini düşünüyor. İsviçreli uzmanlar, bu trendin neden psikolojik olarak zorlayıcı olabileceğini açıklıyor.",
+   "takeaway": ""
+  },
+  "92160b18f187": {
+   "headline": "Hindi, mozaik aile, 19 torun: Ünlülerde Noel",
+   "summary": "Bazı ailelerde Noel'de misafirlerini ağırlamak için küçük bir masa yeterli olurken, diğerlerinde yemek odası oldukça kalabalıklaşabiliyor.",
+   "takeaway": ""
+  },
+  "9ffe9247d3d8": {
+   "headline": "Önce sıcak hava dalgası – şimdi Avustralya'da kar yağıyor",
+   "summary": "Bir sıcak hava dalgasından sadece birkaç gün sonra Snowy Dağları'nda yaklaşık bir saat boyunca yoğun bir şekilde kar yağdı. Sidney'den gelen tatirciler için bu, Avustralya yazının ortasında nadir görülen bir manzaraydı.",
+   "takeaway": ""
+  },
+  "d6ca087288ea": {
+   "headline": "Tüm grip varyantlarına karşı etkili mi?: Yapay zeka destekli aşılar bir sonraki pandeminin önüne geçmeyi hedefliyor",
+   "summary": "Grip aşıları genellikle sadece orta düzeyde koruma sağlar çünkü virüsler mutasyona uğrar. Yapay zeka yardımıyla tasarlanan bir aşı, hayvan deneylerinde birçok varyanta karşı etkili oluyor.",
+   "takeaway": ""
+  },
+  "69eff7880059": {
+   "headline": "En İyilerin Hayatta Kalması: Atalarımız sevgi sayesinde hayatta kaldı",
+   "summary": "İnsan bencil ve yırtıcı bir hayvan olarak kabul edilir. Araştırmalar bunun bir yanılgı olduğunu söylüyor: Türümüzü kurtaran acımasızlık değil, şefkattir.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-23T22:53:06Z",
+  "generatedAt": "2026-12-24T22:49:20Z",
   "items": {
-   "73aaf8f9ddf0": {
-    "headline": "Konut mülkleri hafifçe ucuzluyor",
-    "why": "Almanya'da konut mülkiyeti fiyatları üçüncü çeyrekte hafif bir düşüş gösterdi; kırsal bölgelere kıyasla büyük metropol bölgelerinde daha büyük fiyat düşüşleri yaşandı. Bu durum, Alman üniversite şehirlerine taşınırken öğrenci konaklama maliyetlerini ve bütçelendirmeyi doğrudan etkilemektedir.",
-    "action": "Hedef üniversite şehriniz için yaşam gideri hesaplamalarınızı ayarlamak üzere bölgesel öğrenci konut piyasalarını ve ortalama kira değişimlerini erkenden araştırın."
+   "41eb55550f8a": {
+    "headline": "Kazakistan’ın bölgesel etkiye sahip TNE stratejisi",
+    "why": "Kazakistan, uluslararası eğitime erişimi genişletmek için bölgesel üniversite ortaklıklarını genişletiyor; bu durum, öğrenci hareketliliği seçeneklerini etkileyen ulusa aşırı yüksek öğretim modellerindeki daha geniş küresel değişimleri yansıtıyor.",
+    "action": "Bu gelişen bölgesel ulusa aşırı eğitim ortaklıklarının, hedeflediğiniz Alman ve İsviçre programları için tanınan alternatif kredi yolları sunup sunmadığını araştırın."
    },
-   "50099e39ded3": {
-    "headline": "Kimya sektöründe iş iklimi hafifçe iyileşiyor",
-    "why": "Alman kimya endüstrisindeki iş iklimi endeksi, mevcut iş değerlendirmelerinin iyileşmesinin etkisiyle hafif bir artış gösterdi. Bu durum, Alman sanayi sektörlerindeki gelecekteki kariyer fırsatları açısından ilgili mikroekonomik değişimleri yansıtmaktadır.",
-    "action": "Olası stajlar veya mezuniyet sonrası işe alımlar için önde gelen Alman kimya ve sanayi firmalarının mevcut mali sağlığını ve işveren çekiciliğini inceleyin."
+   "ad1b297ba7cd": {
+    "headline": "University of Delaware Rektör Yardımcısı yaşam boyu başarı ödülü kazandı",
+    "why": "Uluslararası eğitim araştırmalarındaki kilit figürlerin takdir edilmesi, üniversite katılımını ve öğrenci destek çerçevelerini şekillendiren devam eden kurumsal çabaları ve küresel standartları öne çıkarıyor.",
+    "action": "Yurtdışındaki potansiyel ortak veya değişim üniversitelerini değerlendirirken kurumsal küresel katılım sıralamalarını ve destek hizmetlerini inceleyin."
    },
-   "ca1ccf0d2db0": {
-    "headline": "DAX hissedarları rekor temettü umudu taşıyabilir",
-    "why": "DAX'ta işlem gören şirketlerin toplamda yaklaşık 58,4 milyar euro tutarında rekor temettü dağıtması öngörülüyor. Bu durum, kurumsal finans çalışmalarına uygun olarak büyük Alman şirketlerinin devam eden sermaye gücünü ve finansal piyasa dinamiklerini göstermektedir.",
-    "action": "Avrupa sermaye piyasalarına yönelik pratik anlayışınızı derinleştirmek için Allianz gibi büyük Alman temettü ödeyen şirketler hakkındaki kurumsal finans vaka çalışmalarını inceleyin."
+   "376bb533f391": {
+    "headline": "Mumbai, Chennai ve ötesi? UWA'nın Hindistan hamlesi",
+    "why": "Üniversiteler, öğrenci talebine ve yerel işveren ihtiyaçlarına göre uyarlanmış yerelleştirilmiş uluslararası kampüsleri giderek daha fazla kurarak küresel öğrenci alımı trendlerini etkiliyor.",
+    "action": "Uluslararası şube kampüslerinin ve sınır ötesi hareketlilik seçeneklerinin seçtiğiniz eğitim alanındaki rekabeti ve yerleştirme fırsatlarını nasıl etkilediğini takip edin."
    },
-   "3b15aca3d36f": {
-    "headline": "Şebeke ücretleri: Federal Şebeke Ajansı elektrik üreticilerini 2029'dan itibaren şebeke maliyetlerine ortak ediyor",
-    "why": "Federal Şebeke Ajansı, elektrik üreticilerinin ve pil depolama operatörlerinin 2029'dan itibaren şebeke maliyetlerine katkıda bulunması gerektiğini duyurarak Alman enerji sektörünün düzenleyici ve ekonomik çerçevesini değiştirdi.",
-    "action": "Enerji ekonomisi dersleri için bilgi tabanınızı güçlendirmek amacıyla Alman enerji piyasası düzenlemeleri ve altyapı fiyatlandırma modelleri hakkında bilgi edinin."
+   "048186833d0b": {
+    "headline": "Brunel ve Exeter, Hindistan'daki ilk kampüsleri için Gurugram'ı seçti",
+    "why": "İngiltere üniversitelerinin New Delhi yakınlarında yeni uluslararası kampüsler açma onayları alması, Batı yüksek öğretiminin Güney Asya'daki devam eden genişlemesini göstermektedir.",
+    "action": "Geleneksel Avrupa üniversitelerinin akademik tekliflerini ve mezun ağlarını küreselleştirmek için uydu kampüslerden nasıl yararlandığını takip edin."
    }
   }
  }
