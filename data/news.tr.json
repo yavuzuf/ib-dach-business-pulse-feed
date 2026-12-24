@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:53:24Z",
+ "generatedAt": "2026-12-24T05:58:19Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -3737,11 +3737,6 @@
    "summary": "Kırmızı-Yeşil-Kırmızı koalisyonu üniversiteler hakkında müzakere yürütüyor. Yeni disiplin hukuku şimdi bir anlaşmazlık noktası olarak ortaya çıkıyor. Bu hukuk, antisemitik şiddete bir tepki olarak henüz 2024 yılında yürürlüğe konulmuştu.",
    "takeaway": ""
   },
-  "ba30c546a560": {
-   "headline": "Almanya'da insanlar nerede en iyi İngilizce konuşuyor?",
-   "summary": "Almanya, İngilizce konusunda dünya genelinde dördüncü sırada yer aldı. Peki ülkenin hangi bölgeleri önderlik ediyor ve Berlin şehirler arasında neden bu kadar düşük puan alıyor?",
-   "takeaway": ""
-  },
   "5f7c4be5310a": {
    "headline": "Tartışmalı matematik dâhisi: Levent Alpöge yeni yapay zekâ kanıtını gizliyor ve meslektaşlarını öfkelendiriyor",
    "summary": "Anthropic bünyesindeki matematikçi neredeyse haftada bir kez bir başka büyük bilmecenin çözümünü sunuyor. Son zamanlarda konu, sayı teorisinin birkaç problemiydi. Ancak meslektaşları şimdi onu bilim dışı davranışla ve ihanetle suçluyor.",
@@ -6227,11 +6222,6 @@
    "summary": "Almanların en sevdiği Noel hamur işlerinden biri, alanının en iyilerinden biri olarak kabul edilen Fraunholz zencefilli kurabiye fırınından da çıkıyor. Ancak satış rakamları ciddi şekilde düştü.",
    "takeaway": ""
   },
-  "79044f882a4a": {
-   "headline": "EKONOMİ HABERLERİ - Yapay zeka çipleri için ihracat kontrolleri: Trump, Çin ile olası yeni bir ticaret savaşından endişe duyuyor",
-   "summary": "Ekonomi dünyasından en son haberler.",
-   "takeaway": ""
-  },
   "696b9861e05d": {
    "headline": "Peter Spuhler, krizdeki bir makine üreticisine ortak oluyor – SVP parti arkadaşı Thomas Matter ile birlikte",
    "summary": "Büyük sanayici ve banker, diğer yatırımcılarla birlikte Klingelnberg şirketini devralmak istiyor. Köklü şirket, Avrupa otomotiv endüstrisindeki kriz nedeniyle zarar görüyor.",
@@ -6305,6 +6295,151 @@
   "1a83118af5cd": {
    "headline": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students",
    "summary": "Court Upholds Maryland Tuition-Equity Policies for Undocumented Students Johanna Alonso Tue, 12/22/2026 - 02:00 PM Byline(s) Johanna Alonso",
+   "takeaway": ""
+  },
+  "d907be4c9ba6": {
+   "headline": "Kaz ciğeri yemek kültürüne rağmen: Kaz ciğerine karşı imzayı en çok Romandlar attı",
+   "summary": "Kaz ciğeri karşıtı girişim için toplanan imzaların yarısından fazlası Batı İsviçre'den geldi. Bunların bir kısmı satın alınmış durumda.",
+   "takeaway": ""
+  },
+  "f4eba6ba5b06": {
+   "headline": "Kayak okullarında değişim: «Ben Snowli'nin büyükbabasıyım»: Yüz binlerce çocuk kayak yapmayı onun maskotundan öğrendi",
+   "summary": "Mauro Terribilini, Snowli'yi 27 yıldan uzun süre önce icat etti. Şimdi bu ikon yeni bir tasarıma kavuşuyor. Dersler de tamamen yenileniyor: Çocukların bir sonraki seviyeye daha kolay ulaşması hedefleniyor.",
+   "takeaway": ""
+  },
+  "497f1f102b15": {
+   "headline": "Lateks maskeli konuktan rahatsız olan kadın – Restorandan yanıt",
+   "summary": "Bir ziyaretçi Google'daki bir değerlendirmede, Zürih'in Niederdorf semtindeki Suan Long restoranının lateks kıyafetlerle gelen iki konuğa hizmet vermesini eleştirdi. Restorana göre müdahale etmek için herhangi bir neden görülmedi.",
+   "takeaway": ""
+  },
+  "e0f9f5335e08": {
+   "headline": "Dağ keçileri, fondü, eğlence: Politikacılar bayram günlerini nasıl geçiriyor",
+   "summary": "Lego yerine Playmobil, üç kez satın alınmış bir kitap ve cılız bir çam ağacı: Beş parlamenter, Noel'den kısa süre önce «en kötü» hediyelerini ve en sevdikleri Noel geleneklerini paylaşıyor.",
+   "takeaway": ""
+  },
+  "6e7dbf513d20": {
+   "headline": "Filipinler'den bile müşteriler var: Panettone için kuyrukta bekliyorlar",
+   "summary": "Noel öncesinde St. Gallen'de müşteriler panettone almak için kuyruğa giriyor. Üretim tam kapasite çalışırken, panettone hayranları alışveriş yapmak için kimi zaman çok uzaklardan geliyor.",
+   "takeaway": ""
+  },
+  "85932b8f19a0": {
+   "headline": "St. Gallenli Lisa (26) ameliyat için 7600 euro ödedi – ve acı çekmeye devam ediyor",
+   "summary": "Yıllar boyunca Lisa'nın şikayetleri ciddiye alınmadı – zayıf olması da bunda etkenlerden biriydi. Bugün St. Gallenli kadın üç ameliyat geçirdi. Hastalığı hâlâ günlük yaşamını belirliyor.",
+   "takeaway": ""
+  },
+  "e016a756eb5b": {
+   "headline": "«Güzel bir hediye»: Nef'in bu yıl Noel Baba'ya ihtiyacı yok",
+   "summary": "Kariyerinin ikinci podyum derecesiyle Tanguy Nef kısa Noel tatiline uğurlanıyor. Loïc Meillard ise bu sırada daha az sevinç nedeni buluyor.",
+   "takeaway": ""
+  },
+  "f67aa7ba41cc": {
+   "headline": "Çinli öğrenciler, genişletilmiş ABD vize kısıtlamasının yüzlercesini belirsizlik içinde bıraktığını söylüyor",
+   "summary": "Çinli öğrenciler, genişletilmiş ve yayımlanmamış bir ABD vize kısıtlamasının kurbanı olduklarını, yüzlerce kişinin yanıt almak için aylardır beklediğini ve ne Washington ne de Pekin'in net bir yardım sunmadığını belirtiyor. The post Chinese students say expanded US visa restriction has left hundreds in limbo appeared first on The PIE News .",
+   "takeaway": ""
+  },
+  "24e68d276c93": {
+   "headline": "EKONOMİ HABERLERİ - Sam Altman'dan yapay zekayı denetlemek için yeni ABD kurumu çağrısı",
+   "summary": "Ekonomiden son haberler.",
+   "takeaway": ""
+  },
+  "fec3b6351789": {
+   "headline": "«Tabaklarımla ocakta yemek pişirebilirsiniz»",
+   "summary": "Noel sezonunda Melanie Kohler için yoğun bir dönem yaşanıyor: Emaile mutfak eşyaları sıklıkla Noel ağacının altında hediye olarak yer alıyor. Kohler, Blick'e emailenin ne anlama geldiğini ve neden giderek daha popüler hale geldiğini anlatıyor.",
+   "takeaway": ""
+  },
+  "eee54b73128e": {
+   "headline": "Graubündenli kadın emaile ile mutfağı değiştirmek istiyor",
+   "summary": "Pişirin, fırınlayın, saklayın ve hepsi aynı kapta. Graubündenli girişimci Melanie Kohler, çok fonksiyonlu emaile mutfak gereçleri markası YIV'i kurdu. Chur'daki mağazasında ürünlerinin günlük yaşamı nasıl kolaylaştırması ve gıda israfını nasıl azaltması gerektiğini gösteriyor.",
+   "takeaway": ""
+  },
+  "46654b97c416": {
+   "headline": "Yeni WEF Başkanı Christine Lagarde nasıl biri",
+   "summary": "Göreve atanacak WEF başkanı son derece iyi ilişki ağlarına sahip – şimdi organizasyonu yeniden sakin sulara ulaştırması gerekiyor.",
+   "takeaway": ""
+  },
+  "dc548dc2f8f4": {
+   "headline": "St. Gallen'in hayalet oteli için plan değişikliğinde büyük öfke",
+   "summary": "St. Gallen'deki Ekkehard Oteli 18 yıldır boş duruyor. Şimdi hayalet otelin nihayet yeniden hayata döndürülmesi planlanıyor. Ancak otel odalarının üçte ikisinin uzun süreli misafirlere ayrılacak olması nedeniyle SP ayağa kalkıyor. İnşaat sahibi ise kendini savunuyor.",
+   "takeaway": ""
+  },
+  "958a630f3456": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Üç ateşkesin birincisi yürürlüğe girdi +++ Hava saldırısı Kiev'de Kızılhaç'ı vurdu",
+   "summary": "Rusya yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
+   "takeaway": ""
+  },
+  "97b63218dd2d": {
+   "headline": "Berlin'in tarihi Hotel Adlon'u satışa çıkarılıyor",
+   "summary": "Yatırımcıların büyük çoğunluğunun bu hamleyi desteklemesinin ardından Almanya'nın en ünlü lüks otellerinden biri olan Berlin'in simgesi Hotel Adlon'un satışa çıkarılacağı sahipleri tarafından çarşamba günü açıklandı.",
+   "takeaway": ""
+  },
+  "dd0dbc81d175": {
+   "headline": "Ocak 2027'de Almanya'da değişen her şey",
+   "summary": "2027'nin ilk ayında bir dizi değişiklik yürürlüğe giriyor. Tatillerden artan maliyetlere ve asgari ücretteki artışa kadar, Ocak ayında Almanya'da yaşam hakkında bilmeniz gerekenler burada.",
+   "takeaway": ""
+  },
+  "253a2e1a78eb": {
+   "headline": "Brignone veda yarışına burada çıkıyor +++ Kyshawn George NBA'de yine parladı",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "fc5c8a70b000": {
+   "headline": "Forvet oyuncusu Beyer, FC Vaduz'a geri dönüyor +++ Thorsten Fink, KSC'yi devralıyor",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "49e4a17b07b9": {
+   "headline": "Telepati mi tesadüf mü? Hughes kardeşler aynı anda gol atıyor!",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "b837936502b3": {
+   "headline": "Burada kayakla vadiye inebilirsiniz – ve burada inemezsiniz",
+   "summary": "Kış turizmi merkezlerinde kritik aşama başlıyor. Ancak birçok kayak bölgesinde en aşağıya kadar inmek için kar eksik. Blick, kayak ve snowboard ile nereye kadar vadide inebileceğinizi ve nerede teleferikle gitmeniz gerektiğini derledi.",
+   "takeaway": ""
+  },
+  "af9a350cf509": {
+   "headline": "Noel'de hasta olmak – tatil günlerini telafi edebilir miyim?",
+   "summary": "Noel ağacı yerine hasta yatağı: Grip ve Kovid dalgası tam da bayram döneminde İsviçre'yi vuruyor. Noel'de hasta olanlar tatil günlerini telafi edemez, ancak izin günlerinde durum farklıdır.",
+   "takeaway": ""
+  },
+  "7b8f2618898e": {
+   "headline": "BM Genel Kurulu, Catherine Pollard'ı geçici genel sekreter olarak onayladı",
+   "summary": "BM Güvenlik Konseyi'ndeki ülkeler aylarca yeni bir genel sekreter üzerinde anlaşmaya çalıştı. Sonuç yalnızca geçici bir çözüm oldu.",
+   "takeaway": ""
+  },
+  "05b4a8807f3b": {
+   "headline": "Artık utanç duvarı yok: Alman Liberaller AfD ile yeni bir yaklaşım için oy kullandı",
+   "summary": "AfD ile nasıl başa çıkılacağına dair parti içi güç mücadelesini parti lideri Wolfgang Kubicki kazandı. FDP gelecekte sadece içerik bazında oylama yapmayı amaçlıyor. Böylece sağcı çoğunluklar için yolun önünü açmış oluyor.",
+   "takeaway": ""
+  },
+  "33b019329f27": {
+   "headline": "Finlandiya Hava Kuvvetleri bilinmeyen bir uçan nesneyi vurdu",
+   "summary": "Finlandiya, sınır bölgesinde muhtemelen insansız bir nesneyi savaş uçaklarıyla takip ederek vurdu. Nereden geldiği ise belirsiz.",
+   "takeaway": ""
+  },
+  "084cf14339d8": {
+   "headline": "Son dakika paniği: Avrupalı şirketler ithalat yasağı yürürlüğe girmeden önce Rus sıvılaştırılmış doğal gazını stokluyor",
+   "summary": "Rusya, kasım ayında LNG satışından 2022'den bu yana en yüksek gelirini elde etti. Ocak ayından itibaren en azından AB yönündeki sevkiyatlar sona eriyor. Ancak boru hattı gazı şimdilik akmaya devam edecek.",
+   "takeaway": ""
+  },
+  "f8ac8cdeaec2": {
+   "headline": "Görme engelli bir banliyö yolcusunun portresi: «Hepimiz görülmek istiyoruz»: Kör olduğu için insanlar ona en mahrem sırlarını anlatıyor",
+   "summary": "Gençliğinde Steven Mack, dağlarda ve tırmanış ipinde korkusuz bir maceraperestti. 20 yıl önce geçirdiği bir kaza sonucunda görme yetisini kaybetti ve bugün bambaşka aşırılıklar yaşıyor.",
+   "takeaway": ""
+  },
+  "450d4c8586b1": {
+   "headline": "Club Warehouse: İsviçre'nin en büyük parti tapınağı ikinci turuna giriyor",
+   "summary": "Hafta sonu kapanan Zürih'teki Warehouse kulübü, şubat ayında bir kez daha kapılarını açacak ve Paskalya'ya kadar faaliyette kalacak. Ardından kesin olarak kapanacak.",
+   "takeaway": ""
+  },
+  "a057eaee7504": {
+   "headline": "«Burada Noel bir rüya»: Alman kadın İsviçre'ye hayran kaldı",
+   "summary": "Christine, LinkedIn'de İsviçre'nin Noel öncesi dönemde kendi vatanından neleri daha iyi yaptığını anlatıyor. Aslen Almanyalı olan Weleda CEO'su Tina Müller de ona katılıyor.",
+   "takeaway": ""
+  },
+  "bcbebbf14c73": {
+   "headline": "En büyük hediye yıldızlardan geldi: Hayatımız neden tuhaf bir tesadüfe bağlı?",
+   "summary": "Doğanın ufacık bir kaprisi olmasaydı ne siz olurdunuz, ne yılbaşı kazınız ne de bu metin. Araştırmacılar, evrenin neden bizim için bu kadar şüpheli bir şekilde uygun olduğunu hâlâ merak ediyor.",
    "takeaway": ""
   }
  },
