@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T05:53:35Z",
+ "generatedAt": "2026-12-25T13:38:45Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -6572,11 +6572,6 @@
    "summary": "Alman işgalinin travması, Polonya'nın komşu ülkeyle olan ilişkilerini hâlâ şekillendiriyor. Varşova, çektiği acılar için ve aynı zamanda Avrupa'daki yeni gücü için daha fazla tanınma talep ediyor.",
    "takeaway": ""
   },
-  "5ae20c72ca28": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Avrupalı hükümet başkanları ve üst düzey temsilciler ateşkesin uzatılmasını talep ediyor",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
-   "takeaway": ""
-  },
   "b94a29df9985": {
    "headline": "Avrupalı güçlerden Ukrayna'daki Noel ateşkesini uzatma çağrısı",
    "summary": "Beş Avrupalı güç ve AB Perşembe günü yaptığı açıklamada, Ukrayna'daki bir Noel ateşkesinin Rusya ile yaklaşık beş yıllık savaşı bitirmek için \"eşsiz\" bir fırsat sunduğunu belirterek ateşkesin tam iki hafta uzatılması çağrısında bulundu.",
@@ -6781,30 +6776,190 @@
    "headline": "Çin'de Chillon Şatosu'nun buzdan bir kopyası yer alıyor",
    "summary": "Harbin Buz ve Kar Dünyası Buz Parkı, 43. Harbin Uluslararası Buz ve Kar Festivali'nin mekanlarından biridir. Orada buzdan yapılmış bir Chillon Şatosu replikası bulunmaktadır. Buz parkı 16 Aralık'ta kapılarını açtı. İsviçre, Buz ve Kar Festivali'nin onur konuğu konumundadır. Festival 5 Ocak'ta başlamaktadır. Buz parkı yaklaşık 1,25",
    "takeaway": ""
+  },
+  "852b33369099": {
+   "headline": "İş yaşamında yeni yönelim: İş değiştirmek için görücüye çıkma",
+   "summary": "Kariyer fuarını ziyaret etmek, profesyonel olarak yeni bir başlangıç yapmak isteyen çalışanlar için de buna değer mi? Bir kariyer koçunun ipuçlarıyla yapılan bireysel bir deneme.",
+   "takeaway": ""
+  },
+  "f738d5727c9b": {
+   "headline": "Lütfen beş dakika daha: Dışarısı karanlık, içerisi yorgun: Kışın daha mı uzun uyuyoruz?",
+   "summary": "Şu sıralar sabahları yataktan kalkmakta zorlananlar, muhtemelen biyolojiyi arkalarına almış durumda. Uyku uzmanı Weeß, ışığın etkisini açıklıyor.",
+   "takeaway": ""
+  },
+  "92acf76664b3": {
+   "headline": "Sağlık: Mers vakalarıyla ilgili bilmeceler devam ediyor - Virologtan panik yok çağrısı",
+   "summary": "Durum biraz korona pandemisinin başlangıcını hatırlatıyor: Aralık ayında Çin'de yine bir virüs ortaya çıkıyor, yine birçok şey belirsiz. Ancak uzman Christian Drosten endişeye gerek olmadığını söylüyor.",
+   "takeaway": ""
+  },
+  "a0c67ed1f96a": {
+   "headline": "Uzayda Noel Arifesi: ISS astronotları saatlerce süren uzay yürüyüşü gerçekleştiriyor",
+   "summary": "İki mürettebat üyesi Uluslararası Uzay İstasyonu'nun dışında altı saat 20 dakika geçiriyor. Ancak soğutma devresindeki sorunları henüz tamamen gideremediler.",
+   "takeaway": ""
+  },
+  "07e05ca955a4": {
+   "headline": "Uzay aracı: Çin 2027'de yeni ay iniş aracını test etmek istiyor",
+   "summary": "2030'dan önce Çin, ilk kez insanları aya göndermek istiyor. Bunun için geliştirilen iniş aracının Dünya'nın uydusunda güvenli bir şekilde çalışıp çalışamayacağı önümüzdeki yıl görülecek.",
+   "takeaway": ""
+  },
+  "036280a9db08": {
+   "headline": "Rekor sürede yeniden inşa: Mayısta bir patlama Blue Origin'in roket fırlatma rampasını yok etmişti. Şimdi uzay uçuşları için yeniden hazır",
+   "summary": "Önümüzdeki yıl Blue Origin'in New Glenn roketlerinin yeniden fırlatılması ve doğrudan bir ay görevine katılması planlanıyor.",
+   "takeaway": ""
+  },
+  "88900bb741c5": {
+   "headline": "Çin ile ticaret savaşı: KfW baş ekonomistinden AB'ye Çin'e karşı daha sert önlem alma çağrısı",
+   "summary": "KfW baş ekonomisti Dirk Schumacher, Çin'in ürünleriyle dünya pazarını kasıp kavurduğunu söylüyor. Gümrük vergilerinin yanı sıra Çin ürünlerine ithalat kotası getirilmesinden yana tavır aldı.",
+   "takeaway": ""
+  },
+  "00e40bab86f9": {
+   "headline": "Boşanma masrafları: Boşanmanın gerçek maliyeti nedir",
+   "summary": "Bir çift, ayrılık nedeniyle ne kadar para kaybettiğini bizim için hesapladı. Çiftlerin sahip olduğu olanaklar ve ayrılanların dikkate alması gerekenler.",
+   "takeaway": ""
+  },
+  "53a40e3a6d27": {
+   "headline": "Innsbruck'ta bouldering: Bu kilisede bouldering yapabilirsiniz – ayin sırasında bile",
+   "summary": "İbadethaneler boşalıyor, bu yüzden Avusturyalı bir papaz kilisesini tırmanış salonuna dönüştürdü. Dindar olmayan insanlar da bunu ilginç buluyor.",
+   "takeaway": ""
+  },
+  "8b1cbff7486e": {
+   "headline": "Bağış yapma eğilimi: Varlıklı kişiler daha fazlasını yapabilir",
+   "summary": "Yıl sonu için güzel bir haber: İnsanlar krizlere rağmen eskisinden çok daha fazla bağış yapıyor. Ancak özellikle pek çok zengin kişi geri duruyor.",
+   "takeaway": ""
+  },
+  "09599352b73e": {
+   "headline": "Harry Potter geri dönüyor - bu kez dizi olarak",
+   "summary": "İlk Harry Potter kitabının yayımlanmasından 30 yıl sonra çekilen yeni bir dizi, büyücü çırağının hikayesini yeniden anlatıyor. Yazar J. K. Rowling'in etrafındaki tartışmaların eşliğinde bugün yayına giriyor. Mareike Aden'in haberi.",
+   "takeaway": ""
+  },
+  "a3b24eb57d18": {
+   "headline": "İran savaşı: Büyük enerji fiyatı şoku – ve neden o kadar da kötü olmadı",
+   "summary": "İran savaşı bu yıl petrol ve gaz arzını tehdit etti. Küresel ekonomi bunun altından şaşırtıcı derecede iyi kalktı. Kriz yönetimi neden işe yaradı – ve şimdi yine de bizi ne tehdit ediyor.",
+   "takeaway": ""
+  },
+  "4c8e658b2bcb": {
+   "headline": "Yetiştiricilik krizi: Domuzun hala bir geleceği var mı?",
+   "summary": "Ülkemizde ahırdan çıkan her kesim domuzu ile çiftçiler zarar ediyor. Fiyat, yılların en düşük seviyesinde. Giderek daha fazla çiftlik havlu atıyor. Bir çıkış yolu var mı?",
+   "takeaway": ""
+  },
+  "89e1b0fdd93e": {
+   "headline": "Ekonomik casusluk: Rekabetin keşif kolları",
+   "summary": "Stasi \"Romeo ajanlarına\" güveniyordu. Bugün temaslar genellikle internette başlamaktadır. Eski yöntemi teknoloji şirketleri için bu kadar tehlikeli yapan şey nedir.",
+   "takeaway": ""
+  },
+  "23c733a1ae10": {
+   "headline": "İş dünyası bülteni: Çin'den arabalarda dokunmatik ekranlara sınırlandırma",
+   "summary": "Hollanda mahkemesi Meta'nın yapay zeka gözlükleri satışını yasakladı +++ Büyükelçi: ABD Avrupa'ya 45 milyar dolar değerinde LNG sevkiyatı planlıyor +++ Savunma sanayi şirketi Quantum Systems'in yeni yöneticisi oldu +++ şirketler canlı blogundaki tüm yenilikler",
+   "takeaway": ""
+  },
+  "4e9d6dcbe8b1": {
+   "headline": "Canlı Eğlence Devi: Eventim'in Milyarlık Planı",
+   "summary": "Avrupa'nın en büyük biletleme ve canlı konser grubu daha da büyümek istiyor. Bunun bilet alıcıları için ne anlama geldiği, Eventim Yöneticisi Schulenberg'in planlanan ikincil piyasa düzenlemesini nasıl değerlendirdiği ve neden yapay zekaya büyük umutlar bağladığı.",
+   "takeaway": ""
+  },
+  "3364e90c25da": {
+   "headline": "Negatif Emisyonlar: Hakkında Çok Az Konuşulan İklim Koruma Teknolojisi",
+   "summary": "Küresel ısınmanın kabul edilebilir seviyelerde kalması için atmosferden karbondioksit çeken teknolojiye ihtiyaç var. Alman girişimlerin potansiyeli var ancak yatırımlar için engeller bulunuyor.",
+   "takeaway": ""
+  },
+  "baef6f25371c": {
+   "headline": "325.000 Frank Ciro, Ancak Spotify'dan Sadece 6.500 Frank: İsviçreli Pop Yıldızları KOBİ Olarak Kendilerini Nasıl Yeniden İcat Ediyor?",
+   "summary": "Zürihli Baba Shrimps grubu Prix Walo'ya aday gösterilmiş ve bir Olimpiyat şarkısı yapmıştı. Ancak müzikten geçinebilmek için bugün şirketler ve hukuk büroları için de çalışıyorlar. Muhasebelerine bir bakış.",
+   "takeaway": ""
+  },
+  "150cdf4d3c88": {
+   "headline": "Uçak Yolcuları 2026'da Hiç Olmadığı Kadar Çok Şikayette Bulundu",
+   "summary": "Uçuşunuz iptal mi edildi? Yolcular 2026'da hiç olmadığı kadar çok şikayette bulundu. Ancak şikayet edenlerin sabırlı olması gerekiyor. Federal Sivil Havacılık Dairesi işlere yetişmekte zorlanıyor.",
+   "takeaway": ""
+  },
+  "cbf0e97181f7": {
+   "headline": "Daha Düşük Süpermarket Fiyatları İçin Mücadele – Kim İkna Ediyor?",
+   "summary": "Blick, art arda üçüncü yıldır İsviçre'nin büyük altı perakendecisinde fiyat kontrolü yapıyor. Süpermarketlerde alışveriş ne kadar ucuzladı? Ve yöneticiler 2027 için ne vaat ediyor?",
+   "takeaway": ""
+  },
+  "9156b6fa64da": {
+   "headline": "Kongo'nun Başkentinde Şiddetli Yağışların Ardından 100'den Fazla Kişi Yaşamını Yitirdi",
+   "summary": "Kinşasa'da aynı anda üç nehir taştı. Yağış milyonluk şehirde şiddetli toprak kaymalarına yol açtı, en az 115 ölü var.",
+   "takeaway": ""
+  },
+  "b9af87e6d3ad": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Finlandiya Cumhurbaşkanı Stubb: Finlandiya Rus Füzesini Düşürdü",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "d5c39c423538": {
+   "headline": "Avrupalı gıda üreticileri, Amerikan 'Camembert'ine izin veren ABD yasasına öfkelendi",
+   "summary": "Avrupalı gıda üreticileri Perşembe günü, Amerikan çiftçilerinin parmesan, camembert ve prosciutto gibi tanınmış Avrupa tarım lezzetlerinin adını kullanarak mal ihraç etmesine izin verebilecek yeni bir ABD yasasını kınadı.",
+   "takeaway": ""
+  },
+  "d771d096d034": {
+   "headline": "Avrupalı gıda üreticileri, Amerikan 'Camembert'ine izin veren ABD yasasına öfkelendi",
+   "summary": "Avrupalı gıda üreticileri Perşembe günü, Amerikan çiftçilerinin parmesan, camembert ve prosciutto gibi tanınmış Avrupa tarım lezzetlerinin adını kullanarak mal ihraç etmesine izin verebilecek yeni bir ABD yasasını kınadı.",
+   "takeaway": ""
+  },
+  "b2cf1c01867b": {
+   "headline": "Zürih Kantonundaki Mülteci Çocuklar: Arian (11) Üç Buçuk Yılda Altı Yerde Yaşadı ve Dokuz Okul Sınıfı Değiştirdi",
+   "summary": "Yerel makamlar kanton yönetmeliklerine uymadığı için Arian, uyum sınıfında defalarca yeniden başlamak zorunda kalıyor. Benzer durumdaki pek çok mülteci çocuk var.",
+   "takeaway": ""
+  },
+  "876da6d32c9c": {
+   "headline": "Kabarare Sanatçısı Bänz Friedli: «Yavaş Bernliler, kibirli Zürihliler – bu tamamen yanlış değil»",
+   "summary": "Friedli insanlar konuşurken onları dikkatle dinliyor. Ve İsviçre'de birbirimizi pek anlamamamıza rağmen yine de uzlaşabilmemizi seviyor. Bunun yeterince takdir edilemeyecek bir başarı olduğunu belirtiyor. Büyük röportaj.",
+   "takeaway": ""
+  },
+  "19f6a42b5a33": {
+   "headline": "Dokuma Tezgahından Sohbete: Yapay Zeka Korkusu 200 Yıllık",
+   "summary": "Bir Fransız seyahat yazarı 1830 yılında, teknolojik ilerlemenin insanın makineleri denetlemekten başka bir şey yapamayacağı bir duruma yol açacağı konusunda uyardı. Kehaneti gerçekleşti mi?",
+   "takeaway": ""
+  },
+  "d09d335b9ecd": {
+   "headline": "Zürih'in Bittiği Yer: Alman Sınırındaki Eski Gümrük Noktalarından Geri Kalanlar",
+   "summary": "Atıl gişeler, kapalı panjurlar: Almanya sınırında artık sadece tek bir geçiş düzenli olarak görevli bulunduruyor. Ancak mal ticareti denetlenmeye devam ediyor.",
+   "takeaway": ""
+  },
+  "b51fd03fb56c": {
+   "headline": "Koşu Koçu Olarak Tadesse Abraham: «Bir maratonun duygularını hissetmek için profesyonel olmak gerekmiyor»",
+   "summary": "Eskiden rekorların peşinden koşan Tadesse Abraham, bugün yarışlarda amatör koşuculara eşlik ediyor. Cenevreli sporcu portresinde, onların neşe ve ıstıraplarının kendisini neden derinden etkilediğini anlatıyor.",
+   "takeaway": ""
+  },
+  "efac1febd074": {
+   "headline": "Richarlison Trabzonspor'a transfer oldu +++ Thorsten Fink KSC'nin başına geçiyor",
+   "summary": "Watson Schweiz'in İsviçre Yaşamı kategorisindeki güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "b3d467c8517e": {
+   "headline": "Ben, Ailem ve Büyük Boşluk: Noel'de Aidetsiz Hissetme Duygusu Üzerine",
+   "summary": "Noel'de bazı insanlar kendilerini yine oraya ait olmayan çocuk gibi hissederler. Bir araştırma, her yedi kişiden birinin bu dışlanmışlık hissini bildiğini gösteriyor. Bir psikoterapist, bunun nasıl ortaya çıktığını ve ebeveynlerle ne zaman bir konuşma yapmanın yardımcı olacağını açıklıyor.",
+   "takeaway": ""
+  },
+  "d4ce6edb6c97": {
+   "headline": "Tahttan İndirildi: İnsan Yapay Zekayı Yarattı ve Böylece Kendisini İnsan Olmayı Yeniden Tanımlamaya Zorluyor",
+   "summary": "Yapay zeka resimler yapıyor, romanlar yazıyor, müzik besteliyor. Kültürde gerçek ve sahte yakında anlamlı kategoriler olmaktan çıkacak. Gerçek, gerçek dışı, fark eder mi?",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-24T22:49:20Z",
+  "generatedAt": "2026-12-25T13:38:24Z",
   "items": {
-   "41eb55550f8a": {
-    "headline": "Kazakistan’ın bölgesel etkiye sahip TNE stratejisi",
-    "why": "Kazakistan, uluslararası eğitime erişimi genişletmek için bölgesel üniversite ortaklıklarını genişletiyor; bu durum, öğrenci hareketliliği seçeneklerini etkileyen ulusa aşırı yüksek öğretim modellerindeki daha geniş küresel değişimleri yansıtıyor.",
-    "action": "Bu gelişen bölgesel ulusa aşırı eğitim ortaklıklarının, hedeflediğiniz Alman ve İsviçre programları için tanınan alternatif kredi yolları sunup sunmadığını araştırın."
+   "852b33369099": {
+    "headline": "Profesyonel Geçişler İçin Kariyer Fuarlarını Değerlendirme",
+    "why": "Kariyer fuarları, profesyonel olarak yön değiştirmek veya kariyer yollarını yeniden şekillendirmek isteyen bireyler için değerli bir ağ kurma imkanı ve rehberlik sağlayabilir. Bu etkinliklerden nasıl yararlanılacağını anlamak, iş arayanların istihdam piyasasındaki değişiklikleri etkin bir şekilde yönetmesine yardımcı olur.",
+    "action": "Gelecekteki ekonomi rolleri için iş piyasasını test etmek üzere yaklaşan bölgesel kariyer fuarlarını araştırın ve güncellenmiş bir CV hazırlayın."
    },
-   "ad1b297ba7cd": {
-    "headline": "University of Delaware Rektör Yardımcısı yaşam boyu başarı ödülü kazandı",
-    "why": "Uluslararası eğitim araştırmalarındaki kilit figürlerin takdir edilmesi, üniversite katılımını ve öğrenci destek çerçevelerini şekillendiren devam eden kurumsal çabaları ve küresel standartları öne çıkarıyor.",
-    "action": "Yurtdışındaki potansiyel ortak veya değişim üniversitelerini değerlendirirken kurumsal küresel katılım sıralamalarını ve destek hizmetlerini inceleyin."
+   "88900bb741c5": {
+    "headline": "KfW Baş Ekonomistinden Çin'e Karşı Daha Sıkı AB Ticaret Tedbirleri Çağrısı",
+    "why": "Ticaret sürtüşmeleri ile ithalat kotaları veya tarifelerine yönelik teklifler, küresel tedarik zincirlerini ve Almanya'daki makroekonomik istikrarı etkilemektedir. Bu durum, gelecekteki ekonomi ve işletme çalışmalarıyla ilgili daha geniş piyasa koşullarını doğrudan etkiler.",
+    "action": "Uluslararası ticaret modülleri üzerindeki potansiyel etkileri anlamak için Avrupa Birliği'nin Çin ile ilgili devam eden ticaret politikası tartışmalarını takip edin."
    },
-   "376bb533f391": {
-    "headline": "Mumbai, Chennai ve ötesi? UWA'nın Hindistan hamlesi",
-    "why": "Üniversiteler, öğrenci talebine ve yerel işveren ihtiyaçlarına göre uyarlanmış yerelleştirilmiş uluslararası kampüsleri giderek daha fazla kurarak küresel öğrenci alımı trendlerini etkiliyor.",
-    "action": "Uluslararası şube kampüslerinin ve sınır ötesi hareketlilik seçeneklerinin seçtiğiniz eğitim alanındaki rekabeti ve yerleştirme fırsatlarını nasıl etkilediğini takip edin."
+   "a3b24eb57d18": {
+    "headline": "Küresel Ekonomi İran-Savaş Enerji Fiyatı Şokunu Absorbe Etti",
+    "why": "Çatışmanın petrol ve gaz arzına yönelik ciddi tehditlerine rağmen küresel ekonomi, etkili risk yönetimi sayesinde krizin üstesinden beklenenden daha iyi geldi. Bu direnç, enerji ekonomisi ve piyasa istikrarı için kilit bir vaka çalışmasıdır.",
+    "action": "Jeopolitik risk yönetimi üzerine ders tartışmasına hazırlanmak için enerji piyasası şok emicileri hakkındaki makroekonomik raporları inceleyin."
    },
-   "048186833d0b": {
-    "headline": "Brunel ve Exeter, Hindistan'daki ilk kampüsleri için Gurugram'ı seçti",
-    "why": "İngiltere üniversitelerinin New Delhi yakınlarında yeni uluslararası kampüsler açma onayları alması, Batı yüksek öğretiminin Güney Asya'daki devam eden genişlemesini göstermektedir.",
-    "action": "Geleneksel Avrupa üniversitelerinin akademik tekliflerini ve mezun ağlarını küreselleştirmek için uydu kampüslerden nasıl yararlandığını takip edin."
+   "4e9d6dcbe8b1": {
+    "headline": "Eventim'den Büyük Büyüme ve Yapay Zeka Entegrasyon Stratejisi",
+    "why": "Avrupa'nın en büyük biletleme ve canlı eğlence grubu, ikincil piyasa düzenlemesi ve yapay zekaya odaklanırken operasyonlarını büyütüyor. Bu tür kurumsal stratejiler, modern işletme ölçeklendirmesi ve dijital entegrasyon hakkında pratik bilgiler sunar.",
+    "action": "İşletme yönetimi alanında pratik bir vaka çalışması için Eventim'in kurumsal büyüme stratejisini ve yapay zeka entegrasyonunu analiz edin."
    }
   }
  }
