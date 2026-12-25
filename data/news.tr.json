@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:38:45Z",
+ "generatedAt": "2026-12-25T22:49:27Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -6832,11 +6832,6 @@
    "summary": "İlk Harry Potter kitabının yayımlanmasından 30 yıl sonra çekilen yeni bir dizi, büyücü çırağının hikayesini yeniden anlatıyor. Yazar J. K. Rowling'in etrafındaki tartışmaların eşliğinde bugün yayına giriyor. Mareike Aden'in haberi.",
    "takeaway": ""
   },
-  "a3b24eb57d18": {
-   "headline": "İran savaşı: Büyük enerji fiyatı şoku – ve neden o kadar da kötü olmadı",
-   "summary": "İran savaşı bu yıl petrol ve gaz arzını tehdit etti. Küresel ekonomi bunun altından şaşırtıcı derecede iyi kalktı. Kriz yönetimi neden işe yaradı – ve şimdi yine de bizi ne tehdit ediyor.",
-   "takeaway": ""
-  },
   "4c8e658b2bcb": {
    "headline": "Yetiştiricilik krizi: Domuzun hala bir geleceği var mı?",
    "summary": "Ülkemizde ahırdan çıkan her kesim domuzu ile çiftçiler zarar ediyor. Fiyat, yılların en düşük seviyesinde. Giderek daha fazla çiftlik havlu atıyor. Bir çıkış yolu var mı?",
@@ -6880,11 +6875,6 @@
   "9156b6fa64da": {
    "headline": "Kongo'nun Başkentinde Şiddetli Yağışların Ardından 100'den Fazla Kişi Yaşamını Yitirdi",
    "summary": "Kinşasa'da aynı anda üç nehir taştı. Yağış milyonluk şehirde şiddetli toprak kaymalarına yol açtı, en az 115 ölü var.",
-   "takeaway": ""
-  },
-  "b9af87e6d3ad": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Finlandiya Cumhurbaşkanı Stubb: Finlandiya Rus Füzesini Düşürdü",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
    "takeaway": ""
   },
   "d5c39c423538": {
@@ -6936,30 +6926,220 @@
    "headline": "Tahttan İndirildi: İnsan Yapay Zekayı Yarattı ve Böylece Kendisini İnsan Olmayı Yeniden Tanımlamaya Zorluyor",
    "summary": "Yapay zeka resimler yapıyor, romanlar yazıyor, müzik besteliyor. Kültürde gerçek ve sahte yakında anlamlı kategoriler olmaktan çıkacak. Gerçek, gerçek dışı, fark eder mi?",
    "takeaway": ""
+  },
+  "4eee076fda38": {
+   "headline": "Bundesbank'ın altın rezervleri: Altınımızı oradan çıkarmalı mıyız?",
+   "summary": "Kriz anında Bundesbank'ın altın rezervlerinin bizi kurtarması bekleniyor. Muhtemel küçük sorun: Altınlar New York ve Londra'da saklanıyor. Onları güvenceye almanın ise bir bedeli var.",
+   "takeaway": ""
+  },
+  "73c1560cc15b": {
+   "headline": "Roundup yabani ot ilacı: ABD'deki davacılar glifosat anlaşmazlığındaki uzlaşmaya itiraz ediyor",
+   "summary": "ABD'de Roundup yabani ot ilacıyla ilgili hukuki mücadele devam ediyor. Yaklaşık 50 davacıdan oluşan bir grup, milyarlarca dolarlık uzlaşmayı kabul etmek istemiyor.",
+   "takeaway": ""
+  },
+  "f7671d0176b9": {
+   "headline": "Adaletsizlik: Kuşak çatışmasına bir çözüm",
+   "summary": "Gençler ve yaşlılar emeklilik, iklim ve silahlanma konularında kıyasıya tartışıyor. Bu uçurumun üstesinden gelinebilir.",
+   "takeaway": ""
+  },
+  "e9a23bbf8be5": {
+   "headline": "Paris yakınlarındaki Rungis: Dünyanın en büyük halinden ziyaret notları",
+   "summary": "Çoğu insan uyurken dünyanın en büyük halinde hareketlilik başlıyor. İstiridyeden ananasa ve kesik buzağı kafalarına kadar binlerce ton taze ürün her gece burada el değiştiriyor.",
+   "takeaway": ""
+  },
+  "23bcc321863e": {
+   "headline": "Husilerin saldırısı: Suudi Arabistan'ın geleceğine yönelik saldırılar",
+   "summary": "Veliaht Prens Muhammed bin Selman, Suudi Arabistan ekonomisini petrol gelirlerinden bağımsız hale getirmek istiyor. Yemen ile yaşanan çatışma, iddialı geleceğ projesine büyük zarar veriyor.",
+   "takeaway": ""
+  },
+  "0d1e3a1725e2": {
+   "headline": "Kamu yararı: Müşterilerinden kurtulmak isteyen banka",
+   "summary": "Viyana'daki Zweite Sparkasse, başka bir yerde hesap açtıramayan müşterileri kabul ediyor. En büyük isteği ise bu müşterilerin tekrar normal bir bankaya geçmesi.",
+   "takeaway": ""
+  },
+  "09fc0b146155": {
+   "headline": "İran Savaşı: Enerji fiyatı şoku: Beklenenden daha az kötü sonuçlar",
+   "summary": "İran Savaşı bu yıl petrol ve gaz tedarikini tehdit etti. Dünya ekonomisi bunu şaşırtıcı derecede kolay atlattı. Kriz yönetimi neden işe yaradı ve bizi şimdi yine de ne tehdit ediyor?",
+   "takeaway": ""
+  },
+  "c293c712d1c4": {
+   "headline": "Siyah altın hakkında bilmeniz gereken her şey",
+   "summary": "Eskiden Rusya ve İran'dan geliyordu, bugün ise yarısından fazlası Çin'deki üretim tesislerinden geliyor. Lüks ürün tatillerde işte böyle tüketiliyor.",
+   "takeaway": ""
+  },
+  "aecd8c72b061": {
+   "headline": "Balık çubuğu fiyatları yakında artacak mı?",
+   "summary": "Alaska mezgit balığı gibi balık türlerinin av miktarında dünya genelinde düşüş yaşanıyor. Bu durum maliyetleri yukarı çekiyor. Blick, İsviçre perakende sektörünün buna nasıl tepki verdiğini araştırdı.",
+   "takeaway": ""
+  },
+  "c45e38f4d9bf": {
+   "headline": "Yine de Ex Libris kitaplarını bulabileceğiniz bu konum",
+   "summary": "Ex Libris'in işletmesi Galaxus'a entegre ediliyor. Son şubeler yıl sonuna kadar kapanıyor. Ancak Blick, 2027 yılında bile Migros iştiraki olan bu markanın kitaplarına nereden ulaşabileceğinizi biliyor.",
+   "takeaway": ""
+  },
+  "4d8216239d09": {
+   "headline": "«Korku mu? Saygı diyelim»",
+   "summary": "Veda gözyaşları, açık mutfağa duyulan saygı: Marco Campanella, Bad Ragaz'a geçişini anlatıyor.",
+   "takeaway": ""
+  },
+  "210402970bdc": {
+   "headline": "Patlayıcı yüklü bir Rus seyrüsefer füzesi Finlandiya hava sahasına girdi – olay hakkında bilinenler",
+   "summary": "Finlandiya hava kuvvetleri çarşamba günü bir uçan cismi vurdu. Düşüş yerinin yakınında Finlandiya silahlı kuvvetlerine ait bir mühimmat deposu bulunuyor.",
+   "takeaway": ""
+  },
+  "a13c4ab15d61": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Ukrayna'da Noel ateşkesi sona erdi",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler toplu halde.",
+   "takeaway": ""
+  },
+  "071339a410b7": {
+   "headline": "Zürih İsviçre Yaylası'ndaki ekolojik ev: 3,61 milyon franga restore edilen bu ev tamamen geri dönüştürülebiliyor",
+   "summary": "Eski ikiz çiftlik evi tamamen doğal malzemelerden inşa edilmiş. Oradaki yaşam da oldukça özel: Sakinleri 27 ila 79 yaşları arasında olup mutfak ve ortak alanları paylaşıyorlar.",
+   "takeaway": ""
+  },
+  "0a6d0b2e0df3": {
+   "headline": "«Apropos» – günlük podcast: Çocuklar sıcak şarap içer ve yalnızca ince bir «Schagetli» giyerdi – üç kişi eski kışları anlatıyor",
+   "summary": "Eski fotoğraflara bakmak yetiyor: Eskinin kışı başkaydı. Yaşlı vatandaşlar çocukluklarını hatırlıyor ve podcast'te soğuk mevsimi nasıl yaşadıklarını anlatıyor.",
+   "takeaway": ""
+  },
+  "2b91c134f30a": {
+   "headline": "Noel ve Fitness: Bayramlar da bazen sadece bayram olarak kalabilir – ETH uzmanı beslenme mitlerini çürütüyor",
+   "summary": "Noel dönemi ziyafet çekme dönemidir. Bu nedenle spor genellikle arka plana atılır. Bu mantıklı mı? Bir uzman durumu değerlendiriyor.",
+   "takeaway": ""
+  },
+  "371e977ee031": {
+   "headline": "Como Gölü'nde turizm: Como'da 6,7 milyon turist: Bu patlama yerli halkı dışarı itiyor",
+   "summary": "Kuzey İtalya'daki şehri her geçen gün daha fazla insan ziyaret ediyor. Bu durum kısmen, şehri futbol turizminin bir Disneyland'ine dönüştürmesi beklenen Como 1907 futbol kulübünden de kaynaklanıyor.",
+   "takeaway": ""
+  },
+  "994ccd122e40": {
+   "headline": "«Garaj çıkışını bile başarıyor»: Sürüş asistanı Zürihlileri büyüledi",
+   "summary": "Zürihli Andreas B. Noel arifesinde Tesla'nın yeni sürüş asistanı «Tesla Assisted Driving»i test etti. Kendi ifadelerine göre iş yerine giden güzergahta hiç müdahale etmek zorunda kalmadı.",
+   "takeaway": ""
+  },
+  "0c71bbc40832": {
+   "headline": "Haberlere göre öldürülen kadın ve şüpheli bir çiftmiş",
+   "summary": "Walterswil SO'da işlenen cinayetin ardından olası bir motive dair yeni ipuçları var. 52 yaşındaki baş şüpheli ile kurbanın geçmişte bir çift olduğu söyleniyor.",
+   "takeaway": ""
+  },
+  "e5d84580ac3d": {
+   "headline": "Eski DSDS yıldızı Judith Lefeber (45) hayatını kaybetti",
+   "summary": "«Deutschland sucht den Superstar» yarışmasıyla tanınan Judith Lefeber 45 yaşında hayata göz yumdu.",
+   "takeaway": ""
+  },
+  "69716791e328": {
+   "headline": "Bretagne'daki dalgalar bir kadını (40) ve yardım etmek isteyen bir genci (25) denize sürükledi",
+   "summary": "Köpekle yapılan bir yürüyüş Bretagne kıyılarında ölümle sonuçlandı: Bir kadın yüksek dalgalar tarafından denize sürüklendi. Yardım etmek isteyen genç bir adam da hayatını kaybetti.",
+   "takeaway": ""
+  },
+  "8439f98fa232": {
+   "headline": "Paket kuryesi, beyaz yalanla 5 yaşındaki kızın Noelini kurtardı",
+   "summary": "ABD'nin Massachusetts eyaletinde Amazon paket kuryesi Ricky Gahlan beyaz bir yalan söyledi. Bruce Rice'ın kızı Tatum (5) için sipariş ettiği Barbie rüya malikanesini teslim ediyordu. Ne yazık ki küçük kız kapıyı açtı ve meraklı sorular sordu. Kurye soğukkanlılığını koruyarak kızdan e",
+   "takeaway": ""
+  },
+  "e0421dc364d9": {
+   "headline": "Alman genç (29) çabucak arkadaş buldu: «Bunun için çaba göstermek gerekiyor»",
+   "summary": "Dünya turundan Zürih'teki bir kafeye: Sebastian (29) bir yıl önce İsviçre'ye taşındı. Önyargıların aksine hızla arkadaş edindi ve bu süreçte İsviçre Almancası da öğrendi.",
+   "takeaway": ""
+  },
+  "ea286a3906df": {
+   "headline": "Bu ürkütücü Noel kartını hangi federal üye gönderiyor?",
+   "summary": "İster gün batımı, ister boya lekeleri veya karlı bir manzara olsun: Bu Noel kartlarını doğru federal konsey üyeleriyle eşleştirebilir misin?",
+   "takeaway": ""
+  },
+  "10638b955c15": {
+   "headline": "Fondü chinoise «yenmeyecek durumda»: TV eleştirisi restoran işletmecisini kızdırdı",
+   "summary": "Bir restoran testinde uzmanlar, Porza TI'daki bir mekanın Fondü chinoise'ına hiç acımadı. Kanalın bazı işletmelere karşı bu kadar sert bir tutum sergilemesi bölgedeki çeşitli restoran işletmecilerini rahatsız etti.",
+   "takeaway": ""
+  },
+  "13e3a1738e8e": {
+   "headline": "Hiçbir şey yapmamıştı: 92 yaşındaki kişiye vahşi saldırı",
+   "summary": "Bronx'ta 92 yaşındaki bir adam uğradığı saldırıda başından yaralandı. Polis, zanlı olduğu düşünülen kişinin görüntülereni yayınladı ve onu arıyor.",
+   "takeaway": ""
+  },
+  "a7aa213a363c": {
+   "headline": "Sinirlenen komşu bebek taşıma koltuğuna tekme attı: Bebek yaralandı",
+   "summary": "Walchwil'deki bir apartmanda komşular arasındaki tartışma kavgaya dönüştü. İki haftalık bir bebek başından yaralandı. 77 yaşındaki bir kadın ceza emriyle mahkum edildi.",
+   "takeaway": ""
+  },
+  "da4e893abaab": {
+   "headline": "Ayrılığa rağmen: Sara ve Lorenzo birlikte Noel kutluyor",
+   "summary": "Ayrıldıklarını duyurmalarından yaklaşık bir hafta sonra Sara ve Lorenzo Leutenegger, oğulları Lio ve Pablo ile birlikte Noel'i kutluyor. Sara, kutlamaya dair fotoğrafları Instagram'da paylaşıyor.",
+   "takeaway": ""
+  },
+  "3f6807149b88": {
+   "headline": "Dil modelleri: Acil durumlarda bile: Yapay zeka karşı çıkıldığında hemen pes ediyor",
+   "summary": "Yapay zekaya karşı çıkıldığında sıklıkla fikrini değiştiriyor: Bu kalıp acil durumlar söz konusu olduğunda bile birçok kez kanıtlanabiliyor. Bu durum tehlikeli bir hal alabilir.",
+   "takeaway": ""
+  },
+  "3fa220584aa7": {
+   "headline": "Uzay Uçuşu: ISS Astronotları Noel'de Uzay Yürüyüşü Gerçekleştirdi",
+   "summary": "İki ISS astronotu Noel arifesinde 6 saat 20 dakikayı uzay yürüyüşünde geçirdi. Ancak soğutma sistemiyle ilgili sorunları henüz tamamen çözemediler.",
+   "takeaway": ""
+  },
+  "0d1e9ae10061": {
+   "headline": "Yapay Zeka: Acil durumlarda bile: Yapay zeka itirazlar karşısında hemen pes ediyor",
+   "summary": "Yapay zeka karşı çıkıldığında sık sık fikrini değiştiriyor: Bu kalıp, acil durumlarda bile birçok kez kanıtlanabiliyor. Bu durum tehlikeli olabilir.",
+   "takeaway": ""
+  },
+  "3bb625e56e28": {
+   "headline": "\"Eskiden izin almam gerekiyordu\": Havayolu şirketleri uçuşları öne alabilir mi?",
+   "summary": "Uçuş aniden saatler veya bütün bir gün öne çekiliyor: Havayolu şirketleri uçuşları öne de alabilir. Üç kadın okuyucu, tatil planlarının nasıl altüst olduğunu anlatıyor. BAZL haklarınızı açıklıyor.",
+   "takeaway": ""
+  },
+  "d1e13afbe37c": {
+   "headline": "2026 yılında hiç olmadığı kadar çok uçuş şikayeti yaşandı",
+   "summary": "İnsan sadece huzurlu bir şekilde tatile gitmek ister, ancak uçuş iptal edilir: Havayolu şirketiyle sorun yaşayanlar bunu Federal Sivil Havacılık Dairesi'ne bildirebilir. 2026 yılında hiç olmadığı kadar çok şikayet geldi.",
+   "takeaway": ""
+  },
+  "5785dcbfad7d": {
+   "headline": "\"İsviçreliler bana yerli biri gibi davranıyor\"",
+   "summary": "James Blunt yıllardır Verbier'de yaşıyor. İsviçre'deki konserlerin nasıl hissettirdiğini, sıcak şarap yerine ne içtiğini ve neden bir yılbaşı şarkısı yazdığını yapılan söyleşide anlattı.",
+   "takeaway": ""
+  },
+  "1514e094c5c6": {
+   "headline": "\"Ayın 2 haftasında dayanıksız ve tükenmiş hissettiğimi hatırlıyorum\"",
+   "summary": "Lilly Nägeli'nin büyük hedefleri var. İsviçreli atlet, 20 Minuten ile yaptığı kapsamlı röportajda sosyal medyada neyi ürkütücü bulduğunu ve endometriozis hastası kadınlar için neden ses çıkardığını anlatıyor.",
+   "takeaway": ""
+  },
+  "493391deea73": {
+   "headline": "Oyun parkındaki kazada kadın ve küçük çocuk ağır yaralandı",
+   "summary": "Perşembe öğleden sonra bir sürücü aracıyla oyun parkına girdi ve bu sırada iki kişiyi ezdi. Her iki yaralı da hastaneye helikopterle kaldırıldı.",
+   "takeaway": ""
+  },
+  "aef0cb095ef3": {
+   "headline": "Bayram günlerinde aklı başında: Alkol kralının tahtı sallanmalı",
+   "summary": "Alkol az miktarda bile sağlığa zarar verir. Bu bilindiğinden beri, ona sahip olmadığı iyi özellikler durmaksızın yakıştırılıyor.",
+   "takeaway": ""
+  },
+  "36eb00de56cd": {
+   "headline": "Kendi ailesinde yabancı: Ait olmama hissi ömür boyu sürebilir",
+   "summary": "Noel'de bazı insanlar yine ait olmayan çocuk gibi hissediyor. Bir araştırmaya göre her yedi kişiden biri bu dışlanmışlık hissediyor. Bir psikoterapist bunun nasıl ortaya çıktığını ve ebeveynlerle konuşmanın ne zaman yardımcı olacağını açıklıyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-25T13:38:24Z",
+  "generatedAt": "2026-12-25T22:49:13Z",
   "items": {
    "852b33369099": {
-    "headline": "Profesyonel Geçişler İçin Kariyer Fuarlarını Değerlendirme",
-    "why": "Kariyer fuarları, profesyonel olarak yön değiştirmek veya kariyer yollarını yeniden şekillendirmek isteyen bireyler için değerli bir ağ kurma imkanı ve rehberlik sağlayabilir. Bu etkinliklerden nasıl yararlanılacağını anlamak, iş arayanların istihdam piyasasındaki değişiklikleri etkin bir şekilde yönetmesine yardımcı olur.",
-    "action": "Gelecekteki ekonomi rolleri için iş piyasasını test etmek üzere yaklaşan bölgesel kariyer fuarlarını araştırın ve güncellenmiş bir CV hazırlayın."
+    "headline": "Mesleki Yeniden Yönlendirme için Kariyer Fuarları",
+    "why": "Kariyer fuarları, profesyonel bir başlangıç yapmak isteyenler için değerli bir yönlendirme sağlar; bu durum, Almanca konuşulan iş piyasasındaki uzun vadeli mezun kariyer planlamasını ve pazar giriş stratejilerini doğrudan etkiler.",
+    "action": "İşverenlerle ağ kurmak ve ekonomi ve işletme mezunları için pazar talebini değerlendirmek üzere Almanya'daki yaklaşan kariyer fuarlarını araştırın."
    },
    "88900bb741c5": {
-    "headline": "KfW Baş Ekonomistinden Çin'e Karşı Daha Sıkı AB Ticaret Tedbirleri Çağrısı",
-    "why": "Ticaret sürtüşmeleri ile ithalat kotaları veya tarifelerine yönelik teklifler, küresel tedarik zincirlerini ve Almanya'daki makroekonomik istikrarı etkilemektedir. Bu durum, gelecekteki ekonomi ve işletme çalışmalarıyla ilgili daha geniş piyasa koşullarını doğrudan etkiler.",
-    "action": "Uluslararası ticaret modülleri üzerindeki potansiyel etkileri anlamak için Avrupa Birliği'nin Çin ile ilgili devam eden ticaret politikası tartışmalarını takip edin."
+    "headline": "KfW Baş Ekonomistinden Çin'e Karşı Daha Sert AB Ticaret Tedbirleri Talebi",
+    "why": "Çin mallarına yönelik önerilen ithalat kotaları ve tarifeler, işletme derecelerinde ele alınan Avrupa endüstriyel rekabet gücünü, üretim stratejisini ve makroekonomik dinamikleri büyük ölçüde etkileyen gelişen ticaret politikalarını yansıtmaktadır.",
+    "action": "Önerilen ticaret kısıtlamalarını inceleyin ve bunların Alman ve Avrupa üretim tedarik zincirleri üzerindeki potansiyel yapısal etkisini analiz edin."
    },
-   "a3b24eb57d18": {
-    "headline": "Küresel Ekonomi İran-Savaş Enerji Fiyatı Şokunu Absorbe Etti",
-    "why": "Çatışmanın petrol ve gaz arzına yönelik ciddi tehditlerine rağmen küresel ekonomi, etkili risk yönetimi sayesinde krizin üstesinden beklenenden daha iyi geldi. Bu direnç, enerji ekonomisi ve piyasa istikrarı için kilit bir vaka çalışmasıdır.",
-    "action": "Jeopolitik risk yönetimi üzerine ders tartışmasına hazırlanmak için enerji piyasası şok emicileri hakkındaki makroekonomik raporları inceleyin."
+   "cbf0e97181f7": {
+    "headline": "İsviçre'de Süpermarket Fiyat Rekabeti",
+    "why": "Başlıca İsviçreli perakendeciler genelindeki yıllık fiyat kontrolleri, enflasyon eğilimlerini, tüketici satın alma gücü kaymalarını ve işletme ve ekonomi çalışmalarıyla ilgili rekabetçi perakende stratejilerini vurgulamaktadır.",
+    "action": "Yaşam maliyeti ayarlamalarını ve perakende kâr marjı baskılarını anlamak için altı büyük İsviçreli perakendecinin fiyatlandırma stratejilerini inceleyin."
    },
-   "4e9d6dcbe8b1": {
-    "headline": "Eventim'den Büyük Büyüme ve Yapay Zeka Entegrasyon Stratejisi",
-    "why": "Avrupa'nın en büyük biletleme ve canlı eğlence grubu, ikincil piyasa düzenlemesi ve yapay zekaya odaklanırken operasyonlarını büyütüyor. Bu tür kurumsal stratejiler, modern işletme ölçeklendirmesi ve dijital entegrasyon hakkında pratik bilgiler sunar.",
-    "action": "İşletme yönetimi alanında pratik bir vaka çalışması için Eventim'in kurumsal büyüme stratejisini ve yapay zeka entegrasyonunu analiz edin."
+   "d5c39c423538": {
+    "headline": "Avrupalı Gıda Üreticilerinden ABD'nin Tarımsal İsimler Yasasına Kınama",
+    "why": "Amerikalı çiftçilerin parmesan ve camembert gibi korunan Avrupa coğrafi işaretlerini kullanmasına izin veren yeni bir ABD yasası, geleneksel tarımsal markalaşmayı ve Avrupa ticaretinin merkezinde yer alan uluslararası ticaret korumalarını tehdit etmektedir.",
+    "action": "Avrupalı tarım üreticilerinin ve düzenleyicilerin uluslararası marka ve coğrafi işaret yasalarıyla ilgili bu zorluğa nasıl yanıt verdiğini izleyin."
    }
   }
  }
