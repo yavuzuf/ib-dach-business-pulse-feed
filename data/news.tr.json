@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:49:27Z",
+ "generatedAt": "2026-12-26T05:50:59Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -7116,30 +7116,120 @@
    "headline": "Kendi ailesinde yabancı: Ait olmama hissi ömür boyu sürebilir",
    "summary": "Noel'de bazı insanlar yine ait olmayan çocuk gibi hissediyor. Bir araştırmaya göre her yedi kişiden biri bu dışlanmışlık hissediyor. Bir psikoterapist bunun nasıl ortaya çıktığını ve ebeveynlerle konuşmanın ne zaman yardımcı olacağını açıklıyor.",
    "takeaway": ""
+  },
+  "470d9f2cadf7": {
+   "headline": "Gelişim: Bir doğal afet doğmamış çocukları nasıl etkileyebilir",
+   "summary": "Hamilelikleri sırasında New York'ta Sandy Kasırgası'nı yaşayan annelerin çocuklarında daha sonra daha sık kaygı görüldü. Stres hormonları analiz edildiğinde bir araştırma ekibi şaşkına döndü.",
+   "takeaway": ""
+  },
+  "b7705e6ddb4a": {
+   "headline": "Kriz dönemlerinde yatırım: Bir sonraki kriz kesinlikle geliyor. Finansal durumunuzu bunun için nasıl hazırlayabilirsiniz",
+   "summary": "Borsa çökebilir, yapay zeka işleri yok edebilir, bir virüs ülkeyi felç edebilir. Sadece MSCI World yeterli mi? Belirsiz zamanlara karşı finansı hazırlamak için beş fikir.",
+   "takeaway": ""
+  },
+  "a447b70cea8f": {
+   "headline": "Sanayi üretimi düşüyor: BDI Başkanı: „Durum kötüleşiyor“",
+   "summary": "Alman sanayisinde üretim üst üste beşinci kez düşüyor. İşletmeler kapanıyor. Bundan sonra ne olacak?",
+   "takeaway": ""
+  },
+  "2aa72d0f73ab": {
+   "headline": "İsviçre'de yumurta kıtlığı: Bürokrasi ve yüksek talep ithalatı artırıyor",
+   "summary": "Yumurta tüketimi artıyor. Ancak yerli üretim buna ayak uyduramıyor. Alan darlığı, yönetmelikler ve itirazlar yeni kümeslerin inşa edilmesini zorlaştırıyor.",
+   "takeaway": ""
+  },
+  "854a8c443d78": {
+   "headline": "DİZİ - Bu Münihli şirket yapay zeka ile çalışma dünyasında ve şimdi de poliste devrim yaratıyor",
+   "summary": "Celonis, Almanya'nın en değerli girişimlerinden biri. Alman teknoloji şirketlerinin Amerikalılara pekala karşı koyabileceğini kanıtlamak istiyor. NZZ yılbaşı dizisinin 3. bölümü «Almanya'nın refahı gelecekte nereden gelecek?»",
+   "takeaway": ""
+  },
+  "885ba773d88e": {
+   "headline": "Patlayıcı yüklü bir Rus seyir füzesi Finlandiya hava sahasına girdi – olay hakkında bilinenler bunlar",
+   "summary": "Finlandiya hava kuvvetleri çarşamba günü uçan bir nesneyi düşürdü. Düşüş yerinin yakınında Finlandiya Silahlı Kuvvetleri'ne ait bir mühimmat deposu bulunuyor. İki gün sonra bir başka olay daha yaşandı: Bir Rus uçağı muhtemelen Finlandiya hava sahasına girdi.",
+   "takeaway": ""
+  },
+  "fa935d222ad9": {
+   "headline": "Putin için bu «20. yüzyılın en büyük jeopolitik felaketiydi»",
+   "summary": "35 yıl önce Sovyetler Birliği ve onunla birlikte şimdiye kadarki savaş sonrası düzen nasıl dağıldı.",
+   "takeaway": ""
+  },
+  "317b6a22ddcf": {
+   "headline": "Çocuk yardımı, emeklilik sigortası, asgari ücret, dijital cüzdan: Almanya'da 2027'de bunlar değişiyor",
+   "summary": "Yeni yıl birçok yeni yasa ve düzenlemeyi beraberinde getiriyor. Vatandaşları neler bekliyor?",
+   "takeaway": ""
+  },
+  "6a33abc5cd2f": {
+   "headline": "CANLI ANLATIM - Ukrayna'da savaş: Noel ateşkesinin sona ermesinin ardından Kiev'e hava alarmı ve saldırı",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "8dc1882c612d": {
+   "headline": "«Tavan alev aldığında kutlamaya devam ettik»",
+   "summary": "16 yaşındaki Agata ve 18 yaşındaki Bachar Le Constellation'da kutlama yapıyor. Philippe barda oğlunu ziyaret ediyor. Yangın çıktığında konuklar merdivenlere akın ediyor. Her şey alevler içinde kalana ve duman nefeslerini kesene kadar 70 saniyeleri var. 20 dakika, kurtulanlara yangın gecesinden sonraki yıl boyunca eşlik etti,",
+   "takeaway": ""
+  },
+  "8cefe57cae92": {
+   "headline": "İlk yabancı kadın olarak: St. Gallenli bir kadın Japonya'da tapınak yönetiyor",
+   "summary": "Jessie St. Gallenli, bugün ise Japonya'da başrahibe ve bu unvana sahip tek yabancı olmayan kişi. İsviçreli kadın «Auf und davon» programında «Tapınak dünyası muhafazakâr» diyor.",
+   "takeaway": ""
+  },
+  "d9422f3aebf3": {
+   "headline": "Yıl sonundan önce yapacağınız dört ipucu ile harcamalarınızı azaltabilirsiniz",
+   "summary": "Vergi tasarrufu yapmak, sağlık sigortası primlerini düşürmek ve GA için daha az ödemek: Finans uzmanı Delia Bohren buna değebilecek ipuçları veriyor.",
+   "takeaway": ""
+  },
+  "0c25e0c68c3a": {
+   "headline": "Kanada'da yaşayan Eva (32): «İsviçre'yi her gün özlüyorum»",
+   "summary": "Eva Zürih'teki hayatını geride bırakıp Thunder Bay'de yaşayan eşinin yanına taşındı. Orada kollarını açarak karşılandı. Ancak özellikle bayram günlerinde memleket özlemini hissediyor. Kanada'da yaşamayı nesiyle sevdiğini ve İsviçre'de neyi özlediğini anlatıyor.",
+   "takeaway": ""
+  },
+  "2f562e07b2c1": {
+   "headline": "Uçuş modu anlaşmazlığı nedeniyle tamamen dolu uçak geri dönmek zorunda kaldı",
+   "summary": "Uçuş moduyla ilgili bir anlaşmazlık Tel Aviv'den Newark'a yapılan bir uçuşu neredeyse bir gün geciktirdi. Kapıya geri dönüldükten sonra mürettebatın kalkış yapmasına izin verilmedi.",
+   "takeaway": ""
+  },
+  "782aa34b4396": {
+   "headline": "Belediye başkanı Noel'i yeni sahiplendiği yavru kedisiyle kutluyor",
+   "summary": "Japonya'nın Sōja şehrinin belediye başkanı Soichi Kataoka, siyam kedisi Sō ile ilk Noel'ini kutluyor. 25 Aralık'ta Noel temalı bir video yayınladı. Videoda Sō ile birlikte Noel Baba kılığında görülüyor. Aralık ortasında Kataoka yayınladığı video çağrısıyla dört aylık kedi için bir yuva aramıştı",
+   "takeaway": ""
+  },
+  "9904c2467302": {
+   "headline": "Ev sahipleri ve kiracılar şimdi ne kadar fazla ödemek zorunda kalacak",
+   "summary": "İsviçre Ulusal Bankası yeni yılda sıfır faiz politikasından vazgeçecek. Bu durum emlak piyasası için sıkıntılı bir döneme işaret ediyor. Faiz artışı ev sahiplerini ve kiracıları farklı şekillerde etkiliyor.",
+   "takeaway": ""
+  },
+  "c48af3540f87": {
+   "headline": "Raclette peyniri cezası – \"'Mutlu Noeller' yeterli olabilirdi\"",
+   "summary": "S.*, 3 kilo Raclette peyniri için Noel arifesinde Porsche'sini tur otobüsleri için ayrılmış bir park yerine park etti. Kendi ifadesine göre yedi dakika sonra geri döndüğünde, bir belediye görevlisi kendisine 40 franklık bir ceza kesmişti.",
+   "takeaway": ""
+  },
+  "8290d04ce5e2": {
+   "headline": "Her yıl aşkı yanlış yerde arıyoruz: Onu gerçekten nerede bulabilirsiniz",
+   "summary": "Çoğu insan için aşk şu anlama gelir: Aile, hayatın boyunca birlikte olacağın o tek kişi, en iyi arkadaşlar. Bir duygu araştırmacısı buna karşı çıkıyor. O, aşkı çoğumuzun gözden kaçırdığı anlarda da buluyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-25T22:49:13Z",
+  "generatedAt": "2026-12-26T05:50:52Z",
   "items": {
    "852b33369099": {
-    "headline": "Mesleki Yeniden Yönlendirme için Kariyer Fuarları",
-    "why": "Kariyer fuarları, profesyonel bir başlangıç yapmak isteyenler için değerli bir yönlendirme sağlar; bu durum, Almanca konuşulan iş piyasasındaki uzun vadeli mezun kariyer planlamasını ve pazar giriş stratejilerini doğrudan etkiler.",
-    "action": "İşverenlerle ağ kurmak ve ekonomi ve işletme mezunları için pazar talebini değerlendirmek üzere Almanya'daki yaklaşan kariyer fuarlarını araştırın."
+    "headline": "Kariyer Fuarları ve Profesyonel Yeniden Yönelim",
+    "why": "İş fuarları ve kariyer koçluğu seansları, profesyonel bir yeniden yönelim veya kariyer değişikliği düşünen bireyler için değerli ağ kurma fırsatları sunar.",
+    "action": "Yaklaşan kariyer fuarlarını araştırın ve potansiyel istihdam yollarını keşfetmek için ağ kurma seansları planlayın."
    },
-   "88900bb741c5": {
-    "headline": "KfW Baş Ekonomistinden Çin'e Karşı Daha Sert AB Ticaret Tedbirleri Talebi",
-    "why": "Çin mallarına yönelik önerilen ithalat kotaları ve tarifeler, işletme derecelerinde ele alınan Avrupa endüstriyel rekabet gücünü, üretim stratejisini ve makroekonomik dinamikleri büyük ölçüde etkileyen gelişen ticaret politikalarını yansıtmaktadır.",
-    "action": "Önerilen ticaret kısıtlamalarını inceleyin ve bunların Alman ve Avrupa üretim tedarik zincirleri üzerindeki potansiyel yapısal etkisini analiz edin."
+   "317b6a22ddcf": {
+    "headline": "Almanya'da 2027 İçin Yeni Düzenleyici Çerçeveler",
+    "why": "Alman yasaları ve yönetmeliklerinde çocuk yardımı ve emekli maaşlarından asgari ücrete kadar yapılacak yaklaşımdaki değişiklikler, öğrenci bütçelerini, yaşam maliyetlerini ve yarı zamanlı istihdam seçeneklerini doğrudan etkileyecektir.",
+    "action": "Almanya'da eğitim almak için kişisel finans ve bütçeleme planlarınızı güncellemək amacıyla yeni getirilen 2027 yasama değişikliklerini inceleyin."
    },
-   "cbf0e97181f7": {
-    "headline": "İsviçre'de Süpermarket Fiyat Rekabeti",
-    "why": "Başlıca İsviçreli perakendeciler genelindeki yıllık fiyat kontrolleri, enflasyon eğilimlerini, tüketici satın alma gücü kaymalarını ve işletme ve ekonomi çalışmalarıyla ilgili rekabetçi perakende stratejilerini vurgulamaktadır.",
-    "action": "Yaşam maliyeti ayarlamalarını ve perakende kâr marjı baskılarını anlamak için altı büyük İsviçreli perakendecinin fiyatlandırma stratejilerini inceleyin."
+   "9904c2467302": {
+    "headline": "İsviçre Konut Piyasasında Faiz Oranı Değişiklikleri",
+    "why": "İsviçre Ulusal Bankası sıfır faiz oranlarından uzaklaşıyor ve bu durum, hem ev sahiplerini hem de kiracıları doğrudan etkileyen emlak piyasası için zorlu bir dönüm noktasını tetikliyor.",
+    "action": "İsviçre'ye taşınmaya ve öğrenci yaşamına hazırlanırken olası konut ve kira maliyeti artışlarını uzun vadeli bütçenize dahil edin."
    },
-   "d5c39c423538": {
-    "headline": "Avrupalı Gıda Üreticilerinden ABD'nin Tarımsal İsimler Yasasına Kınama",
-    "why": "Amerikalı çiftçilerin parmesan ve camembert gibi korunan Avrupa coğrafi işaretlerini kullanmasına izin veren yeni bir ABD yasası, geleneksel tarımsal markalaşmayı ve Avrupa ticaretinin merkezinde yer alan uluslararası ticaret korumalarını tehdit etmektedir.",
-    "action": "Avrupalı tarım üreticilerinin ve düzenleyicilerin uluslararası marka ve coğrafi işaret yasalarıyla ilgili bu zorluğa nasıl yanıt verdiğini izleyin."
+   "d9422f3aebf3": {
+    "headline": "İsviçre'de Yıl Sonu Giderlerini Azaltma Stratejileri",
+    "why": "Sağlık sigortası primleri ve vergiler gibi masrafların yönetilmesi, İsviçre'de yaşarken ve eğitim alırken finansal istikrar açısından çok önemlidir.",
+    "action": "Yıllık öğrenci bütçenizi optimize etmek için sağlık sigortası, vergiler ve toplu taşıma kartlarındaki olası tasarrufları değerlendirin."
    }
   }
  }
