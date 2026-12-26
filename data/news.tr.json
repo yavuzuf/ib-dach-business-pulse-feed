@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T12:55:35Z",
+ "generatedAt": "2026-12-26T21:45:14Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -6422,11 +6422,6 @@
    "summary": "Christine, LinkedIn'de İsviçre'nin Noel öncesi dönemde kendi vatanından neleri daha iyi yaptığını anlatıyor. Aslen Almanyalı olan Weleda CEO'su Tina Müller de ona katılıyor.",
    "takeaway": ""
   },
-  "bcbebbf14c73": {
-   "headline": "En büyük hediye yıldızlardan geldi: Hayatımız neden tuhaf bir tesadüfe bağlı?",
-   "summary": "Doğanın ufacık bir kaprisi olmasaydı ne siz olurdunuz, ne yılbaşı kazınız ne de bu metin. Araştırmacılar, evrenin neden bizim için bu kadar şüpheli bir şekilde uygun olduğunu hâlâ merak ediyor.",
-   "takeaway": ""
-  },
   "41eb55550f8a": {
    "headline": "Kazakistan’ın bölgesel etkiye sahip TNE stratejisi",
    "summary": "Darkhan Bilyalov ve Renata Apergenova, Kazakistan'ın bölgesel üniversite ortaklıklarının, uluslararası eğitim için daha az fırsata sahip bölgelerdeki öğrenciler için erişimi genişlettiğini yazıyor. The post Kazakhstan&#8217;s TNE strategy with a regional impact başlığıyla The PIE News sitesinde yayınlanmıştır.",
@@ -7197,11 +7192,6 @@
    "summary": "Zhu Yangzhu yedi aydır uzayda bulunuyor ve önünde yaklaşık beş ay daha var. Çin, insan vücudunun uzayda tam bir yılı nasıl kaldığını anlamak istiyor.",
    "takeaway": ""
   },
-  "00d6df616eef": {
-   "headline": "EN YENİ GELİŞMELER - Orta Afrika'da Ebola salgını: Kongo Kinşasa'da 7000'den fazla ölüm +++ Kenya'da artık hiç vak'a yok",
-   "summary": "Dünya Sağlık Örgütü (WHO) acil sağlık durumu ilan etti. Enfeksiyon sayıları artmaya devam ediyor. Ebola virüsüyle ilgili en önemli yanıtlar.",
-   "takeaway": ""
-  },
   "f744f99a2d8d": {
    "headline": "Çikolata: Peki siz ne zamandan itibaren çikolatadan vazgeçeceksiniz?",
    "summary": "Lindt, Ritter Sport and Milka fiyatları o kadar çok yükseltti ki birçok müşteri artık bu duruma katlanmıyor. Şimdi özel tekliflerin yardımcı olması bekleniyor. Bu süreçte tehlikede olan daha çok şey var.",
@@ -7351,30 +7341,70 @@
    "headline": "2027 yılında İsviçre'de hangi sağlık hizmetleri değişikliklerini bekleyebilirsiniz?",
    "summary": "İsviçre sağlık sistemi denildiğinde muhtemelen aklınıza gelen ilk şey artan sigorta primidir. Ancak ufukta başka - daha olumlu - değişiklikler de var.",
    "takeaway": ""
+  },
+  "e9654182f5d4": {
+   "headline": "Bir golde bu kadar şanssızlık olamaz",
+   "summary": "Watson Schweiz'den Life in Switzerland kategorisinde son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "998f2dcf8963": {
+   "headline": "Biel'in spor müdürü Steinegger ara veriyor +++ Kadetten, Stäfa'ya karşı kupa finalinde",
+   "summary": "Watson Schweiz'den Life in Switzerland kategorisinde son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "31c064de629f": {
+   "headline": "«İkinci kez» – Mahalle sakinleri su baskınını anlatıyor",
+   "summary": "Zug'daki Feldstrasse, birkaç ay içinde ikinci kez sular altında kaldı. Mahalle sakinleri su baskınını nasıl yaşadıklarını anlatıyor. Bir sakin, durumun bir şantiye ile bağlantılı olduğundan şüpheleniyor.",
+   "takeaway": ""
+  },
+  "29a1b327c200": {
+   "headline": "Eve su girdi – İtfaiye bodrum katındaki suyu boşalttı",
+   "summary": "Cumartesi öğleden sonra Feldstrasse'de su baskını meydana geldi. Polis ve itfaiye görev başında. Zug polisinin bildirdiğine göre neden bir su borusu patlaması.",
+   "takeaway": ""
+  },
+  "b3cf2b357cec": {
+   "headline": "FDP yönetimi ile Batı İsviçre teşkilatları arasında gerginlik",
+   "summary": "FDP parti yönetiminin on üyesinden sekizi Ulusal Konsey'de ikili çoğunluktan yana oy kullandı. Bu durum, İkili Anlaşmalar III'ün (Bilateralen III) halk oylamasında \"Evet\" çıksa bile kantonlar düzeyinde başarısız olmasına yol açabilir.",
+   "takeaway": ""
+  },
+  "09b1eef3b6b9": {
+   "headline": "2500 Frank ile hastanedeki çocuklara bir gülümseme hediye ettiniz",
+   "summary": "Birçok haber ajanı (news-scout) Theodora Vakfı'na bağışta bulundu. Vakıf, 30 yılı aşkın süredir hastanelerdeki çocuklara -Noel'de de dahil olmak üzere- neşeli anlar hediye ediyor.",
+   "takeaway": ""
+  },
+  "29a24100bce5": {
+   "headline": "Zürih ABD'li kayak turistlerini cezbediyor – bu durum herkes tarafından iyi karşılanmıyor",
+   "summary": "Zürih'te geceleyip bir günlüğüne dağlara gitmek: Limmat şehri bu tatil konseptiyle ABD'li turistleri çekmek istiyor. Graubünden'de bu konudaki görüşler bölünmüş durumda.",
+   "takeaway": ""
+  },
+  "8c2ccc5ec7ee": {
+   "headline": "Bir mucize mi? Yoksa birileri yardım etti mi?: Fizik kurallarına göre neden var olmamamız gerekirdi",
+   "summary": "Doğanın ufacık bir kaprisi olmasaydı ne siz, ne yılbaşı kazınız ne de bu metin var olurdu. Araştırmacılar, evrenin neden bizim için bu kadar şüpheli bir şekilde uygun olduğunu bugün hâlâ araştırıyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-26T12:55:20Z",
+  "generatedAt": "2026-12-26T21:45:05Z",
   "items": {
-   "317b6a22ddcf": {
-    "headline": "Almanya'da 2027 Yılı İçin Yaklaşan Düzenleyici Değişiklikler",
-    "why": "Almanya'da 2027 yılında çocuk yardımı, yaşlılık sigortası, asgari ücret ve dijital cüzdanlarla ilgili yeni yasalar yürürlüğe girecek ve bu durum öğrenci bütçelerini ile yaşam maliyeti planlamasını doğrudan etkileyecek.",
-    "action": "Yeni açıklanan 2027 yasal düzenlemelerini inceleyin ve Almanya'da eğitim almak için yıllık yaşam maliyeti ile finansal projeksiyonlarınızı buna göre güncelleyin."
-   },
-   "1f04219cabe5": {
-    "headline": "Avrupa'da 2027 İçin ETIAS Seyahat İzninin Uygulanması",
-    "why": "Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi (ETIAS) 2027 yılında başlayarak ABD ve İngiltere'deki sistemlere benzer yeni seyahat öncesi tarama gereklilikleri getirecek.",
-    "action": "Pasaportunuzun geçerlilik süresini kontrol edin ve eğitiminiz için Avrupa'ya giriş yaparken özel uyruğunuz için ETIAS seyahat öncesi izninin geçerli olup olmayacağını doğrulayın."
-   },
-   "5e390d7f195b": {
-    "headline": "ETIAS Uygulamasının 2027'de Başlaması Planlanıyor",
-    "why": "Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi'nin (ETIAS) 2027'deki lansmanı, İsviçre'ye ve daha geniş Avrupa bölgesine yönelik sınır ötesi seyahat lojistiğini etkileyen zorunlu seyahat izinlerini getiriyor.",
-    "action": "Üniversite için taşınmanızdan çok önce ETIAS başvuru takvimiyle ilgili resmi Avrupa seyahat portalı güncellemelerini takip ettiğinizden emin olun."
-   },
    "a4a64bfc0c0f": {
-    "headline": "Alman Sanayi Birliği Üretim Kayıplarına Karşı Uyarıyor",
-    "why": "BDI, Alman sanayi üretimindeki sürekli düşüşe dikkat çekiyor ve uzun vadeli yerel mezun istihdam piyasalarını ile kurumsal ekonomi işe alım trendlerini etkileyebilecek varoluşsal bir kriz konusunda uyarıyor.",
-    "action": "Derece odak noktanızı istikrarlı veya büyüyen endüstrilerle uyumlu hale getirmek için Alman iktisat ve işletme alanlarındaki mevcut sektöre özel işe alım trendlerini araştırın."
+    "headline": "Alman Endüstrisi Yapısal Değişimler ve Üretim Düşüşleriyle Karşı Karşıya",
+    "why": "Almanca programları hedefleyen hevesli bir İktisat ve İşletme öğrencisi olarak, BDI'ın Alman imalat sektöründeki sürekli düşüşe ilişkin uyarılarını takip etmek, iç pazarı etkileyen makroekonomik ve endüstriyel dönüşümü anlamanıza yardımcı olur.",
+    "action": "Mevcut imalat sektörü değişimlerinin Alman kurumsal iktisat alanındaki mezun kariyer giriş yollarını nasıl etkilediğini araştırın."
+   },
+   "317b6a22ddcf": {
+    "headline": "Almanya'da 2027 İçin Yaklaşan Yasama ve Düzenleme Değişiklikleri",
+    "why": "Çocuk bakımı, emeklilik, asgari ücret ve dijital cüzdanlarla ilgili yeni yasalar, Almanya'ya taşınan genç yetişkinler için yaşam maliyetini, öğrenci bütçelerini ve finansal planlamayı doğrudan etkilemektedir.",
+    "action": "Revize edilen yaşam maliyeti ve sosyal politika ayarlamalarını öğrenci bütçenize dahil etmek için ayrıntılı 2027 Alman yasama değişikliklerini inceleyin."
+   },
+   "f75f330df61c": {
+    "headline": "İsviçreli Sanayi Liderleri Sübvansiyonlu Yabancı Rekabet Konusunda Endişelerini Dile Getirdi",
+    "why": "Peter Spuhler gibi sanayi figürleri, Avrupa'da sübvansiyonlu Çin rekabetinin yarattığı pazar baskıları konusunda uyarıda bulunarak, İsviçre'deki gelecekteki işletme ve iktisat çalışmalarınız için doğrudan gerçek dünya vaka çalışması sunmaktadır.",
+    "action": "Yaklaşan işletme stratejisi dersiniz için temel bir vaka çalışması hazırlamak üzere İsviçreli sanayi firmaları üzerindeki bildirilen rekabet baskılarını analiz edin."
+   },
+   "854a8c443d78": {
+    "headline": "Alman Teknoloji Girişimi Celonis Yapay Zeka Çözümlerini Sektörler Arasında Ölçeklendiriyor",
+    "why": "Yapay zeka ile çalışma alanını devrimleştiren Almanya'nın en değerli teknoloji girişimlerinden biri olan Celonis, birçok Alman işletme mezununun iş aradığı gelişen kurumsal manzarayı ve teknoloji sektörü dinamiklerini göstermektedir.",
+    "action": "Almanca konuşulan teknoloji sektöründeki istihdam ve inovasyon trendlerini anlamak için Celonis'in iş modelini ve büyüme stratejisini keşfedin."
    }
   }
  }
