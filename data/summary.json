@@ -1,24 +1,13 @@
 {
-  "generatedAt": "2026-12-26T05:50:52Z",
+  "generatedAt": "2026-12-26T12:55:20Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "14df3cb7c1ba76e2",
+  "inputHash": "b0efcbfed49310e8",
   "items": [
     {
-      "id": "852b33369099",
-      "headline": "Career Fairs and Professional Reorientation",
-      "why": "Job fairs and career coaching sessions provide valuable networking opportunities for individuals considering a professional reorientation or career shift.",
-      "action": "Research upcoming career fairs and schedule networking sessions to explore potential employment pathways.",
-      "category": "Study & Campus",
-      "sourceName": "FAZ Karriere & Hochschule",
-      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/schaulaufen-fuer-den-jobwechsel-accg-201761530.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
       "id": "317b6a22ddcf",
-      "headline": "New Regulatory Frameworks in Germany for 2027",
-      "why": "Upcoming changes to German laws and regulations—ranging from child benefits and pensions to the minimum wage—will directly impact student budgets, living costs, and part-time employment options.",
-      "action": "Review the newly introduced 2027 legislative changes to update your personal financial and budgeting plans for studying in Germany.",
+      "headline": "Upcoming Regulatory Changes in Germany for 2027",
+      "why": "New laws regarding child benefits, old-age provision, minimum wage, and digital wallets will come into effect in Germany in 2027, directly impacting student budgeting and living cost planning.",
+      "action": "Review the newly announced 2027 statutory regulations and adjust your annual cost-of-living and financial projections for studying in Germany.",
       "category": "Europe & Markets",
       "sourceName": "NZZ International",
       "sourceUrl": "https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310",
@@ -26,24 +15,35 @@
       "isKev": false
     },
     {
-      "id": "9904c2467302",
-      "headline": "Interest Rate Shifts in the Swiss Housing Market",
-      "why": "The Swiss National Bank is moving away from zero-interest rates, triggering a challenging turn for the real estate market that directly affects both homeowners and renters.",
-      "action": "Factor potential increases in housing and rental costs into your long-term budget when preparing for relocation and student life in Switzerland.",
-      "category": "Swiss Economy",
-      "sourceName": "Blick Wirtschaft",
-      "sourceUrl": "https://www.blick.ch/wirtschaft/immo-markt-zins-hammer-macht-wohnen-fuer-mieter-und-kaeufer-teurer/469ncw1",
+      "id": "1f04219cabe5",
+      "headline": "Implementation of ETIAS Travel Authorisation in Europe for 2027",
+      "why": "The European Travel Information and Authorisation System (ETIAS) starts in 2027, establishing new pre-travel screening requirements similar to systems in the US and UK.",
+      "action": "Verify your passport validity and check whether ETIAS pre-travel authorization will apply to your specific nationality when entering Europe for your studies.",
+      "category": "Life in Germany",
+      "sourceName": "The Local Germany",
+      "sourceUrl": "https://www.thelocal.de/20261226/everything-travellers-in-europe-need-to-know-about-the-start-of-etias-in-2027",
       "cveId": null,
       "isKev": false
     },
     {
-      "id": "d9422f3aebf3",
-      "headline": "Strategies for Reducing Year-End Expenses in Switzerland",
-      "why": "Managing expenses such as health insurance premiums and taxes is crucial for financial stability when living and studying in Switzerland.",
-      "action": "Evaluate potential savings on health insurance, taxes, and public transport passes to optimize your annual student budget.",
+      "id": "5e390d7f195b",
+      "headline": "ETIAS Implementation Set to Begin in 2027",
+      "why": "The launch of the European Travel Information and Authorisation System (ETIAS) in 2027 introduces mandatory travel authorizations that affect cross-border travel logistics into Switzerland and the broader European region.",
+      "action": "Ensure you monitor official European travel portal updates regarding ETIAS application timelines well in advance of your relocation for university.",
       "category": "Life in Switzerland",
-      "sourceName": "20 Minuten",
-      "sourceUrl": "https://www.20min.ch/story/letzte-tage-mit-vier-tipps-vor-dem-jahresende-kannst-du-deine-ausgaben-senken-103690844",
+      "sourceName": "The Local Switzerland",
+      "sourceUrl": "https://www.thelocal.ch/20261226/everything-travellers-in-europe-need-to-know-about-the-start-of-etias-in-2027",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "a4a64bfc0c0f",
+      "headline": "German Industry Association Warns of Production Outflows",
+      "why": "The BDI highlights a continuing decline in German industrial production and warns of an existential crisis, which may influence long-term domestic graduate employment markets and corporate economics recruitment trends.",
+      "action": "Research current sector-specific hiring trends in German economics and business fields to align your degree focus with stable or growing industries.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
       "cveId": null,
       "isKev": false
     }

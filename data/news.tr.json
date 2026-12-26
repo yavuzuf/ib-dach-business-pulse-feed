@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T05:50:59Z",
+ "generatedAt": "2026-12-26T12:55:35Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -6142,11 +6142,6 @@
    "summary": "Elon Musk'ın şirketi uzay yolculuğundaki hakim konumunu genişletiyor. Bu, diğer şirketler için bir uyarı zarı olmalı.",
    "takeaway": ""
   },
-  "bf8bbbef5b96": {
-   "headline": "EN YENİ GELİŞMELER - Orta Afrika'da Ebola Salgını: Kenya'da Hiç Vaka Kalmadı – Kongo Demokratik Cumhuriyeti'nde Durum Kritikliğini Koruyor",
-   "summary": "Dünya Sağlık Örgütü (WHO) sağlık acil durumu ilan etti. Enfeksiyon sayıları artmaya devam ediyor. Ebola virüsü hakkında en önemli yanıtlar.",
-   "takeaway": ""
-  },
   "62558ba8eb16": {
    "headline": "Bir Kadın 30 Yıl Boyunca Düzenli Olarak Bir Tür Kış Uykusuna Yattı",
    "summary": "Hastanın durumu kısmen hayvanların kış uykusunu andırıyordu. Beyninin ölüm sonrası analizi, ağır hastaların yanı sıra astronotlara da fayda sağlayabilir. Özellikle özel bir beyin bölgesi birkaç anomali gösterdi.",
@@ -7142,11 +7137,6 @@
    "summary": "Celonis, Almanya'nın en değerli girişimlerinden biri. Alman teknoloji şirketlerinin Amerikalılara pekala karşı koyabileceğini kanıtlamak istiyor. NZZ yılbaşı dizisinin 3. bölümü «Almanya'nın refahı gelecekte nereden gelecek?»",
    "takeaway": ""
   },
-  "885ba773d88e": {
-   "headline": "Patlayıcı yüklü bir Rus seyir füzesi Finlandiya hava sahasına girdi – olay hakkında bilinenler bunlar",
-   "summary": "Finlandiya hava kuvvetleri çarşamba günü uçan bir nesneyi düşürdü. Düşüş yerinin yakınında Finlandiya Silahlı Kuvvetleri'ne ait bir mühimmat deposu bulunuyor. İki gün sonra bir başka olay daha yaşandı: Bir Rus uçağı muhtemelen Finlandiya hava sahasına girdi.",
-   "takeaway": ""
-  },
   "fa935d222ad9": {
    "headline": "Putin için bu «20. yüzyılın en büyük jeopolitik felaketiydi»",
    "summary": "35 yıl önce Sovyetler Birliği ve onunla birlikte şimdiye kadarki savaş sonrası düzen nasıl dağıldı.",
@@ -7155,11 +7145,6 @@
   "317b6a22ddcf": {
    "headline": "Çocuk yardımı, emeklilik sigortası, asgari ücret, dijital cüzdan: Almanya'da 2027'de bunlar değişiyor",
    "summary": "Yeni yıl birçok yeni yasa ve düzenlemeyi beraberinde getiriyor. Vatandaşları neler bekliyor?",
-   "takeaway": ""
-  },
-  "6a33abc5cd2f": {
-   "headline": "CANLI ANLATIM - Ukrayna'da savaş: Noel ateşkesinin sona ermesinin ardından Kiev'e hava alarmı ve saldırı",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
    "takeaway": ""
   },
   "8dc1882c612d": {
@@ -7206,30 +7191,190 @@
    "headline": "Her yıl aşkı yanlış yerde arıyoruz: Onu gerçekten nerede bulabilirsiniz",
    "summary": "Çoğu insan için aşk şu anlama gelir: Aile, hayatın boyunca birlikte olacağın o tek kişi, en iyi arkadaşlar. Bir duygu araştırmacısı buna karşı çıkıyor. O, aşkı çoğumuzun gözden kaçırdığı anlarda da buluyor.",
    "takeaway": ""
+  },
+  "c061ba2d4bf5": {
+   "headline": "Uzay Araştırmaları: Uzayda 215 gün – Kozmonot Çin rekorunu kırdı",
+   "summary": "Zhu Yangzhu yedi aydır uzayda bulunuyor ve önünde yaklaşık beş ay daha var. Çin, insan vücudunun uzayda tam bir yılı nasıl kaldığını anlamak istiyor.",
+   "takeaway": ""
+  },
+  "00d6df616eef": {
+   "headline": "EN YENİ GELİŞMELER - Orta Afrika'da Ebola salgını: Kongo Kinşasa'da 7000'den fazla ölüm +++ Kenya'da artık hiç vak'a yok",
+   "summary": "Dünya Sağlık Örgütü (WHO) acil sağlık durumu ilan etti. Enfeksiyon sayıları artmaya devam ediyor. Ebola virüsüyle ilgili en önemli yanıtlar.",
+   "takeaway": ""
+  },
+  "f744f99a2d8d": {
+   "headline": "Çikolata: Peki siz ne zamandan itibaren çikolatadan vazgeçeceksiniz?",
+   "summary": "Lindt, Ritter Sport and Milka fiyatları o kadar çok yükseltti ki birçok müşteri artık bu duruma katlanmıyor. Şimdi özel tekliflerin yardımcı olması bekleniyor. Bu süreçte tehlikede olan daha çok şey var.",
+   "takeaway": ""
+  },
+  "a4a64bfc0c0f": {
+   "headline": "Sanayi: Sanayi birliğinden üretimin başka ülkelere kaydırılmasına karşı uyarı",
+   "summary": "\"Bir kez kaybedilen üretim bir daha geri gelmez\": BDI, Alman sanayisini varoluşsal bir kriz içinde görüyor. Üretim üst üste beşinci kez geriledi.",
+   "takeaway": ""
+  },
+  "c2dc4aed5904": {
+   "headline": "Enerji fiyatları: „Ne yazık ki 2027 de tüketiciler için pahalı bir yıl olacak“",
+   "summary": "Tüketici merkezinin uyarısına göre, kiracılar gelecek yıl ısınma gideri faturası ellerine ulaştığında \"büyük bir şok yaşayabilirler\". Merkez, daha iyi bilgi edinme hakları talep ediyor.",
+   "takeaway": ""
+  },
+  "194390f077ca": {
+   "headline": "Uzak Doğu'dan asil lezzetler: Japon şarap üreticileri iklime dirençli şaraplar üretmek istiyor",
+   "summary": "Ramen, suşi, matcha: Japon yeme ve içme kültürü dünya çapında yaygın. Şimdi Doğu Asya ülkesindeki şarap üreticileri, özellikle iklime dirençli üzümlerden şarap üretmeye çalışıyor. Thorsten Iffland'ın kaleminden.",
+   "takeaway": ""
+  },
+  "705d6972ff8c": {
+   "headline": "Pessimizme karşı: Merkel'i dinleyin, sınırlarınızı zorlayın!",
+   "summary": "Kendi imkanlarını test etmek, sorumluluğu başkalarına atmamak: Başaracağız! Yıl sonunda neden eski şansölyeyi takip etmeliyiz.",
+   "takeaway": ""
+  },
+  "614fbc166617": {
+   "headline": "Bayer'in geri dönüşü: „Şimdi her zamankinden çok daha güçlü bir konumdayız“",
+   "summary": "Bayer, Monsanto lanetini üzerinden attı ve Alman iş dünyasının en büyük yönetim deneyi başarılı görünüyor. İlaç devi 2027'de de kazananlar arasında yer alacak mı?",
+   "takeaway": ""
+  },
+  "50b7155b8614": {
+   "headline": "Seyahat gecikmeleri: Düsseldorf Havalimanı'nda bekleme kaosu – Bagaj teslimi geçici olarak aksadı",
+   "summary": "Düsseldorf Havalimanı'nda birçok yolcu için Noel'in ikinci günü sorunsuz başlamadı: Bagajını teslim etmek isteyenler sık sık sorunlarla karşılaştı.",
+   "takeaway": ""
+  },
+  "951c1c140c12": {
+   "headline": "Hank'in Dünyası: Neden yanlış tahminlere ihtiyacımız var?",
+   "summary": "Ekonomi tahminleri genellikle yanıltıcı oluyor. Buna rağmen şirketler kararlarını bu tahminlere göre şekillendiriyor - tahminleri doğru bulmasalar bile.",
+   "takeaway": ""
+  },
+  "c928506af9e8": {
+   "headline": "Sosyal medya: „Yalnızca süre bağımlılığı tanımlamaz“",
+   "summary": "Birçok insan sosyal medya nedeniyle aşırı yüklenme yaşıyor. Bir psikolog, buna karşı kişinin kendisinin neler yapabileceğini ve ne zaman profesyonel yardımın gerekli olduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "8288b98bb5d5": {
+   "headline": "Evde ne kadar nakit bulundurmalısın",
+   "summary": "Rakamlar korkutuyor: Aralık ayında kritik altyapılara yönelik 149 siber saldırı bildirimi yapıldı. Kasım ayında da bu sayı 82 idi. Federal hükümet evde nakit rezervi bulundurulmasını tavsiye ediyor. Avrupa Merkez Bankası da şiddetle uyarıyor. Bilmen gerekenler.",
+   "takeaway": ""
+  },
+  "46715e2cf818": {
+   "headline": "«Pistleri ben bozmadım!»",
+   "summary": "Ticino'da kavga! Bosco Gurin TI teleferik işletmelerinin iddiasına göre, bir kar ezme aracıyla (piste) bir dağ kulübesine gıda malzemesi taşıdığı için bütün bir kayak merkezi durma noktasına geldi. Şimdi suçlanan kişi karşı atağa geçerek absürt bahanelerden bahsediyor ve kanıt talep ediyor. Belediye arabuluculuk yapmak istiyor.",
+   "takeaway": ""
+  },
+  "d1895c740216": {
+   "headline": "Pist aracı kavgası tırmandı - Kaynak merkezi derhal kapandı",
+   "summary": "«Güvenlik artık garanti edilemez.» Bosco Gurin TI'daki telesiyej işletmecileri kayak merkezini ikinci bir duyuruya kadar kapatmak zorunda. Gerekçe ise yabancı bir pist aracıyla ilgili yaşanan bir anlaşmazlık. Olay en talihsiz anda tırmanıyor.",
+   "takeaway": ""
+  },
+  "c38b46183954": {
+   "headline": "Soluklanma süresi yine sona erdi: Rusya, ateşkesin sona ermesinin hemen ardından Kiev'e saldırdı",
+   "summary": "Savaşan taraflar tatil boyunca üç süreli ateşkes konusunda uzlaşmıştı. Bu durum, savaşın sarstığı şehirlerdeki insanlara bir soluklanma dönemi sağladı. Ancak savaşın yakında biteceğine dair hiçbir işaret yok.",
+   "takeaway": ""
+  },
+  "f743840eec68": {
+   "headline": "Rusya'nın Finlandiya hava sahasını muhtemelen birkaç kez ihlal ettiği iddia ediliyor – olaylar hakkında bilinenler",
+   "summary": "Finlandiya Hava Kuvvetleri Çarşamba günü bir hava nesnesini vurdu. Düşüş yerinin yakınında Finlandiya Silahlı Kuvvetleri'ne ait bir mühimmat deposu bulunuyor. İki gün sonra bir başka olay daha yaşandı.",
+   "takeaway": ""
+  },
+  "eeeeaa43b9d5": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Noel ateşkesinin sona ermesinin ardından Rus saldırıları devam ediyor – bir ölü ve elektrik sisteminde hasar",
+   "summary": "Rusya yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "1f04219cabe5": {
+   "headline": "Avrupa'da seyahat edenlerin 2027'de ETIAS'ın başlaması hakkında bilmesi gereken her şey",
+   "summary": "ABD, İngiltere, Kanada, Avustralya, Yeni Zelanda ve İsrail için benzer sistemler halihazırda mevcut. Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi (ETIAS) nasıl çalışacak ve ne zaman uygulanacak?",
+   "takeaway": ""
+  },
+  "5e390d7f195b": {
+   "headline": "Avrupa'da seyahat edenlerin 2027'de ETIAS'ın başlaması hakkında bilmesi gereken her şey",
+   "summary": "ABD, İngiltere, Kanada, Avustralya, Yeni Zelanda ve İsrail için benzer sistemler halihazırda mevcut. Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi (ETIAS) nasıl çalışacak ve ne zaman uygulanacak?",
+   "takeaway": ""
+  },
+  "366cd7fa4233": {
+   "headline": "Beatrice Egli ile Söyleşi: «Mesafe kazanmak için İsviçre'den ayrıldım»",
+   "summary": "Şarkıcı arenaları dolduruyor ancak bazıları tarafından hâlâ alaya alınıyor. Alaylarla nasıl başa çıktığını ve neden asla bir parti kongresinde sahne almayacağını anlatıyor.",
+   "takeaway": ""
+  },
+  "5f89d56a8116": {
+   "headline": "Yasaklar bir yana: 2035'te zaten yeni içten yanmalı motorlu araçlara ve mazotlu ısıtma sistemlerine izin verilmeyecek",
+   "summary": "Yeşiller sekiz yıl içinde yeni fosil yakıtlı araçlara ve ısıtma sistemlerine izin verilmemesini istiyor. Bu durum bir provokasyon olarak kabul ediliyor. Oysa İsviçre tam da bunu fiilen çoktan kararlaştırdı.",
+   "takeaway": ""
+  },
+  "0a52a43fc6e1": {
+   "headline": "Takımdaki yıldıza yeni antrenör: Federasyona yönelik eleştirilerin ardından: Bir oduncu, en azından bazı günlerde Camille Rast'ı mutlu ediyor",
+   "summary": "İsviçre'nin açık ara en iyisi olan sporcu bakım durumunda ilerlemeler görüyor ancak hâlâ net fikirleri var. Bu durum muhtemelen bir takdir edilme ihtiyacıyla da ilgili.",
+   "takeaway": ""
+  },
+  "130a44888449": {
+   "headline": "Trump'ın varisliği için mücadele: J. D. Vance popülizm ile şansını deniyor",
+   "summary": "ABD Başkan Yardımcısı düşen anket oylarından muzdarip ve son zamanlarda neredeyse bir sosyalist gibi konuşuyor. Ancak fikirleri Cumhuriyetçileri kendisine karşı kışkirtiyor.",
+   "takeaway": ""
+  },
+  "54bd4802e11e": {
+   "headline": "Blocher'in torunu: «Soyadı miras kalır, saygı hak edilmelidir»",
+   "summary": "Ebeveynleri girişimci, büyükbabası ise en tanınmış siyasetçilerden biri: Matteo Martullo, özel röportajda böyle bir soyada sahip olmanın ve kendi şirketini kurmanın nasıl bir şey olduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "14ca35b9ce74": {
+   "headline": "Kim'in kızı İsviçre haçlı kayaklarını yine gösterdi",
+   "summary": "Kuzey Kore devlet medyası, lider Kim Jong-un'un kızını babasının yanında giderek daha sık gösteriyor. Bu kez deri montla kayak pistine çıktı – ve yine Stöckli kayaklarıyla mı?",
+   "takeaway": ""
+  },
+  "eb0bde3a250b": {
+   "headline": "Moskova Fin mühimmat deposuna saldırmak mı istedi?",
+   "summary": "Muhtemelen Rus yapımı bir Antonow uçağının hava sahasına girmesi üzerine Finlandiya'da jetler havalandı. Ondan önce bir mühimmat fabrikasını hedef alan Rus seyir füzesi düşürüldü. Bu bir tesadüf olabilir mi?",
+   "takeaway": ""
+  },
+  "814692a7748f": {
+   "headline": "Bundesliga futbolcusu milyarder varis ile nişanlandı",
+   "summary": "Albert Grønbæk, Hamburg formasıyla Bundesliga'da şimdiden yedi gol katkısı sağladı. Şimdi ise nişanlandığını duyurdu.",
+   "takeaway": ""
+  },
+  "9fee18c665af": {
+   "headline": "Sürpriz yumurtada 'Aha!' anı: «Beni 30 yıl sürdü»",
+   "summary": "Sarı bir kapsül, beyaz bir tabaka: Kinder Sürpriz Yumurta, çoğumuzun fark ettiğinden çok daha fazla gerçek bir yumurtaya benziyor.",
+   "takeaway": ""
+  },
+  "c50d36473380": {
+   "headline": "İş dünyası özeti: Popüler elektrikli araçlarda sıfır araç alımında daha az indirim",
+   "summary": "Çin araçlardaki dokunmatik ekranlara sınırlama getiriyor +++ Hollanda mahkemesi Meta'nın yapay zeka gözlükleri satışını yasakladı +++ Büyükelçi: ABD, Avrupa için 45 milyar dolar değerinde LNG sevkiyatı planlıyor +++ şirketler canlı blogundaki tüm yenilikler",
+   "takeaway": ""
+  },
+  "506e18413c27": {
+   "headline": "NBA yıldızı LeBron James oğluna karşı kazandı ++ Contini, FC Aarau'nun yeni teknik direktörü oldu",
+   "summary": "Watson İsviçre'nin İsviçre'de Yaşam kategorisindeki son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "1404671412f9": {
+   "headline": "2027 yılında İsviçre'de en çok hangi sektörlerde iş bulma olasılığınız yüksek?",
+   "summary": "2027 yılında İsviçre'de iş arıyorsanız, çeşitli sektörler ve endüstriler vasıflı çalışanlar işe alacak; birçoğu da çok yüksek maaşlarla.",
+   "takeaway": ""
+  },
+  "dda1ca9eece2": {
+   "headline": "2027 yılında İsviçre'de hangi sağlık hizmetleri değişikliklerini bekleyebilirsiniz?",
+   "summary": "İsviçre sağlık sistemi denildiğinde muhtemelen aklınıza gelen ilk şey artan sigorta primidir. Ancak ufukta başka - daha olumlu - değişiklikler de var.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-26T05:50:52Z",
+  "generatedAt": "2026-12-26T12:55:20Z",
   "items": {
-   "852b33369099": {
-    "headline": "Kariyer Fuarları ve Profesyonel Yeniden Yönelim",
-    "why": "İş fuarları ve kariyer koçluğu seansları, profesyonel bir yeniden yönelim veya kariyer değişikliği düşünen bireyler için değerli ağ kurma fırsatları sunar.",
-    "action": "Yaklaşan kariyer fuarlarını araştırın ve potansiyel istihdam yollarını keşfetmek için ağ kurma seansları planlayın."
-   },
    "317b6a22ddcf": {
-    "headline": "Almanya'da 2027 İçin Yeni Düzenleyici Çerçeveler",
-    "why": "Alman yasaları ve yönetmeliklerinde çocuk yardımı ve emekli maaşlarından asgari ücrete kadar yapılacak yaklaşımdaki değişiklikler, öğrenci bütçelerini, yaşam maliyetlerini ve yarı zamanlı istihdam seçeneklerini doğrudan etkileyecektir.",
-    "action": "Almanya'da eğitim almak için kişisel finans ve bütçeleme planlarınızı güncellemək amacıyla yeni getirilen 2027 yasama değişikliklerini inceleyin."
+    "headline": "Almanya'da 2027 Yılı İçin Yaklaşan Düzenleyici Değişiklikler",
+    "why": "Almanya'da 2027 yılında çocuk yardımı, yaşlılık sigortası, asgari ücret ve dijital cüzdanlarla ilgili yeni yasalar yürürlüğe girecek ve bu durum öğrenci bütçelerini ile yaşam maliyeti planlamasını doğrudan etkileyecek.",
+    "action": "Yeni açıklanan 2027 yasal düzenlemelerini inceleyin ve Almanya'da eğitim almak için yıllık yaşam maliyeti ile finansal projeksiyonlarınızı buna göre güncelleyin."
    },
-   "9904c2467302": {
-    "headline": "İsviçre Konut Piyasasında Faiz Oranı Değişiklikleri",
-    "why": "İsviçre Ulusal Bankası sıfır faiz oranlarından uzaklaşıyor ve bu durum, hem ev sahiplerini hem de kiracıları doğrudan etkileyen emlak piyasası için zorlu bir dönüm noktasını tetikliyor.",
-    "action": "İsviçre'ye taşınmaya ve öğrenci yaşamına hazırlanırken olası konut ve kira maliyeti artışlarını uzun vadeli bütçenize dahil edin."
+   "1f04219cabe5": {
+    "headline": "Avrupa'da 2027 İçin ETIAS Seyahat İzninin Uygulanması",
+    "why": "Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi (ETIAS) 2027 yılında başlayarak ABD ve İngiltere'deki sistemlere benzer yeni seyahat öncesi tarama gereklilikleri getirecek.",
+    "action": "Pasaportunuzun geçerlilik süresini kontrol edin ve eğitiminiz için Avrupa'ya giriş yaparken özel uyruğunuz için ETIAS seyahat öncesi izninin geçerli olup olmayacağını doğrulayın."
    },
-   "d9422f3aebf3": {
-    "headline": "İsviçre'de Yıl Sonu Giderlerini Azaltma Stratejileri",
-    "why": "Sağlık sigortası primleri ve vergiler gibi masrafların yönetilmesi, İsviçre'de yaşarken ve eğitim alırken finansal istikrar açısından çok önemlidir.",
-    "action": "Yıllık öğrenci bütçenizi optimize etmek için sağlık sigortası, vergiler ve toplu taşıma kartlarındaki olası tasarrufları değerlendirin."
+   "5e390d7f195b": {
+    "headline": "ETIAS Uygulamasının 2027'de Başlaması Planlanıyor",
+    "why": "Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi'nin (ETIAS) 2027'deki lansmanı, İsviçre'ye ve daha geniş Avrupa bölgesine yönelik sınır ötesi seyahat lojistiğini etkileyen zorunlu seyahat izinlerini getiriyor.",
+    "action": "Üniversite için taşınmanızdan çok önce ETIAS başvuru takvimiyle ilgili resmi Avrupa seyahat portalı güncellemelerini takip ettiğinizden emin olun."
+   },
+   "a4a64bfc0c0f": {
+    "headline": "Alman Sanayi Birliği Üretim Kayıplarına Karşı Uyarıyor",
+    "why": "BDI, Alman sanayi üretimindeki sürekli düşüşe dikkat çekiyor ve uzun vadeli yerel mezun istihdam piyasalarını ile kurumsal ekonomi işe alım trendlerini etkileyebilecek varoluşsal bir kriz konusunda uyarıyor.",
+    "action": "Derece odak noktanızı istikrarlı veya büyüyen endüstrilerle uyumlu hale getirmek için Alman iktisat ve işletme alanlarındaki mevcut sektöre özel işe alım trendlerini araştırın."
    }
   }
  }
