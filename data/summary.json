@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-26T21:45:05Z",
+  "generatedAt": "2026-12-27T05:37:40Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "3e34dd27bc2b0eaa",
+  "inputHash": "c63c11a1613ce638",
   "items": [
     {
-      "id": "a4a64bfc0c0f",
-      "headline": "German Industry Facing Structural Shifts and Production Declines",
-      "why": "As an aspiring Economics and Business student targeting German-language programmes, tracking the BDI warnings on the continuous decline of German manufacturing helps you understand the macroeconomic and industrial transformation affecting the domestic labour market.",
-      "action": "Research how current manufacturing shifts impact graduate career entry paths in German corporate economics.",
+      "id": "5c15b8b191ef",
+      "headline": "Upcoming Shift in Swiss Mortgage Interest Tax Deductions",
+      "why": "The planned removal of the tax deduction for mortgage interest in 2029 will significantly change personal finance and housing costs in Switzerland, which directly affects long-term living expense planning for studying and living in the region.",
+      "action": "Factor potential increases in net housing and living costs into your financial planning for studying and residing in Switzerland post-2029.",
+      "category": "Swiss Economy",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/sind-sie-auf-der-suche-nach-einer-garantierten-rendite-dann-sollen-sie-die-hypothek-zurueckzahlen-ld.10101144",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "e0ef99f0390b",
+      "headline": "Significant Regional Tax Disparities Across Swiss Municipalities",
+      "why": "Taxes vary drastically between different Swiss cantons and municipalities, such as Baar ZG versus Les Verrières NE, which heavily impacts the net disposable income and cost of living for students and young professionals.",
+      "action": "Research local municipal tax rates and living expenses carefully when evaluating university towns in Switzerland.",
+      "category": "Life in Switzerland",
+      "sourceName": "20 Minuten",
+      "sourceUrl": "https://www.20min.ch/story/steuerrechner-gleicher-lohn-viermal-so-viel-steuern-wie-ist-es-bei-dir-103685932",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "c8a70bc87019",
+      "headline": "High Cost of Living and Early Family Expenses in Germany",
+      "why": "Rising living expenses and depleted savings during early life stages highlight the financial pressures young adults face in Germany, impacting student budgeting and independent living costs.",
+      "action": "Build a robust, inflation-adjusted budget buffer for your initial years of independent living and studying in Germany.",
       "category": "Germany Economy",
       "sourceName": "ZEIT Wirtschaft",
-      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/industrie-krise-bdi-tanja-goenner-produktion-gxe",
+      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/kinderwunsch-geburtenrate-familie-finanzen-moeglichkeiten",
       "cveId": null,
       "isKev": false
     },
     {
-      "id": "317b6a22ddcf",
-      "headline": "Upcoming Legislative and Regulatory Changes in Germany for 2027",
-      "why": "New laws regarding childcare, pensions, minimum wage, and digital wallets directly affect the cost of living, student budgets, and financial planning for young adults moving to Germany.",
-      "action": "Review the detailed 2027 German legislative changes to factor revised cost-of-living and social policy adjustments into your student budget.",
-      "category": "Europe & Markets",
-      "sourceName": "NZZ International",
-      "sourceUrl": "https://www.nzz.ch/international/kindergeld-altersvorsorge-mindestlohn-digitale-brieftasche-das-aendert-sich-2027-in-deutschland-ld.10093310",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "f75f330df61c",
-      "headline": "Swiss Industrial Leaders Raise Concerns Over Subsidized Foreign Competition",
-      "why": "Industrial figures like Peter Spuhler are warning about the market pressures from subsidized Chinese competition in Europe, providing a direct real-world case study for your future business and economics studies in Switzerland.",
-      "action": "Analyze the reported competitive pressures on Swiss industrial firms to prepare a foundational case study for your upcoming business strategy coursework.",
+      "id": "71e20833c356",
+      "headline": "Switzerland Recognized as a Safe Haven Amid Economic Volatility",
+      "why": "Leading banks project continued economic stability in Switzerland, reinforcing its position as a secure financial and economic environment for future graduates entering the regional labor market.",
+      "action": "Monitor the Swiss macroeconomic outlook to identify stable sectors for your future internships and graduate employment.",
       "category": "Swiss Economy",
       "sourceName": "NZZ Wirtschaft",
-      "sourceUrl": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "854a8c443d78",
-      "headline": "German Tech Startup Celonis Scales AI Solutions Across Industries",
-      "why": "As one of Germany's most valuable tech startups revolutionizing the workspace with AI, Celonis illustrates the evolving corporate landscape and technology sector dynamics where many German business graduates seek employment.",
-      "action": "Explore the business model and growth strategy of Celonis to understand the employment and innovation trends in the German-speaking tech sector.",
-      "category": "Swiss Economy",
-      "sourceName": "NZZ Wirtschaft",
-      "sourceUrl": "https://www.nzz.ch/wirtschaft/dieses-muenchner-unternehmen-revolutioniert-mit-ki-die-arbeitswelt-und-jetzt-auch-die-polizei-ld.10086546",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/harte-zeiten-fuer-pessimisten-die-aktienrally-duerfte-auch-2027-weitergehen-ld.10101176",
       "cveId": null,
       "isKev": false
     }

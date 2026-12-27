@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:45:14Z",
+ "generatedAt": "2026-12-27T05:37:52Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -695,21 +695,6 @@
   "9b5322aa0503": {
    "headline": "Yapay zeka ve sağlam bir eğitim ve bilim sistemi, Dr. Wolfgang Rohe",
    "summary": "Jahn, Thekla",
-   "takeaway": ""
-  },
-  "a2d90ff73f34": {
-   "headline": "Kampüs ve Kariyer 26.11.2026, tam yayın",
-   "summary": "Ameln, Leonard",
-   "takeaway": ""
-  },
-  "84f540c61e92": {
-   "headline": "Anaokulu Ödülü: Birkaç deniz feneri, aksi takdirde çoğunlukla karanlık mı? - Int. Anne Rolvering",
-   "summary": "Ameln, Leonard",
-   "takeaway": ""
-  },
-  "7dd97f11b3e3": {
-   "headline": "Anthropic ve Diğerleri Çevresindeki Hype: Yapay Zeka Balonu Patlıyor mu?",
-   "summary": "Devasa maliyetler, riskli finansman, Çin'den ucuz rekabet: ABD'li yapay zeka şirketlerinin patlaması ne kadar istikrarlı? Ekonomistler fikir ayrılığı içinde.",
    "takeaway": ""
   },
   "83b3848970c0": {
@@ -2275,11 +2260,6 @@
   "da15dea041c5": {
    "headline": "Miras kalmasın da ne olursa olsun!: Kimsenin devralmadığı tüm o aile şirketlerine ne oluyor?",
    "summary": "Orta ölçekli şirketler Alman ekonomisinin omurgasını oluşturuyor. Ancak şirketlerin yaşam eserlerini çocuklarına devretmeleri artık giderek daha az kanıksanıyor. Üstelik satış yapmak çoğunlukla pek kazanç sağlamıyor.",
-   "takeaway": ""
-  },
-  "7dcbda11b333": {
-   "headline": "Almanya dijital ehliyetini hizmete soktu",
-   "summary": "Almanya'nın dijital ehliyeti Çarşamba günü hizmete girdi ve sürücülere kimlik kartını telefonlarındaki bir uygulamada saklama ve ibraz etme seçeneği sundu.",
    "takeaway": ""
   },
   "8702239ff63b": {
@@ -7381,30 +7361,165 @@
    "headline": "Bir mucize mi? Yoksa birileri yardım etti mi?: Fizik kurallarına göre neden var olmamamız gerekirdi",
    "summary": "Doğanın ufacık bir kaprisi olmasaydı ne siz, ne yılbaşı kazınız ne de bu metin var olurdu. Araştırmacılar, evrenin neden bizim için bu kadar şüpheli bir şekilde uygun olduğunu bugün hâlâ araştırıyor.",
    "takeaway": ""
+  },
+  "377e8681f771": {
+   "headline": "Anthropic ve OpenAI'a göre kendini geliştiren yapay zeka yakında bir «zeka patlaması» tetikleyecek. Buna neilmeli",
+   "summary": "Bazı uzmanlar sohbet botlarının şimdiden bir bilince sahip olduğunu iddia ediyor. En son araştırmalar ne diyor?",
+   "takeaway": ""
+  },
+  "0367d4b54b69": {
+   "headline": "«Gündelik Yaşam Psikolojisi»: Orta yaş krizi geçerliliğini yitirdi",
+   "summary": "On yıllar boyunca insanların refahı ellinci yaş civarında en düşük seviyeye ulaşırdı. Ancak genç nesillerde umutsuzluktan satın alınan Porsche'ler ve karbon bisikletler ortadan kalkıyor. «Gündelik Yaşam Psikolojisi» köşe yazısı.",
+   "takeaway": ""
+  },
+  "ebc5903eae90": {
+   "headline": "Büyük unutkanlığa karşı - Alzheimer'a karşı yeni bir strateji umut veriyor",
+   "summary": "Bir kez ölen beyin hücreleri yenilenemez. Peki ya hastalığı tam olarak başlamadan durdurabilirsek?",
+   "takeaway": ""
+  },
+  "01a3b765d830": {
+   "headline": "Tıp uzmanları zayıflama iğneleriyle bağımlılıklarla mücadele etmeyi hayal ediyor. Bu işe yarayabilir mi?",
+   "summary": "Bu, ilaç endüstrisinde ve tıp dünyasında büyük bir çılgınlık: Ozempic ve Mounjaro kullanıcıları, alkolden kristal meth'e kadar uyuşturucuya karşı daha az istek duyduklarını bildiriyor. Şimdi şu soruluyor: Bu ilaçlar bağımlılara vadettiklerini yerine getiriyor mu?",
+   "takeaway": ""
+  },
+  "b1f873c3fb7b": {
+   "headline": "İsviçre'de Kilise: Daha fazla bina, daha az tanrı",
+   "summary": "Kiliselerin gelirleri düşüyor, az ziyaret edilen ibadethanelerin bakımı için para kıt. Ve şimdi? İsviçreliler kiliseleri gayrimenkul yatırım aracı olarak keşfediyor.",
+   "takeaway": ""
+  },
+  "3a04f1addd2c": {
+   "headline": "Çift olarak gayrimenkul satın almak: Ev bitti! İlişki de mi?",
+   "summary": "Ev yapmak mı? Lanet olasıca pahalı bir karar. Çiftlerin ayrılmadan bu dönemi atlatması için dokuz ipucu. Ve evet, bunlara en kötü senaryoyu canlandırmak da dahil.",
+   "takeaway": ""
+  },
+  "f848879b5702": {
+   "headline": "Fransa'da kamu borcu: Almanlar yakında Fransa için ödeme yapmak zorunda kalacak mı?",
+   "summary": "Paris'teki politikacılar Avrupa'nın ülkenin borçlarından kurtulmasına yardım etmesini umuyor. Ancak Fransa Merkez Bankası'nın eski başkenti bunun iyi bir fikir olduğunu düşünmüyor.",
+   "takeaway": ""
+  },
+  "afb5d86f7df9": {
+   "headline": "Elon Musk, Sam Altman ve Dario Amodei yapay zeka çağının dâhileri. Ama Mark Zuckerberg hepsini alt ediyor",
+   "summary": "Meta'nın kurucusunun küresel yapay zeka yarışını kazanmak için en iyi modele ihtiyacı yok. Ona Jolly yetiyor.",
+   "takeaway": ""
+  },
+  "71e20833c356": {
+   "headline": "Kimserler için zor zamanlar: Hisse senedi rallisi 2027'de de devam edebilir",
+   "summary": "Önde gelen bankalara bakılırsa, hissedarlar 2027'de de zengin bir şekilde ödüllendirilecek. Ve eğer atmosfer tersine dönerse, güvenli bir liman var: İsviçre.",
+   "takeaway": ""
+  },
+  "5c15b8b191ef": {
+   "headline": "Garantili bir getiri mi arıyorsunuz? O halde ipoteği geri ödemelisiniz",
+   "summary": "İsviçreliler borçlanma konusunda dünya şampiyonu ve bunu akıllıca bir vergi hilesi olarak görüyorlar. Ancak 2029 yılında ipotek faizleri için vergi indirimi kaldırıldığında bu soruya yeniden yaklaşmak gerekecek.",
+   "takeaway": ""
+  },
+  "388ae70df6e0": {
+   "headline": "UBS bavullarını topluyor mu? Yurtdışı ile flört neden flört olarak kalacak",
+   "summary": "Büyük banka bu yıl parlamentoda sermaye konusunda hassas bir yenilgiye uğradı. Şimdi yeni rejime en iyi şekilde nasıl uyum sağlayacağı söz konusu.",
+   "takeaway": ""
+  },
+  "514f29baf6bd": {
+   "headline": "İsviçre daha da zenginleşebilir mi? Federal hükümetin baş ekonomisti «Sabit bir üst sınır yok» diyor",
+   "summary": "İsviçre vatandaşlarının refahı son on yıllarda güçlü bir şekilde arttı. Bu durumun devam etmesi için ülkenin bazı şeyleri doğru yapması gerekiyor.",
+   "takeaway": ""
+  },
+  "6ec9e887ec65": {
+   "headline": "«Sadece paylaş, hızlı öğren, asla durma»: Linkedin'deki en önemli İsviçreli ses influencer olunacağını anlatıyor",
+   "summary": "Zeam'in kurucusu Yaël Meier, otantik, inatçı ve cesur olursanız yakında dünyanın yarısının sizi dinleyeceğini yazıyor.",
+   "takeaway": ""
+  },
+  "d86bef744908": {
+   "headline": "Donald Trump halkla doğrudan bağını kaybetti. Onunla birlikte popülizm dönemi sona mı eriyor?",
+   "summary": "Yeni kongre ile popülizmin en güçlü anlatısı tarih oldu. Ancak Avrupa'da bu ideoloji varlığını sürdürüyor. Henüz.",
+   "takeaway": ""
+  },
+  "165ed67290d6": {
+   "headline": "Rusya, Avrupa ülkelerine karşı hibrit savaşı tırmandırıyor. Sırada neye saldırılacak?",
+   "summary": "Sırbistan'daki bir patlayıcı fabrikasında meydana gelen patlamanın ardından diğer Avrupa savunma sanayi fabrikaları en yüksek alarm durumunda.",
+   "takeaway": ""
+  },
+  "f8d272dcfed1": {
+   "headline": "Zürülüler, Grisonların kayak misafirlerini kapıyor – Otelciler öfkeli",
+   "summary": "Gündüz kayak pistinde, akşam Zürih'teki şehir otelinde: Zürich Tourismus bu konseptle Amerikalı kış sporcularını İsviçre'ye çekiyor. Bu durum dağlarda huzursuzluk yaratıyor. St. Moritzli bir otelci, tatil beldelerinin birbirlerinin misafirlerini kapışmaması konusunda uyarıda bulunuyor.",
+   "takeaway": ""
+  },
+  "b6ccfa3b1456": {
+   "headline": "İsviçre hisseleri 2026'da parlıyor – ancak uzman burada uyarıyor",
+   "summary": "Savaş, faiz politikasındaki dönüş ve yapay zeka çalkantıları: İsviçre borsası 2026'da tüm olumsuzluklara meydan okudu ve ABD borsalarından daha iyi bir performans sergiledi. Peki bu hisse senedi rallisi yeni yılda da sürecek mi? Raiffeisen Yatırım Başekonomisti Matthias Geissbühler, yatırımcıları neyin endişelendirebileceğini açıklıyor.",
+   "takeaway": ""
+  },
+  "8996f7a63603": {
+   "headline": "«Paranın bu kadar çabuk tükenmesi beni şoke ediyor»",
+   "summary": "Manuel Oechsle teknik müdür olarak geçimini sağlarken, eşi üç oğluna evde eğitim veriyor. Beobachter serisi için aile mali durumunu şeffaf bir şekilde paylaşıyor.",
+   "takeaway": ""
+  },
+  "5c2113687127": {
+   "headline": "Tarım ekoloğu ile röportaj: «Organik ürünlerin elitist bir yanı var»",
+   "summary": "Eski FiBL Direktörü Urs Niggli, organik ürünlerin pek çok kişi için çok pahalı olduğunu söylüyor. Röportajda, modern teknolojinin ekolojik tarımı uygun fiyatlarla nasıl mümkün kılacağını anlatıyor.",
+   "takeaway": ""
+  },
+  "35b2ed757bff": {
+   "headline": "Yatırımcılara ipuçları: 2027'de büyük çöküş geliyor mu? Yeni borsa yılı ne getiriyor",
+   "summary": "Herkes yapay zeka balonundan bahsediyor. Ancak ABD ve İsviçre'de klasik resesyonlar neredeyse ortadan kayboldu. Bunun yeni yıl için ne anlama geldiği ve İsviçreli yatırımcıların şimdi ne yapması gerektiği.",
+   "takeaway": ""
+  },
+  "e699837aba55": {
+   "headline": "ABD'de skandal: Trump, Kızılhaç genel merkezini indirimli fiyata satın alıyor",
+   "summary": "Söz konusu olan kişisel çıkar sağlama ve kendini övme. Öfkeli vatandaşlar şimdi sonraki Kongre'nin projeyi durdurmasını talep ediyor.",
+   "takeaway": ""
+  },
+  "5ba8dcd35187": {
+   "headline": "Bir nematod araştırmacısına soru: «Dune» filmindeki ürkütücü kum solucanları bizim dünyamızda da var olabilir mi?",
+   "summary": "Bilimkurgu destanının üçüncü bölümünde dev çöl solucanları yeniden görülüyor. Peki böyle varlıklar gerçekten mümkün mü? Biyolog Michael Werner ile bir söyleşi.",
+   "takeaway": ""
+  },
+  "3e53c54d0e60": {
+   "headline": "Kış fırtınaları: Dalgalar Atlantik kıyısında kırdığında, zemin titriyor – İsviçre'ye kadar",
+   "summary": "Atlantik'ten rüzgar ve nemin yanı sıra hafif sarsıntılar da İsviçre'ye ulaşıyor. Bunlar örneğin Zürih Weinland bölgesindeki Trüllikon'da kaydediliyor.",
+   "takeaway": ""
+  },
+  "263827cf1083": {
+   "headline": "Swissport: Teşekkür olarak sallama çay eleştiriye neden oldu",
+   "summary": "Noel ve Yılbaşı boyunca Zürih Havalimanı'nda çalışanlara Swissport tarafından ek bir «teşekkür» sunuldu. Reddit'te bu durum sert bir şekilde eleştirilirken, Swissport duruma açıklık getirdi.",
+   "takeaway": ""
+  },
+  "f75f330df61c": {
+   "headline": "RÖPORTAJ - Stadler'in patronu Peter Spuhler'den karşı önlem çağrısı: «Çinli şirketlerin sübvansiyonlu fiyatlarla Avrupa'ya girmesi bir rezalet»",
+   "summary": "Sanayici ve eski SVP Ulusal Konsey Üyesi Peter Spuhler, röportajda Çin'den gelen haksız rekabeti, Rieter'deki krizini anlatıyor ve neden Federal Konsey'de Thomas Aeschi'yi tercih edeceğini açıklıyor.",
+   "takeaway": ""
+  },
+  "11840ccdc986": {
+   "headline": "CANLI ANLATIM - İran Savaşı: İsrail, Lübnan'da üst düzey Hizbullah üyesini öldürdü",
+   "summary": "Saldırıları, karşı saldırılar ve uluslararası tepkiler: İran'daki savaş Orta Doğu'daki durumu değiştiriyor. En son gelişmeler canlı anlatımda.",
+   "takeaway": ""
+  },
+  "ccfef3e31ce2": {
+   "headline": "Akdeniz ispermeçet balinalarını tehdit eden sorunlar: Duyarak avlanıyorlar, şimdi gaz şirketleri onların bölgesini gürültüye boğuyor",
+   "summary": "Bu, özellikle aynı bölgeye bağlı yaşayan hayvanlardan oluşan küçük bir popülasyon. Şimdi onların yaşam alanlarında doğalgaz aranıyor. İşitme duyularına bağımlı avcılar için bu durum sorun yaratabilir.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-26T21:45:05Z",
+  "generatedAt": "2026-12-27T05:37:40Z",
   "items": {
-   "a4a64bfc0c0f": {
-    "headline": "Alman Endüstrisi Yapısal Değişimler ve Üretim Düşüşleriyle Karşı Karşıya",
-    "why": "Almanca programları hedefleyen hevesli bir İktisat ve İşletme öğrencisi olarak, BDI'ın Alman imalat sektöründeki sürekli düşüşe ilişkin uyarılarını takip etmek, iç pazarı etkileyen makroekonomik ve endüstriyel dönüşümü anlamanıza yardımcı olur.",
-    "action": "Mevcut imalat sektörü değişimlerinin Alman kurumsal iktisat alanındaki mezun kariyer giriş yollarını nasıl etkilediğini araştırın."
+   "5c15b8b191ef": {
+    "headline": "İsviçre'de İpotek Faizi Vergi İndirimlerinde Yaklaşşan Değişiklik",
+    "why": "İpotek faizi vergi indiriminin 2029 yılında kaldırılmasının planlanması, İsviçre'deki kişisel finansı ve konut maliyetlerini önemli ölçüde değiştirecek; bu da bölgede eğitim almanın ve yaşamanın uzun vadeli geçim masrafı planlamasını doğrudan etkileyecektir.",
+    "action": "2029 sonrası İsviçre'de eğitim görmek ve ikamet etmek için yapacağınız finansal planlamada net konut ve yaşam maliyetlerindeki olası artışları hesaba katın."
    },
-   "317b6a22ddcf": {
-    "headline": "Almanya'da 2027 İçin Yaklaşan Yasama ve Düzenleme Değişiklikleri",
-    "why": "Çocuk bakımı, emeklilik, asgari ücret ve dijital cüzdanlarla ilgili yeni yasalar, Almanya'ya taşınan genç yetişkinler için yaşam maliyetini, öğrenci bütçelerini ve finansal planlamayı doğrudan etkilemektedir.",
-    "action": "Revize edilen yaşam maliyeti ve sosyal politika ayarlamalarını öğrenci bütçenize dahil etmek için ayrıntılı 2027 Alman yasama değişikliklerini inceleyin."
+   "e0ef99f0390b": {
+    "headline": "İsviçre Belediyeleri Arasında Önemli Bölgesel Vergi Farklılıkları",
+    "why": "Baar ZG ile Les Verrières NE gibi farklı İsviçre kantonları ve belediyeleri arasında vergiler büyük ölçüde değişiklik göstermekte olup, bu durum öğrencilerin ve genç profesyonellerin net kullanılabilir gelirini ile yaşam maliyetini ağır şekilde etkilemektedir.",
+    "action": "İsviçre'deki üniversite şehirlerini değerlendirirken yerel belediye vergi oranlarını ve yaşam masraflarını dikkatle araştırın."
    },
-   "f75f330df61c": {
-    "headline": "İsviçreli Sanayi Liderleri Sübvansiyonlu Yabancı Rekabet Konusunda Endişelerini Dile Getirdi",
-    "why": "Peter Spuhler gibi sanayi figürleri, Avrupa'da sübvansiyonlu Çin rekabetinin yarattığı pazar baskıları konusunda uyarıda bulunarak, İsviçre'deki gelecekteki işletme ve iktisat çalışmalarınız için doğrudan gerçek dünya vaka çalışması sunmaktadır.",
-    "action": "Yaklaşan işletme stratejisi dersiniz için temel bir vaka çalışması hazırlamak üzere İsviçreli sanayi firmaları üzerindeki bildirilen rekabet baskılarını analiz edin."
+   "c8a70bc87019": {
+    "headline": "Almanya'da Yüksek Yaşam Maliyeti ve Erken Dönem Aile Giderleri",
+    "why": "Artan yaşam masrafları ve erken yaşam evrelerinde tükenen birikimler, genç yetişkinlerin Almanya'da karşı karşıya kaldığı finansal baskıları öne çıkarmakta; bu durum öğrenci bütçesini ve bağımsız yaşam maliyetlerini etkilemektedir.",
+    "action": "Almanya'da bağımsız yaşam ve eğitiminizin ilk yılları için güçlü, enflasyona göre ayarlanmış bir bütçe tamponu oluşturun."
    },
-   "854a8c443d78": {
-    "headline": "Alman Teknoloji Girişimi Celonis Yapay Zeka Çözümlerini Sektörler Arasında Ölçeklendiriyor",
-    "why": "Yapay zeka ile çalışma alanını devrimleştiren Almanya'nın en değerli teknoloji girişimlerinden biri olan Celonis, birçok Alman işletme mezununun iş aradığı gelişen kurumsal manzarayı ve teknoloji sektörü dinamiklerini göstermektedir.",
-    "action": "Almanca konuşulan teknoloji sektöründeki istihdam ve inovasyon trendlerini anlamak için Celonis'in iş modelini ve büyüme stratejisini keşfedin."
+   "71e20833c356": {
+    "headline": "İsviçre Ekonomik Oynaklığın Ortasında Güvenli Liman Olarak Tanındı",
+    "why": "Önde gelen bankalar İsviçre'de sürekli ekonomik istikrar öngörmekte olup, bu durum bölgesel iş piyasasına giren geleceğin mezunları için güvenli bir finansal ve ekonomik çevre olma konumunu pekiştirmektedir.",
+    "action": "Gelecekteki staj ve mezuniyet sonrası istihdamınız için istikrarlı sektörleri belirlemek üzere İsviçre'nin makroekonomik görünümünü takip edin."
    }
   }
  }
