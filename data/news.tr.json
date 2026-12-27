@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:06:49Z",
+ "generatedAt": "2026-12-27T22:11:39Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -7412,11 +7412,6 @@
    "summary": "İsviçre vatandaşlarının refahı son on yıllarda güçlü bir şekilde arttı. Bu durumun devam etmesi için ülkenin bazı şeyleri doğru yapması gerekiyor.",
    "takeaway": ""
   },
-  "6ec9e887ec65": {
-   "headline": "«Sadece paylaş, hızlı öğren, asla durma»: Linkedin'deki en önemli İsviçreli ses influencer olunacağını anlatıyor",
-   "summary": "Zeam'in kurucusu Yaël Meier, otantik, inatçı ve cesur olursanız yakında dünyanın yarısının sizi dinleyeceğini yazıyor.",
-   "takeaway": ""
-  },
   "d86bef744908": {
    "headline": "Donald Trump halkla doğrudan bağını kaybetti. Onunla birlikte popülizm dönemi sona mı eriyor?",
    "summary": "Yeni kongre ile popülizmin en güçlü anlatısı tarih oldu. Ancak Avrupa'da bu ideoloji varlığını sürdürüyor. Henüz.",
@@ -7475,11 +7470,6 @@
   "f75f330df61c": {
    "headline": "RÖPORTAJ - Stadler'in patronu Peter Spuhler'den karşı önlem çağrısı: «Çinli şirketlerin sübvansiyonlu fiyatlarla Avrupa'ya girmesi bir rezalet»",
    "summary": "Sanayici ve eski SVP Ulusal Konsey Üyesi Peter Spuhler, röportajda Çin'den gelen haksız rekabeti, Rieter'deki krizini anlatıyor ve neden Federal Konsey'de Thomas Aeschi'yi tercih edeceğini açıklıyor.",
-   "takeaway": ""
-  },
-  "11840ccdc986": {
-   "headline": "CANLI ANLATIM - İran Savaşı: İsrail, Lübnan'da üst düzey Hizbullah üyesini öldürdü",
-   "summary": "Saldırıları, karşı saldırılar ve uluslararası tepkiler: İran'daki savaş Orta Doğu'daki durumu değiştiriyor. En son gelişmeler canlı anlatımda.",
    "takeaway": ""
   },
   "ccfef3e31ce2": {
@@ -7696,30 +7686,160 @@
    "headline": "Almanya'da hastalar için 2027 yılındaki büyük sağlık hizmeti değişiklikleri",
    "summary": "Bu yıl Alman liderliği, kamu sigorta sistemi için finansmanı güvence altına almak amacıyla sağlık kesintileriyle mücadele etmek zorunda kaldı. Artık hastaların 2027 yılında nerede daha yüksek maliyetler veya sıkılaştırılmış yardımlar bekleyebileceği tam olarak netleşti.",
    "takeaway": ""
+  },
+  "09b47c727dc4": {
+   "headline": "New-Adult-Romane: »Das nennt man die heilige Dreifaltigkeit der Sexszene«",
+   "summary": "Milyonlarca insan New-Adult romanlarını kutluyor, eleştirmenler ise bunlara »beyin vebası« diyor. İki ayda nasıl çok satan bir kitap yazılır – ve cinsel sahneler iğreti durmadan nasıl kaleme alınır?",
+   "takeaway": ""
+  },
+  "108b58df36e9": {
+   "headline": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+   "summary": "Kazak çok büyük, mutfak aleti gereksiz ya da aynı kitap zaten rafta var: Her Noel hediyesi başarıyla sonuçlanmıyor. Mağazalardaki kurallar neler ve değişim yapılamıyorsa alternatifler neler? Antonia Marquardt'ın kaleminden.",
+   "takeaway": ""
+  },
+  "cdff82d03186": {
+   "headline": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "summary": "Almanya sanayisinde işten çıkarmalar devam etme tehlikesiyle karşı karşıya: Yüksek enerji maliyetleri ve bürokrasi sektörü baskı altında tutuyor. Yatırımlar yurt dışına kayıyor. Yapay zeka ve yeni girişimler ise umut veriyor – yeni istihdam yaratabilirler.",
+   "takeaway": ""
+  },
+  "daf1d3852e0e": {
+   "headline": "Agrarphotovoltaik: Profitables Kraftwerk über Apfelblüten",
+   "summary": "Burada tarım ve güneş panelleri arasında bir zıtlık yok: Elma ağaçlarının üzerindeki Avrupa'nın en büyük tarım hayvancılığı ve fotovoltaik tesisi Kressbronn'da yer alıyor. Tesis, devlet desteği olmadan da karlı oluyor.",
+   "takeaway": ""
+  },
+  "b3d7bf23e8ce": {
+   "headline": "Fresenius SE: Etappensieg für Ex-Chef im Streit um Boni",
+   "summary": "Tıbbi ürünler grubu, eski yönetim kurulu üyelerini görev ihmaliyle suçlamış ve ödemeleri alıkoymuştu. Yapılan açıklamaya göre bu ödemeleri şimdi eski CEO Stephan Sturm'e geri ödemek zorunda. Fresenius kararı temyize taşıyor.",
+   "takeaway": ""
+  },
+  "44ee8b3a263a": {
+   "headline": "Von Portugal bis Finnland: Das sind Europas wichtigste Rüstungs-Einhörner",
+   "summary": "Ukrayna'daki savaş, Avrupa'da yeni savunma şirketlerinin gelişimini körükledi. Alman girişimler zirveyi oluşturuyor, ancak komşu ülkelerde de pek çok gelişme yaşanıyor.",
+   "takeaway": ""
+  },
+  "c3c2d5df13f0": {
+   "headline": "Fusion in Tabakindustrie: Übernahme-Poker um Imperial Brands in der Verlängerung",
+   "summary": "Altria ve Japan Tobacco'nun aslında Noelde bir satın alma konusunda karar vermiş olması gerekiyordu. Şimdi süre uzatıldı. Bugüne kadar fikir birliğine varılan tek konu fiyat oldu.",
+   "takeaway": ""
+  },
+  "a8b248f0ff0f": {
+   "headline": "GASTBEITRAG - «Einfach posten, schnell lernen, nie aufhören»: Die wichtigste Schweizer Stimme auf Linkedin sagt, wie man Influencer wird",
+   "summary": "Zeam kurucusu Yaël Meier, otantik, azimli ve cesur olursanız yakında dünyanın yarısının sizi dinleyeceğini yazıyor.",
+   "takeaway": ""
+  },
+  "e12dc6049b7a": {
+   "headline": "«Manche Frauen tragen zwar spektakuläre Kleider, werden aber vom Kleid erdrückt»",
+   "summary": "St. Gallen merkezli tekstil şirketinin yaratıcı yönetmeni Fridtjof Linde, Paris moda dünyası, kusurluluğun neden güzel olabileceği ve güzel şeylerin insanı mutlu edeceğine neden inandığı hakkında konuşuyor.",
+   "takeaway": ""
+  },
+  "50c94f62291a": {
+   "headline": "Migros-Teo-Verkaufsstellen werden an Feiertagen überrannt",
+   "summary": "Migros'un Teo satış noktalarında neler oluyor? Kapılarda güvenlik görevlileri duruyor. Onların yanından ardı ardına müşteriler akın ediyor – özellikle de geceleri.",
+   "takeaway": ""
+  },
+  "81d53d94f8ac": {
+   "headline": "Ist Krypto tot oder die Chance des Jahrhunderts gekommen?",
+   "summary": "Bitcoin gibi kripto varlıklardan kaçış yakında son bulabilir, Bitcoin Suisse bu olasılığa dikkat çekiyor. Zug merkezli kripto hizmet sağlayıcısı, kripto paranın önümüzüdeki yıl neden bugüne göre iki kat daha değerli olabileceğini açıklıyor. Aynı zamanda kripto paraya yönelik eleştiriler de her zamankinden daha yüksek sesle dile getiriliyor.",
+   "takeaway": ""
+  },
+  "5f9a06992542": {
+   "headline": "Vom Chemielabor auf den Präsidentensitz: Radomir Saicic ist der neue Staatschef Serbiens",
+   "summary": "Seçimlerdeki rota değişimi tamamlandı. Parlamento seçimlerindeki ezici zaferin ardından öğrenci listesi artık ülkenin devlet başkanını da belirliyor.",
+   "takeaway": ""
+  },
+  "0544c20582c6": {
+   "headline": "Die USA verschärfen ihre Drohkulisse gegenüber Kuba",
+   "summary": "Washington'ın yakında Küba rejimine karşı harekete geçebileceğine dair işaretler artıyor. Havana'da ise Amerikan kılıç artıklarına rağmen mücadeleci bir tutum sergileniyor – kapitülasyon söz konusu bile olamaz.",
+   "takeaway": ""
+  },
+  "fb6ee8986ef8": {
+   "headline": "Israel tötet den Generalstabschef des Hizbullah in der Nähe von Beirut – die Gefahr einer Eskalation steigt",
+   "summary": "Bu, aylardan beri Lübnanlı Şii milisin üst düzey bir üyesine yönelik ilk İsrail saldırısı ve aynı zamanda Başbakan Eisenkot yönetimindeki bu tür ilk saldırı. Hizbullah ve müttefiki İran, bu ağır darbeye nasıl tepki verecek?",
+   "takeaway": ""
+  },
+  "80646dfe58f8": {
+   "headline": "Sheikh Hasina mobilisiert Bangladesh: Grenzübertritt oder Bluff?",
+   "summary": "Bangladeş'in eski başbakanı pazartesi günü Hindistan'daki sürgünden anavatanına dönmek istiyor. Bu duyuru, destekçileri ve karşıtları arasında protestolara yol açıyor. Bu sefer gerçekten gelecek mi?",
+   "takeaway": ""
+  },
+  "276056d689b4": {
+   "headline": "CANLI ANLATIM - İran Savaşı: ABD'nin İran'a doğrudan görüşmeler teklif ettiği iddia ediliyor",
+   "summary": "Saldırıları, karşı saldırıları ve uluslararası tepkiler: İran'daki savaş Orta Doğu'daki durumu değiştiriyor. Canlı anlatımda en son gelişmeler.",
+   "takeaway": ""
+  },
+  "e38429236c2e": {
+   "headline": "Dünya şampiyonu ve Olimpiyat şampiyonu: «Of, bundan nefret ederim»: Kambundji ve von Allmen'in ortak bir evi neden başarısız olurdu",
+   "summary": "O, dünya şampiyonluğu için sprint atıyor; diğeri Olimpiyat zaferleri için yarışıyor: İki spor yıldızı dikiş makineleri, kaval kemiği ezilmeleri ve neden asla TV'de spor izlemedikleri hakkında ikili röportajda konuştu.",
+   "takeaway": ""
+  },
+  "dfec472135f6": {
+   "headline": "Yangın faciasının üzerinden bir yıl geçtikten sonra: Crans-Montana'da yaralanan yedi genç lise diplomasını nasıl aldı",
+   "summary": "Constellation'daki yangın felaketinden bir yıl sonra öğrenciler okul yaşamlarını anlatıyor. Uzmanlar, mağdurlara nasıl destek olunduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "41c18a1deda7": {
+   "headline": "ABD'den askeri manevra: Trump, Küba'da rejim değişikliğini zorlamak istiyor",
+   "summary": "ABD Başkanı Karayip adasını tehdit ediyor, kıyılarının açıklarında bir ABD Donanması çıkarma gemisi görüldü. Belki de bu, rejimi istikrarsızlaştırmaya yeter. Ancak bir devrilme, acımasız bir güç politikasının sonucu olurdu.",
+   "takeaway": ""
+  },
+  "8742b41f297b": {
+   "headline": "Kadetten 12. kez İsviçre Kupası şampiyonu +++ Visp yeni Swiss-League lideri",
+   "summary": "Life in Switzerland kapsamında watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "5b140173ab75": {
+   "headline": "Yıldönümüne kısa süre kala, kayıp olduğu söylenen belgeler ortaya çıktı",
+   "summary": "Aslında Crans-Montana'daki Le Constellation facia barının tadilatına ilişkin muhasebe belgelerinin kayıp olduğu düşünülüyordu. Ancak şimdi ortaya çıktılar.",
+   "takeaway": ""
+  },
+  "f787fe9d09ca": {
+   "headline": "Çin otomobilleri: Çok az kişinin konuştuğu casusluk riski",
+   "summary": "Çok düşük fiyatlardaki modern teknoloji alıcıların ilgisini çekiyor. Federal Karayolları Dairesi, üreticilerin araç verilerine eriştiğini dışlayamaz.",
+   "takeaway": ""
+  },
+  "f9d648de6e78": {
+   "headline": "Şekerleme draması: Federal hükümet özel sektörü hedef alıyor – ve geri adım atıyor",
+   "summary": "31 şirket, çocuklar için şekerleme reklamlarından gönüllü vazgeçmeyi imzalamadı. BLV şirketlerin adlarını yayımladı. Şimdi daire listeyi silmek zorunda kaldı.",
+   "takeaway": ""
+  },
+  "a15da6c31c36": {
+   "headline": "Özel bir buluşmanın ardından olası HIV bulaşması – Tanık aranıyor",
+   "summary": "Köniz'in Liebefeld semtindeki özel bir cinsel buluşmanın ardından, bir enfeksiyon hastalık bulaşmış olması dışlanamaz.",
+   "takeaway": ""
+  },
+  "bdd99e914d5c": {
+   "headline": "Köniz'deki cinsel buluşmanın ardından HIV riski – zaman neden daralıyor",
+   "summary": "Kapo Bern, Köniz'deki bir cinsel buluşmaya katılan bir kişiyi derhal bir doktora başvurmaya çağırıyor. HI virüsü kapmış olabilir. Kendisinin kastedildiğini düşünenler hızlı tepki vermeli.",
+   "takeaway": ""
+  },
+  "cefbc167b9a6": {
+   "headline": "Kurye ve köpek milyonları büyüliyor – şimdi ayrılıyorlar",
+   "summary": "Bir kurye bulduğu Duoduo adlı köpeği internet yıldızı yaptı. Ardından eski sahibi ortaya çıktı.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-27T13:06:28Z",
+  "generatedAt": "2026-12-27T22:11:24Z",
   "items": {
-   "2da45583fcd2": {
-    "headline": "İsviçre Alpleri'ndeki Tatil Beldeleri İklim Değişikliği Nedeniyle Faaliyetlerini Yeniden Düşünüyor",
-    "why": "Geleneksel kış turizmi modellerindeki değişiklikler, İsviçre'deki potansiyel üniversite eğitimi konumlarının yakınındaki yerel ekonomik istikrarı ve bölgesel altyapıyı doğrudan etkilemektedir.",
-    "action": "Muhtemel işletme ve ekonomi fakültesi konumlarını değerlendirirken İsviçre kantonlarındaki bölgesel ekonomik çeşitlendirme stratejilerini araştırın."
-   },
-   "5315b4957e2e": {
-    "headline": "İsviçre'de Endüstriyel Yeniden Yapılandırma ve Fabrika Kapanışları",
-    "why": "Tekstil makineleri ve endüstriyel imalat alanındaki daralmalar, İsviçre iş gücü piyasası ve mezun istihdamı sektörleri içindeki değişen makroekonomik koşulları yansıtmaktadır.",
-    "action": "Gelecekteki ekonomi mezunları için giriş seviyesindeki kurumsal işe alım trendlerini ölçmek amacıyla İsviçre endüstri sektörü performans göstergelerini takip edin."
+   "cdff82d03186": {
+    "headline": "Alman Sanayi Sektöründe İşten Çıkarmalar",
+    "why": "Yüksek enerji maliyetleri ve bürokrasi, Almanya'daki her dört sanayi şirketinden birini işten çıkarma yapmaya zorluyor; bu durum, geleneksel sektörlerdeki yerel mezun iş gücü piyasası için zorluklara işaret ediyor. Buna karşılık, yapay zeka ve girişimler potansiyel yeni istihdam motorları olarak öne çıkarılıyor.",
+    "action": "Almanya'daki mezuniyet sonrası kariyer girişinizi planlarken, potansiyel işverenler olarak gelişmekte olan girişimleri ve teknoloji odaklı firmaları araştırın."
    },
    "b4a96e374d5d": {
-    "headline": "Alman Endüstrisi Şirket Bünyesinde İşten Çıkarmalara Devam Ediyor",
-    "why": "Kapsamlı bir endüstri anketi, Alman işletmelerin çoğunluğunun personel sayısını dondurmayı veya azaltmayı planladığını göstererek daralan bir mezun iş gücü piyasasına işaret etmektedir.",
-    "action": "Almanya'daki geleneksel imalat işverenleri yerine ağ kurma çabalarınızı büyüyen hizmet sektörlerine ve dinamik girişim ortamlarına odaklayın."
+    "headline": "DIHK Anketi ve Endüstriyel Yeniden Yapılandırma",
+    "why": "Bir DIHK anketi, işletmelerin yalnızca sekizde birine yakın bir kesiminin personel sayısını artırmayı planladığını gösterirken, Rieter gibi şirketler Almanya'da işten çıkarmalar yapıyor. Bu daralan kurumsal işe alım iklimi, dirençli iş sektörlerini hedeflemenin önemini vurgulamaktadır.",
+    "action": "Eski tip imalat sanayi yerine tutarlı bir işe alım iştahı gösteren büyüyen endüstrilere yönelerek derece ağ kurma çalışmalarınızı odaklayın."
    },
-   "1ebb75128dba": {
-    "headline": "Almanya Genelinde Girişim Kurulumları Hızla Artıyor",
-    "why": "Yeni iş kuruluşu hacmindeki artış, işletme öğrencileri için alternatif istihdam ve staj yolları sunan büyüyen bir girişimcilik ekosistemini gözler önüne sermektedir.",
-    "action": "Başvuru süreciniz sırasında Alman üniversitelerine bağlı kuluçka merkezlerini ve girişimcilik odak noktalarını inceleyin."
+   "71e20833c356": {
+    "headline": "İsviçre Ekonomik Direnci ve Piyasa Görünümü",
+    "why": "Önde gelen bankalar, daha geniş ekonomik duyarlılığın kötüleşmesi durumunda İsviçre'yi güvenli bir finansal sığınak olarak görüyor ve İsviçre Konfederasyonu için güçlü bir makroekonomik konum koruyor. Bu istikrar, İsviçre'nin finans ve kurumsal merkezlerinde güçlü uzun vadeli mezun fırsatlarını desteklemektedir.",
+    "action": "Kendinizi doğrudan ülkenin istikrarlı ekonomik ekosisteminin içine konumlandırmak için İsviçre'deki üniversiteleri ve ağ oluşturma etkinliklerini hedefleyin."
+   },
+   "514f29baf6bd": {
+    "headline": "İsviçre'nin Uzun Vadeli Servet Üretimi",
+    "why": "Federal baş ekonomiste göre, ülkenin sağlam ekonomik seçimler yapmaya devam etmesi koşuluyla, İsviçre'nin yüksek yaşam standardının sabit bir üst sınırı yoktur. Sürdürülen ulusal servet, işletme ve ekonomi alanlarında güçlü ücret seviyelerini desteklemektedir.",
+    "action": "Mezuniyet sonrasında ülkenin yüksek gelirli iş gücü piyasasından yararlanmak için güçlü yerel kurumsal bağlar sunan İsviçre işletme derecesi programlarını araştırın."
    }
   }
  }
