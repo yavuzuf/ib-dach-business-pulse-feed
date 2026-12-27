@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:37:52Z",
+ "generatedAt": "2026-12-27T13:06:49Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -1190,11 +1190,6 @@
   "a30a6d1d53eb": {
    "headline": "Eski Kanada Başbakanı Paul Martin 88 yaşında hayatını kaybetti",
    "summary": "Martin, Kanada'nın 21. başbakanıydı ve ülkeyi 2003'ten 2006'ya kadar yönetti.",
-   "takeaway": ""
-  },
-  "bacc652705ab": {
-   "headline": "EN YENİ GELİŞMELER - Gazze Şeridi'ndeki durum: İsrail, 7 Ekim katliamını soruşturmak istiyor +++ Hava saldırılarının ardından ölüler var",
-   "summary": "İsrail ile Hamas arasındaki ateşkes istikrarsız, Gazze Şeridi'ndeki insani kriz büyük. ABD'nin barış planı şimdiye kadar yalnızca kısmen uygulandı. En önemli soru ve cevaplar.",
    "takeaway": ""
   },
   "cf3b9ba14ddd": {
@@ -7237,11 +7232,6 @@
    "summary": "Savaşan taraflar tatil boyunca üç süreli ateşkes konusunda uzlaşmıştı. Bu durum, savaşın sarstığı şehirlerdeki insanlara bir soluklanma dönemi sağladı. Ancak savaşın yakında biteceğine dair hiçbir işaret yok.",
    "takeaway": ""
   },
-  "f743840eec68": {
-   "headline": "Rusya'nın Finlandiya hava sahasını muhtemelen birkaç kez ihlal ettiği iddia ediliyor – olaylar hakkında bilinenler",
-   "summary": "Finlandiya Hava Kuvvetleri Çarşamba günü bir hava nesnesini vurdu. Düşüş yerinin yakınında Finlandiya Silahlı Kuvvetleri'ne ait bir mühimmat deposu bulunuyor. İki gün sonra bir başka olay daha yaşandı.",
-   "takeaway": ""
-  },
   "eeeeaa43b9d5": {
    "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Noel ateşkesinin sona ermesinin ardından Rus saldırıları devam ediyor – bir ölü ve elektrik sisteminde hasar",
    "summary": "Rusya yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
@@ -7496,30 +7486,240 @@
    "headline": "Akdeniz ispermeçet balinalarını tehdit eden sorunlar: Duyarak avlanıyorlar, şimdi gaz şirketleri onların bölgesini gürültüye boğuyor",
    "summary": "Bu, özellikle aynı bölgeye bağlı yaşayan hayvanlardan oluşan küçük bir popülasyon. Şimdi onların yaşam alanlarında doğalgaz aranıyor. İşitme duyularına bağımlı avcılar için bu durum sorun yaratabilir.",
    "takeaway": ""
+  },
+  "0ae30b3fc3db": {
+   "headline": "Gençlik Kültürleri Arşivi: Altkültürün Hafızası",
+   "summary": "Berlin Gençlik Kültürleri Arşivi, altkültürün akademik olarak incelenmesi için vazgeçilmezdir. Ancak finansmanı büyük bir tehlike altındadır.",
+   "takeaway": ""
+  },
+  "ca3ae3cc6fe3": {
+   "headline": "Haftanın Bulmacası: Kare ne kadar büyük?",
+   "summary": "Bir kare içindeki üç doğru parçasının uzunluklarını biliyoruz: 7, 8 ve 30. İki kısa doğru parçası uzun olanına dik durmaktadır. Bu karenin alanı nedir?",
+   "takeaway": ""
+  },
+  "2da45583fcd2": {
+   "headline": "Braunwald: Bir kayak merkezi ilk kez karsız planlama yaptığında ve sonra kar yağdığında",
+   "summary": "İsviçreli bir dağ köyü, iklim değişikliği nedeniyle klasik kayak ve telesiyej işletmeciliğini durdurdu. Bu durum köyde tartışmalara yol açıyor. Braunwald böyle hayatta kalabilir mi?",
+   "takeaway": ""
+  },
+  "f142f0789aee": {
+   "headline": "Çocuk sahibi olma tedavilerinin maliyeti: Çok fazla bir çocuk istedim. Ve ödedim: 38.300 Euro",
+   "summary": "Çocuk sahibi olma tedavileri, özellikle evli olmayanlar için çok pahalı hale gelebilir. Burada harcamalarına ve Excel tablolarına dair içgörüler sunan kadınlar için bunun ne anlama geldiği.",
+   "takeaway": ""
+  },
+  "1ebb75128dba": {
+   "headline": "Start-up Kuruluşları: Almanya'da girişimcilik ateşi",
+   "summary": "Start-up sayısı devasa ölçüde artıyor. Bu ani inovasyon hevesi nereden geliyor?",
+   "takeaway": ""
+  },
+  "2d264d6e55db": {
+   "headline": "Kaynaklar için mücadele: Doğa koruma olmadan ekonomik büyüme olmaz",
+   "summary": "Ekonomi, sağlıklı ekosistemlere bağımlıdır. Ancak Birlik partileri, doğal kaynakların korunmasının merkezi bir öneme sahip olduğu yönündeki kendi taahhütlerine güvenmiyor gibi görünmektedir.",
+   "takeaway": ""
+  },
+  "eba1f677947a": {
+   "headline": "Kuraklık korkusu: Dünyanın içme suyu tükeniyor mu?",
+   "summary": "Brezilya'daki balıkçılar, Hindistan'daki veri merkezleri, Karoo'daki çiftçiler: Tüm gelişmelere rağmen birçok bölgede içme suyu eksik. Kuraklık ve çatışmalar tehlikesi var.",
+   "takeaway": ""
+  },
+  "b4a96e374d5d": {
+   "headline": "İş Dünyası Bitişi: Sanayi gelecek yıl da istihdamı azaltacak",
+   "summary": "DIHK anketi: Yaklaşık her sekiz işletmeden sadece biri personel sayısını artırmak istiyor +++ Çin otomobillerde dokunmatik ekranlara sınırlama getiriyor +++ Hollanda mahkemesi Meta'nın yapay zeka gözlükleri satışını yasakladı +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "5315b4957e2e": {
+   "headline": "Büyük ortak Peter Spuhler fabrika kapatma kararını duyurdu",
+   "summary": "Winterthurlu tekstil makineleri üreticisi Rieter derin bir krizin içinde. Fabrika kapatmaları gündemde. Şimdi büyük ortak ve Stadler Rail'in patronu Peter Spuhler ses yükseltiyor.",
+   "takeaway": ""
+  },
+  "c0ad04d37602": {
+   "headline": "ZKB'de çatırdamalar",
+   "summary": "Özel Bankacılık Müdürü Florence Schnydrig Moser'in ani ayrılışı, Zürih Kantonal Bankası'nın (ZKB) tepesindeki gerilimleri gözler önüne seriyor. Ancak bu personel hamlesi, sistem açısından önemli olan devlet bankasının denetimine ilişkin soruları da beraberinde getiriyor.",
+   "takeaway": ""
+  },
+  "fa5ffd6b8fd0": {
+   "headline": "Kayak merkezi sadece kısmen açık – güvenlik durumu nedir?",
+   "summary": "Bosco Gurin TI'de sonunda rahat bir nefes alınamadı mı? Bir kar ezme makinesiyle (pist buldozeri) ilgili skandalın ardından, dağ teleferik şirketinin duyurusunun aksine pazar günü tüm pistler ulaşıma açık değil. Görünüşe göre güvenlik durumu henüz tamamen netleşmedi.",
+   "takeaway": ""
+  },
+  "c8bf46bad7ad": {
+   "headline": "Liderlik krizi önlendi: Norveç, AGİT başkanlığını İsviçre'den devralıyor",
+   "summary": "Avrupa Güvenlik ve İşbirliği Teşkilatı aylardır süren anlaşmazlığı çözüme kavuşturuyor ve başkanlığını 2030'a kadar netleştiriyor. Böylece İsviçre, bloke olan güvenlik teşkilatında şaşırtıcı derecede kalıcı bir istikrar sağlamayı başarıyor.",
+   "takeaway": ""
+  },
+  "cfcd44618871": {
+   "headline": "Finlandiya hava kuvvetleri Rus seyir füzesini vurdu – olay hakkında bilinenler",
+   "summary": "Düşüş bölgesinin yakınında Finlandiya silahlı kuvvetlerine ait bir mühimmat deposu bulunuyor. İki gün sonra bir başka olay daha meydana geldi.",
+   "takeaway": ""
+  },
+  "fb7ba4ed411c": {
+   "headline": "Politika uzmanı Ivan Krastev, 2027 süper seçim yılının AB için bir stres testi olacağını yazıyor. Birlik bundan sağ çıkabilecek mi?",
+   "summary": "Bulgar Avrupalı uzman Ivan Krastev'in yazdığına göre, aşırı sağ ve aşırı sol artık sadece Avrupa politikasının konukları değil. Onlar giderek politikanın mimarları haline geliyorlar. Hem de öngörülemeyen sonuçlarla.",
+   "takeaway": ""
+  },
+  "4312a987d70f": {
+   "headline": "EN YENİ GELİŞMELER - Gazze Şeridi'ndeki durum: Hamas, İsrail saldırılarında bir liderinin öldüğünü bildirdi",
+   "summary": "İsrail ile Hamas arasındaki ateşkes istikrarsız, Gazze Şeridi'ndeki insani kriz büyük. ABD'nin barış planı şimdiye kadar sadece kısmen uygulandı. En önemli soru ve cevaplar.",
+   "takeaway": ""
+  },
+  "78334272fd97": {
+   "headline": "İyi bir sohbet nasıl yapılır: Milyonlarca insan saatlerce sizi dinliyor. Bize taktiklerini – ve neden salatanın işe yaradığını – anlatıyorlar",
+   "summary": "Jochen Wegner ve Christoph Amend profesyonel birer sohbet yürütücüsü. «Alles gesagt?» adlı podcast için konuklarıyla saatlerce röportaj yapıyorlar – tabi biri yanlışlıkla son sözü söylemediği sürece.",
+   "takeaway": ""
+  },
+  "59cc94b75451": {
+   "headline": "Crans-Montana Faciası: Charlotte ağır yanıklar aldı – ve yoğun bakımda yaşam mücadelesini sürdürüyor",
+   "summary": "Cenevreli 18 yaşındaki genç kız, Le Constellation barındaki yangında vücudunun yüzde 70'inden fazlasında yanıklar oluştu. Hastanede hâlâ yaşam mücadelesi veriyor. Ailesi ilk kez bu konuda konuşuyor.",
+   "takeaway": ""
+  },
+  "166dabf7841f": {
+   "headline": "Crans-Montana: Yeni belgeler ortaya çıktı – ancak savcılık şimdiye kadar bunlarla ilgilenmedi",
+   "summary": "Moretti'nin emanetçilik şirketinden anonim olarak gönderilen dosyalar, iddia edilen veri kaybına rağmen felaket niteliğindeki yangının nasıl çıktığı hakkında bilgi verebilecek belgelerin hâlâ var olduğunu gösteriyor.",
+   "takeaway": ""
+  },
+  "006a01268e7e": {
+   "headline": "Crans-Montana: Kurbanlar için bir Frank bile yok – ama üç milyona golf sahası",
+   "summary": "Belediye yüz milyonlarca franklık tazminat talepleriyle karşı karşıya. Buna rağmen karşılık ayırmaktan vazgeçiyor. Bunun yerine önümüzdeki yıllarda 74 milyon frank yatırım yapmak istiyor.",
+   "takeaway": ""
+  },
+  "ecb72e08f4a4": {
+   "headline": "Küba: «ABD Küba'ya karşı askeri eylem başlatmamalı» - Milletvekillerinden Trump'a saldırı uyarısı",
+   "summary": "Kongre üyeleri Küba'ya asker, uçak ve gemi gönderilmesine endişe ve öfkeyle tepki gösteriyor. Birçoğu – bazı Cumhuriyetçiler de dahil olmak üzere – ülkenin hiçbir tehlike arz etmediğini vurguluyor.",
+   "takeaway": ""
+  },
+  "d060a541f195": {
+   "headline": "Zürih Gölü «kırmızı bir çorbaya» benziyor",
+   "summary": "Oberrieden ZH'den Thomas her yıl Noel'de oğluyla birlikte yüzmeye gidiyor. Bu yıl sağlığa zararlı mavi algler planlarını suya düşürüyor.",
+   "takeaway": ""
+  },
+  "b52af7f0f21a": {
+   "headline": "İki İsviçreli eski güzellik kralı Grisons dağ kulübesini yeniden inşa ediyor",
+   "summary": "Sedrun GR'deki Schliusa, Toi-Toi tuvaletleri olan basit bir kır büfesi olarak başladı. Yıllar süren itirazlar ve bir tadilatın ardından, eskiden İsviçre'nin en güzelleri seçilen iki kişinin mekânı 26 Aralık'ta resmi olarak yeniden açılışını kutluyor.",
+   "takeaway": ""
+  },
+  "1a350ec655fc": {
+   "headline": "«Sanki bir savaş gibi tam bir kaosa dönüştü»",
+   "summary": "Yılbaşı gecesi Crans-Montana'daki Le Constellation barı yandı. 41 kişi hayatını kaybetti, 115 kişi yaralandı. Yangın felaketinin 1 Ocak'ta birinci yıldönümü. 20 Minuten bu vesileyle çok bölümlü bir video röportaj yayımlıyor. Ekip, geride kalanlar ve hayatta kalanlar için aylarca araştırma yaptı",
+   "takeaway": ""
+  },
+  "bbd54675860d": {
+   "headline": "Muhtemelen en tatlı Noel hediyesinin henüz bir adı yok",
+   "summary": "Cüce su aygırı Poppy'nin bir küçük erkek kardeşi oldu. Virginia'daki hayvanat bahçesi, onun insanları tehlike altındaki bu hayvan türü için heyecanlandırmasını umuyor.",
+   "takeaway": ""
+  },
+  "f67841e623e6": {
+   "headline": "Tüm dünya otobüs durağı kedisi Cleo'ya aşık oldu",
+   "summary": "20 Minuten'ın haberinden sonra diğer uluslararası medya kuruluşları da kedi Cleo'nun ve otobüs durağındaki bekleme kulübesinin hikayesini ele alıyor. Yabancı biri kediye, sahibini bekleyebileceği ahşap bir kulübe inşa etti.",
+   "takeaway": ""
+  },
+  "888c8fcaf221": {
+   "headline": "Yakuza ortadan kayboluyor – ardından gelenler daha tehlikeli olabilir",
+   "summary": "Yakuza güç kaybediyor. Japonya'daki yeni çeteler yardımcılarını çevrimiçi arıyor ve eylemlerinde çok daha acımasız oldukları söyleniyor.",
+   "takeaway": ""
+  },
+  "856a35c6edf4": {
+   "headline": "İngiliz başbakanların gerçekten başarılı olmasının üzerinden çok zaman geçti. Andy Burnham bunu başarabilecek mi?",
+   "summary": "Büyük Britanya hükümet başkanı, on yıllık planıyla ilerici bir nostalji programı sundu. Bunu nasıl finanse etmek istediği şu ana kadar net değil.",
+   "takeaway": ""
+  },
+  "5d5bdb268f2a": {
+   "headline": "Demokratlar artık tamamen «komşunu sev» anlayışına odaklanıyor. Bu durum iyi sonuç verebilir mi?",
+   "summary": "Ara seçimlerde Demokratların birçok kilise mensubu Kongre'ye seçildi. Dindarlıklarıyla birlikte siyasete dürüstlüğü de geri getiriyorlar.",
+   "takeaway": ""
+  },
+  "f5fdf1a6451d": {
+   "headline": "EN YENİ GELİŞMELER - Küba'ya olası askeri operasyon: Marco Rubio önce planları hazırladı, şimdi ise ihtiyatlı olunması çağrısında bulunuyor",
+   "summary": "ABD Başkanı Donald Trump komünist rejime karşı bir darbe düşünüyor. Duruma genel bir bakış ve hangi siyasi kesimlerin müdahaleden yana veya müdahaleye karşı çıktığına dair bir özet.",
+   "takeaway": ""
+  },
+  "e0ef99f0390b": {
+   "headline": "Aynı maaş, dört katı vergi – senin durumun nasıl?",
+   "summary": "Baar ZG'de 85'000 frank maaş alan bekar bir kişi 3'659 frank vergi öderken, Les Verrières NE'de bu miktar 15'029 frank. Posta kodunu hesap makinesine gir ve yakınlarda nerede daha az vergi ödeyeceğini öğren.",
+   "takeaway": ""
+  },
+  "2133babb47ad": {
+   "headline": "«Karanlık sokak aralarında değil»: İki genç kadın neden yasal olarak esrar kullanıyor",
+   "summary": "St. Gallen'deki pilot projeden esrar temin eden 18 yaşındaki Romina* ve 26 yaşındaki Jasmine*, bir esrarın kendilerine stres, aşırı yüklenme ve sürekli dönüp duran düşüncelerle başa çıkmada yardımcı olduğunu belirtiyor.",
+   "takeaway": ""
+  },
+  "e28f006060e3": {
+   "headline": "Yaralanma mağdurları yanık izleriyle mücadele ediyor: «Herkes bana bakıyor»",
+   "summary": "Yangından kurtulan pek çok kişinin görünümü bir yıl öncesine göre farklı. Bir travma psikoloğu, vücudu adım adım yeniden kazanmanın ne anlama geldiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "926ada630733": {
+   "headline": "Bir adam acil hattını arayarak ailesini öldürdüğünü itiraf etti",
+   "summary": "ABD'nin güneydoğusunda Noel'in ikinci günü yıkıcı bir şiddet olayı meydana geldi. Üçü çocuk dört kişi hayatını kaybetti. İki çocuk da ağır yaralandı.",
+   "takeaway": ""
+  },
+  "0c041c701a77": {
+   "headline": "Tante Ju'nun düşüşünden 8 yıl sonra: Soruşturma kapatıldı",
+   "summary": "Efsanevi Tante Ju 4 Ağustos 2018'de düştü ve içindeki herkes yaşamını yitirdi. Artık Federal Savcılığın soruşturma yürütmediği kesinleşti.",
+   "takeaway": ""
+  },
+  "7aed64dd2f68": {
+   "headline": "EN YENİ GELİŞMELER - Orta Afrika'da Ebola Salgını: Kongo Demokratik Cumhuriyeti'nde 7000'den fazla ölüm",
+   "summary": "Dünya Sağlık Örgütü (DSÖ) sağlık acil durumu ilan etti. Vaka sayıları artmaya devam ediyor. Ebola virüsü hakkında en önemli yanıtlar.",
+   "takeaway": ""
+  },
+  "0fbcb838c473": {
+   "headline": "Nargileler: Nargile dünyasının Mercedes'i mi?",
+   "summary": "Kuzey Bavyera'dan bir şirket, uluslararası nargile pazarında kendine yer edinerek Dubai'ye kadar nargile satışı yapıyor. Ürünleri bu kadar başarılı kılan ne?",
+   "takeaway": ""
+  },
+  "64b8d05c334e": {
+   "headline": "Yapay zeka altyapısı: Veri merkezlerinin çevre katili olması gerekmiyor",
+   "summary": "Giderek daha fazla veri merkezi büyük miktarda elektrik ve su tüketiyor. Halkın direnişi ise bazen oldukça büyük. Binalar çevreye zarar vermeden nasıl inşa edilebilir ve işletilebilir?",
+   "takeaway": ""
+  },
+  "a4b438a46e7b": {
+   "headline": "İşletmeciler şişe istiyor ancak bu üreticiler tamamen kutuya yatırım yapıyor",
+   "summary": "Zürihli küçük bira fabrikası Bierwerk Züri, yılda yaklaşık 4000 hektolitre bira üretiyor. Kurucu üçlü, el yapımı üretime odaklanıyor ve ürünlerini Zürih bölgesindeki yaklaşık 160 Coop şubesinde de satıyor.",
+   "takeaway": ""
+  },
+  "248a0d6c2b14": {
+   "headline": "Swiss'te cimrilik yapılıyor – Helvetic'te ise kasalar doluyor",
+   "summary": "Helvetic'te herkese 2000 frank, Swiss'te ise en fazla 500 frank: Milyonluk kâra rağmen Lufthansa'nın yan kuruluşu yılbaşı ikramiyesinde cimrilik yapıyor. Hem de personelin moralinin zaten gergin olduğu bir dönemde.",
+   "takeaway": ""
+  },
+  "d36a61971101": {
+   "headline": "İsviçre genç takımı Kanada'ya karşı açılış maçını kaybetti +++ Clippers için yenilgi",
+   "summary": "Watson İsviçre'den İsviçre'de Yaşam kategorisinde güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "c8a70bc87019": {
+   "headline": "Çocuk sahibi olma isteği: »Yaşamın ilk yılında 15.000 euro birikim tükettik«",
+   "summary": "İkinci bir çocuk istiyorlar ancak bunu karşılayamıyorlar. İyi maaşlı işlerine rağmen. Bu nasıl mümkün olabilir? İki aile anlatıyor.",
+   "takeaway": ""
+  },
+  "ad43a8400dea": {
+   "headline": "Almanya'da hastalar için 2027 yılındaki büyük sağlık hizmeti değişiklikleri",
+   "summary": "Bu yıl Alman liderliği, kamu sigorta sistemi için finansmanı güvence altına almak amacıyla sağlık kesintileriyle mücadele etmek zorunda kaldı. Artık hastaların 2027 yılında nerede daha yüksek maliyetler veya sıkılaştırılmış yardımlar bekleyebileceği tam olarak netleşti.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-27T05:37:40Z",
+  "generatedAt": "2026-12-27T13:06:28Z",
   "items": {
-   "5c15b8b191ef": {
-    "headline": "İsviçre'de İpotek Faizi Vergi İndirimlerinde Yaklaşşan Değişiklik",
-    "why": "İpotek faizi vergi indiriminin 2029 yılında kaldırılmasının planlanması, İsviçre'deki kişisel finansı ve konut maliyetlerini önemli ölçüde değiştirecek; bu da bölgede eğitim almanın ve yaşamanın uzun vadeli geçim masrafı planlamasını doğrudan etkileyecektir.",
-    "action": "2029 sonrası İsviçre'de eğitim görmek ve ikamet etmek için yapacağınız finansal planlamada net konut ve yaşam maliyetlerindeki olası artışları hesaba katın."
+   "2da45583fcd2": {
+    "headline": "İsviçre Alpleri'ndeki Tatil Beldeleri İklim Değişikliği Nedeniyle Faaliyetlerini Yeniden Düşünüyor",
+    "why": "Geleneksel kış turizmi modellerindeki değişiklikler, İsviçre'deki potansiyel üniversite eğitimi konumlarının yakınındaki yerel ekonomik istikrarı ve bölgesel altyapıyı doğrudan etkilemektedir.",
+    "action": "Muhtemel işletme ve ekonomi fakültesi konumlarını değerlendirirken İsviçre kantonlarındaki bölgesel ekonomik çeşitlendirme stratejilerini araştırın."
    },
-   "e0ef99f0390b": {
-    "headline": "İsviçre Belediyeleri Arasında Önemli Bölgesel Vergi Farklılıkları",
-    "why": "Baar ZG ile Les Verrières NE gibi farklı İsviçre kantonları ve belediyeleri arasında vergiler büyük ölçüde değişiklik göstermekte olup, bu durum öğrencilerin ve genç profesyonellerin net kullanılabilir gelirini ile yaşam maliyetini ağır şekilde etkilemektedir.",
-    "action": "İsviçre'deki üniversite şehirlerini değerlendirirken yerel belediye vergi oranlarını ve yaşam masraflarını dikkatle araştırın."
+   "5315b4957e2e": {
+    "headline": "İsviçre'de Endüstriyel Yeniden Yapılandırma ve Fabrika Kapanışları",
+    "why": "Tekstil makineleri ve endüstriyel imalat alanındaki daralmalar, İsviçre iş gücü piyasası ve mezun istihdamı sektörleri içindeki değişen makroekonomik koşulları yansıtmaktadır.",
+    "action": "Gelecekteki ekonomi mezunları için giriş seviyesindeki kurumsal işe alım trendlerini ölçmek amacıyla İsviçre endüstri sektörü performans göstergelerini takip edin."
    },
-   "c8a70bc87019": {
-    "headline": "Almanya'da Yüksek Yaşam Maliyeti ve Erken Dönem Aile Giderleri",
-    "why": "Artan yaşam masrafları ve erken yaşam evrelerinde tükenen birikimler, genç yetişkinlerin Almanya'da karşı karşıya kaldığı finansal baskıları öne çıkarmakta; bu durum öğrenci bütçesini ve bağımsız yaşam maliyetlerini etkilemektedir.",
-    "action": "Almanya'da bağımsız yaşam ve eğitiminizin ilk yılları için güçlü, enflasyona göre ayarlanmış bir bütçe tamponu oluşturun."
+   "b4a96e374d5d": {
+    "headline": "Alman Endüstrisi Şirket Bünyesinde İşten Çıkarmalara Devam Ediyor",
+    "why": "Kapsamlı bir endüstri anketi, Alman işletmelerin çoğunluğunun personel sayısını dondurmayı veya azaltmayı planladığını göstererek daralan bir mezun iş gücü piyasasına işaret etmektedir.",
+    "action": "Almanya'daki geleneksel imalat işverenleri yerine ağ kurma çabalarınızı büyüyen hizmet sektörlerine ve dinamik girişim ortamlarına odaklayın."
    },
-   "71e20833c356": {
-    "headline": "İsviçre Ekonomik Oynaklığın Ortasında Güvenli Liman Olarak Tanındı",
-    "why": "Önde gelen bankalar İsviçre'de sürekli ekonomik istikrar öngörmekte olup, bu durum bölgesel iş piyasasına giren geleceğin mezunları için güvenli bir finansal ve ekonomik çevre olma konumunu pekiştirmektedir.",
-    "action": "Gelecekteki staj ve mezuniyet sonrası istihdamınız için istikrarlı sektörleri belirlemek üzere İsviçre'nin makroekonomik görünümünü takip edin."
+   "1ebb75128dba": {
+    "headline": "Almanya Genelinde Girişim Kurulumları Hızla Artıyor",
+    "why": "Yeni iş kuruluşu hacmindeki artış, işletme öğrencileri için alternatif istihdam ve staj yolları sunan büyüyen bir girişimcilik ekosistemini gözler önüne sermektedir.",
+    "action": "Başvuru süreciniz sırasında Alman üniversitelerine bağlı kuluçka merkezlerini ve girişimcilik odak noktalarını inceleyin."
    }
   }
  }
