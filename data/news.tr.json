@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:11:39Z",
+ "generatedAt": "2026-12-28T06:15:34Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -675,26 +675,6 @@
   "35f26123be9c": {
    "headline": "Anaokullarında dil desteği: Daha fazla fırsat eşitliğine doğru bir adım mı?",
    "summary": "Hinrichs, Dörte",
-   "takeaway": ""
-  },
-  "a4f6e5440e5e": {
-   "headline": "Mesafe üzerinden bağ: »Çoğu zaman ekran önünde birlikte yemek yiyoruz, ben akşam yemeği, o öğle yemeği«",
-   "summary": "Babası Chennai'de, büyük aşkı Seul'de, en iyi arkadaşı Şanghay'da yaşıyor. Burada, buna rağmen birbirlerine nasıl yakın kalmayı başardıklarını anlatıyorlar.",
-   "takeaway": ""
-  },
-  "4f0a4ab86cd2": {
-   "headline": "Kampüs ve Kariyer 27.11.2026, tam yayın",
-   "summary": "Jahn, Thekla",
-   "takeaway": ""
-  },
-  "2355e02321c0": {
-   "headline": "Eğitim ve kutuplaşma eğilimleri arasındaki ilişki üzerine, Dr. Maik Herold",
-   "summary": "Jahn, Thekla",
-   "takeaway": ""
-  },
-  "9b5322aa0503": {
-   "headline": "Yapay zeka ve sağlam bir eğitim ve bilim sistemi, Dr. Wolfgang Rohe",
-   "summary": "Jahn, Thekla",
    "takeaway": ""
   },
   "83b3848970c0": {
@@ -7307,11 +7287,6 @@
    "summary": "2027 yılında İsviçre'de iş arıyorsanız, çeşitli sektörler ve endüstriler vasıflı çalışanlar işe alacak; birçoğu da çok yüksek maaşlarla.",
    "takeaway": ""
   },
-  "dda1ca9eece2": {
-   "headline": "2027 yılında İsviçre'de hangi sağlık hizmetleri değişikliklerini bekleyebilirsiniz?",
-   "summary": "İsviçre sağlık sistemi denildiğinde muhtemelen aklınıza gelen ilk şey artan sigorta primidir. Ancak ufukta başka - daha olumlu - değişiklikler de var.",
-   "takeaway": ""
-  },
   "e9654182f5d4": {
    "headline": "Bir golde bu kadar şanssızlık olamaz",
    "summary": "Watson Schweiz'den Life in Switzerland kategorisinde son mühendislik güncellemesi.",
@@ -7617,11 +7592,6 @@
    "summary": "Ara seçimlerde Demokratların birçok kilise mensubu Kongre'ye seçildi. Dindarlıklarıyla birlikte siyasete dürüstlüğü de geri getiriyorlar.",
    "takeaway": ""
   },
-  "f5fdf1a6451d": {
-   "headline": "EN YENİ GELİŞMELER - Küba'ya olası askeri operasyon: Marco Rubio önce planları hazırladı, şimdi ise ihtiyatlı olunması çağrısında bulunuyor",
-   "summary": "ABD Başkanı Donald Trump komünist rejime karşı bir darbe düşünüyor. Duruma genel bir bakış ve hangi siyasi kesimlerin müdahaleden yana veya müdahaleye karşı çıktığına dair bir özet.",
-   "takeaway": ""
-  },
   "e0ef99f0390b": {
    "headline": "Aynı maaş, dört katı vergi – senin durumun nasıl?",
    "summary": "Baar ZG'de 85'000 frank maaş alan bekar bir kişi 3'659 frank vergi öderken, Les Verrières NE'de bu miktar 15'029 frank. Posta kodunu hesap makinesine gir ve yakınlarda nerede daha az vergi ödeyeceğini öğren.",
@@ -7816,30 +7786,160 @@
    "headline": "Kurye ve köpek milyonları büyüliyor – şimdi ayrılıyorlar",
    "summary": "Bir kurye bulduğu Duoduo adlı köpeği internet yıldızı yaptı. Ardından eski sahibi ortaya çıktı.",
    "takeaway": ""
+  },
+  "a857353d676d": {
+   "headline": "Özindirme: İş yerinde daha sakin bir yıl başlangıcı için dört soru",
+   "summary": "Daha üretken çalışmak, daha iyi organize olmak, daha fazlasını başarmak: Yıl sonunda iş, bir optimizasyon projesine dönüşüyor. Ancak her şeyin daha verimli olması gerekmiyor.",
+   "takeaway": ""
+  },
+  "c18926eac15a": {
+   "headline": "Uzay planları: Uzay 2027: Aya yönelik yarış daha da kızışıyor mu?",
+   "summary": "50 yılı aşkın süredir ilk kez bu yıl yeniden insanlar Ay'ın yakınındaydı - ancak henüz bir iniş gerçekleşmedi. Gelecek yıl uzay uluslarının yarışması nasıl devam edecek?",
+   "takeaway": ""
+  },
+  "94201cadc4d7": {
+   "headline": "Tür koruma için yıllık bilanço: WWF: Bazı türlerin durumu daha iyi - diğerleri ise kaybedenler arasında",
+   "summary": "Kara Ormanlar'da uzun bir aradan sonra ilk kez yavru vaşaklar keşfedildi. Diğer bazı türler için de başarılar bildirildi. Bazıları için ise durum kötüleşiyor.",
+   "takeaway": ""
+  },
+  "8104a49da087": {
+   "headline": "Küba: Trump neden neredeyse her şeyin eksik olduğu bir ülkenin kontrolünü istiyor?",
+   "summary": "Venezuela'da mesele aynı zamanda petrol idi. ABD'nin Küba'da ne gibi ekonomik çıkarları olabilir? En önemli soruların yanıtları",
+   "takeaway": ""
+  },
+  "97a060f2d56d": {
+   "headline": "Ekonomi daha fazla üretim bekliyor, ancak neredeyse hiç yeni istihdam öngörmüyor",
+   "summary": "Alman Ekonomi Enstitüsü, gelecek yılki beklentileri hakkında 50 derneğe anket yaptı. Yarıdan fazlası daha yüksek bir üretim öngörüyor. Ancak sadece beş dernek ek iş imkanlarının doğmasını bekliyor.",
+   "takeaway": ""
+  },
+  "0a13486df12f": {
+   "headline": "Köpüklü şarap üretimi: \"Kessler asla alkolsüz kalmayacak\"",
+   "summary": "Alkolsüz alternatifler köpüklü şarap pazarında daha önemli hale geliyor. Ancak Almanya'nın en eski köpüklü şarap üreticisi bu trende ayak uydurmuyor. Kessler nasıl ayakta durmayı hedefliyor?",
+   "takeaway": ""
+  },
+  "bf5c01d7cbd9": {
+   "headline": "İş dünyası akışı: Singapur, eski Nvidia müşterisi Megaspeed'e dava açtı",
+   "summary": "Mistral güvenlik olayından etkilendi +++ Noel boyunca beş milyondan fazla tren yolcusu +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "1057ffc01cda": {
+   "headline": "Fiyatlar artık her zamankinden daha hızlı değişiyor. Bu durum merkez bankalarını yeniden düşünmeye zorluyor",
+   "summary": "İsviçre Ulusal Bankası bu ay politika faizini sıfırda bıraktı. Ancak yeni bir araştırma, merkez bankalarının enflasyonun yayılmasına daha hızlı tepki vermesi gerektiğini gösteriyor.",
+   "takeaway": ""
+  },
+  "eb84165ea155": {
+   "headline": "Sırbistan'da siyasi bir acemi ve kimya profesörü başkan oluyor: Radomir Saicic kimdir?",
+   "summary": "Diplomatik becerilerini hâlâ geliştirmesi gerekiyor. Ve en büyük sözü aslında herkesin malumu olan bir şey: Saicic, ülkenin anayasasına kelimesi kelimesine bağlı kalmak istiyor.",
+   "takeaway": ""
+  },
+  "62b651565ec0": {
+   "headline": "Her 34 dakikada bir ölüm: Silahlı şiddet nedeniyle yalnızca Ukrayna'da Nijerya'dan daha fazla insan ölüyor",
+   "summary": "Banditler, korsanlar, cihatçılar, ayrılıkçılar: Afrika'nın en kalabalık ülkesi bir dizi çatışmayla parçalanıyor. Şiddet, ocak ayında yapılacak seçimleri de etkiliyor.",
+   "takeaway": ""
+  },
+  "7dc4c0d98346": {
+   "headline": "Kabil'de inşaat sektörü patlama yaşıyor. Ancak kentin suyu tükeniyor",
+   "summary": "Taliban'ın 2021'deki iktidarı ele geçirmesinden bu yana Afganistan'ın başkenti belirgin şekilde büyüdü. Bazıları yeni yöneticilerin düzeni sağladığını söylüyor. Bu doğru mu? Yeni inşaatlar ile kuruyan kuyular arasında Kabil'de bir gezinti.",
+   "takeaway": ""
+  },
+  "13af2a2402f9": {
+   "headline": "EN YENİ GELİŞMELER - Küba'ya olası askeri operasyon: Trump, Küba'nın silah cephaneliği konusunda uyardı",
+   "summary": "ABD Başkanı Donald Trump, komünist rejime karşı bir darbe yapmayı değerlendiriyor. Duruma genel bir bakış ve hangi siyasi kesimlerin müdahaleden yana veya müdahaleye karşı çıktığına dair bir özet.",
+   "takeaway": ""
+  },
+  "33380007f7f9": {
+   "headline": "Cenevre Emniyet Müdürü: Fransa'dan çeteler İsviçreli gençleri işe alıyor: \"Suç 'uberleştiriliyor'\"",
+   "summary": "Ev soygunları, sınır yakınındaki çatışmalar ve çalınan lüks arabalar: Batı İsviçre'de organize suç yayılıyor. Monica Bonfanti, sorunların Almanca konuşulan İsviçre'ye de sıçrayabileceği konusunda uyarıyor.",
+   "takeaway": ""
+  },
+  "7b44d9b73177": {
+   "headline": "2026'nın öne çıkan isimleri: Dario Amodei, \"Satış Elemanı\" ve Karin Keller-Sutter: Ekonomi yılına damgasını vuranlar",
+   "summary": "2026 yılı yapay zeka dönüşümleri, \"birden fazla yüz\" etrafındaki heyecan ve UBS düzenlemesinin işareti altında geçti. Bu yıl ekonominin yıldızları kimlerdi?",
+   "takeaway": ""
+  },
+  "70c6cb1696c5": {
+   "headline": "SRF Dış Haberler Müdürü geriye bakıyor: \"Komşu o kadar yüksek sesle horluyordu ki radyo haberini tuvalette kaydettim\"",
+   "summary": "62 yaşındaki gazeteci Susanne Brunner, SRF'deki 40 yılın ardından işini kaybediyor. Başlangıçları, eğlenceli anları ve sonunun neden daha farklı olmasını dilediğini anlatıyor.",
+   "takeaway": ""
+  },
+  "bb5b8d26dc6c": {
+   "headline": "Züri'de dışarıda yemek: İşte 2026 yılının 10 yeni açılan mekânı",
+   "summary": "Fine Dining ölmedi, bir Alman currywurst yapıyor ve Küsnacht'ta ıstakozlu ravioli var: İşte geçen yılın öne çıkan restoranları.",
+   "takeaway": ""
+  },
+  "07dd6bbe4985": {
+   "headline": "«Bana artık sadece ‹Crans-Montana'nın kızı› diyorlar»",
+   "summary": "Yılbaşı gecesi Crans-Montana'daki Le Constellation barında yangın çıktı. 41 kişi hayatını kaybetti, 115 kişi yaralandı. Yangın felaketinin 1 Ocak'taki yıl dönümüne ilk kez giriliyor. 20 Minuten bu vesileyle birkaç bölümlük bir video röportaj yayınlıyor. Ekip, geride kalanların ve hayatta kalanların sesini duyurabilmek için aylarca araştırma yaptı.",
+   "takeaway": ""
+  },
+  "e8a5e2e2938a": {
+   "headline": "Mağdur avukatı: «Hiçbir şey çocuklarını anne babalarına geri getiremez»",
+   "summary": "Crans-Montana'daki yangında çocuklarını kaybeden aileleri ve ağır yaralanan gençleri temsil ediyor. Cenevreli mağdur avukatı Romain Jordan, yılbaşı sabahındaki ilk teması ve komadan uyanan gençleri anlatıyor.",
+   "takeaway": ""
+  },
+  "1279f8f12d57": {
+   "headline": "Bina çöktü – 11 kişi kayıp",
+   "summary": "Medya raporlarına göre Leverkusen'de pazartesi günü sabaha karşı meydana gelen bina çökmesinde on bir kişi hâlâ enkaz altında. Kurtarma ekipleri çok sayıda personel ile sevk edildi.",
+   "takeaway": ""
+  },
+  "34050919b410": {
+   "headline": "«Mutlak bir rezalet – daha önce böyle bir şey görmemiştim»",
+   "summary": "HC Davos, Spengler Kupası'nda College Boys karşısında 1:11'lik ağır bir yenilgi aldı. HCD savunma oyuncusu Sven Jung, maçın ardından felaket performans karşısında neredeyse söyleyecek söz bulamıyor.",
+   "takeaway": ""
+  },
+  "7e71fe1717d3": {
+   "headline": "İsviçre'ye yeni yerleşen 30 yaşındaki bekâr, reality show'da cekselliği keşfetmek istiyor",
+   "summary": "«Virgin Island»da deneyimsiz kişiler kendi bedenlerini ve duygularını daha yakından tanıyor. Katılımcı René, 20 Minuten'a bu eşsiz deneyimi anlatıyor.",
+   "takeaway": ""
+  },
+  "d9fc4fa4cc54": {
+   "headline": "«On yıl sonra ev satın almak için yanlış bir zamanlama diye bir şey yoktur»",
+   "summary": "2026 borsa yılının ardından işler nasıl ilerleyecek? St. Galler Kantonalbank'tan Thomas Stucki, 2027 yılında SMI için yaklaşık yüzde 8'lik bir artış bekliyor. En büyük risk olarak ise ABD resesyonunu görüyor.",
+   "takeaway": ""
+  },
+  "63be2e0df3e4": {
+   "headline": "Trump'tan sıfır faiz nedeniyle İsviçre'ye iğneleyici sözler",
+   "summary": "Donald Trump, İsviçre'deki gibi faiz oranları istiyor. Faizlerin bu kadar düşük olmasının tek sebebinin ABD'nin buradan bu kadar çok alışveriş yapması olduğunu öne sürüyor. Keşke öyle olsaydı.",
+   "takeaway": ""
+  },
+  "423dc2f3cc4a": {
+   "headline": "İş yerinde güven: «Patronun gözdesi olmak kesinlikle sorun değil»",
+   "summary": "Chris Williams, Microsoft'ta 32.000 çalışandan sorumluydu. Röportajda, yöneticiniz için vazgeçilmez olmanızı sağlayacak iki temel ilkeyi sıralıyor.",
+   "takeaway": ""
+  },
+  "02ca77b28677": {
+   "headline": "Çalışanlar ve yöneticiler için ipuçları: İş hayatında yapılması ve yapılmaması gerekenler",
+   "summary": "İşinizden tam olarak ne beklendiğini biliyor musunuz? Ne zaman hayır de­me­li­si­niz? Dört uzman, hatalar, çatışmalar ve kendi sınırlarınızla başa çıkma konusunda somut tavsiyeler veriyor.",
+   "takeaway": ""
+  },
+  "333f3446b072": {
+   "headline": "Trump yine İsviçre'yi hedef aldı",
+   "summary": "ABD Başkanı Donald Trump, Truth Social üzerinden İsviçre'nin faiz politikasına yeniden ateş püskürdü. İsviçre'nin sıfır yüzde faiz oranını ancak ABD'den faydalandığı için göze alabildiğini iddia etti. Aynı zamanda merkez bankası Fed'i ABD'nin en büyük düşmanı olarak nitelendirdi.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-27T22:11:24Z",
+  "generatedAt": "2026-12-28T06:15:19Z",
   "items": {
-   "cdff82d03186": {
-    "headline": "Alman Sanayi Sektöründe İşten Çıkarmalar",
-    "why": "Yüksek enerji maliyetleri ve bürokrasi, Almanya'daki her dört sanayi şirketinden birini işten çıkarma yapmaya zorluyor; bu durum, geleneksel sektörlerdeki yerel mezun iş gücü piyasası için zorluklara işaret ediyor. Buna karşılık, yapay zeka ve girişimler potansiyel yeni istihdam motorları olarak öne çıkarılıyor.",
-    "action": "Almanya'daki mezuniyet sonrası kariyer girişinizi planlarken, potansiyel işverenler olarak gelişmekte olan girişimleri ve teknoloji odaklı firmaları araştırın."
+   "97a060f2d56d": {
+    "headline": "Alman Ekonomik Görünümü: Üretimin İstihdam Artışı Olmadan Yükselmesi Bekleniyor",
+    "why": "Institut der deutschen Wirtschaft tarafından 50 Alman endüstri derneği arasında yapılan bir anket, yarısının önümüzdeki yıl daha yüksek üretim beklerken, çok azının ek istihdam yaratmayı öngördüğünü ortaya koyuyor. Bu dar iş gücü piyasası ve temkinli kurumsal işe alım eğilimi, Almanya'da başlangıç pozisyonları veya kurumsal stajyer programları arayan yeni mezunları doğrudan etkilemektedir.",
+    "action": "Sınırlı sayıda yeni başlangıç pozisyonunun bulunduğu rekabetçi bir iş piyasasında öne çıkmak için ekonomi ve işletme analitiği alanındaki yüksek talep gören uzmanlıklaşmalara odaklanın."
    },
-   "b4a96e374d5d": {
-    "headline": "DIHK Anketi ve Endüstriyel Yeniden Yapılandırma",
-    "why": "Bir DIHK anketi, işletmelerin yalnızca sekizde birine yakın bir kesiminin personel sayısını artırmayı planladığını gösterirken, Rieter gibi şirketler Almanya'da işten çıkarmalar yapıyor. Bu daralan kurumsal işe alım iklimi, dirençli iş sektörlerini hedeflemenin önemini vurgulamaktadır.",
-    "action": "Eski tip imalat sanayi yerine tutarlı bir işe alım iştahı gösteren büyüyen endüstrilere yönelerek derece ağ kurma çalışmalarınızı odaklayın."
+   "1057ffc01cda": {
+    "headline": "İsviçre Ulusal Bankası ve Merkez Bankalarının Enflasyona Tepkileri",
+    "why": "İsviçre Ulusal Bankası'nın politika faizini sıfırda tutması ve merkez bankalarının enflasyon dinamiklerine daha hızlı tepki vermesi gerektiğini gösteren yeni araştırmalarla birlikte, İsviçre'deki makroekonomik istikrar değişiyor. Bu hızlı fiyat değişimlerini anlamak, bölgede finans, ekonomi ve para politikası çalışmaları yürüten öğrenciler için temel önem taşımaktadır.",
+    "action": "Yaklaşan ekonomi dersleri için temel bir anlayış oluşturmak amacıyla İsviçre Ulusal Bankası'nın güncel para politikası çerçevelerini ve araştırma makalelerini inceleyin."
    },
-   "71e20833c356": {
-    "headline": "İsviçre Ekonomik Direnci ve Piyasa Görünümü",
-    "why": "Önde gelen bankalar, daha geniş ekonomik duyarlılığın kötüleşmesi durumunda İsviçre'yi güvenli bir finansal sığınak olarak görüyor ve İsviçre Konfederasyonu için güçlü bir makroekonomik konum koruyor. Bu istikrar, İsviçre'nin finans ve kurumsal merkezlerinde güçlü uzun vadeli mezun fırsatlarını desteklemektedir.",
-    "action": "Kendinizi doğrudan ülkenin istikrarlı ekonomik ekosisteminin içine konumlandırmak için İsviçre'deki üniversiteleri ve ağ oluşturma etkinliklerini hedefleyin."
+   "7b44d9b73177": {
+    "headline": "2026 İsviçre Ekonomik İncelemesi: Yapay Zeka Dönüşümü ve UBS Düzenlemesi",
+    "why": "İsviçre iş dünyasında geride kalan yıl, yapay zeka dönüşümleri ve devam eden UBS düzenleme gelişmeleri tarafından büyük ölçüde şekillendirildi. İsviçre'deki işletme ve ekonomi programlarına giren öğrenciler için bu yapısal değişimler, gelecekteki kurumsal ortamı ve işveren beklentilerini belirlemektedir.",
+    "action": "Üniversite vaka çalışmalarına hazırlanmak için UBS düzenlemelerinin ve yapay zeka entegrasyonunun İsviçre kurumsal stratejisi üzerindeki devam eden etkilerini araştırın."
    },
-   "514f29baf6bd": {
-    "headline": "İsviçre'nin Uzun Vadeli Servet Üretimi",
-    "why": "Federal baş ekonomiste göre, ülkenin sağlam ekonomik seçimler yapmaya devam etmesi koşuluyla, İsviçre'nin yüksek yaşam standardının sabit bir üst sınırı yoktur. Sürdürülen ulusal servet, işletme ve ekonomi alanlarında güçlü ücret seviyelerini desteklemektedir.",
-    "action": "Mezuniyet sonrasında ülkenin yüksek gelirli iş gücü piyasasından yararlanmak için güçlü yerel kurumsal bağlar sunan İsviçre işletme derecesi programlarını araştırın."
+   "377e8681f771": {
+    "headline": "Yapay Zeka Gelişmeleri ve Kendini Geliştiren Sistemler Araştırması",
+    "why": "Anthropic ve OpenAI gibi lider yapay zeka laboratuvarları, bir zeka patlamasını tetikleyebilecek kendini geliştiren sistemlere doğru ilerlemekte ve bu durum geniş çaplı akademik ve endüstriyel tartışmaları alevlendirmektedir. Bu teknolojik yörünge, iş modellerini, üretkenlik araçlarını ve gelecekteki yönetim rollerinde gerekli olan dijital yetkinlikleri derinden değiştirmektedir.",
+    "action": "Modern işletme programlarındaki akademik beklentilerin bir adım önünde kalmak için gelişmiş üretken yapay zeka araçlarının operasyonel ve ekonomik etkileri hakkında bilgi sahibi olun."
    }
   }
  }
