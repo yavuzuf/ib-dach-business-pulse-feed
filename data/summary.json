@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-28T06:15:19Z",
+  "generatedAt": "2026-12-28T16:39:52Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "e4757772a3c1a25c",
+  "inputHash": "94ce5d3e4438caef",
   "items": [
     {
-      "id": "97a060f2d56d",
-      "headline": "German Economic Outlook: Production Expected to Rise Without Job Growth",
-      "why": "A survey of 50 German industry associations by the Institut der deutschen Wirtschaft reveals that while half expect higher production in the coming year, very few anticipate creating additional jobs. This tight labor market and cautious corporate hiring trend directly impact new graduates seeking entry-level positions or corporate trainee tracks in Germany.",
-      "action": "Focus on high-demand specializations within economics and business analytics to stand out in a competitive job market with limited new entry-level openings.",
+      "id": "19707cd7d9a6",
+      "headline": "High Housing Costs Threaten Student Mobility and Exchange Programs",
+      "why": "Soaring accommodation expenses in major study destinations like Paris are shattering students' housing dreams, posing significant financial hurdles for those planning a semester or degree abroad.",
+      "action": "Research and secure alternative student housing options or cities early to mitigate extreme living cost pressures.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/studium-ausland-kosten-finanzierung-eltern-tipps",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "f2d27d221a44",
+      "headline": "Challenging Outlook for the German Labor Market and Training Positions",
+      "why": "The Federal Employment Agency anticipates a tight labor market in 2027 driven by industrial downsizing and a scarcity of entry-level training places, which directly affects graduates entering the workforce.",
+      "action": "Build a robust professional network and secure practical internships well in advance to stand out in a competitive job market.",
       "category": "Germany Economy",
       "sourceName": "Tagesschau Wirtschaft",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "1169ce23454c",
+      "headline": "German Corporate Sector Expects Production Growth Despite Job Reductions",
+      "why": "A recent survey by the IW research institute shows that while German businesses anticipate higher production, they simultaneously plan for lower investments and reduced job opportunities.",
+      "action": "Focus on developing specialized, high-demand analytical skills to position yourself effectively despite lower overall corporate hiring volumes.",
+      "category": "Germany Economy",
+      "sourceName": "Tagesschau Wirtschaft",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
       "cveId": null,
       "isKev": false
     },
     {
       "id": "1057ffc01cda",
-      "headline": "Swiss National Bank and Central Bank Inflation Responses",
-      "why": "With the Swiss National Bank holding its policy rate at zero and new research showing that central banks must react more rapidly to inflation dynamics, macroeconomic stability in Switzerland is shifting. Understanding these rapid price changes is core for students pursuing finance, economics, and monetary policy studies in the region.",
-      "action": "Review current monetary policy frameworks and research papers from the Swiss National Bank to build a foundational understanding for upcoming economics coursework.",
+      "headline": "Accelerated Inflation Dynamics Force Central Banks to Reconsider Policy Responses",
+      "why": "New economic research indicates that changing prices require central banks, such as the Swiss National Bank, to react more rapidly to inflationary pressures to maintain economic stability.",
+      "action": "Monitor macroeconomic indicators and monetary policy shifts closely as part of your ongoing studies in economics and business.",
       "category": "Swiss Economy",
       "sourceName": "NZZ Wirtschaft",
       "sourceUrl": "https://www.nzz.ch/wirtschaft/preise-aendern-sich-heute-schneller-denn-je-das-zwingt-notenbanken-zum-umdenken-ld.10095216",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "7b44d9b73177",
-      "headline": "2026 Swiss Economic Review: AI Disruption and UBS Regulation",
-      "why": "The past year in Swiss business was heavily defined by artificial intelligence transformations and ongoing UBS regulatory developments. For students entering Swiss business and economics programs, these structural shifts dictate the future corporate landscape and employer expectations.",
-      "action": "Research the ongoing impacts of UBS regulations and AI integration on Swiss corporate strategy to prepare for university case studies.",
-      "category": "Life in Switzerland",
-      "sourceName": "Tages-Anzeiger",
-      "sourceUrl": "https://www.tagesanzeiger.ch/wirtschaftsjahr-2026-das-sind-die-gewinner-398427939831",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "377e8681f771",
-      "headline": "AI Advancements and Self-Improving Systems Research",
-      "why": "Leading AI labs like Anthropic and OpenAI are driving toward self-improving systems that could trigger an intelligence explosion, sparking widespread academic and industry discussion. This technological trajectory profoundly alters business models, productivity tools, and the digital competencies required in future management roles.",
-      "action": "Familiarize yourself with the operational and economic implications of advanced generative AI tools to stay ahead of academic expectations in modern business programs.",
-      "category": "Research & Policy",
-      "sourceName": "NZZ Wissenschaft",
-      "sourceUrl": "https://www.nzz.ch/wissenschaft/75-erleben-wir-2027-die-entstehung-einer-mit-bewusstsein-ausgestatteten-superintelligenz-ld.10095501",
       "cveId": null,
       "isKev": false
     }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:15:34Z",
+ "generatedAt": "2026-12-28T16:40:20Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -7377,11 +7377,6 @@
    "summary": "İsviçreliler borçlanma konusunda dünya şampiyonu ve bunu akıllıca bir vergi hilesi olarak görüyorlar. Ancak 2029 yılında ipotek faizleri için vergi indirimi kaldırıldığında bu soruya yeniden yaklaşmak gerekecek.",
    "takeaway": ""
   },
-  "388ae70df6e0": {
-   "headline": "UBS bavullarını topluyor mu? Yurtdışı ile flört neden flört olarak kalacak",
-   "summary": "Büyük banka bu yıl parlamentoda sermaye konusunda hassas bir yenilgiye uğradı. Şimdi yeni rejime en iyi şekilde nasıl uyum sağlayacağı söz konusu.",
-   "takeaway": ""
-  },
   "514f29baf6bd": {
    "headline": "İsviçre daha da zenginleşebilir mi? Federal hükümetin baş ekonomisti «Sabit bir üst sınır yok» diyor",
    "summary": "İsviçre vatandaşlarının refahı son on yıllarda güçlü bir şekilde arttı. Bu durumun devam etmesi için ülkenin bazı şeyleri doğru yapması gerekiyor.",
@@ -7916,30 +7911,145 @@
    "headline": "Trump yine İsviçre'yi hedef aldı",
    "summary": "ABD Başkanı Donald Trump, Truth Social üzerinden İsviçre'nin faiz politikasına yeniden ateş püskürdü. İsviçre'nin sıfır yüzde faiz oranını ancak ABD'den faydalandığı için göze alabildiğini iddia etti. Aynı zamanda merkez bankası Fed'i ABD'nin en büyük düşmanı olarak nitelendirdi.",
    "takeaway": ""
+  },
+  "17e99bff5cf3": {
+   "headline": "Selecta One: Dünyaya Atatürk Çiçekleri",
+   "summary": "Selecta One, dünyanın önde gelen bitki ıslahçılarından biridir. Şef Per Klemm, Avrupa'nın en başarılı süs bitkisi çeşitlerinden birini nasıl yarattığını ve \"Avrupa'nın Çin'i\"nin nerede olduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "81e14db4aab2": {
+   "headline": "Okul Günlük Yaşamında Tükenmişlik: Ve Öğretmenler Arada Ders Anlatmak Zorunda Kalıyor",
+   "summary": "Öğretmenlerin eğitim vermesi, terapi yapması ve çatışmaları çözmesi bekleniyor. Tüm bu görevler arasında, özellikle öğrenme isteği olanların gözden kaçma tehlikesi bulunuyor.",
+   "takeaway": ""
+  },
+  "2c1b5a32f8fd": {
+   "headline": "İş Yerinde Taciz: Üçte Birden Fazlası Psikolojik Şiddet Yaşıyor",
+   "summary": "İster klinikte, ister resmi dairede, ister okulda olsun: İnsanlar iş yerlerinde defalarca hakarete uğruyor, alaya alınıyor veya azarlanıyor. Birçoğu sessizce acı çekiyor.",
+   "takeaway": ""
+  },
+  "2e460dbd71ec": {
+   "headline": "Dünya Dışı Tutkular: Uluslararası Uzay Yarışı Kızışmaya Devam Ediyor mu?",
+   "summary": "50 yılı aşkın süredir ilk kez bu yıl insanlar Ay'ın yakınında bulundular, her ne kadar iniş yapmasalar da. Uzay uluslarının yarışı önümüzdeki yıl nasıl devam edecek?",
+   "takeaway": ""
+  },
+  "13ca70f02e8c": {
+   "headline": "Dağınıklıkla Yaşamak: Bırakın Öyle Kalsın!",
+   "summary": "Dolu mutfak tezgahı, yemek masasının üzerindeki çantalar: Sürekli ortalığı toparlayan kişi, muhtemelen günlük yaşamda iyi işleyen şeyleri yok ediyordur. 22 hanehânenin ortalıkta duran eşyaların faydası hakkında ortaya koydukları.",
+   "takeaway": ""
+  },
+  "19707cd7d9a6": {
+   "headline": "Yurt Dışında Eğitim: Erasmus Yılı Karşılanamaz Hale Geldiğinde",
+   "summary": "Paris'teki öğrenim yeri hazır! Sonra oda arayışı başlar. Birçok öğrencinin hayalleri tam da konut maliyetleri yüzünden suya düşüyor. Ancak hâlâ umut yerleri var.",
+   "takeaway": ""
+  },
+  "494a98a34fac": {
+   "headline": "Almanya Biraz Büyüme Sağlıyor - Peki Yeni Atılım Havası Nerede?",
+   "summary": "Alman ekonomisi yıllar süren durgunluğun ardından son zamanlarda yeniden biraz büyüdü. Buna rağmen henüz bir atılım ve iyimserlik hissi ortaya çıkmıyor. Oysa bunun için yeterli nedenler var. Anne-Catherine Petry Beck'in kaleminden",
+   "takeaway": ""
+  },
+  "1169ce23454c": {
+   "headline": "IW Sektör Anketi: Daha Az İstihdamla - Daha Fazla Üretim Bekleniyor",
+   "summary": "Alman ekonomisi yeni yıla ağırlıklı olarak olumlu bakıyor; bunu araştırma enstitüsü IW'nin bir anketi gösteriyor. Ancak iş dünyası dernekleri daha az yatırım ve istihdam bekliyor. David Zajonz'un haberi.",
+   "takeaway": ""
+  },
+  "f2d27d221a44": {
+   "headline": "BA Direktörü Nahles: İş Piyasası 2027'de Gergin Kalmaya Devam Edecek",
+   "summary": "İş piyasası muhtemelen 2027 yılında da gergin kalmaya devam edecek. Bunun nedeni sanayideki istihdam tasfiyeleri ve yetersiz eğitim kontenjanları. Federal İş Ajansı, üç milyon iş arayan insan olmasını bekliyor.",
+   "takeaway": ""
+  },
+  "cbc7006d49ab": {
+   "headline": "Kabin Memurları Mevcut Lufthansa Toplu İş Sözleşmesi Uzlaşmasını Reddetti",
+   "summary": "Lufthansa ile kabin sendikası UFO arasındaki toplu sözleşme anlaşması başarısız oldu. Üyelerin yalnızca üçte biri pakete onay verdi. Şimdi yeni müzakereler ve muhtemelen yeni anlaşmazlıklar kapıda.",
+   "takeaway": ""
+  },
+  "ebb69317063c": {
+   "headline": "Demir Yolları İnşaat Çalışmaları Nedeniyle İki Yıllık \"Sabır Sınavı\" Bekliyor",
+   "summary": "Durumu iyileştirmek için dişinizi sıkın: Önümüzdeki yıllarda da önemli demir yolu hatlarında inşaatlar yapılacak. Bu durum yolcular için genellikle daha uzun seyahat süreleri anlamına geliyor. Ancak InfraGO Şefi Nagl da bugüne kadarki ilerlemeyi övüyor.",
+   "takeaway": ""
+  },
+  "5993c073cc73": {
+   "headline": "Birinci Basamak Hekim Modeli: Her Zaman Önce Aile Hekimine Gitmek – Bu Gerçekten Mantıklı mı?",
+   "summary": "Aile hekimi yakında sağlık sisteminde zorunlu bir rehber haline gelebilir. Bir araştırma bunun oldukça iyi işleyeceğini kanıtlıyor. Başka bir araştırma ise tam tersini kanıtlamaya çalışıyor.",
+   "takeaway": ""
+  },
+  "a323a453498f": {
+   "headline": "2027'de İnşaat: Konut Durgunluğuna Karşı Neyin Yardımcı Olması Bekleniyor",
+   "summary": "Daha yüksek inşaat faizleri, az sayıda yeni konut: Şimdi şehirlerde satın alma fiyatları bile düşüyor. Önümüzdeki gayrimenkul yılı hangi sürprizleri beraberinde getiriyor?",
+   "takeaway": ""
+  },
+  "e21837fe844c": {
+   "headline": "İş Dünyası Canlı Akışı: Lufthansa Kabin Personeli Toplu Sözleşme Paketini Başarısızlığa Uğrattı",
+   "summary": "Sam Altman çiftliğini bir sığınmacı kalesine mi dönüştürüyor? +++ Nahles: \"2027 iş piyasası için zayıf bir yıl olacak\" +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "32bab8497eab": {
+   "headline": "IW Araştırması: Yatırımlar 2027'de Daha da Derine Düşebilir",
+   "summary": "Sektör anketi yalnızca ilk bakışta umut verici görünüyor: İstihdam ve yatırımlara ilişkin beklentiler yıkıcı düzeyde.",
+   "takeaway": ""
+  },
+  "850097e7dafa": {
+   "headline": "ABD, Küba'ya yönelik saldırının sonuçlarına katlanmak zorunda mı?",
+   "summary": "Venezuela ve İran'ın ardından şimdi de Küba: Siyasetçiler ve uzmanlar, son ABD saldırısını uluslararası hukuka aykırı olarak kınıyor. Ancak ekonomik gücü o kadar büyük ki, neredeyse kimse ABD'yi bu konuda cezalandıramaz.",
+   "takeaway": ""
+  },
+  "2cf5cdd65753": {
+   "headline": "ABD - Küba: İki eşitsiz komşunun çalkantılı tarihi",
+   "summary": "ABD'nin 20. yüzyılın başlarında Küba'yı İspanyollardan almasından bu yana, iki komşu arasındaki ilişki sürekli gerilimlerle karakterize edildi.",
+   "takeaway": ""
+  },
+  "7f096031186c": {
+   "headline": "«Kendimi güvende hissetmedim»: Bernli bir kişi şehir bölgesinde kurt gördü",
+   "summary": "Bir haber muhabiri, Bern'deki Könizbergwald'da muhtemelen bir kurtla karşılaştı. Endişelenerek yürüyüşünü yarıda bıraktı ve diğer yoldan geçenleri uyardı. Avcılık müfettişliği bu görüşü değerlendiriyor.",
+   "takeaway": ""
+  },
+  "1ec37593f440": {
+   "headline": "Eski banker 120’000 Franken yatırdı – ardından kasa çalındı",
+   "summary": "Glarus'ta kısa süre önce, bir avcının kasasında 120’000 Franken bırakan eski bir banker hakim karşısına çıktı. İddianameye göre daha sonra kasayı çalmak için bir soygun organize etti.",
+   "takeaway": ""
+  },
+  "4f5a2dc96fc1": {
+   "headline": "Eli Simic 8 yaşındaki kızı olmadan tatil yapıyor: «Onu özlemiyorum»",
+   "summary": "Eli Simic bekar bir anne. Bu yıl tatil sezonunda Mısır'a tek başına seyahat ediyor. Instagram'da sekiz yaşındaki kızı olmadan yaptığı seyahatten övgüyle bahsediyor.",
+   "takeaway": ""
+  },
+  "bcb30be52713": {
+   "headline": "Sıkı düzenlemeler yüzünden: UBS yakında İsviçre'yi terk edecek mi?",
+   "summary": "Büyük banka, bu yıl parlamentoda sermaye meselesinde ağır bir yenilgiye uğradı. Şimdi yeni rejime en iyi şekilde nasıl uyum sağlayacağı söz konusu.",
+   "takeaway": ""
+  },
+  "2831552d3990": {
+   "headline": "Pesimizme karşı: Merkel'i dinleyin, sınırlarınızı zorlayın!",
+   "summary": "Kendi imkânlarını test etmek, sorumluluğu başkalarına atmamak: Başarabiliriz! Yılbaşında neden eski şansölyeyi takip etmeliyiz.",
+   "takeaway": ""
+  },
+  "497e12b4fb56": {
+   "headline": "2027 yılında İsviçre'de yaşam nasıl daha 'dijital' hale gelecek?",
+   "summary": "Kâğıtsız bir düzene geçme çabalarını sürdüren federal hükümet, temel hizmetlerinin birçoğunun dijital dönüşümünü hızlandırdı. Bu sizin için tam olarak ne anlama gelecek?",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-28T06:15:19Z",
+  "generatedAt": "2026-12-28T16:39:52Z",
   "items": {
-   "97a060f2d56d": {
-    "headline": "Alman Ekonomik Görünümü: Üretimin İstihdam Artışı Olmadan Yükselmesi Bekleniyor",
-    "why": "Institut der deutschen Wirtschaft tarafından 50 Alman endüstri derneği arasında yapılan bir anket, yarısının önümüzdeki yıl daha yüksek üretim beklerken, çok azının ek istihdam yaratmayı öngördüğünü ortaya koyuyor. Bu dar iş gücü piyasası ve temkinli kurumsal işe alım eğilimi, Almanya'da başlangıç pozisyonları veya kurumsal stajyer programları arayan yeni mezunları doğrudan etkilemektedir.",
-    "action": "Sınırlı sayıda yeni başlangıç pozisyonunun bulunduğu rekabetçi bir iş piyasasında öne çıkmak için ekonomi ve işletme analitiği alanındaki yüksek talep gören uzmanlıklaşmalara odaklanın."
+   "19707cd7d9a6": {
+    "headline": "Yüksek Konut Maliyetleri Öğrenci Hareketliliğini ve Değişim Programlarını Tehdit Ediyor",
+    "why": "Paris gibi büyük eğitim merkezlerindeki artan konaklama masrafları öğrencilerin barınma hayallerini suya düşürüyor ve yurtdışında bir dönem veya derece planlayanlar için önemli finansal engeller oluşturuyor.",
+    "action": "Aşırı yaşam maliyeti baskılarını hafifletmek için alternatif öğrenci konut seçeneklerini veya şehirleri erken aşamada araştırın ve güvence altına alın."
+   },
+   "f2d27d221a44": {
+    "headline": "Alman İş Gücü Piyasası ve Eğitim Pozisyonları İçin Zorlu Görünüm",
+    "why": "Federal İş Bulma Kurumu, endüstriyel küçülme ve başlangıç düzeyindeki eğitim yerlerinin kıtlığı nedeniyle 2027 yılında, iş gücüne katılan mezunları doğrudan etkileyen dar bir iş piyasası öngörüyor.",
+    "action": "Rekabetçi bir iş piyasasında öne çıkmak için sağlam bir profesyonel ağ oluşturun ve pratik stajları çok önceden güvence altına alın."
+   },
+   "1169ce23454c": {
+    "headline": "Alman Şirket Sektörü İşten Çıkarmalara Rağmen Üretim Artışı Bekliyor",
+    "why": "IW araştırma enstitüsünün son anketine göre, Alman işletmeleri daha yüksek üretim beklerken, aynı zamanda daha düşük yatırımlar ve azalmış iş imkanları planlıyor.",
+    "action": "Daha düşük genel kurumsal işe alım hacimlerine rağmen kendinizi etkili bir şekilde konumlandırmak için uzmanlaşmış, yüksek talep gören analitik beceriler geliştirmeye odaklanın."
    },
    "1057ffc01cda": {
-    "headline": "İsviçre Ulusal Bankası ve Merkez Bankalarının Enflasyona Tepkileri",
-    "why": "İsviçre Ulusal Bankası'nın politika faizini sıfırda tutması ve merkez bankalarının enflasyon dinamiklerine daha hızlı tepki vermesi gerektiğini gösteren yeni araştırmalarla birlikte, İsviçre'deki makroekonomik istikrar değişiyor. Bu hızlı fiyat değişimlerini anlamak, bölgede finans, ekonomi ve para politikası çalışmaları yürüten öğrenciler için temel önem taşımaktadır.",
-    "action": "Yaklaşan ekonomi dersleri için temel bir anlayış oluşturmak amacıyla İsviçre Ulusal Bankası'nın güncel para politikası çerçevelerini ve araştırma makalelerini inceleyin."
-   },
-   "7b44d9b73177": {
-    "headline": "2026 İsviçre Ekonomik İncelemesi: Yapay Zeka Dönüşümü ve UBS Düzenlemesi",
-    "why": "İsviçre iş dünyasında geride kalan yıl, yapay zeka dönüşümleri ve devam eden UBS düzenleme gelişmeleri tarafından büyük ölçüde şekillendirildi. İsviçre'deki işletme ve ekonomi programlarına giren öğrenciler için bu yapısal değişimler, gelecekteki kurumsal ortamı ve işveren beklentilerini belirlemektedir.",
-    "action": "Üniversite vaka çalışmalarına hazırlanmak için UBS düzenlemelerinin ve yapay zeka entegrasyonunun İsviçre kurumsal stratejisi üzerindeki devam eden etkilerini araştırın."
-   },
-   "377e8681f771": {
-    "headline": "Yapay Zeka Gelişmeleri ve Kendini Geliştiren Sistemler Araştırması",
-    "why": "Anthropic ve OpenAI gibi lider yapay zeka laboratuvarları, bir zeka patlamasını tetikleyebilecek kendini geliştiren sistemlere doğru ilerlemekte ve bu durum geniş çaplı akademik ve endüstriyel tartışmaları alevlendirmektedir. Bu teknolojik yörünge, iş modellerini, üretkenlik araçlarını ve gelecekteki yönetim rollerinde gerekli olan dijital yetkinlikleri derinden değiştirmektedir.",
-    "action": "Modern işletme programlarındaki akademik beklentilerin bir adım önünde kalmak için gelişmiş üretken yapay zeka araçlarının operasyonel ve ekonomik etkileri hakkında bilgi sahibi olun."
+    "headline": "Hızlanan Enflasyon Dinamikleri Merkez Bankalarını Politika Tepkilerini Yeniden Değerlendirmeye Zorluyor",
+    "why": "Yeni ekonomik araştırmalar, değişen fiyatların İsviçre Ulusal Bankası gibi merkez bankalarının ekonomik istikrarı korumak için enflasyon baskılarına daha hızlı tepki vermesini gerektirdiğini gösteriyor.",
+    "action": "Ekonomi ve işletme alanındaki devam eden çalışmalarınızın bir parçası olarak makroekonomik göstergeleri ve para politikası değişimlerini yakından takip edin."
    }
   }
  }
