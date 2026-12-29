@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T16:40:20Z",
+ "generatedAt": "2026-12-29T01:49:36Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -665,16 +665,6 @@
   "53464b033fb0": {
    "headline": "Ford, Opel, VW: Fabrika kapandığında bölgelere ne kalıyor",
    "summary": "Ford, Köln'deki üretimini neredeyse 100 yıl sonra sonlandırıyor. Otomobil üreticisi bantları durdurduğunda bir bölgeye ne olur? Yanıtlar, eski Opel tesisi Bochum'da ve \"VW şehri\" Zwickau'da bulunabilir.",
-   "takeaway": ""
-  },
-  "358eee2f346d": {
-   "headline": "Mola vermek: \"Hiçbir şey yapmamak yeni bir yaşam tarzının başlangıcıdır\"",
-   "summary": "Belki de çağımızın en büyük özlemi: sadece hiçbir şey yapmamak. Bir iş psikoloğu ve Japon bir filozof kendi konseptlerini açıklıyor. İdeal zaman: öğle molası.",
-   "takeaway": ""
-  },
-  "35f26123be9c": {
-   "headline": "Anaokullarında dil desteği: Daha fazla fırsat eşitliğine doğru bir adım mı?",
-   "summary": "Hinrichs, Dörte",
    "takeaway": ""
   },
   "83b3848970c0": {
@@ -8026,30 +8016,215 @@
    "headline": "2027 yılında İsviçre'de yaşam nasıl daha 'dijital' hale gelecek?",
    "summary": "Kâğıtsız bir düzene geçme çabalarını sürdüren federal hükümet, temel hizmetlerinin birçoğunun dijital dönüşümünü hızlandırdı. Bu sizin için tam olarak ne anlama gelecek?",
    "takeaway": ""
+  },
+  "76051326405b": {
+   "headline": "Küba'ya düzenlenen askeri darbenin ardından Trump, «Tüm seçenekler masada» dedi",
+   "summary": "Amerikan başkanı bir zamanlar Havana'da golf tatil köyleri hayal ediyordu. Kısmen Marco Rubio sayesinde daha sonra bir Küba şahinine dönüştü. Pazartesi gününe bağlanan gece düzenlenen saldırı, komünist rejime karşı bir seferberliğin sadece başlangıcı olabilir.",
+   "takeaway": ""
+  },
+  "4e6d947b9ba6": {
+   "headline": "ABD'nin Küba'ya saldırısı: Fotoğraflar, haritalar ve grafikler askeri darbe hakkında ne söylüyor?",
+   "summary": "Amerikan savaş uçakları Küba'nın başkenti Havana'daki hedefleri bombaladı. Saldırı günlerdir zaten bekleniyordu. Bir genel bakış.",
+   "takeaway": ""
+  },
+  "b7ef92691ff6": {
+   "headline": "FOTO GALERİ - Olaydan sonraki gün Havana – Amerikan'ın Küba'ya saldırılarına dair fotoğraflar",
+   "summary": "ABD, Pazartesi gününe bağlanan gece Küba'nın başkenti Havana'daki askeri tesisleri hedef aldı. Hedef alınan bölgelerin sakinleri ertesi gün hasarı incelerken, şehrin diğer bölgelerinde günlük yaşam devam ediyor.",
+   "takeaway": ""
+  },
+  "fe932d7e545f": {
+   "headline": "Avrupa ABD'yi düşük tonlarda uyarırken, sadece solcular Küba'ya yapılan saldırıyı açıkça kınıyor",
+   "summary": "Amerikan Başkanı Donald Trump Avrupalıları yine bir ikileme sürükledi. Küba'ya yapılan saldırıyı kabul edemezler. Buna rağmen, muhtemelen siyasi nedenlerle eleştiriler kısmen çekingen kalıyor.",
+   "takeaway": ""
+  },
+  "9e867dbd9a07": {
+   "headline": "ABD bir mektupla İran ile doğrudan müzakere talebinde bulundu – Tahran reddediyor",
+   "summary": "Başkan Yardımcısı J. D. Vance ve Hazine Bakanı Scott Bessent'in İran'a diğer şeylerin yanı sıra bir WhatsApp numarası gönderdiği iddia ediliyor. İslam Cumhuriyeti uzlaşmaz tutumunu koruyor ve yeni bir savaş turuna hazırlanıyor.",
+   "takeaway": ""
+  },
+  "4c65611f8550": {
+   "headline": "CANLI ANLATIM - Havana'da ABD askeri darbesi: BM Güvenlik Konseyi olağanüstü oturum düzenliyor +++ Trump saldırıları «tam bir başarı» olarak nitelendirdi",
+   "summary": "Amerikan ordusu Pazartesi günü Havana limanındaki bir askeri tesisi ve bir deniz tersanesini hedef aldı. Canlı anlatımda en son gelişmeler.",
+   "takeaway": ""
+  },
+  "216a06353de6": {
+   "headline": "Yabancı sakinlerin 2027 yılında Almanya'daki siyaset hakkında bilmesi gerekenler",
+   "summary": "Gelecek yılın başlarında grevler hem işe gidiş gelişlerinizi hem de bankanızı etkileyebilir; ayrıca sakinler yeni bir başkan, beş eyalet seçimi ve AfD'nin yasaklanmasıyla ilgili bir tartışma bekleyebilir. Bilmeniz gereken tarihler burada.",
+   "takeaway": ""
+  },
+  "0d23994378ab": {
+   "headline": "Almanya'da bu yılbaşı gecesi ne zaman ve nerede havai fişek atabilirsiniz?",
+   "summary": "Havai fişekler Almanya'daki yılbaşı kutlamalarının merkezi bir parçasıdır. Çok sayıda şehir kurallarını sıkılaştırmaya çalışırken, bu yılbaşında bunları satın almak ve patlatmak hakkında bilmeniz gerekenler burada.",
+   "takeaway": ""
+  },
+  "3dd6a1287cde": {
+   "headline": "Batı Almanya'da bina çökmesi sonucu iki kişi öldü, birkaç kişi kayıp",
+   "summary": "Batı Almanya'nın Leverkusen şehrinde gece saatlerinde bir konut binasının çökmesi sonucu Pazartesi günü en az iki kişi hayatını kaybetti, birkaç kişi ise kayıp durumda.",
+   "takeaway": ""
+  },
+  "3ac940465ae4": {
+   "headline": "‘Bariz ihlal’: Almanya'dan ABD'nin Küba'ya saldırısına tepki",
+   "summary": "Berlin, ABD'nin Havana'ya düzenlediği saldırıyı haklı çıkaracak yeterli kanıt görmediğini belirtiyor. Hem hükümet içinden hem de dışından siyasetçiler bu duruma böyle tepki veriyor.",
+   "takeaway": ""
+  },
+  "3f8ba3e6c8c5": {
+   "headline": "Almanya'da bu ocak ayında akaryakıt fiyatları artacak mı?",
+   "summary": "Pompa fiyatlarını düşürmek için tasarlanan iki önlemin süresi 2027'nin başında dolacak. Almanya'daki sürücüler depolarını önceden doldurmaya çalışmalı mı?",
+   "takeaway": ""
+  },
+  "545fb1f6f35c": {
+   "headline": "'İsviçre yıkaması': 'İsviçreli' çevrimiçi perakendecilere güvenebilir misiniz?",
+   "summary": "'ch' ile biten sitelerden çevrimiçi ürün satın almak genellikle tüketicilere şirketin İsviçre'de bulunduğu konusunda güvence verir. Ancak bu tanım meşru mu, yoksa alışveriş yapanlara yanlış bir güven duygusu vermek için bir hile mi?",
+   "takeaway": ""
+  },
+  "e04c4200d7c3": {
+   "headline": "2027'de İsviçre'den nereye uçabilirsiniz?",
+   "summary": "Yeni yıl yeni seyahat fırsatları demektir. İşte 2027'de İsviçre havalimanlarından uçabileceğiniz yerler.",
+   "takeaway": ""
+  },
+  "7d0eb2259048": {
+   "headline": "Bugün İsviçre'de: Pazartesi gününün en son haberlerinin bir özeti",
+   "summary": "Veriler dünyanın en pahalı altı şehrinin tamamının İsviçre'de olduğunu gösteriyor; Grisons yetkilileri Zürih'i ABD'li turistleri kayak merkezlerinden 'kapmakla' suçluyor ve pazartesi özetimizde daha fazla haber yer alıyor.",
+   "takeaway": ""
+  },
+  "2b77bde9e318": {
+   "headline": "Küba'ya saldırı: Trump batı yarımküreye hakim olmak istiyor",
+   "summary": "1962'den beri Havana'dan ABD için hiçbir tehlike gelmiyor. Ancak ABD başkanı bir kez daha güçlünün haklı olduğu ilkesine güveniyor. Bu durum Şi Cinping ve Vladimir Putin'in de işine geliyor.",
+   "takeaway": ""
+  },
+  "a7c767d42c7b": {
+   "headline": "Kuba saldırısına dair röportaj: «Hiçbir başka ABD başkanlığı böyle bir saldırıyı ciddi şekilde göze almamıştı»",
+   "summary": "İsviçre'nin eski ABD Büyükelçisi Martin Dahinden, Trump'ın hava saldırısını değerlendiriyor. Havana'da bir rejim değişikliğinin olasılıksız olduğunu savunuyor ve tüm bölgede kaos çıkabileceği konusunda uyarıyor.",
+   "takeaway": ""
+  },
+  "1372ae3499c1": {
+   "headline": "ABD'nin Küba ile ilişkisi: İşgalden Domuzlar Körfezi'ne – bu düşmanlık neden bir asırdan uzun süredir devam ediyor",
+   "summary": "1898'den bu yana ABD, ada cumhuriyetini aşağı yukarı kendi etki alanının bir parçası olarak görüyor. Bu durum dünyayı bir kez nükleer felaketin eşiğine getirmişti.",
+   "takeaway": ""
+  },
+  "b20b2e5e40a7": {
+   "headline": "Küba Devlet Başkanı Díaz-Canel: «Vatan ya da ölüm. Kazanacağız!»",
+   "summary": "ABD saldırısının ertesi sabahı Küba Devlet Başkanı Miguel Díaz-Canel mücadeleci bir tutum sergiliyor. Ancak rejiminin ABD güçlerine karşı koyacak çok az şeyi olduğu kısa sürede anlaşılıyor.",
+   "takeaway": ""
+  },
+  "bfa75e608f58": {
+   "headline": "ABD askeri saldırısı canlı blogu: Trump: Rubio bugün Küba yönetimiyle görüşecek",
+   "summary": "ABD, Küba ile olan çatışmayı tırmandırarak Havana'daki hedefleri havadan vurdu. En son gelişmeleri canlı blogumuzda aktarıyoruz.",
+   "takeaway": ""
+  },
+  "314cc95c7fd5": {
+   "headline": "İnteraktif araç: Yeterince kazanıyor musunuz? Maaş hesaplayıcımızla öğrenin",
+   "summary": "Burada mesleğinizde nelerin mümkün olduğunu ve maaşın en çok neye bağlı olduğunu görebilirsiniz.",
+   "takeaway": ""
+  },
+  "c4b543ddd48b": {
+   "headline": "Turne açılışında İsviçre düellosu +++ Wengen'de ek Super-G",
+   "summary": "Watson Schweiz'den Life in Switzerland kategorisinde güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "7b83faf3f1aa": {
+   "headline": "Top sepete girmeseydi bu atışı size muhtemelen göstermezdik",
+   "summary": "Watson Schweiz'den Life in Switzerland kategorisinde güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "63ce7b687a59": {
+   "headline": "Küba nedeniyle: Zürih ve Bern'de gösteriler",
+   "summary": "ABD pazartesi günü Küba'ya karşı bir saldırı başlattı. Bunu Trump, Truth Social'da duyurdu. Burada çatışmaya dair tüm güncel gelişmeleri bulabilirsin.",
+   "takeaway": ""
+  },
+  "76f94d6a1635": {
+   "headline": "Küba'ya saldırı dünya çapında solcu spontane protestolara yol açıyor",
+   "summary": "Pazartesi akşamı, ABD'nin Küba'ya düzenlediği saldırıdan sadece birkaç saat sonra, birçok ülkede protestolar gerçekleşiyor.",
+   "takeaway": ""
+  },
+  "af4af343c568": {
+   "headline": "Franjo von Allmen zayıf sezon başlangıcının ardından sonuçları çekiyor",
+   "summary": "Stelvio'daki 10. sıranın ardından Franjo von Allmen bıyıklarını kesiyor. Salı günü Super-G'de tekrar saldırmak istiyor.",
+   "takeaway": ""
+  },
+  "73f567db4f16": {
+   "headline": "İsviçreli Olimpiyat kahramanı Rega ile nakledildi",
+   "summary": "Gregor Deschwanden Engelberg'deki antrenman sırasında düştü. Ancak İsviçreli kayakla atlamacı talihsizlik içinde şanslıydı.",
+   "takeaway": ""
+  },
+  "1c72c2d08477": {
+   "headline": "Covid yayılıyor – şimdi de eczanelerde kendin test kitleri tükeniyor",
+   "summary": "Corona vaka sayıları son üç yılın en yüksek seviyesinde. Tam da bu sırada birçok İsviçre eczanesinde Covid kendin test kitleri tükenmiş durumda.",
+   "takeaway": ""
+  },
+  "41deb88e546d": {
+   "headline": "Cora Schumacher tek oğlunu evlatlıktan reddetmek istiyor",
+   "summary": "50. doğum gününde Cora Schumacher bir çizgi çekiyor. Servetini oğlu David yerine bir vakfa bırakmak istiyor.",
+   "takeaway": ""
+  },
+  "3cc10bd4413c": {
+   "headline": "Emma Walmsley: Bilgisayar üreticisi HP'yi şimdi yönetecek olan kadın kim?",
+   "summary": "İlaç sektöründen bilgisayarlara: Emma Walmsley artık HP'nin başında yer alıyor. Köklü şirketi eski ihtişamına kavuşturması bekleniyor. Kendisini nelerin beklediği.",
+   "takeaway": ""
+  },
+  "61c35a341239": {
+   "headline": "Globetrotter ve diğerleri tırmanışa böyle tepki gösteriyor",
+   "summary": "İsviçreli gezginlerin Küba tatili rezervasyon sayıları bir süredir düşüşteydi. ABD Başkanı Donald Trump'ın saldırısının ardından seyahat acenteleri Küba'da kalan misafirlerle temasa geçiyor.",
+   "takeaway": ""
+  },
+  "935fb6a49b6d": {
+   "headline": "«Federal yönetim asla bir şey yapmaz – ta ki zarar ortaya çıkana kadar!»",
+   "summary": "İstihbarat servisi Çin yapımı elektrikli araçlara karşı uyarıyor. Toplulukta bazıları bu endişeyi paylaşırken, diğerleri ABD'li şirketlere karşı uyarıyor. Federal yönetim de eleştirilerden nasibini alıyor.",
+   "takeaway": ""
+  },
+  "714ddd1646d2": {
+   "headline": "Yılbaşında ortalığı bir kez daha derinden sallayacak mısın?",
+   "summary": "Havai fişek yasağına",
+   "takeaway": ""
+  },
+  "9a83ff96e8e3": {
+   "headline": "AÇIKLANDI - ABD ile Küba Arasındaki Çatışma: Daha Büyük Bir Askeri Tırmanış Tehlikesi Var mı?",
+   "summary": "Amerikan ordusu ada ülkesi Küba'ya saldırdı. Arka plandaki gelişmeler bunlar.",
+   "takeaway": ""
+  },
+  "23ca015e8af5": {
+   "headline": "ABD tehditlerini gerçeğe dönüştürüyor ve Havana limanına saldırıyor",
+   "summary": "Noel tatili boyunca ABD, Küba rejimini istifaya zorlamak amacıyla bu ülkeye karşı askeri bir gözdağı ortamı yarattı. Şimdi ise komünist rejimle yönetilen adaya ilk askeri darbe vuruluyor.",
+   "takeaway": ""
+  },
+  "020197fdd31d": {
+   "headline": "28 Aralık 2026: Günün En Önemli Gelişmeleri",
+   "summary": "Küba saldırısı sonrası sevinç ve eleştiriler | Odermatt Bormio'da ilk kez kazandı | Kasper kuraklığı bitirdi | Bina çöksede kaybolanlar evlerine döndü | Hayvanlar aleminde kazananlar ve kaybedenler",
+   "takeaway": ""
+  },
+  "daf5eb5d172b": {
+   "headline": "Küba'ya Saldırı: Donald Trump zayıflığını gizlemeye çalışıyor – önümüzdeki iki yıl için kötü bir işaret",
+   "summary": "ABD Başkanı, Kongre'deki güç değişiminden hemen önce Küba'ya düzenlediği saldırıyla güç gösterisi yapmaya çalışıyor. Ve dünyaya hiçbir kurala uymadığını bir kez daha kanıtlıyor.",
+   "takeaway": ""
+  },
+  "683b36b99388": {
+   "headline": "«Savaştan değil, daha yüksek fiyatlardan korkuyorum»",
+   "summary": "ABD'nin Küba'ya saldırmasının ardından İsviçreli ve Almanlar adadaki atmosferi baskıcı ama henüz sakin olarak nitelendiriyor. En çok endişelendikleri konu ise gıda fiyatları.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-28T16:39:52Z",
+  "generatedAt": "2026-12-29T01:49:20Z",
   "items": {
    "19707cd7d9a6": {
-    "headline": "Yüksek Konut Maliyetleri Öğrenci Hareketliliğini ve Değişim Programlarını Tehdit Ediyor",
-    "why": "Paris gibi büyük eğitim merkezlerindeki artan konaklama masrafları öğrencilerin barınma hayallerini suya düşürüyor ve yurtdışında bir dönem veya derece planlayanlar için önemli finansal engeller oluşturuyor.",
-    "action": "Aşırı yaşam maliyeti baskılarını hafifletmek için alternatif öğrenci konut seçeneklerini veya şehirleri erken aşamada araştırın ve güvence altına alın."
+    "headline": "Başlıca Avrupa Eğitim Hedeflerinde Öğrenci Yolu Krizi",
+    "why": "Artan yaşam maliyetleri ve konut sıkıntısı, bir öğrencinin planlarını altüst edebilir ve yurt dışında eğitim almayı karşılanamaz veya lojistik olarak imkansız hale getirebilir. Uygun fiyatlı üniversite şehirlerini erkenden belirlemek, bütçe oluşturmak ve konut güvencesi sağlamak için kritik önem taşır.",
+    "action": "Başvuru listelerini kesinleştirmeden önce Almanya ve İsviçre'de güvenilir öğrenci konaklama seçenekleri sunan üniversite şehirlerini araştırın ve hedefleyin."
    },
    "f2d27d221a44": {
-    "headline": "Alman İş Gücü Piyasası ve Eğitim Pozisyonları İçin Zorlu Görünüm",
-    "why": "Federal İş Bulma Kurumu, endüstriyel küçülme ve başlangıç düzeyindeki eğitim yerlerinin kıtlığı nedeniyle 2027 yılında, iş gücüne katılan mezunları doğrudan etkileyen dar bir iş piyasası öngörüyor.",
-    "action": "Rekabetçi bir iş piyasasında öne çıkmak için sağlam bir profesyonel ağ oluşturun ve pratik stajları çok önceden güvence altına alın."
+    "headline": "Mezunlar İçin Daralan Alman İş Gücü Piyasası Tahmini",
+    "why": "Federal İş Ajansı, yaklaşık üç milyon iş arayanın bulunduğu ve belirli sektörlerde işe alımların azaldığı zorlu bir iş gücü piyasası beklemektedir; bu durum mezunların işe başlama beklentilerini doğrudan etkilemektedir. Bu piyasa dinamiklerini anlamak, Alman ekonomi ve işletme alanlarındaki dayanıklı sektörleri hedeflemede yardımcı olur.",
+    "action": "Ağ oluşturma ve staj çalışmalarınızı, Almanca konuşulan iş piyasasında güçlü performans ve gelecekteki talep gösteren sektörlere odaklayın."
    },
    "1169ce23454c": {
-    "headline": "Alman Şirket Sektörü İşten Çıkarmalara Rağmen Üretim Artışı Bekliyor",
-    "why": "IW araştırma enstitüsünün son anketine göre, Alman işletmeleri daha yüksek üretim beklerken, aynı zamanda daha düşük yatırımlar ve azalmış iş imkanları planlıyor.",
-    "action": "Daha düşük genel kurumsal işe alım hacimlerine rağmen kendinizi etkili bir şekilde konumlandırmak için uzmanlaşmış, yüksek talep gören analitik beceriler geliştirmeye odaklanın."
+    "headline": "Alman Sanayi Görünümü, Daha Az İstihdamla Üretim Artışı Öngörüyor",
+    "why": "Üretimin artması beklenirken işletmeler daha düşük yatırımlar ve genel olarak daha az iş öngörüyor; bu da kurumsal dünyaya adım atan yeni üniversite mezunları için daha yüksek bir seçiciliğe işaret ediyor. Daha yalın bir kurumsal ortama uyum sağlamak, nitelikler ve pratik deneyimde rekabet avantajı gerektirir.",
+    "action": "Rekabetçi ve verimlilik odaklı bir iş piyasasında öne çıkmak için stajlar aracılığıyla hedefli pratik deneyim kazanın."
    },
    "1057ffc01cda": {
-    "headline": "Hızlanan Enflasyon Dinamikleri Merkez Bankalarını Politika Tepkilerini Yeniden Değerlendirmeye Zorluyor",
-    "why": "Yeni ekonomik araştırmalar, değişen fiyatların İsviçre Ulusal Bankası gibi merkez bankalarının ekonomik istikrarı korumak için enflasyon baskılarına daha hızlı tepki vermesini gerektirdiğini gösteriyor.",
-    "action": "Ekonomi ve işletme alanındaki devam eden çalışmalarınızın bir parçası olarak makroekonomik göstergeleri ve para politikası değişimlerini yakından takip edin."
+    "headline": "Merkez Bankaları Hızlı Fiyat Değişikliklerine ve Enflasyon Baskılarına Uyum Sağlıyor",
+    "why": "İsviçre Ulusal Bankası gibi kurumların fiyatlandırma ve para politikalarındaki hızlı değişimleri, hedef eğitim bölgelerindeki makroekonomik istikrarı, enflasyonu ve para birimi değerlerini doğrudan etkiler. Bu merkez bankacılığı gelişmelerini kavramak, Ekonomi ve İşletme diploması alan her öğrenci için esastır.",
+    "action": "Yaklaşan ekonomi dersleri için temel bir bağlam oluşturmak amacıyla İsviçre Ulusal Bankası ve Avrupa Merkez Bankası'nın güncel para politikası raporlarını inceleyin."
    }
   }
  }
