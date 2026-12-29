@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:56:50Z",
+ "generatedAt": "2026-12-29T23:31:24Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -6612,11 +6612,6 @@
    "summary": "Münihli ekonomist Monika Schnitzer, bakım sigortasının «mirası koruma programı olmadığını» söylüyor. Tavsiyesi ise şu: Yaşlılıkta evini korumak isteyen biri ek sigorta yaptırabilir.",
    "takeaway": ""
   },
-  "539580a743ad": {
-   "headline": "EKONOMİ HABERLERİ - Mahkeme, Hollanda'da Meta gözlüklerini yasakladı",
-   "summary": "Ekonomi dünyasından en son haberler.",
-   "takeaway": ""
-  },
   "42f587c079dc": {
    "headline": "Dünyanın en zengin on ailesi",
    "summary": "Kısa süre önce İsviçre'nin en zenginleri belirlendi, şimdi de sıra küresel sıralamada. En varlıklı aileler 2,6 trilyon dolardan fazla servetin üzerinde oturuyor; bu rakam İsviçre'nin ekonomik performansının iki katından fazla. İsviçre bağlantılı bazı aileler de üst sıralarda yer alıyor. Yarışı kim kazanıyor?",
@@ -8212,11 +8207,6 @@
    "summary": "Bir FP-7 füzesinin aralık ayı sonunda bir Rus hedefim imha ettiği bildirildi. Ukrayna bu gelişmeyle askeri özerklik kazanıyor. Buna rağmen proje henüz başlangıç aşamasında.",
    "takeaway": ""
   },
-  "4dab13a118a9": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Moskova planlanan esir değişimini doğruladı +++ Zaporijya'daki Rus saldırılarında en az üç kişi hayatını kaybetti",
-   "summary": "Rusya yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler toplu halde.",
-   "takeaway": ""
-  },
   "708ca9dbf086": {
    "headline": "Almanya'da Yılbaşı tatilinde ne açık ve ne kapalı?",
    "summary": "Yılbaşı günü Almanya'da resmi tatildir ve birçok işletme yılbaşı gecesinde de sınırlı saatlerde hizmet vermektedir.",
@@ -8411,30 +8401,280 @@
    "headline": "Merak etmeyin!",
    "summary": "Birkaç basit tüyoyla stres ve sınav kaygısına nasıl meydan okuyabilirsiniz.",
    "takeaway": ""
+  },
+  "3b21b01b7f99": {
+   "headline": "Sosyoloji Tartışması: Büyük esere ulaşmak neredeyse imkansız",
+   "summary": "Sosyal bilimlerdeki yayıncılık uygulamaları, büyük düşüncelerin ve eserlerin ortaya çıkmasını engelliyor. Bunlardan kaçınmak ise oldukça zor.",
+   "takeaway": ""
+  },
+  "c3b9fac471a1": {
+   "headline": "2027 Tatil Planlaması: Köprü günleri hayranları için neredeyse hiçbir şey yok",
+   "summary": "2027 yılında köprü günlerini ustaca bir araya getirerek daha fazla tatil yapmak isteyenler büyük bir hayal kırıklığı yaşayacak. 2027'deki resmi tatiller çalışan dostu bir şekilde denk gelmiyor. Arka arkaya birkaç gün boşluk, ne zaman ve nasıl ayarlanabilir?",
+   "takeaway": ""
+  },
+  "68280f93a441": {
+   "headline": "Yeni Proje: Lunarlink: Musk'ın SpaceX'i Ay için uydu interneti planlıyor",
+   "summary": "SpaceX, Starlink ile uzaydan internet sağlayan dünya çapında bir ağ kurdu. Şimdi de teknoloji milyarderi Elon Musk'ın şirketi Ay'ı da internet ağına bağlamak istiyor.",
+   "takeaway": ""
+  },
+  "5e6d9eb3278c": {
+   "headline": "Gardırop için iyi niyetli kararlar: Kıyafet tüketimimizin arkasındaki şaşırtıcı hesap",
+   "summary": "Yıl sonunda ortalık toplanır ve ayıklanır. Avustralyalı bir araştırmacı, kişinin kendi gardırobunu gerçekten eskütmesinin ne kadar süreceğini hesapladı.",
+   "takeaway": ""
+  },
+  "8e149762a470": {
+   "headline": "Essen Üniversite Hastanesi: Essen'de nadir görülen üçüzler dünyaya geldi",
+   "summary": "Tek yumurta, tek plasenta, üç amniyotik kese: Özel bir gebelik sürecinin ardından Essen'deki ebeveynler aynı anda üç yeni aile üyesini kucaklarına alabildi. Miniklerin durumu nasıl?",
+   "takeaway": ""
+  },
+  "9522d6ecb383": {
+   "headline": "Büyük temizlik: Matematikçiler yapay zeka kanıtı seliyle başa çıkmaya çalışıyor",
+   "summary": "OpenAI ve Anthropic, matematiğin büyük problemlerini toplu halde çözüyor. Bu durum matematikçileri tamamen yeni görevlerle karşı karşıya bırakıyor.",
+   "takeaway": ""
+  },
+  "2047b09d5a08": {
+   "headline": "Yılın özeti: 2026'da Avustralya'da uluslararası eğitimi şekillendiren olaylar",
+   "summary": "Vize ücreti artışları, bakmakla yükümlü olunan kişilere yönelik sıkı önlemler ve vize depozitosu planları: 2025 yılı Avustralya'nın kontrollü büyümeye geçtiği yıl olduysa, 2026 vidaların iyice sıkıldığı yıl oldu. Kaynak: The PIE News.",
+   "takeaway": ""
+  },
+  "7c06ec1d1797": {
+   "headline": "Bakım masrafları: Bakımı finanse etmek için mülkünüzü satmak zorunda kaldınız mı?",
+   "summary": "Ekonomi Uzmanları Konseyi başkanı, bakım masraflarını finanse etmek için gayrimenkullerden yararlanılabilmesini destekliyor. Bu durumdan etkilenenlerin buna nasıl baktığını merak ediyoruz.",
+   "takeaway": ""
+  },
+  "568d2493d3e1": {
+   "headline": "Bakım finansmanı için ev satışı: Evi elden çıkarmak kötüdür. Yine de doğru olabilir.",
+   "summary": "Bakımevi masraflarını ödemek için mülkünüzü satmak mı? Ekonomist Monika Schnitzer'in iyi argümanları var ancak tonu yanlış seçiyor.",
+   "takeaway": ""
+  },
+  "1fdd38631942": {
+   "headline": "Deutsche Bahn: \"Burası bir tren istasyonu değil, sadece bir durak\"",
+   "summary": "Eskiden tren istasyonlarının çoğunda bir bekleme salonu, tuvaletler ve bir büfe bulunurdu. Bugün ise genellikle kasvetli görünüyorlar. Orada ne oldu? Gelin Hessisch Oldendorf'u ele alalım.",
+   "takeaway": ""
+  },
+  "49971c042994": {
+   "headline": "Küba'da ekonomi: \"Havana'daki gayrimenkul piyasasında kazanılacak çok para var\"",
+   "summary": "Küba uzmanı Bert Hoffmann, Küba saldırısının temel olarak sembolizm ve iş dünyasıyla ilgili olduğunu söylüyor. ABD'nin oradaki olası kalkınmadan pay almak için şimdiden yaptıkaları.",
+   "takeaway": ""
+  },
+  "63c56b92e013": {
+   "headline": "Balkon tipi güneş enerjisi sistemleri: Balkon santralim için bir elektrik depolama ünitesi almaya değer mi?",
+   "summary": "Birçok balkon tipi güneş enerjisi sistemi, gerekenden daha fazla güneş elektriği üretir. Küçük bir depolama ünitesi ile bu enerji güvence altına alınabilir. Ancak bu her zaman karlı olmuyor.",
+   "takeaway": ""
+  },
+  "7d4677347345": {
+   "headline": "Çalışmaya rağmen yaşlılıkta yoksulluk: Emeklilik sisteminde yanlış giden şey ne?",
+   "summary": "Almanya'da 773.000'den fazla kıdemli vatandaş sosyal yardıma bağımlı; bu, yaşlılık yoksulluğunda rekor bir seviye. Oysa bu durum farklı şekilde de yürütülebilirdi. Christiane Cichy'nin kaleminden.",
+   "takeaway": ""
+  },
+  "05376409e9e6": {
+   "headline": "Piyasa raporu: DAX'ta yıl sonu rallisi daha yavaş devam ediyor",
+   "summary": "Üst üste altı kazanç gününün ardından DAX yeniden yükselişe geçti. Ancak yılın sondan bir önceki işlem gününde yukarı yönlü hareket daha sakin seyretti. ABD'de yatırımcılar merkez bankası Fed'den gelecek sinyalleri bekliyor.",
+   "takeaway": ""
+  },
+  "79c0787a86ca": {
+   "headline": "2027'den itibaren devlet hisse senedi tasarruflarını destekleyecek - bu nasıl çalışıyor?",
+   "summary": "Ocak ayından itibaren devlet, emeklilik provizyonunun bir diğer ayağı olarak menkul kıymet tasarruf planlarını destekleyecek. Hisse senedi tasarruflarının Riester emekliliğinin yerini alması bekleniyor. Bu kimin için ilginç ve neye dikkat edilmeli? Bianca von der Au'nun kaleminden.",
+   "takeaway": ""
+  },
+  "91ea99e6ec3f": {
+   "headline": "Neden Artık Topmodel'ler Sadece 80 Rappen'e Mal Oluyor?",
+   "summary": "Eskiden Cindy Crawford gibi yıldız modeller günde 15’000 dolar kazanıyordu. Bugün ise dijital stüdyolar çok az paraya fotogerçekçi modeller üretiyor. Yapay zeka güzellik sektörünün altını üstüne getiriyor. Yapay zeka topmodel'leriyle iş dünyası işte böyle işliyor.",
+   "takeaway": ""
+  },
+  "1ea6da84ddbf": {
+   "headline": "Yüzlerce Meyer-Burger Hissedarı Suç Duyurusunda Bulunmayı Planlıyor",
+   "summary": "Thun merkezli güneş enerjisi şirketi Meyer Burger'in batışı yatırımcılara yaklaşık 1,5 milyar franka mal oldu. Şimdi birçok küçük hissedar, eski şirket yöneticileri hakkında suç duyurusunda bulunmayı planlıyor. ABD'den gelen çarpıcı ipuçları onlara bu konuda yardımcı olacak.",
+   "takeaway": ""
+  },
+  "94b5ed05a033": {
+   "headline": "Dünyanın En Eski Saat Mağazasının Sessiz Sonu",
+   "summary": "266 yıllık aile tarihi Perşembe günü sona eriyor. O gün Beyer Schmuck und Juwelen kapılarını kapatıyor. Yönetici Muriel Zahn-Beyer, Zürih'in köklü firmasından vedayı nasıl organize ediyor ve yeni bir başlangıca nasıl hazırlanıyor.",
+   "takeaway": ""
+  },
+  "ee516332c0f4": {
+   "headline": "«Bugün sırada beklemek dışında pek bir şey yapmadık»",
+   "summary": "Rüya gibi hava, dolu otoparklar, sonu gelmeyen kuyruklar ve aşırı yüklenen dağ restoranları: Salı günü birçok İsviçre kayak merkezi sınırlarını zorladı. Sıra dışı kayak gününe genel bir bakış.",
+   "takeaway": ""
+  },
+  "1db4fcea1ab1": {
+   "headline": "Volg Web Sitesini «Önlem Olarak» Yayından Kaldırdı – Neler Oluyor?",
+   "summary": "Süpermarket zinciri Volg, web sitesini «gergin siber tehdit durumu nedeniyle» çevrimdışı duruma getirdi. Federal hükümet tatil sezonu öncesinde bu adımı tavsiye etmişti. Yakın zamanda Volg'un ana şirketi Fenaco bir siber saldırının kurbanı olmuştu.",
+   "takeaway": ""
+  },
+  "0abcc89d8035": {
+   "headline": "Küba'da Söz Sahibi Kim? Adanın Lider Kadrosuna Bir Bakış",
+   "summary": "Raúl Castro ve ailesi bugüne kadar Küba'nın siyasetine yön veriyor. Ayrıca iktidarın kilit noktalarında sadık ordulular oturuyor.",
+   "takeaway": ""
+  },
+  "9757587b61b6": {
+   "headline": "ABD Büyük Ölçüde Yalnız Kaldı",
+   "summary": "Amerikan'ın Küba'ya saldırısından iki gün sonra pek çok soru cevapsız kalmaya devam ediyor. Trump yeni askeri saldırılarla tehdit ediyor, ancak Cumhuriyetçiler bile Küba'nın ABD'yi doğrudan tehdit ettiğinden şüphe duyuyor.",
+   "takeaway": ""
+  },
+  "b5b143250b6a": {
+   "headline": "Putin Bir Hata İtirafında Bulundu. Seyir Füzesinin Yanlışlıkla Finlandiya'ya Ulaştığını Söyledi",
+   "summary": "Rusya Devlet Başkanı, Finlandiya Cumhurbaşkanı Alexander Stubb'ı bizzat aradı ve ordusunun bir hata yaptığını itiraf etti. Ancak olay bununla henüz aydınlığa kavuşmuş değil.",
+   "takeaway": ""
+  },
+  "1d7528becb43": {
+   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Zelenskiy Yeni Bir Büyük Rus Taarruzuna Karşı Uyarıyor +++ Zaporijya'da Ölü ve Yaralılar Var",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
+   "takeaway": ""
+  },
+  "a21b9117a046": {
+   "headline": "Almanya'da Neler Oluyor: Ocak 2027'de Kaçırılmaması Gereken Dokuz Etkinlik",
+   "summary": "Bir karnaval alayı ve deniz feneri ışık gösterisinden hentbol Dünya Kupası'na kadar, Almanya'da ocak ayını atlatmanıza yardımcı olacak dokuz harika etkinlik.",
+   "takeaway": ""
+  },
+  "222e8aed346c": {
+   "headline": "Teknoloji ve Demokrasi: «Yapay Zeka Sağlık İçin Değil, Herkesi Bağımlı Hale Getirmek İçin Yaygınlaştırılıyor»",
+   "summary": "Amerikalı tarihçi Jill Lepore, insan ilişkilerinin yapay zekayla değiştirilmesine karşı uyarıyor. Kapsamlı röportajda, neden sadece sosyal hayatımızdan fazlasını riske attığımızı açıklıyor.",
+   "takeaway": ""
+  },
+  "2b0f443804a1": {
+   "headline": "Kübalılardan Trump'ın Saldırısına Tepki: «Bombalar Özgürlük ve Demokrasi Getirmez»",
+   "summary": "Kübalılar ABD'nin Havana'ya saldırısı hakkında ne düşünüyor? Şok geçiren ve aynı zamanda acılarının artık nihayet bir gün değişeceğini umut eden insanların sesleri.",
+   "takeaway": ""
+  },
+  "dd8fc07ddde0": {
+   "headline": "Küba'ya Askeri Darbe: Uzmanlar Trump'ın İnsansız Hava Aracı Uyarısına Karşı Çıkıyor",
+   "summary": "ABD Başkanı saldırıyı insansız hava araçlarından kaynaklanan bir tehditle gerekçelendiriyor. Uzmanlar, gösterilen hava araçlarının ABD ana karasına ulaşabileceğinden şüphe duyuyor.",
+   "takeaway": ""
+  },
+  "1b961469c1fe": {
+   "headline": "Karayipler'de Jeopolitik: Çin Küba'yı Destekliyor ve Orada Casusluk Tesisleri İnşa Ediyor",
+   "summary": "Pekin, stratejik nedenlerle Küba'da yer edinmek istiyor. Bu durum, ABD'nin komünist adaya yönelik saldırısının Çin'in çıkarlarını da ilgilendirmesine yol açarken, aynı zamanda Tayvan için de sonuçlar doğurabilir.",
+   "takeaway": ""
+  },
+  "d395a3bb6c8f": {
+   "headline": "Uzun Bir Aşkın Reçeteleri: «Eşim Beni Randevularıma Götürüyor»: Çiftler Onları Ne Zaman Bir Arada Tuttuğunu Anlatıyor",
+   "summary": "İsviçre'deki her beş evlilikten ikisi başarısızlıkla sonuçlanıyor. Bir insana duyulan sevgiyi yıllar boyunca korumayı nasıl başarırsınız? Çiftlere sorduk.",
+   "takeaway": ""
+  },
+  "305d6eaf1be7": {
+   "headline": "U20 Milli Takımı Çekya'ya kaybetti +++ Elvedi, Gala'da Leeds için ilk golünü attı",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "31ef66302d04": {
+   "headline": "İsviçre'deki her yeni doğan bebeğe 10.000 Frank verilsin",
+   "summary": "İsviçre'de doğan her çocuğa emeklilik birikimi için 10.000 Frank verilmesi öngörülüyor. Bunu Comparis finans uzmanı Harry Büsser öneriyor.",
+   "takeaway": ""
+  },
+  "b359bc081c39": {
+   "headline": "Yeni Gucci skandalı: \"Müşterileri tükenene kadar sağıyoruz\"",
+   "summary": "Sızdırılan bir video, Kering yöneticisi Luca de Meo'nun alım gücü yüksek müşteriler hakkında konuşurken gösteriyor.",
+   "takeaway": ""
+  },
+  "48988bb9f82d": {
+   "headline": "\"Gerçeklik beni yakaladı\" – Alman, Zürih'ten ayrılmak istiyor",
+   "summary": "Zürih'te geçen iki yılın ardından bir yönetim danışmanı Almanya'ya geri dönmek istiyor. Reddit'te yüksek maliyetleri, uzun çalışma haftalarını ve sosyal çevre edinme zorluğunu gerekçe gösteriyor.",
+   "takeaway": ""
+  },
+  "29f2674ef418": {
+   "headline": "Brüksel gelecekte bize yasa dayatabilir mi?",
+   "summary": "İsviçre ile AB arasındaki yeni anlaşmalar günün birinde halk tarafından kabul edilirse, İsviçre AB kurallarını \"dinamik\" olarak benimseyecek. Peki bu tam olarak ne anlama geliyor - bunu somut ama kurgusal bir örnekle size gösteriyoruz.",
+   "takeaway": ""
+  },
+  "05ba7cd1e811": {
+   "headline": "Luna (23) hiçbir tişörtü beğenmedi – Z kuşağı için moda markası kuruyor",
+   "summary": "Zürihli Luna Hefti (23) horesini Demond adlı moda markasına dönüştürdü. Dükkanında bize ilk tişörtünü neden bastırdığını ve başkalarını kendi tasarımlarıyla görmenin nasıl bir his olduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "98639f2e1b71": {
+   "headline": "Bina çöküşünden sonra sakin şüpheli – Eski sevgiline intikam mıydı?",
+   "summary": "Leverkusen'de bir apartmanın çökmesinin ardından dört kişi hala kayıp. 56 yaşında bir bina sakini patlamadan sorumlu olabilir.",
+   "takeaway": ""
+  },
+  "bc56181ff71a": {
+   "headline": "Yılbaşı: Doktor: Yılbaşında giderek daha fazla ağır havai fişek yaralanması yaşanıyor",
+   "summary": "Bir Berlinli el cerrahına göre yasadışı küre bombaları ve ev yapımı havai fişekler giderek daha ağır yaralanmalara yol açıyor. Özellikle çocuk ve gençlerden neden endişe duyduğunu anlatıyor.",
+   "takeaway": ""
+  },
+  "d2d33a0825b3": {
+   "headline": "Yasal asgari ücret: Perakendeciler birliği asgari ücrette zam yapılmamasını talep ediyor",
+   "summary": "Yasal asgari ücret yıl başında saatlik 14,60 euroya yükseliyor. Alman Perakende Birliği, şimdilik başka artışlardan kaçınılmasını talep ediyor.",
+   "takeaway": ""
+  },
+  "50ce0b0933a5": {
+   "headline": "Yük taşımacılığı: Lojistik birliğine göre Almanya'da 100.000'den fazla kamyon şoförü eksik",
+   "summary": "Ekonomi canlı olduğunda Almanya'daki kamyon şoförü eksikliği özellikle ciddi boyutlara ulaşıyor. Birliğe göre yabancı sürücüler Doğu Avrupa'ya gitmeyi tercih ediyor.",
+   "takeaway": ""
+  },
+  "ed3a9f7a2c6d": {
+   "headline": "Mesleki eğitim piyasası: Andrea Nahles çıraklar için yurt yapılmasını talep ediyor",
+   "summary": "Çırakların koşullarını iyileştirmek için Federal İş Ajansı başkanı daha fazla yurt yeri talep ediyor. Andrea Nahles, bu sayede arayanların daha fazla seçeneği olacağını söylüyor.",
+   "takeaway": ""
+  },
+  "5158f4f2f673": {
+   "headline": "Yapay zeka patlaması ABD'li şirketleri öne geçiriyor - Avrupa geride kalıyor",
+   "summary": "Apple, Alphabet, Microsoft ve benzerleri borsalara hakim durumda. Dünyanın en değerli on şirketinden dokuzu ABD'den geliyor. Avrupa şirketleri ise değer kaybediyor. Almanya da geride kalıyor.",
+   "takeaway": ""
+  },
+  "b6ab05b17fad": {
+   "headline": "Almanya'da Yılbaşı için havai fişek satışları başladı",
+   "summary": "Daha geceden kuyruklar oluştu: Almanya'da havai fişek satışları başladı. Pirroteknik hayranları yılbaşı için stok yaparken, havai fişek yasağı talepleri güncelliğini koruyor.",
+   "takeaway": ""
+  },
+  "f5e5de186275": {
+   "headline": "Küba: ABD saldırısı Karayipler'deki seyahat trafiğini alt üst etti",
+   "summary": "Küba'ya seyahat trafiği durma noktasına geldi. Alman tatilciler için sonuçları yine de az. Küba turizmde uzun süredir büyük bir düşüş yaşamıştı.",
+   "takeaway": ""
+  },
+  "c3255a4c717a": {
+   "headline": "Mağaza zinciri: Galeria iflas süreci 1 Ocak itibarıyla başlıyor",
+   "summary": "Yılbaşında Galeria için iflas süreci başlarken, birden fazla yatırımcı mağaza zinciri için teklif veriyor. Hangi şubelerin kalacağı kısa süre içinde kararlaştırılacak.",
+   "takeaway": ""
+  },
+  "be393f9b875d": {
+   "headline": "Roma'da maliye politikası: İtalya, AB'nin onayıyla açığı artırıyor",
+   "summary": "Roma'daki parlamentoda, eleştirmenlere göre 2027 seçimlerine hazırlık olarak birçok seçim hediyesi içeren bir devlet bütçesi kabul edildi. Rekabet gücü için ise çok az şey yapılıyor.",
+   "takeaway": ""
+  },
+  "cc805e956027": {
+   "headline": "İş dünyası özeti: Kilitlenen Tesla kapı kollarına yönelik soruşturma genişletildi",
+   "summary": "Federal hükümet Hamburg Fernsehturm'un yenilenmesi için fon sağlıyor +++ Yılbaşı havai fişeklerinin satış başlangıcı +++ Sigortacılar fırtına zararlarını 4,2 milyar euro olarak tahmin ediyor +++ şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "36c0acdfc470": {
+   "headline": "BA Başkanından çağrı: Çıraklar için yatakhaneler",
+   "summary": "Almanya'da çıraklık eğitimi pazarının durumu nadiren şu anki kadar kötü olmuştu. Bazı yerlerde çok fazla eğitim pozisyonu varken, başka yerlerde çok fazla başvuru sahibi var.",
+   "takeaway": ""
+  },
+  "cd4306afb4a1": {
+   "headline": "En değerli şirketler: Alman şirketleri küresel borsa sıralamasında geriliyor",
+   "summary": "En değerli 100 şirketin neredeyse üçte ikisinin merkezi ABD'de bulunuyor ve listedeki Avrupalı temsilciler azalıyor. Hangi Alman şirketleri hala rekabet edebilir durumda?",
+   "takeaway": ""
+  },
+  "20a271a66be7": {
+   "headline": "Gülsha'nın köşe yazısı: Aşk nedir? Bir yaklaşım denemesi",
+   "summary": "Başlangıçta birbirimize tüm dikkatimizi veririz, ilerleyen zamanlarda ise yenilik cazip gelir. Ancak aşkın daha fazla çeşitliliğe değil, daha fazla merak duygusuna ihtiyacı vardır.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-29T01:49:20Z",
+  "generatedAt": "2026-12-29T23:30:55Z",
   "items": {
-   "19707cd7d9a6": {
-    "headline": "Başlıca Avrupa Eğitim Hedeflerinde Öğrenci Yolu Krizi",
-    "why": "Artan yaşam maliyetleri ve konut sıkıntısı, bir öğrencinin planlarını altüst edebilir ve yurt dışında eğitim almayı karşılanamaz veya lojistik olarak imkansız hale getirebilir. Uygun fiyatlı üniversite şehirlerini erkenden belirlemek, bütçe oluşturmak ve konut güvencesi sağlamak için kritik önem taşır.",
-    "action": "Başvuru listelerini kesinleştirmeden önce Almanya ve İsviçre'de güvenilir öğrenci konaklama seçenekleri sunan üniversite şehirlerini araştırın ve hedefleyin."
+   "3b21b01b7f99": {
+    "headline": "Sosyal bilimlerde yayın pratikleri",
+    "why": "Akademik yayıncılık normları, Almanca konuşulan Avrupa'daki iktisat ve işletme fakültelerinde üniversite araştırma kültürünü ve doktora süreçlerini büyük ölçüde şekillendirmektedir.",
+    "action": "Alman üniversitelerinde akademik bir kariyer yolu izliyorsanız, fakültenin yayın beklentilerini erken aşamada gözden geçirin."
    },
-   "f2d27d221a44": {
-    "headline": "Mezunlar İçin Daralan Alman İş Gücü Piyasası Tahmini",
-    "why": "Federal İş Ajansı, yaklaşık üç milyon iş arayanın bulunduğu ve belirli sektörlerde işe alımların azaldığı zorlu bir iş gücü piyasası beklemektedir; bu durum mezunların işe başlama beklentilerini doğrudan etkilemektedir. Bu piyasa dinamiklerini anlamak, Alman ekonomi ve işletme alanlarındaki dayanıklı sektörleri hedeflemede yardımcı olur.",
-    "action": "Ağ oluşturma ve staj çalışmalarınızı, Almanca konuşulan iş piyasasında güçlü performans ve gelecekteki talep gösteren sektörlere odaklayın."
+   "9522d6ecb383": {
+    "headline": "Yapay zeka kanıtlarıyla boğuşan matematikçiler",
+    "why": "Gelişmiş yapay zeka araçları matematiksel problem çözme süreçlerini dönüştürmekte olup iktisat ve işletme derecelerinde öğretilen nicel yöntemleri doğrudan etkilemektedir.",
+    "action": "Temel matematik becerilerini güçlendirin ve otomatize kanıt teknolojilerine aşina olun."
    },
-   "1169ce23454c": {
-    "headline": "Alman Sanayi Görünümü, Daha Az İstihdamla Üretim Artışı Öngörüyor",
-    "why": "Üretimin artması beklenirken işletmeler daha düşük yatırımlar ve genel olarak daha az iş öngörüyor; bu da kurumsal dünyaya adım atan yeni üniversite mezunları için daha yüksek bir seçiciliğe işaret ediyor. Daha yalın bir kurumsal ortama uyum sağlamak, nitelikler ve pratik deneyimde rekabet avantajı gerektirir.",
-    "action": "Rekabetçi ve verimlilik odaklı bir iş piyasasında öne çıkmak için stajlar aracılığıyla hedefli pratik deneyim kazanın."
+   "2047b09d5a08": {
+    "headline": "Avustralya uluslararası öğrenci düzenlemelerini sıkılaştırıyor",
+    "why": "Küresel öğrenci vizesi kısıtlamaları, uluslararası eğitim yolları planlanırken göç politikalarını anlamanın önemini vurgulamaktadır.",
+    "action": "Tüm Alman ve İsviçre öğrenci vizesi gerekliliklerinin ve finansal kanıt belgelerinin çok önceden hazırlandığından emin olun."
    },
-   "1057ffc01cda": {
-    "headline": "Merkez Bankaları Hızlı Fiyat Değişikliklerine ve Enflasyon Baskılarına Uyum Sağlıyor",
-    "why": "İsviçre Ulusal Bankası gibi kurumların fiyatlandırma ve para politikalarındaki hızlı değişimleri, hedef eğitim bölgelerindeki makroekonomik istikrarı, enflasyonu ve para birimi değerlerini doğrudan etkiler. Bu merkez bankacılığı gelişmelerini kavramak, Ekonomi ve İşletme diploması alan her öğrenci için esastır.",
-    "action": "Yaklaşan ekonomi dersleri için temel bir bağlam oluşturmak amacıyla İsviçre Ulusal Bankası ve Avrupa Merkez Bankası'nın güncel para politikası raporlarını inceleyin."
+   "00d79e85dad7": {
+    "headline": "Ukraynalı iş gücü piyasası entegrasyonu üzerine IAB analizi",
+    "why": "İstihdam Araştırmaları Enstitüsü'nün araştırması, Almanya'daki yabancı iş gücü piyasası entegrasyon dinamikleri hakkında hayati veriler sunmaktadır.",
+    "action": "Almanya'daki mezuniyet sonrası istihdam stratejinizi optimize etmek için yabancı mezunların iş gücü piyasasına giriş trendlerini analiz edin."
    }
   }
  }
