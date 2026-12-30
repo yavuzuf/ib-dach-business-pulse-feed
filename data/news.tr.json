@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:13:32Z",
+ "generatedAt": "2026-12-30T23:35:16Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -8762,11 +8762,6 @@
    "summary": "Taze ekmeği gömüp yıllar veya onlarca yıl sonra yer miydiniz? Bir arkeolog ve ekibi, bu tür devasa bir somun buldu ve tadına baktı.",
    "takeaway": ""
   },
-  "ce76c22e17a6": {
-   "headline": "ABD'nin Küba'ya saldırısı: Trump'ın hedefi kobalt mı?",
-   "summary": "Yapay zeka kobalt metalini kullanıyor ve Küba'da bu madenden bolca var. Ancak bu durum bir saldırıyı açıklamaya yeter mi? Beş adımda bir iz sürme çalışması.",
-   "takeaway": ""
-  },
   "ba781f666e14": {
    "headline": "DWD hava durumu bilançosu: Sıcaklıklar ve rekorlar - 2026'da hava nasıl safradaydı",
    "summary": "Bu yıl, Almanya'da 1881'den bu yana kaydedilen en sıcak on yıl arasında yer alıyor. Güneş de kendini özellikle sık gösterdi. Hava nerede özellikle sıcak oldu?",
@@ -8865,11 +8860,6 @@
   "280614414876": {
    "headline": "Yanmış toprak: İsrail'in Lübnan'daki işgal bölgesinde bir yolculuk",
    "summary": "Güney Lübnan'da BM barış gücü Unifil hala İsraillilerin yanında devriye geziyor. Ancak mavi bereliler yakında neredeyse 50 yılın ardından çekilecek. Bu durum, İsrail ile İran yanlısı savaşçıların doğrudan karşı karşıya geldiği tek çatışma için ne anlama geliyor?",
-   "takeaway": ""
-  },
-  "f6f2c276adc4": {
-   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Büyük esir değişimi başlıyor +++ Ukrayna saldırısında en az on kişi öldü",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler derlemede.",
    "takeaway": ""
   },
   "2880e78137b7": {
@@ -8971,30 +8961,315 @@
    "headline": "Silvesterfeuerwerk: Dicke Luft zu Neujahr: Böllern sorgt für Feinstaub-Rekorde",
    "summary": "Böller und Raketen treiben die Feinstaubwerte in der Silvesternacht auf den Jahresmaxima - mit gesundheitlichen Folgen. Wie schnell sich die Luft danach wieder bessert, hängt auch vom Wetter ab.",
    "takeaway": ""
+  },
+  "c166bdb99011": {
+   "headline": "Karanlığın ispinosu: Anthropic, kullanıcı verilerine gizlice eriştiğini kabul etti",
+   "summary": "Anthropic, sıklıkla yapay zeka sektörünün vicdanı gibi davranıyor. Şimdi ise geliştiriciler Claude uygulamasında gizli bir program buldu. Şirket açıklama yapmaya çalışıyor.",
+   "takeaway": ""
+  },
+  "534650126759": {
+   "headline": "Meteoroloji servisinden bilanço: 2026 yılı \"ılık, kurak ve olağanüstü güneşli\" geçti",
+   "summary": "Sona eren yıl, Almanya'da 1881'den bu yana en sıcak on yıldan biri oldu. DWD'ye göre güneş de kendini özellikle sık gösterdi. Hava nerede özellikle sıcak oldu?",
+   "takeaway": ""
+  },
+  "5cccd7f1fa87": {
+   "headline": "ABD'nin Küba'ya saldırısı: Trump'ın derdi kobalt mıydı?",
+   "summary": "Yapay zeka kobalt metalini kullanıyor ve Küba'da bundan çok var. Ancak bu bir saldırıyı açıklamaya yeter mi? Beş adımda bir iz sürme çalışması.",
+   "takeaway": ""
+  },
+  "a4e799e1a39b": {
+   "headline": "Avustralya'nın 485 vizesinin planlanması artık daha zor – işte değişenler",
+   "summary": "2026'nın sonlarında altı hafta içinde arka arkaya üç reform yürürlüğe girdi ve mezunların güvendiği resmi olmayan geçici çözümleri sessizce ortadan kaldırdı. Göçmenlik ajanı Gobinda Sharma nelerin değiştiğini ve bunun neden önemli olduğunu açıklıyor. Gönderi Australia&#8217;s 485 vizesinin planlanması artık daha zor &#8211; işte değişenler başlığıyla o",
+   "takeaway": ""
+  },
+  "0fa9ac7c3480": {
+   "headline": "Emeklilik: Erken emekli olanlar daha yüksek kesintilerle karşılaşacak",
+   "summary": "Çalışma hayatından erken ayrılanlar, gittikçe artan kesintilerle yaşamak zorunda kalacak. Sol Parti (Die Linke), bunun emekliler için \"muazzam sonuçlar\" doğuracağını düşünüyor.",
+   "takeaway": ""
+  },
+  "4abc2ba8bac4": {
+   "headline": "Bali Zaman Odası: Aman dikkat, alfa erkek olarak geri dönme!",
+   "summary": "Kadın yok, ancak günde bir kilogram et var: Bali Zaman Odası saf bir erkeklik vad ediyor. Bunu kim arıyor? Yazarımızın (15 yıl önceki son bifteğinden beri) dışında?",
+   "takeaway": ""
+  },
+  "999c0d21268b": {
+   "headline": "Enerji dönüşümü: Güneş enerjisi kurulumu yeni bir zirveye ulaştı",
+   "summary": "Bu yıl güneş enerjisi üretimi ilk kez 100 terawatt saat sınırını aştı. Kurulu güç yüzde 15 oranında arttı.",
+   "takeaway": ""
+  },
+  "aae726706ba0": {
+   "headline": "Hamburg: Hanseatic Bank'tan siber saldırı bildirisi",
+   "summary": "Bir siber saldırı, Hanseatic Bank müşterilerinin kişisel verilerini de etkiledi. Ancak herhangi bir maddi zararın oluşmadığı belirtildi. Banka suç duyurusunda bulundu.",
+   "takeaway": ""
+  },
+  "5951721e3023": {
+   "headline": "Luca de Meo: Gucci grubunun CEO'su sadık müşterileri \"çılgın\" olarak nitelendirdi",
+   "summary": "Lüks grup Kering'in CEO'su, sadık müşteriler hakkındaki küçümseyici sözleri nedeniyle özür dilemek zorunda kaldı. Onları \"bir tür hastalığı\" olan sağmal ineklere benzetmişti.",
+   "takeaway": ""
+  },
+  "427f1c639272": {
+   "headline": "2026 borsa yılı: Petrol fiyatları ve yapay zeka yönü belirledi",
+   "summary": "2026 borsa için dalgalı bir yıl oldu. Rekor seviyeler jeopolitik şoklar, enflasyon ve faiz korkuları ile karşılaştı. Yapay zekâ sektörü duygusal bir hız treni yaşadı. Till Bücker kaleme aldı.",
+   "takeaway": ""
+  },
+  "cac7142b5325": {
+   "headline": "Snap, ABD'deki çocuk koruma anlaşmazlığında uzlaşmaya vardı",
+   "summary": "Snapchat uygulaması, genç kullanıcıları bağımlı hale getirmekle suçlanıyor. Şimdi uygulama işletmecisi Snap, ABD'deki davaları sonlandırmak için yarım milyar dolara kadar ödeme yapmayı kabul etti. Ayrıca uygulamanın kullanımına yönelik yeni kurallar getirilmesi planlanıyor.",
+   "takeaway": ""
+  },
+  "9c9891e7c04a": {
+   "headline": "Gucci yöneticilerinden müşterileri hakkında küçümseyici sözler",
+   "summary": "\"İnekler gibi\" sağılabilecek \"çılgın insanlar\": Gucci yönetim kademesi şirket içinde zengin müşterilerinin arkasından konuşuyor. İnternette sızdırılan bir video dolaşıyor ve borsa da tepki veriyor.",
+   "takeaway": ""
+  },
+  "d182fd7b6e86": {
+   "headline": "Ekonomi bilgesinden Truger vergi artışları bekliyor",
+   "summary": "Koalisyon 2027 bütçesi üzerinde ancak uzun çetin pazarlıkların ardından anlaşabildi. Ancak ertesi yılda da milyarlarca dolarlık açıkların kapatılması gerekiyor. Ekonomi uzmanı Truger bu nedenle vergi artışlarının neredeyse kaçınılmaz olduğuna inanıyor.",
+   "takeaway": ""
+  },
+  "50e92c47cd62": {
+   "headline": "Benzin istasyonları yılbaşından sonra fiyat artışı bekliyor",
+   "summary": "Yıl değişimiyle birlikte dizel ve benzinin oldukça pahalanması bekleniyor. Tasarruf etmek isteyenlerin acele edip depolarını doldurması gerektiğini belirtiyor benzin istasyonları derneği.",
+   "takeaway": ""
+  },
+  "864c75a93d11": {
+   "headline": "Yönetmelik yığını: İnşaat yönetmelikleri Almanya'daki huzurevlerini nasıl pahalı hale getiriyor",
+   "summary": "Köln Diakonie Şefi Uwe Ufer, bakım hizmetlerinin bugün bu kadar pahalı olmasının bir nedeni de inşaat yönetmelikleri diyor. Kuzey Ren-Vestfalya İmar Bakanı Scharrenbach da buna katılıyor. Peki ellerinde bir çare var mı?",
+   "takeaway": ""
+  },
+  "2fcfc6b5d58c": {
+   "headline": "Lufthansa Cityline'ın Sonu: Fesih bildirimi bayramda geldi",
+   "summary": "Lufthansa'nın Cityline operasyonunun sonu kesinleşti. Bir seçeneği kabul etmeyen kabin memurlarının işine son verildi. Cityline pilotları da endişeli; özellikle de kıdemli kısmi emeklilik düzenlemesi bir sorun haline gelirken.",
+   "takeaway": ""
+  },
+  "c91ddf1baaf8": {
+   "headline": "Ekonomi Düzeni: Yapay Zekânın risklerini kontrol altına almak",
+   "summary": "Yapay zekâ nasıl kontrol edilebilir? Bir hukukçu, bir bilgisayar bilimci ve bir iktisatçı seçenekleri inceliyor.",
+   "takeaway": ""
+  },
+  "53ad735cb4f2": {
+   "headline": "İş Dünyası Akışı: Snapchat soruşturmaların ardından 500 milyon dolara kadar ödeme yapıyor",
+   "summary": "İşverenler Birliği Başkanı Dulger, Schwesig'e karşı uyarıyor +++ Çin, satın alma primleriyle elektrikli araç satışlarını canlandırmak istiyor +++ SpaceX bir Ay uydu ağı için onay başvurusunda bulundu +++ şirketler canlı blogundaki tüm haberler",
+   "takeaway": ""
+  },
+  "6deb56352318": {
+   "headline": "Kült Marka: Veja sneaker'ları etrafındaki heyecan neden bitti",
+   "summary": "Beyaz bir sneaker satın almak isteyenler uzun süre Fransız markasını es geçemiyordu. Şimdilerde ise rakamlar düşündürücü ve büyük heyecan sona erdi.",
+   "takeaway": ""
+  },
+  "cc2c9f93c8e5": {
+   "headline": "Londra elektrikli araçları vergilendiriyor: Akaryakıt vergisi artık akmadığında ne yapmalı?",
+   "summary": "Büyük bir Avrupa ülkesi olarak ilk kez İngiltere, elektrikli araçlar için bir vergi getiriyor: Mil başına üç peni. Sektör tepki gösterirken, Avrupa'nın maliye bakanları merak ediyor. Ancak şeytan detaylarda gizlidir.",
+   "takeaway": ""
+  },
+  "655b4c3d109a": {
+   "headline": "Raiffeisen davasındaki sanıklar için acı yenilgi – ve savcılığa bir azarlar nitelikte uyarı",
+   "summary": "Zürihli savcıların görevden çekilmesine gerek yok. Ancak Federal Mahkeme onları şeffaflık eksikliği nedeniyle azarladı. Savcıların Andreas Donatsch'ı dış hukuk uzmanı olarak dahil etmesi yasalara uygundu.",
+   "takeaway": ""
+  },
+  "c3e8d7b1c9e3": {
+   "headline": "Kış aylarında birçok turist bir kruvaziyer turu için Karayipler'e akın ediyor – ancak Küba krizi nedeniyle talebin düşmesinden korkuluyor",
+   "summary": "Kruvaziyer seyahatlerinde Miami'den üç dev dünya çapında ipleri elinde tutuyor. Ancak Almanya'dan TUI de büyük bir sağlayıcı. Şimdi tüm sektör gelir kayıplarıyla hesaba yapmak zorunda.",
+   "takeaway": ""
+  },
+  "949ebd1b9f30": {
+   "headline": "Alman akaryakıt istasyonlarında şimdi fiyat şoku mu geliyor? Dernekler çok geç olmadan benzin alınmasını tavsiye ediyor",
+   "summary": "Yeni yakıt fiyatı tavanına rağmen Almanya'da benzin ve dizel fiyatları yıl başında yeniden keskin bir şekilde artabilir. Ekonomi Bakanı bile beklentileri düşürüyor.",
+   "takeaway": ""
+  },
+  "dd0c672997f1": {
+   "headline": "EKONOMİ HABERLERİ - Julius Bär, Madoff mağdurlarıyla anlaşmaya vardı",
+   "summary": "Ekonomi dünyasından son haberler.",
+   "takeaway": ""
+  },
+  "9a5d6625fba2": {
+   "headline": "Euro son iki yılın en zayıf seviyesinde: Fransız huzursuzluğu Avrupa'nın para birimini baskılıyor",
+   "summary": "Ortak para birimi yine dolarla başa baş seviyeye yaklaşıyor. Fransa'daki cumhurbaşkanlığı seçimleri öncesinde gözlemciler Euro'nun belirgin bir toparlanma kaydetmesini beklemiyor.",
+   "takeaway": ""
+  },
+  "c5b66148961e": {
+   "headline": "RÖPORTAJ - «Tarih bize yaratıcı yıkımı öğretir. Bazıları işini kaybeder, ancak teknolojik değişim daha fazla yeni iş yaratır»",
+   "summary": "İngiliz John van Reenen, Avrupa'nın en etkili iktisatçılarından biri olarak kabul ediliyor ve Amerikalıların daha iyi yöneticiler olduğuna inanıyor. Yapay zekâyı, eski kıtaya yeni bir büyüme dinamizmi kazandırmak için bir fırsat olarak görüyor.",
+   "takeaway": ""
+  },
+  "d6ca5756cd61": {
+   "headline": "Bunlar yılın üzerinde en çok tartışılan şirket iflasları",
+   "summary": "Geleneksel işletmeler ortadan kayboluyor, tanınmış markalar hayatta kalma mücadelesi veriyor, yüzlerce çalışan bir anda işsiz kalıyor. İsviçre 2026'da muhtemelen tarihinin en yüksek şirket iflası sayısını kaydediyor. Blick yılın en büyük iflaslarını gösteriyor.",
+   "takeaway": ""
+  },
+  "4a282ebcc913": {
+   "headline": "Arap yatırımcı Thun'daki otelin tüm personelini işten çıkardı",
+   "summary": "Arap bir yatırımcı İsviçre otelleriyle ticaret yapma hayali kuruyordu. Şimdi Hotel Holiday Thun'daki çalışanların işine son veriyor. İşletme şubat ayından itibaren yeni bir şirket tarafından yönetilecek. Bu adımın hukuki sonuçları olması muhtemel.",
+   "takeaway": ""
+  },
+  "2d8508465fd8": {
+   "headline": "Dağ demiryolları bilanço çıkarıyor",
+   "summary": "İsviçre kayak merkezleri son iki günde adeta doldu taştı. Blick için yedi dağ demiryolu şirketi, devasa hücumun ardından bilanço çıkarıyor – bazı yerlerde rekorlar altüst oldu.",
+   "takeaway": ""
+  },
+  "84565e0a0489": {
+   "headline": "Basel'in yıldız mimarları hayalet terminali yeniden hayata döndürüyor",
+   "summary": "Ermenistan'ın başkenti Erivan'ın havaalanındaki eski Sovyet terminali 15 yıldır boş duruyor. Şimdi Basel'in yıldız mimarları Herzog &amp; de Meuron ona yeni bir soluk getiriyor. Aynı zamanda ön Asya'daki bu havaalanının güçlü bir şekilde büyütülmesi planlanıyor.",
+   "takeaway": ""
+  },
+  "fd2c83d85ddc": {
+   "headline": "Ermenistan'daki havalimanı işte böyle görünecek",
+   "summary": "Yıldız mimarlar Herzog & de Meuron, tarihi Zvartnots Havalimanı'nın yeniden yapılandırılması yarışmasını kazandı. Projenin nihai olarak nasıl görünmesi gerektiği.",
+   "takeaway": ""
+  },
+  "08f7f18c36c1": {
+   "headline": "Eski Raiffeisen Şefi Pierin Vincenz'e yeni bir darbe daha",
+   "summary": "Pierin Vincenz ve sanık arkadaşları, taraflılık suçlamasıyla savcıları Raiffeisen davasından uzaklaştırmak istediler. Federal Mahkeme, başvurularını reddetti ve Zürih savcılığını eleştirdi.",
+   "takeaway": ""
+  },
+  "ae319d85b863": {
+   "headline": "Trump'ın Latin Amerikalı müttefikleri sadakatle yanında duruyor. Ancak Küba rejimi inat ediyor",
+   "summary": "Amerika'nın Küba'ya yönelik askeri harekatına gelen küresel eleştirilerin ardından, bölgedeki çok sayıda hükümet Amerikan başkanıyla dayanışma gösteriyor. Bu arada Havana ile umut edilen diyalog tıkandı.",
+   "takeaway": ""
+  },
+  "c62b43da0d98": {
+   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Rus saldırılarının ardından Kiev'in büyük bölümü elektriksiz kaldı +++ Trump: Putin'in barış istediğini hissediyorum",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler bir bakışta.",
+   "takeaway": ""
+  },
+  "dc868c9612c4": {
+   "headline": "Tatillerde kayak yapmak: \"Altı inişten sonra vazgeçtik\"",
+   "summary": "Davos'ta dolu otobüsler, Pizol'de uzun kuyruklar ve Savognin'de bekleyiş: Tatiller kayak severleri zorluyor. Editör ekibimizden beş kişi deneyimlerini aktarıyor.",
+   "takeaway": ""
+  },
+  "6060ce090a2b": {
+   "headline": "2026 aşırı hava olayları röportajı: \"Buzullarımız için büyük ölçüde çok geç, ancak bu cesareti kaybetmek için bir neden değil!\"",
+   "summary": "Sıcak hava dalgaları, rekor kuraklık, kaya düşmeleri, süper El Niño ve sırtını dönen bir kamuoyu. Buzul bilimci Matthias Huss, bir aşırılıklar yılından sonra umuda giden yolunu anlatıyor.",
+   "takeaway": ""
+  },
+  "11b4f7fdfa75": {
+   "headline": "Mar-a-Lago'da buluşma: Trump dostane devlet başkanlarını ağırlıyor ve Küba saldırısı için övgüler alıyor",
+   "summary": "ABD Başkanı, Küba'ya yönelik saldırısı nedeniyle uluslararası alanda çok sayıda eleştiri alıyor. Buna karşılık Arjantin Devlet Başkanı Javier Milei gibi sağcı müttefikler onu övgülere boğuyor.",
+   "takeaway": ""
+  },
+  "f19e10eec83f": {
+   "headline": "Aston Villa 2-0'lık üstünlüğün ardından Liverpool'a kaybetti ++ Musetti milyonluk turnuvayı kazandı",
+   "summary": "Swiss Life'taki watson Schweiz'den son mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "3582282f7634": {
+   "headline": "Otel, Noelden hemen önce tüm çalışanların işine son verdi",
+   "summary": "Tatillerden hemen önce SIS Group, Thun'daki Holiday Inn otelinin tüm personelini işten çıkardı. İşten çıkarmanın ardından ekip yılbaşı kutlamasını kendi cebinden ödedi.",
+   "takeaway": ""
+  },
+  "c02451759a04": {
+   "headline": "Olga (23) aranıyor: Hacker grubu İsviçre'ye de saldırdı",
+   "summary": "Federal Kriminal Polis Dairesi Olga Evstratova'yı arıyor. 23 yaşındaki kadının, İsviçre web sitelerine de saldıran Rusya yanlısı bir hacker grubuna üye olduğu iddia ediliyor.",
+   "takeaway": ""
+  },
+  "3ba9bca83a1f": {
+   "headline": "WEF'teki bu dağ evi neredeyse 100.000 franka mal oluyor",
+   "summary": "Dünya Ekonomik Forumu sırasında Davos'ta olağanüstü hal hakim. Rezervasyon sitelerinde, kimisi astronomik fiyatlarla olmak üzere sadece birkaç boş konaklama yeri kaldı.",
+   "takeaway": ""
+  },
+  "e1fdf5c899df": {
+   "headline": "Her bebek için 10.000 fr: \"İyi niyetli, sonuna kadar düşünülmemiş\"",
+   "summary": "Emeklilik yaşına kadar biriktirilmek üzere her yeni doğan bebek için 10.000 frank: Bu öneri şu sıralar tartışmalara yol açıyor. İki ekonomist iyi yönler görüyor ancak genel olarak temkinli yaklaşıyor.",
+   "takeaway": ""
+  },
+  "0878aa419f80": {
+   "headline": "\"Oldukça düzenli bir olay\": İsviçre için fırtına uyarısı",
+   "summary": "Yeni yıl fırtınalı başlayacak: Alçak basınç merkezi Eric, İsviçre'ye şiddetli rüzgarlar getiriyor. Zirvelerde kasırga şiddetinde rüzgarlar olası.",
+   "takeaway": ""
+  },
+  "8e6f6a486fb0": {
+   "headline": "A12'de şiddetli kaza: 10 yaşındaki kız çocuğu arabadan fırladı",
+   "summary": "Matran yakınlarındaki A12 otoyolunda bir araba çarpışmanın ardından birkaç kez takla attı. Bir baba ve 10 yaşındaki kızı yaralandı.",
+   "takeaway": ""
+  },
+  "4cd71dd1f80e": {
+   "headline": "DAX 2026: Yılın en büyük kazananları ve kaybedenleri",
+   "summary": "Çalkantılı bir borsa yılı sona eriyor. DAX değer kazanmayı başarırken, bireysel şirketlerin bilançoları farklılık gösteriyor. 2026'da kimler ikna etti, kimler hayal kırıklığı yarattı? Michelle Goddemeier kaleme aldı.",
+   "takeaway": ""
+  },
+  "3e8de3193777": {
+   "headline": "Uzman hekim randevuları tartışması: Sağlık sigortaları \"cezai ücretlere\" karşı",
+   "summary": "Uzman hekimden randevu almak isteyenlerin öncelikle aile hekiminden sevk alması gerekecek. Hekim temsilcilerine göre sevk belgesi olmaması durumunda bir ücret alınabilir. Sağlık sigortaları ve hasta temsilcileri bu duruma sıcak bakmıyor.",
+   "takeaway": ""
+  },
+  "748027909292": {
+   "headline": "Küba uzmanıyla röportaj: „ABD'de çevrimiçi süpermarketler var, buralardan Küba'daki akrabalar için domuz eti sipariş edilebiliyor“",
+   "summary": "Bert Hoffmann uzun yıllardır Küba üzerine araştırmalar yapıyor ve bir ay öncesine kadar oradaydı. Petrol, elektrik ve suyun ne kadar kıt olduğunu, insanların acil durumlarda nasıl çare bulduğunu ve hükümetin ekonomiyi gerçekte nasıl serbestleştirdiğini anlatıyor.",
+   "takeaway": ""
+  },
+  "fc65c4797a99": {
+   "headline": "İş dünyası bülteni: İşverenler başkanı Dulger'den Schwesig uyarısı",
+   "summary": "SpaceX bir ay uydu ağı için onay başvurusunda bulundu +++ Hacker Google'ın yapay zeka modellerine saldırıyor +++ Şirketler canlı blogundaki tüm gelişmeler",
+   "takeaway": ""
+  },
+  "dfc21a7b1550": {
+   "headline": "Siber olayın ardından: Hanseatic Bank müşterileri günlerdir hesaplarına erişemiyor",
+   "summary": "Çevrimiçi bankacılık yok, uygulama yok: Bir siber olayın ortaya çıkmasından önce müşteriler bakım çalışmalarıyla oyalatılıyor. Diğer bankalar da hacker saldırılarıyla mücadele ediyor.",
+   "takeaway": ""
+  },
+  "7447fba33def": {
+   "headline": "2027'de rekor: Bitkom Almanya'da 40 milyar euro yapay zeka yatırımı öngörüyor",
+   "summary": "Bitkom Başkanı Ralf Wintergerst, Alman ekonomisinin gelecek yıl Yapay Zekaya daha önce hiç olmadığı kadar çok para yatıracağını öngörüyor. Ve bunun neden acilen gerekli olduğunu açıklıyor.",
+   "takeaway": ""
+  },
+  "012eb06d6df3": {
+   "headline": "Hava durumu: DWD: 2026, 1881'den bu yana en sıcak 10 yıl arasında",
+   "summary": "Güneş ve sıcaklık 2026 yazına damgasını vurdu. Bunun tüm yıl bilançosu için sonuçları nelerdir?",
+   "takeaway": ""
+  },
+  "a80c8caa45b0": {
+   "headline": "Beslenme trendi: Anlamsız yüksek protein (high-protein) çılgınlığı",
+   "summary": "Pahalı etiket, düşük fayda: Giderek daha fazla gıda \"Yüksek Protein\" (High Protein) ibaresi taşıyor. Ticaret sektörü ve mandıralar bundan harika paralar kazanıyor. Tüketiciler her trendin peşinden eleştirmeden gitmemeli.",
+   "takeaway": ""
+  },
+  "74ab041a7fe6": {
+   "headline": "CANLI BÜLTEN - Havana'da ABD askeri saldırısı: Marco Rubio „Egemenlik istemiyoruz“ diyor +++ İsvişre ve Almanya'da Küba saldırısına karşı gösteriler",
+   "summary": "Amerikan ordusu pazartesi günü Havana limanındaki bir askeri tesise ve deniz tersanesine saldırdı. Canlı bültendeki en son gelişmeler.",
+   "takeaway": ""
+  },
+  "b5f8d485d756": {
+   "headline": "Bizon, vaşak ve turna kuşu geri dönüyor: Hayvanların büyük yok oluşuna karşı küçük başarılar",
+   "summary": "Dünyanın biyolojik çeşitliliği azalıyor, nadir bitki ve hayvan türlerini koruma planları çok yavaş ilerliyor. Ancak bunların işe yarayabileceğini gösteren görüntüler de var.",
+   "takeaway": ""
+  },
+  "f3b894c8b2d4": {
+   "headline": "Girişimci Krone: „Veraset vergisi Almanya'daki en adaletsiz vergi“",
+   "summary": "Bernard Krone, tarım teknolojisi ve ticari araçlar üreten bir aile şirketini yönetiyor. Orta ölçekli girişimcilere daha fazla odaklanılmasını arzu ediyor ve federal politika ile güvenlik duvarı hakkında konuşuyor.",
+   "takeaway": ""
+  },
+  "e0a7820ba44c": {
+   "headline": "Orta Doğu çatışması üzerine röportaj: Bay Bartov, İsrail'e yönelttiğiniz soykırım suçlamasını neye dayandırıyorsunuz?",
+   "summary": "Tanınmış İsrailli-Amerikalı tarihçi, Filistin sorununda İsrail'in zihniyet değiştirmesini talep ediyor. Ayrıca Trump'ın Gazze planı ve yeni İsrail hükümeti hakkında konuşuyor.",
+   "takeaway": ""
+  },
+  "898217d43b49": {
+   "headline": "Gülsha'nın köşe yazısı: Gerçekten seven insan kendi elmasına özen göstermelidir",
+   "summary": "Başlangıçta birbirimize tüm dikkatimizi veririz, sonrasında ise yenilik cazip gelir. Oysa sevgi daha fazla çeşitliliğe değil, daha fazla merak duygusuna ihtiyaç duyar.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-30T06:11:28Z",
+  "generatedAt": "2026-12-30T23:34:45Z",
   "items": {
-   "9003aaf40363": {
-    "headline": "Ola Källenius, Mercedes-Benz'deki kurumsal dönüşüm sürecini değerlendiriyor",
-    "why": "Endüstriyel yeniden yapılandırma, otonom sürüş ve küresel rekabet üzerindeki bu üst düzey yönetici perspektifi; Alman otomotiv sektörünü inceleyen geleceğin işletme ve ekonomi öğrencileri için değerli bir stratejik bağlam sunmaktadır.",
-    "action": "Önümüzdeki üniversite modüllerine yönelik giriş niteliğindeki vaka çalışmaları hazırlamak için geleneksel Alman üretim devlerinin karşı karşıya olduğu stratejik zorlukları inceleyin."
+   "25944d2e6319": {
+    "headline": "Personel Nakilleri Hakkında Yeni İş Mahkemesi Kararı",
+    "why": "Son dönemde verilen bir iş hukuku kararı, işverenlerin iş yerindeki anlaşmazlıkları çözmek için personeli başka bir yere nakledebileceğini açıklığa kavuşturmaktadır; bu durum Almanya'daki kurumsal organizasyon yönetimini ve gelecekteki iş ilişkilerini doğrudan etkilemektedir.",
+    "action": "Güncel Alman iş hukuku içtihatlarıyla uyumu sağlamak için iş yeri uyuşmazlıklarının çözümü ve nakil maddeleriyle ilgili dahili İK politikasını gözden geçirin."
    },
-   "a6567aab2940": {
-    "headline": "Ekonomist John Van Reenen, yapay zekayı Avrupa için bir büyüme motoru olarak vurguluyor",
-    "why": "Avrupa'lı firmaların yapay zekadan nasıl yararlandığını anlamak, çalışmayı planladığınız Almanya ve İsviçre iş piyasalarının gelecekteki verimliliğini ve rekabet dinamiklerini doğrudan etkiler.",
-    "action": "Avrupa'daki iş yeri verimliliği ve gelişen teknolojilerin benimsenmesi üzerine güncel ekonomik araştırmaları inceleyin."
+   "db1389d6b073": {
+    "headline": "Artan Yaşam Maliyetleri Ortasında Çalışma Saatlerinin Artırılması",
+    "why": "Artan yaşam maliyetleri, birçok yarı zamanlı çalışanı daha fazla çalışma saati talep etmeye yöneltmekte; bu durum, iş gücü kapasitesini yöneten işverenler için operasyonel zorluklar ve müzakere engelleri ortaya çıkarmaktadır.",
+    "action": "Çalışanların sözleşmeli çalışma saatlerini artırma yönündeki taleplerini verimli bir şekilde ele almak için esnek dahili süreçler ve değerlendirme metrikleri hazırlayın."
    },
-   "9a5d6625fba2": {
-    "headline": "Fransa'daki siyasi istikrarsızlık ortamında Euro, ABD doları karşısında pariteye doğru zayıflıyor",
-    "why": "Euro ile diğer büyük para birimleri arasındaki döviz dalgalanmaları; Almanya ve İsviçre'deki eğitimle ilgili yaşam masraflarını, öğrenim ücreti bütçelemesini ve bölgesel satın alma gücünü doğrudan etkiler.",
-    "action": "Euro bölgesi ve İsviçre'de eğitim almak için ön mali bütçenizi hazırlarken döviz kurlarını yakından takip edin."
+   "999c0d21268b": {
+    "headline": "Almanya'da Güneş Enerjisi Genişlemesi Rekor Seviyeye Ulaştı",
+    "why": "Almanya'nın kurulu güneş enerjisi kapasitesi yüzde 15 artarken, üretim 100 teravatsaatin üzerine çıktı ve bu durum iç enerji piyasasında hızlı yapısal değişikliklerin sinyalini verdi.",
+    "action": "Yenilenebilir enerji varlıklarına yönelik hızlanan geçişi ve değişen altyapı maliyetlerini kurumsal sürdürülebilirlik ve enerji tedarik stratejilerine dahil edin."
    },
-   "3b21b01b7f99": {
-    "headline": "Akademik yayıncılık tartışması, sosyal bilimlerdeki yapısal zorlukları gözler önüne seriyor",
-    "why": "Akademik yayın uygulamalarında ve araştırma metodolojilerinde yol almak, Almanca konuşulan üniversitelerdeki ekonomi ve işletme fakültelerindeki yüksek öğrenimin temel bir bileşenidir.",
-    "action": "Avrupa üniversite fakültelerindeki standart yayın normları ve araştırma yazımı beklentileri hakkında akademik danışmanınıza danışın."
+   "76cbe70f99f7": {
+    "headline": "Yeni Yılda Almanya'da Beklenen Enflasyon Artışı",
+    "why": "Avrupalı merkez bankacıları ve analistler, yılbaşında Almanya genelinde yenilenen enflasyon baskısı ve artan fiyatlar beklemekte olup, bu durum operasyonel bütçelemeyi ve tüketici satın alma gücünü doğrudan etkilemektedir.",
+    "action": "Alman pazarındaki yakın vadeli enflasyon artışlarını hesaba katmak için finansal tahminleri, fiyatlandırma modellerini ve operasyonel bütçeleri ayarlayın."
    }
   }
  }
