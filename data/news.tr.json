@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:11:56Z",
+ "generatedAt": "2026-12-30T14:13:32Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -8512,11 +8512,6 @@
    "summary": "Rusya Devlet Başkanı, Finlandiya Cumhurbaşkanı Alexander Stubb'ı bizzat aradı ve ordusunun bir hata yaptığını itiraf etti. Ancak olay bununla henüz aydınlığa kavuşmuş değil.",
    "takeaway": ""
   },
-  "1d7528becb43": {
-   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Zelenskiy Yeni Bir Büyük Rus Taarruzuna Karşı Uyarıyor +++ Zaporijya'da Ölü ve Yaralılar Var",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmelerin özeti.",
-   "takeaway": ""
-  },
   "a21b9117a046": {
    "headline": "Almanya'da Neler Oluyor: Ocak 2027'de Kaçırılmaması Gereken Dokuz Etkinlik",
    "summary": "Bir karnaval alayı ve deniz feneri ışık gösterisinden hentbol Dünya Kupası'na kadar, Almanya'da ocak ayını atlatmanıza yardımcı olacak dokuz harika etkinlik.",
@@ -8642,11 +8637,6 @@
    "summary": "En değerli 100 şirketin neredeyse üçte ikisinin merkezi ABD'de bulunuyor ve listedeki Avrupalı temsilciler azalıyor. Hangi Alman şirketleri hala rekabet edebilir durumda?",
    "takeaway": ""
   },
-  "20a271a66be7": {
-   "headline": "Gülsha'nın köşe yazısı: Aşk nedir? Bir yaklaşım denemesi",
-   "summary": "Başlangıçta birbirimize tüm dikkatimizi veririz, ilerleyen zamanlarda ise yenilik cazip gelir. Ancak aşkın daha fazla çeşitliliğe değil, daha fazla merak duygusuna ihtiyacı vardır.",
-   "takeaway": ""
-  },
   "10feb160ef6f": {
    "headline": "Hava trafiği incelendi: Uçuşlar rekor kırıyor, iklim umurda değil mi? Yeni veriler bunun hiç de öyle olmadığını gösteriyor",
    "summary": "Birçok kişinin dehşetine kapıldığı üzere uçuş utancı dönemi geride kalmış gibi görünüyor. Ancak bazı yerlerde hava trafiği çakılmış durumda.",
@@ -8682,11 +8672,6 @@
    "summary": "Ardiana, bir Panettone yerken somun vida keşfetti. Hamur işini kendisine kızkardeşi hediye etmişti. Şimdi diğer aileleri uyarmak istiyor.",
    "takeaway": ""
   },
-  "6ff9f931c2db": {
-   "headline": "Kunduz, vaşak ve turna kuşu geri dönüyor: Hayvanların büyük yok oluşuna karşı küçük başarılar",
-   "summary": "Dünyanın biyolojik çeşitliliği azalıyor, nadir bitki ve hayvan türlerini koruma planları çok yavaş ilerliyor. Ancak bunların işe yarayabileceğini gösteren görüntüler de var.",
-   "takeaway": ""
-  },
   "67e4359fd78e": {
    "headline": "Çalışma Bakanı Schweitzer kesintisiz erken emeklilikte ısrarcı",
    "summary": "\"CDU da bunu istiyordu\": Çalışma Bakanı Schweitzer, kesintisiz erken emekliliği büyük ölçüde sürdürmek istiyor. Birlik partilerine karşı uzlaşmaya açık olduğunu gösteren SPD'li siyasetçi, bunu kendi yasa tasarısı temelinde yapıyor.",
@@ -8720,11 +8705,6 @@
   "00d79e85dad7": {
    "headline": "IAB analizleri: 42 ay sonra her iki Ukraynalıdan biri düzenli bir işe sahip oldu",
    "summary": "Ukraynalılar, Alman işgücü piyasasına 2015 mültecilerine göre daha hızlı entegre oldu. Ancak birçoğu hâlâ potansiyelinin altında kalıyor ve geleceğe dair perspektif sorusu ortaya çıkıyor.",
-   "takeaway": ""
-  },
-  "d76f78b8740e": {
-   "headline": "EKONOMİ HABERLERİ - Hacker'lar Google'ın yapay zeka modellerinin yazılım kodlarını çaldı",
-   "summary": "Ekonomiden en son haberler.",
    "takeaway": ""
   },
   "d395b83331fa": {
@@ -8766,30 +8746,255 @@
    "headline": "Şirkete adanan bir yaşam: Bu üç kişi onlarca yıldır şirketlerine sadık kalıyor. Buna değiyor mu?",
    "summary": "İş değiştirmek kariyer için bir turbo olarak kabul edilir. Ancak bilim bu miti görelgecileştiriyor. Burada üç sadık ruh, sadakatin herhangi bir maaş artışından neden daha değerli olabileceğini anlatıyor.",
    "takeaway": ""
+  },
+  "25944d2e6319": {
+   "headline": "„Benim Kararım“ Köşesi: Çatışmalar nedeniyle görev yeri değişikliği mümkündür",
+   "summary": "Yeni bir iş hukuku kararı şunu gösteriyor: İşverenler, çalışanlar arasındaki anlaşmazlığı hafifletmek amacıyla çalışanların görev yerini değiştirebilir. Ancak bu içtihat aynı zamanda bazı riskler de barındırıyor.",
+   "takeaway": ""
+  },
+  "db1389d6b073": {
+   "headline": "Kariyer sorusu: Çalışma saatlerimi nasıl artırabilirim?",
+   "summary": "Artan yaşam maliyetleri veya bir yaşam evresinin sonu: Yarı zamanlı çalışan pek çok kişi çalışma saatlerini artırmak istiyor. Ancak işveren buna yanaşmıyor. Bunun yine de nasıl başarılabileceği.",
+   "takeaway": ""
+  },
+  "ceb6c85e1626": {
+   "headline": "Oldukça dayanıklı, çoğunlukla hâlâ yenilebilir ve glütensiz: Araştırmacılar yüzyıllık ekmekleri gün yüzüne çıkarıyor",
+   "summary": "Taze ekmeği gömüp yıllar veya onlarca yıl sonra yer miydiniz? Bir arkeolog ve ekibi, bu tür devasa bir somun buldu ve tadına baktı.",
+   "takeaway": ""
+  },
+  "ce76c22e17a6": {
+   "headline": "ABD'nin Küba'ya saldırısı: Trump'ın hedefi kobalt mı?",
+   "summary": "Yapay zeka kobalt metalini kullanıyor ve Küba'da bu madenden bolca var. Ancak bu durum bir saldırıyı açıklamaya yeter mi? Beş adımda bir iz sürme çalışması.",
+   "takeaway": ""
+  },
+  "ba781f666e14": {
+   "headline": "DWD hava durumu bilançosu: Sıcaklıklar ve rekorlar - 2026'da hava nasıl safradaydı",
+   "summary": "Bu yıl, Almanya'da 1881'den bu yana kaydedilen en sıcak on yıl arasında yer alıyor. Güneş de kendini özellikle sık gösterdi. Hava nerede özellikle sıcak oldu?",
+   "takeaway": ""
+  },
+  "179dfc623dd5": {
+   "headline": "Yeni tahmin: Dünya nüfusu 8,34 milyara yükseliyor",
+   "summary": "Yeni yılda dünya üzerinde yaklaşık 8,34 milyar insan yaşıyor. Ancak dünya nüfusunun artış hızı yavaşlıyor ve bu gelişme bölgeden bölgeye çok farklılık gösteriyor.",
+   "takeaway": ""
+  },
+  "772b6c594627": {
+   "headline": "İklim yılı bilançosu 2026: Küresel ısınmanın sonuçları giderek daha belirginleşiyor",
+   "summary": "Bir raporun ortaya koyduğuna göre, küresel ısınmanın sonuçları giderek daha net görülüyor. 1,5 derece eşiği fiilen aşılmış durumda. Artık hedefin CO₂ emisyonlarının hızlı bir şekilde azaltılması olması gerekiyor.",
+   "takeaway": ""
+  },
+  "a6157c59cb3a": {
+   "headline": "ABD: 2026'da uluslararası eğitimi şekillendiren olaylar",
+   "summary": "Trump yönetimi bu yıl uluslararası öğrenciler üzerindeki kısıtlamaları sıkılaştırmaya devam ederek öğrenci kalış süresine dört yıllık bir sınır getirilmesini sonuçlandırdı, 100.000 dolara varan OPT ücretleri önerdi ve yoğun vize sezonunda F-1 mülakatlarına kıyasla Dünya Kupası vize başvuru sahiplerine öncelik tanıdı. Sektör genelindeki belirsizliğe rağmen mahkeme kararları ve ara seçimler...",
+   "takeaway": ""
+  },
+  "8fe77b6681d8": {
+   "headline": "Bankalara siber saldırılar: Belçika ve Hollanda'daki bankalar çevrim içi erişimleri engelliyor",
+   "summary": "Siber saldırı tehlikesi nedeniyle Belçika ve Hollanda'daki bankalar güvenlik kontrolleri yapmak zorunda kalıyor. Tüketicilerin hesaplarına çevrim içi erişimi bulunmuyor.",
+   "takeaway": ""
+  },
+  "b7bf4154692f": {
+   "headline": "Isınma masrafları: „Bazıları işlerin şu anda ne kadar pahalı olduğunu ancak gelecek yıl fark edecek“",
+   "summary": "Enerji krizinin sona ermesine rağmen ısınma masrafları hiçbir zaman olmadığı kadar yüksek. Ekonomist Kathrin Kaestner, durumdan özellikle kimlerin etkilendiğini ve kimlerin davranışlarını değiştirmesi gerektiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "32b2774e45b7": {
+   "headline": "İsviçre'de doğum hizmetleri: İşleri kendi ellerine alıyorlar",
+   "summary": "Pek çok hastane doğum hizmetlerini azaltıyor. Reichenbach'ta ise artık vadinin ebeleri yönetimi devralıyor.",
+   "takeaway": ""
+  },
+  "3567e83eade4": {
+   "headline": "Uygun fiyatlı gayrimenkuller: „Aniden 30.000 euroya evlerle karşılaştım“",
+   "summary": "İki maaş var ama yine de ev sahibi olma şansı yok mu? Belki şehirlerde böyledir. Hala uygun fiyatlı gayrimenkullerin nerede bulunabileceği, oralarda yaşamın nasıl olduğu ve bunun ne gibi dezavantajları bulunduğu.",
+   "takeaway": ""
+  },
+  "ec253600f625": {
+   "headline": "Lunarlink: SpaceX, Ay için uydu interneti planlıyor",
+   "summary": "Amerikalı şirket SpaceX, Ay'a internet sağlamak üzere uzaya uydular göndermek istiyor. Lunarlink adı verilen ağın Starlink'e benzer şekilde çalışması planlanıyor.",
+   "takeaway": ""
+  },
+  "9003aaf40363": {
+   "headline": "Ola Källenius: Ola Källenius ile dönüşüm sürecinde liderlik nasıl yapılır?",
+   "summary": "Ola Källenius, Mercedes-Benz'i yeniden icat etmek zorunda. CEO, yayımlanan podcast'te otonom sürüşü, Çin'den gelen rekabeti ve marka DNA'sının bir parçası olarak Formula 1'i anlatıyor.",
+   "takeaway": ""
+  },
+  "76cbe70f99f7": {
+   "headline": "Yeni yılda enflasyon: Önce fiyatlar artıyor - peki sonra?",
+   "summary": "Avrupa'nın para politikası yapıcıları 2027 için yeni bir enflasyon dalgası bekliyor. Ancak bu analiz tartışmalı. Almanya'da ise fiyatların önce artacağı kesin olarak kabul ediliyor. Klaus-Rainer Jackisch'in haberi.",
+   "takeaway": ""
+  },
+  "e93a6c066b0c": {
+   "headline": "«Karlılık evet – ama çalışanların sırtından değil»",
+   "summary": "Ulusal GAV mi yoksa kanton asgari ücretleri mi? Oylama öncesinde okuyucu kitlesinde belirgin bir eğilim görülüyor. Karşıtlar ve savunucular argümanlar üzerinde kapışıyor.",
+   "takeaway": ""
+  },
+  "ad01aa90ca84": {
+   "headline": "Şirketler boş daireleri satış için nasıl sahneye koyuyor",
+   "summary": "Boş odalar genellikle alıcıları kararsız bırakıyor. Bu nedenle büyüyen bir sektör, gayrimenkulleri deneme amaçlı döşiyor ve böylece hayal gücüne destek oluyor.",
+   "takeaway": ""
+  },
+  "37a0f5dddb2f": {
+   "headline": "«Mutlak bir kabus – 90 dakika bekleme süresi»",
+   "summary": "Dolu otoparklar ve liftlerin önünde devasa kuyruklar: Salı günü İsviçre'deki kayak merkezleri dolup taştı. Hava bugün Çarşamba da iyi ve bu nedenle yoğunluğun bir kez daha büyük olması bekleniyor.",
+   "takeaway": ""
+  },
+  "e390808d7b55": {
+   "headline": "Özel emeklilik hesabı: Nüfusun yarısı için Riester alternatifi",
+   "summary": "Yasal emeklilik maaşı tek başına birçok insanın yaşlılıkta yaşam standartlarını korumasına yetmiyor. Yeni özel emeklilik hesabının, yaşlılık için ek birikim yapmayı kolaylaştırması amaçlanıyor. Peki bundan kim yararlanıyor ve bunu kim karşılayabilir?",
+   "takeaway": ""
+  },
+  "4e0a42050872": {
+   "headline": "Trump Küba'ya saldırıyor – ve Çin'e gücünün sınırlarını gösteriyor",
+   "summary": "Pekin, komünist devlete güneş enerjisi sistemleri ve pirinçle yardım ediyor. Washington'a göre Çin, adada dinleme istasyonları da işletiyor. Ancak bir uzmana göre ABD, Çin'i Küba'dan dışlayabilir.",
+   "takeaway": ""
+  },
+  "91b5b9acad9e": {
+   "headline": "AB, Macaristan'ın reformlarını milyarlarla ödüllendiriyor – ancak Magyar, hukuka aykırı sığınma politikasında ısrar ediyor",
+   "summary": "Brüksel, dondurulan AB fonlarından milyarlarca avroyu Macaristan için serbest bıraktı. Başbakan Magyar böylece en önemli seçim vaatlerinden birini yerine getirmiş oluyor. Ancak Orban'ın göç politikası için uygulanan günlük para cezasını kabullenmeye devam ediyor.",
+   "takeaway": ""
+  },
+  "21371e4a34ff": {
+   "headline": "Trump defalarca Tayvan'ın Çin'e ait olduğunu söylüyor – ABD bir rota değişikliğine mi gidiyor?",
+   "summary": "ABD onlarca yıldır Tayvan'ın kime ait olduğunu belirsiz bırakmıştı. Şimdi Başkan Trump Çin'in duruşuna yakınlaşıyor gibi görünüyor.",
+   "takeaway": ""
+  },
+  "4e53ab1f6762": {
+   "headline": "Valeri Zalujni, Ukrayna direniş ruhunun kişileşmiş haliydi. Şimdi Başkan Zelenski'ye meydan okuyor",
+   "summary": "Ukrayna ordusunun eski genel komutanı, yıllardır ülkenin en popüler kişilikleri arasında yer alıyor. Ukrayna'ya dönüşüyle siyasi hırslarının altını çiziyor.",
+   "takeaway": ""
+  },
+  "280614414876": {
+   "headline": "Yanmış toprak: İsrail'in Lübnan'daki işgal bölgesinde bir yolculuk",
+   "summary": "Güney Lübnan'da BM barış gücü Unifil hala İsraillilerin yanında devriye geziyor. Ancak mavi bereliler yakında neredeyse 50 yılın ardından çekilecek. Bu durum, İsrail ile İran yanlısı savaşçıların doğrudan karşı karşıya geldiği tek çatışma için ne anlama geliyor?",
+   "takeaway": ""
+  },
+  "f6f2c276adc4": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Büyük esir değişimi başlıyor +++ Ukrayna saldırısında en az on kişi öldü",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler derlemede.",
+   "takeaway": ""
+  },
+  "2880e78137b7": {
+   "headline": "Avrupa Birliği'nin dönüm noktası niteliğindeki ormansızlaşma yasası yürürlüğe girdi",
+   "summary": "Çevre aktivistleri tarafından büyük bir adım olarak nitelendirilen Avrupa Birliği'nin dönüm noktası niteliğindeki ormansızlaşma karşıtı yasası, yıll süren gecikmelerin ardından Çarşamba günü yürürlüğe girdi.",
+   "takeaway": ""
+  },
+  "a215403f3c21": {
+   "headline": "2027 yılında Almanya'daki öğrenciler için neler değişiyor?",
+   "summary": "Daha yüksek öğrenci yardımlarından daha pahalı ulaşım biletlerine ve mezunlar için daha katı maaş gereksinimlerine kadar, Almanya'daki öğrenciler 2027'de bir dizi değişiklik bekleyebilir. İşte bilmeniz gerekenler.",
+   "takeaway": ""
+  },
+  "481fb536bbd6": {
+   "headline": "Yabancı sakinler Almanya'da adreslerini ne zaman çevrim içi kaydettirebilecek?",
+   "summary": "2027'nin başından itibaren Almanya genelinde çevrim içi 'Anmeldung' (ikamet kaydı) hizmete girmesi planlanıyor - ancak bazı uluslararası sakinler bu hizmeti hemen kullanamayacak.",
+   "takeaway": ""
+  },
+  "801e94dc6159": {
+   "headline": "16 ayda 81 vize: Almanya'nın aile birleşimini dondurması pratikte ne anlama geliyor?",
+   "summary": "Temmuz 2025'ten bu yana Almanya, bazı mültecilerin yakın ailelerini yanlarına getirmesini büyük ölçüde durdurdu. Yeni rakamlar, kararın yurtdışında bekleyen aileler için ne anlama geldiğine dair bir fikir veriyor.",
+   "takeaway": ""
+  },
+  "e91eb80e7eab": {
+   "headline": "2027'de İsviçre kalkışlı hangi uçuşlar sizin için daha pahalıya mal olacak?",
+   "summary": "Çoğunlukla, ABD ile İran arasındaki devam eden çatışma ortasında yüksek kalmaya devam eden daha yüksek jet yakıtı fiyatları nedeniyle, aralarında İsviçre'nin en büyük havalimanından kalkış yapanlar da dahil olmak üzere birçok havayolu bilet fiyatlarını artırıyor.",
+   "takeaway": ""
+  },
+  "11f9ad1b80b3": {
+   "headline": "İsviçre hükümeti hangi acil durum malzemelerini stoklamanızı istiyor?",
+   "summary": "Diğer birçok ülke gibi İsviçre de kilit altyapısını sekteye uğratmayı veya tamamen felç etmeyi amaçlayan siber suçluların hedefi haline geldi. Hükümet, bunun gerçekleşmesi ihtimaline karşı halkı hazırlıklı olmaya çağırıyor.",
+   "takeaway": ""
+  },
+  "1234c97110ab": {
+   "headline": "İsviçreli siyasi partiden iki ulusal dili konuşanlar için vergi indirimi teklifi",
+   "summary": "İsviçre çok dilli bir ülkedir ancak birçok sakin yalnızca tek bir dil bilmektedir. Bir siyasi parti, ikinci bir ulusal dili konuşanlar için vergi teşvikleri önerdi.",
+   "takeaway": ""
+  },
+  "b86e63a4f383": {
+   "headline": "Bugün İsviçre'de: Çarşamba gününün en son haberlerinden bir derleme",
+   "summary": "Hükümet sahte faturalara karşı uyarıda bulundu; İsviçre'deki kayak merkezleri kayakçıları geri çeviriyor ve bu Çarşamba günkü derlememizde daha fazla haber.",
+   "takeaway": ""
+  },
+  "49f56a400683": {
+   "headline": "Raiffeisen-Affäre: Das Bundesgericht fällt ein wegweisendes Urteil im Fall Vincenz",
+   "summary": "Das oberste Gericht stützt die Staatsanwaltschaft, die Anklage gegen den ehemaligen Raiffeisen-Chef ist gültig. In 10 Tagen entscheidet sich nun, ob Pierin Vincenz und seine Helfer ins Gefängnis müssen.",
+   "takeaway": ""
+  },
+  "f8125448e112": {
+   "headline": "Angriff auf Google: Code von zwei Gemini-Modellen gestohlen: «Wie schlimm es wirklich ist, lässt sich noch nicht sagen»",
+   "summary": "Informatikprofessor Oliver Hirschi ordnet den Diebstahl ein. Er erklärt, was bisher über den Angriff bekannt ist und was Nutzende jetzt beachen sollten.",
+   "takeaway": ""
+  },
+  "3db9c7797882": {
+   "headline": "Binotto übernimmt beim FC Rapperswil-Jona +++ Elvedi trifft erstmals für Leeds",
+   "summary": "Recent engineering update from watson Schweiz in Life in Switzerland.",
+   "takeaway": ""
+  },
+  "d6f869f1258e": {
+   "headline": "Du oder ein Darts-Profi? An der WM landet tatsächlich ein Pfeil neben der Scheibe",
+   "summary": "Recent engineering update from watson Schweiz in Life in Switzerland.",
+   "takeaway": ""
+  },
+  "32a25a8b0440": {
+   "headline": "«Wie die Wilden»: Einkaufstouristen stürmen Lidl wegen Feuerwerk",
+   "summary": "Vor einem Lidl im deutschen Grenzort Lottstetten stehen Schweizer für Silvesterfeuerwerk Schlange. Ein Augenzeuge berichtet von chaotischen Szenen.",
+   "takeaway": ""
+  },
+  "916da2bd3acb": {
+   "headline": "Mischa läutet verirrten Snowboarder mit Glocke zurück auf Piste",
+   "summary": "Spezielle Orientierungshilfe auf der Skipiste: Am Chäserrugg SG hilft Skifahrer Mischa (45) einem verirrten Snowboarder mit einer Kuhglocke zurück auf die Piste.",
+   "takeaway": ""
+  },
+  "33efd257f9ab": {
+   "headline": "«Sind am Secklen» – Andrang im Bergrestaurant von Grindelwald BE",
+   "summary": "Der Ansturm auf das Skigebiet in Grindelwald ist riesig. 20 Minuten ist heute vor Ort und wagt sich trotz langer Schlangen und Wartezeiten auf die Piste.",
+   "takeaway": ""
+  },
+  "7d9c1714ac3c": {
+   "headline": "Spritpreis-Schock in Deutschland: Riesiger Andrang an Tankstellen",
+   "summary": "Die deutsche Regierung sorgt mit Gesetzesänderungen für deutlich höhere Spritpreise. Eine 50-Liter-Tankladung dürfte ab 2027 schlagartig um 13.50 Franken teurer werden.",
+   "takeaway": ""
+  },
+  "6f0671a5acbb": {
+   "headline": "«Ausgerechnet an Weihnachten musste ich den Rosenkranz abreissen»",
+   "summary": "In der Hoffnung auf Schutz hat A. G. aus dem Aargau einen Rosenkranz um seinen Rückspiegel gebunden. Doch ausgerechnet an Weihnachten musste er ihn wegen einer Polizeikontrolle abreissen.",
+   "takeaway": ""
+  },
+  "7b63f13fd054": {
+   "headline": "«Heisseste Frau des Jahrhunderts»: Heidi tanzt halbnackt im Pool",
+   "summary": "Kurz vor dem Jahreswechsel meldet sich Heidi Klum mit einem Tanzvideo aus dem Urlaub. Viel Stoff trägt das Model dabei nicht. Unter dem Clip reagieren auch bekannte Kolleginnen.",
+   "takeaway": ""
+  },
+  "8e8525845971": {
+   "headline": "Fallbericht aus der Medizin: Das ging ins Auge: Mann verletzt sich mit Sektkorken",
+   "summary": "Der Drahtkäfig war schon entfernt, da schoss der Sektkorken unerwartet los und traf den Mann, der sie in der Hand hielt, übel. Der Getroffene hat einen Rat.",
+   "takeaway": ""
+  },
+  "09ab2e815419": {
+   "headline": "Silvesterfeuerwerk: Dicke Luft zu Neujahr: Böllern sorgt für Feinstaub-Rekorde",
+   "summary": "Böller und Raketen treiben die Feinstaubwerte in der Silvesternacht auf den Jahresmaxima - mit gesundheitlichen Folgen. Wie schnell sich die Luft danach wieder bessert, hängt auch vom Wetter ab.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-29T23:30:55Z",
+  "generatedAt": "2026-12-30T06:11:28Z",
   "items": {
+   "9003aaf40363": {
+    "headline": "Ola Källenius, Mercedes-Benz'deki kurumsal dönüşüm sürecini değerlendiriyor",
+    "why": "Endüstriyel yeniden yapılandırma, otonom sürüş ve küresel rekabet üzerindeki bu üst düzey yönetici perspektifi; Alman otomotiv sektörünü inceleyen geleceğin işletme ve ekonomi öğrencileri için değerli bir stratejik bağlam sunmaktadır.",
+    "action": "Önümüzdeki üniversite modüllerine yönelik giriş niteliğindeki vaka çalışmaları hazırlamak için geleneksel Alman üretim devlerinin karşı karşıya olduğu stratejik zorlukları inceleyin."
+   },
+   "a6567aab2940": {
+    "headline": "Ekonomist John Van Reenen, yapay zekayı Avrupa için bir büyüme motoru olarak vurguluyor",
+    "why": "Avrupa'lı firmaların yapay zekadan nasıl yararlandığını anlamak, çalışmayı planladığınız Almanya ve İsviçre iş piyasalarının gelecekteki verimliliğini ve rekabet dinamiklerini doğrudan etkiler.",
+    "action": "Avrupa'daki iş yeri verimliliği ve gelişen teknolojilerin benimsenmesi üzerine güncel ekonomik araştırmaları inceleyin."
+   },
+   "9a5d6625fba2": {
+    "headline": "Fransa'daki siyasi istikrarsızlık ortamında Euro, ABD doları karşısında pariteye doğru zayıflıyor",
+    "why": "Euro ile diğer büyük para birimleri arasındaki döviz dalgalanmaları; Almanya ve İsviçre'deki eğitimle ilgili yaşam masraflarını, öğrenim ücreti bütçelemesini ve bölgesel satın alma gücünü doğrudan etkiler.",
+    "action": "Euro bölgesi ve İsviçre'de eğitim almak için ön mali bütçenizi hazırlarken döviz kurlarını yakından takip edin."
+   },
    "3b21b01b7f99": {
-    "headline": "Sosyal bilimlerde yayın pratikleri",
-    "why": "Akademik yayıncılık normları, Almanca konuşulan Avrupa'daki iktisat ve işletme fakültelerinde üniversite araştırma kültürünü ve doktora süreçlerini büyük ölçüde şekillendirmektedir.",
-    "action": "Alman üniversitelerinde akademik bir kariyer yolu izliyorsanız, fakültenin yayın beklentilerini erken aşamada gözden geçirin."
-   },
-   "9522d6ecb383": {
-    "headline": "Yapay zeka kanıtlarıyla boğuşan matematikçiler",
-    "why": "Gelişmiş yapay zeka araçları matematiksel problem çözme süreçlerini dönüştürmekte olup iktisat ve işletme derecelerinde öğretilen nicel yöntemleri doğrudan etkilemektedir.",
-    "action": "Temel matematik becerilerini güçlendirin ve otomatize kanıt teknolojilerine aşina olun."
-   },
-   "2047b09d5a08": {
-    "headline": "Avustralya uluslararası öğrenci düzenlemelerini sıkılaştırıyor",
-    "why": "Küresel öğrenci vizesi kısıtlamaları, uluslararası eğitim yolları planlanırken göç politikalarını anlamanın önemini vurgulamaktadır.",
-    "action": "Tüm Alman ve İsviçre öğrenci vizesi gerekliliklerinin ve finansal kanıt belgelerinin çok önceden hazırlandığından emin olun."
-   },
-   "00d79e85dad7": {
-    "headline": "Ukraynalı iş gücü piyasası entegrasyonu üzerine IAB analizi",
-    "why": "İstihdam Araştırmaları Enstitüsü'nün araştırması, Almanya'daki yabancı iş gücü piyasası entegrasyon dinamikleri hakkında hayati veriler sunmaktadır.",
-    "action": "Almanya'daki mezuniyet sonrası istihdam stratejinizi optimize etmek için yabancı mezunların iş gücü piyasasına giriş trendlerini analiz edin."
+    "headline": "Akademik yayıncılık tartışması, sosyal bilimlerdeki yapısal zorlukları gözler önüne seriyor",
+    "why": "Akademik yayın uygulamalarında ve araştırma metodolojilerinde yol almak, Almanca konuşulan üniversitelerdeki ekonomi ve işletme fakültelerindeki yüksek öğrenimin temel bir bileşenidir.",
+    "action": "Avrupa üniversite fakültelerindeki standart yayın normları ve araştırma yazımı beklentileri hakkında akademik danışmanınıza danışın."
    }
   }
  }
