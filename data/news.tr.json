@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T23:31:24Z",
+ "generatedAt": "2026-12-30T06:11:56Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -8032,11 +8032,6 @@
    "summary": "Başkan Yardımcısı J. D. Vance ve Hazine Bakanı Scott Bessent'in İran'a diğer şeylerin yanı sıra bir WhatsApp numarası gönderdiği iddia ediliyor. İslam Cumhuriyeti uzlaşmaz tutumunu koruyor ve yeni bir savaş turuna hazırlanıyor.",
    "takeaway": ""
   },
-  "4c65611f8550": {
-   "headline": "CANLI ANLATIM - Havana'da ABD askeri darbesi: BM Güvenlik Konseyi olağanüstü oturum düzenliyor +++ Trump saldırıları «tam bir başarı» olarak nitelendirdi",
-   "summary": "Amerikan ordusu Pazartesi günü Havana limanındaki bir askeri tesisi ve bir deniz tersanesini hedef aldı. Canlı anlatımda en son gelişmeler.",
-   "takeaway": ""
-  },
   "216a06353de6": {
    "headline": "Yabancı sakinlerin 2027 yılında Almanya'daki siyaset hakkında bilmesi gerekenler",
    "summary": "Gelecek yılın başlarında grevler hem işe gidiş gelişlerinizi hem de bankanızı etkileyebilir; ayrıca sakinler yeni bir başkan, beş eyalet seçimi ve AfD'nin yasaklanmasıyla ilgili bir tartışma bekleyebilir. Bilmeniz gereken tarihler burada.",
@@ -8650,6 +8645,126 @@
   "20a271a66be7": {
    "headline": "Gülsha'nın köşe yazısı: Aşk nedir? Bir yaklaşım denemesi",
    "summary": "Başlangıçta birbirimize tüm dikkatimizi veririz, ilerleyen zamanlarda ise yenilik cazip gelir. Ancak aşkın daha fazla çeşitliliğe değil, daha fazla merak duygusuna ihtiyacı vardır.",
+   "takeaway": ""
+  },
+  "10feb160ef6f": {
+   "headline": "Hava trafiği incelendi: Uçuşlar rekor kırıyor, iklim umurda değil mi? Yeni veriler bunun hiç de öyle olmadığını gösteriyor",
+   "summary": "Birçok kişinin dehşetine kapıldığı üzere uçuş utancı dönemi geride kalmış gibi görünüyor. Ancak bazı yerlerde hava trafiği çakılmış durumda.",
+   "takeaway": ""
+  },
+  "867c6c03d968": {
+   "headline": "Küba'ya saldırı: Marco Rubio'nun ne olacağı Küba'da belirlenecek",
+   "summary": "ABD'nin ada ülkesine saldırısı bir risk ve dışişleri bakanı için kişisel bir tehlike: Küba politikası başkanlık şansını artırabilir ya da yok edebilir.",
+   "takeaway": ""
+  },
+  "a9f995fae436": {
+   "headline": "Gaz ocakları, acil durum zulası, elektrik: İsviçreliler kriz için hazırlık yapıyor",
+   "summary": "Siber saldırılar ve dışarıdan gelen uyarılar şu sıralar birçok İsviçreliyi huzursuz ediyor. Satıcılar çok daha fazla acil durum zulası, gaz ocağı ve ilk yardım seti satıyor. Artık kimse \"prepper\"'lar ile alay etmiyor.",
+   "takeaway": ""
+  },
+  "aba8049be920": {
+   "headline": "GLP Lideri: \"Halk nükleer elektrik sipariş etmedi\" – ama yine de alıyor",
+   "summary": "Nükleer santral inşa yasağına ilişkin oylama hız kazanıyor. Şimdi nükleer karşıtları, halkın aslında nükleer elektrik sipariş etmediğini - ancak \"etiket hilesi\" nedeniyle bunu yine de aldığını söylüyor. Taraftarlar ise karşı çıkıyor: \"Kâğıt fiziği yenemez.\"",
+   "takeaway": ""
+  },
+  "0ee91ac2c001": {
+   "headline": "Turist hayatını kaybetti – Polis memuru onun köpeği için İtalyanca öğreniyor",
+   "summary": "İtalyan bir turistin ölümcül kazasının ardından Avustralyalı bir polis memuru kadının yaralı köpeğini sahiplendi. Onun için hatta İtalyanca kelimeler öğrendi.",
+   "takeaway": ""
+  },
+  "b462c70841fb": {
+   "headline": "Lara Gut-Behrami'nin çocuğu için büyük bir dileği var",
+   "summary": "Emekliliğin ardından hamilelik geliyor. Lara Gut-Behrami'ye kalırsa, bebeği de bir gün kayak tutkusu geliştirmeli.",
+   "takeaway": ""
+  },
+  "1a827cc15d6f": {
+   "headline": "Okuyucu Panettone'de bulduğu şeyin ardından diğer aileleri uyarıyor",
+   "summary": "Ardiana, bir Panettone yerken somun vida keşfetti. Hamur işini kendisine kızkardeşi hediye etmişti. Şimdi diğer aileleri uyarmak istiyor.",
+   "takeaway": ""
+  },
+  "6ff9f931c2db": {
+   "headline": "Kunduz, vaşak ve turna kuşu geri dönüyor: Hayvanların büyük yok oluşuna karşı küçük başarılar",
+   "summary": "Dünyanın biyolojik çeşitliliği azalıyor, nadir bitki ve hayvan türlerini koruma planları çok yavaş ilerliyor. Ancak bunların işe yarayabileceğini gösteren görüntüler de var.",
+   "takeaway": ""
+  },
+  "67e4359fd78e": {
+   "headline": "Çalışma Bakanı Schweitzer kesintisiz erken emeklilikte ısrarcı",
+   "summary": "\"CDU da bunu istiyordu\": Çalışma Bakanı Schweitzer, kesintisiz erken emekliliği büyük ölçüde sürdürmek istiyor. Birlik partilerine karşı uzlaşmaya açık olduğunu gösteren SPD'li siyasetçi, bunu kendi yasa tasarısı temelinde yapıyor.",
+   "takeaway": ""
+  },
+  "e204efc585a9": {
+   "headline": "Galeria mağazalar zinciri için iflas süreci 1 Ocak'ta başlıyor",
+   "summary": "İflas yöneticisi aslen Noel'den önce Galeria şubelerinin geleceği konusunda netlik istiyordu. Şimdi ocak ayı kararı getirecek. Yatırımcılardan gelen ilk devir teklifleri inceleniyor.",
+   "takeaway": ""
+  },
+  "f717b56b7613": {
+   "headline": "Planted'dan et ikamesi: \"Biftek ürünleri tavan yaptı\"",
+   "summary": "Eskiden yüz binlerce hektolitre biranın mayalandığı Bavyera'nın Memmingen kentinde bugün et ikame ürünleri üretiliyor. Kurucu ortak Pascal Bieri, özellikle bir büyüme motoru olduğunu söylüyor.",
+   "takeaway": ""
+  },
+  "1c922d2abad2": {
+   "headline": "Değerli hammadde: Amerikalıların Küba kobaltına olan ilgisi",
+   "summary": "Kobalt akıllı telefonlarda ve e-arabalarda bulunuyor, elde edilmesi ve rafine edilmesi zor. Bu metal aynı zamanda Küba ve Kongo topraklarında da yer alıyor - ve Amerika ne istediğini biliyor.",
+   "takeaway": ""
+  },
+  "6eb78c93b657": {
+   "headline": "İş Dünyası Panoraması: SpaceX bir ay uydu ağı için onay başvurusunda bulundu",
+   "summary": "Hacker Google'ın yapay zeka modellerine saldırdı +++ Engellenen Tesla kapı kollarıyla ilgili soruşturma genişletildi +++ Federal hükümet Hamburg televizyon kulesinin onarımı için para veriyor +++ Şirketler canlı blogundaki tüm haberler",
+   "takeaway": ""
+  },
+  "cf246b889b72": {
+   "headline": "Euro Nakit 25 yaşında: Euro vaadini tutmaya devam edecek mi?",
+   "summary": "Ortak para birimi krizlere rağmen kendini kanıtladı. Şimdi dijital euro, madeni ve kâğıt paraları tamamlayacak. İnsanların paralarına güvenmesi en önemli unsur olmaya devam ediyor.",
+   "takeaway": ""
+  },
+  "00d79e85dad7": {
+   "headline": "IAB analizleri: 42 ay sonra her iki Ukraynalıdan biri düzenli bir işe sahip oldu",
+   "summary": "Ukraynalılar, Alman işgücü piyasasına 2015 mültecilerine göre daha hızlı entegre oldu. Ancak birçoğu hâlâ potansiyelinin altında kalıyor ve geleceğe dair perspektif sorusu ortaya çıkıyor.",
+   "takeaway": ""
+  },
+  "d76f78b8740e": {
+   "headline": "EKONOMİ HABERLERİ - Hacker'lar Google'ın yapay zeka modellerinin yazılım kodlarını çaldı",
+   "summary": "Ekonomiden en son haberler.",
+   "takeaway": ""
+  },
+  "d395b83331fa": {
+   "headline": "İmar suçlularına cezasızlık: Giorgia Meloni milyonlarca yapıyı sonradan yasallaştırmak istiyor",
+   "summary": "İtalya hükümeti yıl sonuna yaklaşırken seçimler öncesindeki son bütçesini parlamentodan hızla geçiriyor. Özellikle imar affının yeniden çıkarılması öfkeye yol açıyor. Eleştirmenler hukuk devleti için felaket niteliğinde bir sinyal verileceği konusunda uyarıyor.",
+   "takeaway": ""
+  },
+  "5e111e6e1dcf": {
+   "headline": "Bankalara siber saldırılar: Yetkililer evde nakit para rezervi bulundurulmasını tavsiye ediyor",
+   "summary": "Avro Bölgesi bankacılık denetçileri zor günler için para kenara konulmasını tavsiye ediyor. Federal Ekonomik Ulusal Tedarik Dairesi de bunu yapıyor. Dijitalleşmenin riskleri nakit paranın geri dönüşünü sağlıyor.",
+   "takeaway": ""
+  },
+  "2aa614729b80": {
+   "headline": "ABD devi Johnson & Johnson kanser ilaçları pazarında liderliği ele geçirmek istiyor",
+   "summary": "Sağlık grubu, ilaç işinde sadece yedi yıl içinde cirosunu 60 milyar dolardan 100 milyar doların üzerine çıkarmayı hedefliyor. Bu durum, muhtemelen Roche ve Novartis'i açık ara geride bırakmasını sağlayacak.",
+   "takeaway": ""
+  },
+  "0a91586ff051": {
+   "headline": "Çikolata krallarının savaşında kim önde?",
+   "summary": "Süpermarketteki rekabet Lindt & Sprüngli'yi zorluyor. Öte yandan Läderach çikolatalarını çoğunlukla kendi mağazalarında satıyor ve bu yıl yüzde 14 daha fazla ciro bekliyor.",
+   "takeaway": ""
+  },
+  "163b3e156ba1": {
+   "headline": "Bern Havalimanı'nın şaşırtıcı geri dönüşü",
+   "summary": "Bölgesel havayolu şirketi Skywork'ün uçuşlarını durdurmasından sonra pek çoğu Bern Havalimanı'na neredeyse hiç şans vermemişti. Sekiz yıl sonra tablo çok farklı: Havayolları arzlarını artırıyor, yeni tatil destinasyonları ekleniyor. Ve küçük havalimanı yeniden kar ediyor. Blick bunun nedenlerini biliyor.",
+   "takeaway": ""
+  },
+  "b0d7bd390f6c": {
+   "headline": "Nvidia skandalı: Singapur bulut sağlayıcısı Megaspeed hakkında suç duyurusunda bulundu",
+   "summary": "Singapur, dünya çapında Megaspeed hakkında suç duyurusunda bulunan ilk ülke oldu. Merkezi Singapur'da bulunan şirket, Çin'e son teknoloji Nvidia çiplerinin kaçırılmasına yardım etmekle suçlanıyor. J. Johnston'ın haberi.",
+   "takeaway": ""
+  },
+  "37c763aac73b": {
+   "headline": "İtalya'nın bütçesi: Net bir görüntüsü olmayan bir yapboz",
+   "summary": "İtalya devlet bütçesini onayladı. Bütçe, net bir yönelimi olmayan parçalı bir yapıdan ibaret ve vergilerin en adaletsiz olanına karşı pek bir şey yapmıyor.",
+   "takeaway": ""
+  },
+  "358c37f14861": {
+   "headline": "Şirkete adanan bir yaşam: Bu üç kişi onlarca yıldır şirketlerine sadık kalıyor. Buna değiyor mu?",
+   "summary": "İş değiştirmek kariyer için bir turbo olarak kabul edilir. Ancak bilim bu miti görelgecileştiriyor. Burada üç sadık ruh, sadakatin herhangi bir maaş artışından neden daha değerli olabileceğini anlatıyor.",
    "takeaway": ""
   }
  },

@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-29T23:30:55Z",
+  "generatedAt": "2026-12-30T06:11:28Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "df767975eb65c33e",
+  "inputHash": "efff6f55106e7a88",
   "items": [
     {
+      "id": "9003aaf40363",
+      "headline": "Ola Källenius on navigating corporate transformation at Mercedes-Benz",
+      "why": "This executive perspective on industrial restructuring, autonomous driving, and global competition offers valuable strategic context for future business and economics students analyzing the German automotive sector.",
+      "action": "Review the strategic challenges facing traditional German manufacturing giants to prepare introductory case studies for upcoming university modules.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/ola-kaellenius-mercedes-benz-ceo-autonomes-fahren-formel-1",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "a6567aab2940",
+      "headline": "Economist John Van Reenen highlights AI as a growth driver for Europe",
+      "why": "Understanding how European firms leverage artificial intelligence directly impacts the future productivity and competitive dynamics of the German and Swiss labor markets where you plan to work.",
+      "action": "Familiarize yourself with current economic research on European workplace productivity and the adoption of emerging technologies.",
+      "category": "Swiss Economy",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/john-van-reenen-zu-ki-der-groesste-teil-der-wirkung-wird-von-deren-nutzung-abhaengen-das-koennen-europaeische-unternehmen-gut-ld.10102185",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "9a5d6625fba2",
+      "headline": "Euro weakens toward parity with the US dollar amid French political instability",
+      "why": "Currency fluctuations between the Euro and other major currencies directly affect study-related living costs, tuition fee budgeting, and regional purchasing power in Germany and Switzerland.",
+      "action": "Monitor currency exchange rates closely when drafting your preliminary financial budget for studying in the Eurozone and Switzerland.",
+      "category": "Swiss Economy",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/der-euro-ist-so-schwach-wie-seit-zwei-jahren-nicht-mehr-das-franzoesische-malaise-belastet-europas-waehrung-ld.10102768",
+      "cveId": null,
+      "isKev": false
+    },
+    {
       "id": "3b21b01b7f99",
-      "headline": "Publication practices in social sciences",
-      "why": "Academic publishing norms heavily shape university research culture and doctoral trajectories in economics and business faculties across German-speaking Europe.",
-      "action": "Review faculty publication expectations early if pursuing an academic career path in German universities.",
+      "headline": "Academic publishing debate highlights structural challenges in social sciences",
+      "why": "Navigating academic publication practices and research methodologies is a core component of higher education in economics and business faculties across German-speaking universities.",
+      "action": "Consult your academic advisor about standard publication norms and research writing expectations within European university faculties.",
       "category": "Study & Campus",
       "sourceName": "FAZ Karriere & Hochschule",
       "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/hoersaal/gefangen-im-detail-zur-laufenden-soziologie-debatte-accg-201795035.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "9522d6ecb383",
-      "headline": "Mathematicians grappling with AI proofs",
-      "why": "Advanced artificial intelligence tools are transforming mathematical problem-solving, directly impacting quantitative methods taught in economics and business degrees.",
-      "action": "Strengthen foundational mathematical skills and familiarize yourself with automated proof technologies.",
-      "category": "Research & Policy",
-      "sourceName": "NZZ Wissenschaft",
-      "sourceUrl": "https://www.nzz.ch/wissenschaft/das-grosse-aufraeumen-wie-mathematiker-versuchen-mit-der-flut-an-ki-beweisen-fertigzuwerden-ld.10094136",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "2047b09d5a08",
-      "headline": "Australia tightens international student regulations",
-      "why": "Global student visa restrictions highlight the importance of understanding immigration policies when planning international education pathways.",
-      "action": "Ensure all German and Swiss student visa requirements and financial proof documents are prepared well in advance.",
-      "category": "International Students",
-      "sourceName": "The PIE News",
-      "sourceUrl": "https://thepienews.com/the-year-in-review-the-stories-that-shaped-international-education-in-australia-in-2026/",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "00d79e85dad7",
-      "headline": "IAB analysis on Ukrainian labor market integration",
-      "why": "Research from the Institute for Employment Research offers vital data on foreign labor market integration dynamics in Germany.",
-      "action": "Analyze labor market entry trends for foreign graduates to optimize your post-degree employment strategy in Germany.",
-      "category": "Germany Economy",
-      "sourceName": "FAZ Wirtschaft",
-      "sourceUrl": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ukrainer-am-deutschen-arbeitsmarkt-jeder-zweite-hat-einen-festen-job-201812272.html",
       "cveId": null,
       "isKev": false
     }
