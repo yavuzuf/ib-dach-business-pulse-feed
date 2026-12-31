@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:26:06Z",
+ "generatedAt": "2026-12-31T23:30:49Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -9437,11 +9437,6 @@
    "summary": "Türkiye Rus silahları satın aldığı için Washington onu en modern Amerikan savaş uçağı programından çıkardı. Şimdi Ankara yıllardır süren bu anlaşmazlıkta geri adım attı. Ancak Türkiye, ABD'nin arzulanan F-35'lerine otomatik erişim elde edemeyecek.",
    "takeaway": ""
   },
-  "444ddb802395": {
-   "headline": "CANLI ANLATIM - Ukrayna'daki Savaş: Yeni ateşkes başladı +++ Ukrayna ve Rusya 350 esir takas etti",
-   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
-   "takeaway": ""
-  },
   "cccad74a54cf": {
    "headline": "'A fight for the soul of Germany': Yabancı sakinler 2027'nin ne getireceğini düşünüyor?",
    "summary": "2027'de Almanya'da yaşam nasıl olacak? Bu soruyu, politikadan iş dünyasına ve yaşam maliyetine kadar yeni yıla dair öngörülerini ve umutlarını paylaşan okuyucularımıza sorduk.",
@@ -9527,11 +9522,6 @@
    "summary": "Anthropic kendini yapay zeka sektörünün vicdanı gibi göstermeyi seviyor. Ancak geliştiriciler şimdi şirketin Claude uygulamasında gizli bir program buldu. Şirket açıklamalar yapmaya çalışıyor.",
    "takeaway": ""
   },
-  "20e418ab54a2": {
-   "headline": "Yılbaşı geçişi için büyük etkinlik: Zürih'te Yılbaşı havai fişek gösterisi: İlk kez kendi roketinizi satın alabilirsiniz",
-   "summary": "Her yıl Zürih Gölü havzasında İsviçre'nin en büyük yıl sonu partisi düzenleniyor. Hakkında bilmeniz gereken her şey.",
-   "takeaway": ""
-  },
   "67d9e6565f28": {
    "headline": "Zürih'te dışarı çıkmak: Havai fişek, Yılbaşı konseri ve sinema: Yıl değişimi etrafında yedi dışarı çıkma ipucu",
    "summary": "Göl havzasında yeni yıl kutlanıyor, Opera Binası'nda Julie Fuchs şarkı söylüyor ve Riffraff'ta Cinque Terre basılıyor. 31 Aralık - 6 Ocak tarihleri arasında bunlar gerçekleşiyor.",
@@ -9556,30 +9546,165 @@
    "headline": "LISTED: All the major travel changes in Germany in 2027",
    "summary": "From more international trains and a new fuel price cap to easier EV charging and the on-going delay of Europe's ETIAS, here's a roundup of all the major changes to travel and transport coming to Germany in 2027.",
    "takeaway": ""
+  },
+  "b0d940c195c6": {
+   "headline": "Drone Show Pilot Olmak: Jonas Kern Yılbaşı Fikrinin Nasıl Bir Şirkete Dönüştüğünü Anlatıyor",
+   "summary": "Jonas Kern, dronelarla ışık gösterileri programlıyor ve insanları hayrete düşürüyor. Burada, spontane bir yılbaşı fikrinin kendi şirketine nasıl dönüştüğünü anlatıyor.",
+   "takeaway": ""
+  },
+  "400ea2b7da31": {
+   "headline": "2026/2027 İş Hukuku: Serbest Çalışma ve Belirli Süreli Sözleşmeler Çalışanlar İçin Ne Anlama Geliyor",
+   "summary": "Yıllarca aynı işveren için serbest olarak çalışan biri, çalışan statüsünde olabilir. Ayrıca iş seyahatlerinde yolculuk süresi de çalışma süresinden sayılır. İş hukukundaki bu yenilikleri bilmenizde fayda var.",
+   "takeaway": ""
+  },
+  "4aeba7018463": {
+   "headline": "Yapay Zeka: Yapay Zeka Çağı Kime Ait?",
+   "summary": "Girişimci Klaus Kleinfeld, yapay zekanın insafına kalmak istemeyenlerin teknolojik devrimin boyutunu anlaması gerektiğini söylüyor. Ve harekete geçilmesi gerektiğini. Nasıl yapılacağına dair üç fikir.",
+   "takeaway": ""
+  },
+  "6f5fa429eb3d": {
+   "headline": "Gucci'nin Çatısı Altındaki Şirket: Kering Bir Yılda 150.000 Lüks Ürünü Imha Etti",
+   "summary": "Gucci grubunun başkanı, lüks ürünlere on binlerce euro harcayan müşterilerle alay etmişti. 2025 yılında milyonlarca değerinde bu tür ürünler imha edildi.",
+   "takeaway": ""
+  },
+  "2feba7bc5be8": {
+   "headline": "Dijitalleşme: 68 Yıl Analog. Ya Şimdi?",
+   "summary": "Dijitalleşme uzun süre analog hizmetleri tamamladı. Ancak giderek onların yerini alıyor. İnternet erişimi olmayan insanlar için bu durum ne anlama geliyor?",
+   "takeaway": ""
+  },
+  "561391b0845c": {
+   "headline": "Çinli Üreticiler Alman Otomobil Üreticilerini Baskı Altında Tutmaya Devam Ediyor",
+   "summary": "Alman otomobil üreticileri için iyi bir yıl olmadı. Yüksek maliyetler, düşen cirolar ve Çinli üreticilerin pazar payı kazanması durumu zorlaştırdı. Kendi yaptıkları hatalar krizi derinleştiriyor - 2030 yılına kadar daha fazla işten çıkarma tehlikesi var. Heidi Radvilas'ın haberi.",
+   "takeaway": ""
+  },
+  "9f36d60d1fbb": {
+   "headline": "Genel Bakış: 2027'de Neler Değişiyor",
+   "summary": "Erken emeklilik maaşı, daha yüksek primler, akaryakıt fiyatı tavanı: Gelecek yıl birçok yasa ve yönetmelik değişiyor. İşte genel bakışınız.",
+   "takeaway": ""
+  },
+  "12f7b674fbe6": {
+   "headline": "Uzun Kuyruklar: Akaryakıt İndirimi Benzin İstasyonlarında 'Kaos' ile Sona Erdi",
+   "summary": "Akaryakıt indiriminin sona ermesinden önce birçok benzin istasyonunda uzun kuyruklar oluştu. Gözlemciler müşterilerin 'tahammülsüz' olduğunu belirtiyor.",
+   "takeaway": ""
+  },
+  "9f9346b1487b": {
+   "headline": "Vergi Artışları: Orta Sınıfa Karşı Politika",
+   "summary": "Berlin'de gayrimenkul alıcılarının daha fazla ödemesi planlanırken, federal düzeyde gelir ve katma değer vergilerinin artırılması tartışılıyor. Bu her şeyden önce şu anlama geliyor: motivasyon kırıcı.",
+   "takeaway": ""
+  },
+  "fd4b16d46e46": {
+   "headline": "«Duygulanıp Ağlamak Zrunda Kaldık»",
+   "summary": "İki küçük çocuk, yorucu bir çalışma hayatı ve aynı anda iki büyük ödül: Lozanlı gastronomi rüya çifti Sarah Benahmed ve Franck Pelux için hareketli bir yıl geride kaldı. Söyleşide Benahmed şüpheleri, mutluluk gözyaşlarını ve aile ile kariyeri birleştirme sanatını anlatıyor.",
+   "takeaway": ""
+  },
+  "c95c8ea2ab7d": {
+   "headline": "Büyük Şirketler İçin Yakında Daha Katı Kurallar Geçerli Olacak",
+   "summary": "İsviçreli büyük şirketler karlarını genellikle milyarlarca franklık makyajlamalarla olduğundan iyi gösteriyor. Yatırımcılar için şirketlerin aslında ne kadar iyi durumda olduğu her zaman net olarak görülmüyor. 2027 yılından itibaren bu sayısal makyaj için daha katı kurallar yürürlüğe girecek.",
+   "takeaway": ""
+  },
+  "ffac097e52a4": {
+   "headline": "17 Metrekarelik 1 Odalı Daire Neredeyse 1400 Frank",
+   "summary": "Aylık 1380 Frank gibi yüksek bir fiyata sadece 17 metrekarelik yaşam alanı: Şu anda Zürih-Oerlikon'da kiralık olarak ilan verilen stüdyo dairenin fiyatı bu. Metrekare fiyatı yerel ortalamanın iki katından fazla.",
+   "takeaway": ""
+  },
+  "7b0e8ac7deb8": {
+   "headline": "Ziyaretçi Sınırları ve Rezervasyon Zorunluluğu – Dağ Demiryolları Bu Önlemlerle Kaosu Önleyebilir",
+   "summary": "İsviçre kayak merkezlerine olan rekor talep, iyi bir hazırlığa rağmen bazı dağ demiryollarını kapasite sınırlarına itti. Bir turizm uzmanı şimdi giriş kısıtlamaları ve rezervasyon zorunluluğunu gündeme getiriyor. İsviçre'nin baş teleferik yöneticisi ise bu fikre pek sıcak bakmıyor.",
+   "takeaway": ""
+  },
+  "79e31a419f91": {
+   "headline": "«Bize Gelin, Burada Birbirinizin Ayağına Basmazsınız»",
+   "summary": "Wasserauen-Ebenalp (AI) kayak merkezi Instagram'da boş pistlerin reklamını yapıyor. «Bize gelin, burada birbirinizin ayağına basmazsınız»",
+   "takeaway": ""
+  },
+  "cc67cd3e4a09": {
+   "headline": "Yine Neler Olmuştu Ama!",
+   "summary": "2027 yılına adım atmadan önce, 2026'nın neler sunduğuna bir kez daha bakıyoruz – kapımızın önünde, koca dünyada. Tamamen eksik ve tamamen taraflı bir yılın dökümü.",
+   "takeaway": ""
+  },
+  "026d22f3aeff": {
+   "headline": "Benjamin Netanyahu görevini bırakıyor, ancak dairesini bırakmıyor",
+   "summary": "Gadi Eisenkot, Likudlu siyasetçinin yerini alarak İsrail başbakanı oldu. Şimdi ise önünde yeni bir zorluk var. Onu taşınmaya ikna etmesi gerekiyor.",
+   "takeaway": ""
+  },
+  "7eadb9b523dd": {
+   "headline": "CANLI ANLATIM - Ukrayna'da Savaş: Kiev, ateşkesin binlerce kez ihlal edildiğini bildiriyor",
+   "summary": "Rusya, yaklaşık beş yıldır Ukrayna'ya karşı savaş yürütüyor. En önemli gelişmeler genel bakışta.",
+   "takeaway": ""
+  },
+  "83f75e9f034f": {
+   "headline": "2027 Hedefleri: Daha fazla spor, daha az akıllı telefon mu? Gerçekten uyabileceğiniz yeni yıl kararları nasıl alınır?",
+   "summary": "İsviçre nüfusunun çoğunluğu yeni yıl için hedefler belirliyor. Çoğu zaman bu işe yaramıyor. Psikolojiden alınan bu ipuçları sayesinde işe yarayabilir.",
+   "takeaway": ""
+  },
+  "33150053fc31": {
+   "headline": "Yıl sonu muhasebesi: Şimdi sıra hızı düşürmekte, kurallar koymakta, kontrolü yeniden ele almakta",
+   "summary": "İnsanlık, gezegensel kaynaklarını tüketiyor ve yapay zeka ile varoluşsal riskleri göze alıyor. Bu böyle devam edemez.",
+   "takeaway": ""
+  },
+  "accbeefaa1da": {
+   "headline": "U20-Nati grup aşamasını galibiyetle kapattı ++ Biatlon ası sezonu erken kapatmak zorunda",
+   "summary": "Life in Switzerland kapsamında watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "f139e3038343": {
+   "headline": "«Gerçekten kıskanıyorum»: İsviçre yurt dışında kutlanıyor",
+   "summary": "Bu yıl Yılbaşı gecesi bir kez daha gürültülü geçecek gibi görünse de, alınan havai fişek yasağı uluslararası alanda büyük bir coşku yaratıyor. Birçok kişi aynı yasağı kendi ülkesi için de istiyor.",
+   "takeaway": ""
+  },
+  "855e405e6b81": {
+   "headline": "Saat 1.27'de Crans-Montana'nın tüm kulüplerinde aynı şarkı çalıyor",
+   "summary": "Bir yıl önce Crans-Montana'daki «Le Constellation» barında bir yangın çıktı. 41 genç hayatını kaybetti, 115 kişi yaralandı. Birinci yıl dönümü, etkilenenler ve yakınları için büyük bir zorluk. 20 Minuten, Crans-Montana'da ve 1 Ocak'ta Grône'daki anma töreninde yerinde bulunuyor.",
+   "takeaway": ""
+  },
+  "fe25a91ec926": {
+   "headline": "130 Frank trüf mantarı farkı olan Cordon bleu – «Saygısızlık»",
+   "summary": "St. Moritz'deki bir dağ restoranı yaklaşık 55 Frank'a Cordon bleu servis ediyor – trüf mantarlı seçeneği ise tam 130 Frank daha pahalı. Bu durum tepkilere neden oluyor.",
+   "takeaway": ""
+  },
+  "c64986d0e794": {
+   "headline": "St. Moritz'in lüks oteline damgasını vurdu: Anikó Badrutt-Tamás hayatını kaybetti",
+   "summary": "Anikó Badrutt-Tamás'ın ölümüyle birlikte Badrutt’s Palace tamamen kurucu ailenin mülkiyetinden çıkmış olabilir. Çift, hisse çoğunluğunu zaten 2006 yılında dönemin otel müdürü Hans Wiedemann'a devretmişti.",
+   "takeaway": ""
+  },
+  "044b04c73bef": {
+   "headline": "Fırtına Eric bölgesel treni durdurdu – Yolcular raylar üzerinde yürüdü",
+   "summary": "Katener arızası nedeniyle Eveline, kızıyla birlikte Romont ve Bulle FR arasında trende mahsur kaldı. İtfaiye yolcuları tahliye etti.",
+   "takeaway": ""
+  },
+  "30732197ef09": {
+   "headline": "Zürih yeni yıla böyle giriyor: 3-2-1: Mutlu yıllar, Zürih!",
+   "summary": "Her yıl Zürih göl havzasında İsviçre'nin en büyük yıl sonu partisi düzenleniyor. Sahadan canlı haberimiz.",
+   "takeaway": ""
+  },
+  "3771720fb7ae": {
+   "headline": "Mutlu yıllar, İsviçre!",
+   "summary": "Yılbaşına geri sayım devam ediyor. Yılbaşı hazırlıklarından dünyanın dört bir yanındaki kutlamalara kadar: Burada gelişmelerden haberdar kalıyorsun.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-31T06:10:23Z",
+  "generatedAt": "2026-12-31T23:30:40Z",
   "items": {
-   "7347a447c2f6": {
-    "headline": "Zug Kantonu Vergi İndirimlerini Değerlendiriyor",
-    "why": "Kanton vergi politikaları, İsviçre'deki öğrenciler ve sakinler için genel yaşam maliyetini ve finansal planlamayı büyük ölçüde etkiler.",
-    "action": "Olası vergi düzenlemelerini yaşam maliyeti bütçenize dahil etmek için Zug'daki yaklaşan kanton oylaması sonuçlarını takip edin."
+   "561391b0845c": {
+    "headline": "Çinli Otomobil Üreticilerinden Alman Markalarına Baskı",
+    "why": "Alman otomobil üreticileri, yüksek maliyetler, düşen satışlar ve pazar payı kazanan Çinli rakiplerden gelen artan baskıyla karakterize edilen zorlu bir yıl geçirdi. Bu yapısal değişim, mezuniyet sonrası girmeyi planladığınız Alman kurumsal sektörünün gelecekteki istikrarını ve işe alım trendlerini doğrudan etkilemektedir.",
+    "action": "Geleneksel Alman üretim firmalarının Asyalı pazar oyuncularına karşı koymak için iş modellerini nasıl uyarladığını araştırın."
    },
-   "d512ab93df22": {
-    "headline": "İsviçre Posta Ücretleri Artışa Geçiyor",
-    "why": "Resmi postalar ve idari yazışmalar gibi günlük operasyonel giderlerdeki artışlar, İsviçre'deki temel yaşam maliyetlerini hafifçe yükseltmektedir.",
-    "action": "Yıllık öğrenci yaşam bütçenizi öngörürken çeşitli idari giderlerdeki küçük enflasyonist artışları hesaba katın."
+   "ffac097e52a4": {
+    "headline": "İsviçre Şehirlerinde Aşırı Kira Fiyatları",
+    "why": "İsviçre konut piyasası son derece kısıtlı kalmaya devam etmekte olup, Zürih gibi merkezlerdeki küçük stüdyo daireler metrekare başına aşırı fiyatlar talep etmektedir. Bu durum, İsviçre'de bir üniversite seçmeniz halinde müstakbel yaşam maliyetlerinizi ve aylık bütçelemenizi doğrudan etkiler.",
+    "action": "İsviçre'ye taşınmanızdan çok önce öğrenci konut kooperatiflerini ve çevre mahalleleri araştırmaya başlayın."
    },
-   "0fa9ac7c3480": {
-    "headline": "Almanya'da Erken Emeklilik İçin Daha Yüksek Cezalar",
-    "why": "Alman sosyal politikasındaki ve emeklilik yapılarındaki değişimler, ülkedeki uzun vadeli finansal planlamayı ve vergilendirmeyi etkileyen daha geniş ekonomik baskıları yansıtmaktadır.",
-    "action": "Uzun vadeli finansman modellerini gözden geçirin ve ailenizin eğitim fonunun Alman sosyal sistemlerindeki daha geniş makroekonomik değişimlerden etkilenmemesini sağlayın."
+   "6e926e9600f7": {
+    "headline": "Alman İş Gücü Piyasası Trendlerindeki Değişim",
+    "why": "Alman iş gücü piyasası 2026 yılı boyunca büyük değişimler yaşayarak belirli sektörlerde iş kayıplarına yol açarken diğerlerinde yeni fırsatlar yaratmıştır. Bu yapısal değişiklikleri anlamak, gelecekteki Almanca işletme çalışmalarınız sırasında yüksek büyüme gösteren endüstrileri hedeflemeniz açısından esastır.",
+    "action": "Hangi işletme ve ekonomi alanlarının mezun alımını artırdığını belirlemek için güncel sektöre özel istihbarat raporlarını analiz edin."
    },
-   "db1389d6b073": {
-    "headline": "Almanya'da Çalışma Saatlerinin Artışıyla Başa Çıkmak",
-    "why": "İstihdam düzenlemelerini ve çalışma saatlerini artırma dinamiklerini anlamak, eğitimlerinin yanında yarı zamanlı çalışmayı planlayan öğrenciler için esastır.",
-    "action": "Eğitiminizin bir kısmını yarı zamanlı istihdam yoluyla finanse etmeyi planlıyorsanız, çalışma saati ayarlamalarıyla ilgili Alman iş kanunları hakkında bilgi edinin."
+   "c95c8ea2ab7d": {
+    "headline": "İsviçre Şirketleri İçin Daha Katı Muhasebe Kuralları",
+    "why": "2027'den başlayarak, agresif kâr sunumunu frenlemek ve finansal şeffaflığı artırmak amacıyla büyük İsviçre şirketleri için daha katı raporlama yönetmelikleri geçerli olacaktır. Bu düzenleyici değişim, İsviçre'de kurumsal finans ve denetim üzerine odaklanan tüm gelecekteki Ekonomi veya İşletme öğrencileri için çok önemlidir.",
+    "action": "Şirket bilançolarının gelecekte nasıl değerlendirileceğini anlamak için yaklaşan İsviçre raporlama standardı uyarlamalarını inceleyin."
    }
   }
  }
