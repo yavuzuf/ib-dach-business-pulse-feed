@@ -1,49 +1,49 @@
 {
-  "generatedAt": "2026-12-30T23:34:45Z",
+  "generatedAt": "2026-12-31T06:10:23Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "5a47c163f2b77fbe",
+  "inputHash": "4c7a6806dbdcf211",
   "items": [
     {
-      "id": "25944d2e6319",
-      "headline": "New Labor Court Ruling on Employee Transfers",
-      "why": "A recent labor law ruling clarifies that employers can transfer staff to resolve workplace conflicts, which directly impacts corporate organizational management and future labor relations in Germany.",
-      "action": "Review internal HR policies regarding workplace dispute resolution and transfer clauses to ensure alignment with current German labor jurisprudence.",
-      "category": "Study & Campus",
-      "sourceName": "FAZ Karriere & Hochschule",
-      "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/versetzungen-wegen-konflikten-sind-moeglich-accg-201794969.html",
+      "id": "7347a447c2f6",
+      "headline": "Zug Canton Considers Tax Rebates",
+      "why": "Cantonal tax policies heavily influence the overall cost of living and financial planning for students and residents in Switzerland.",
+      "action": "Monitor upcoming cantonal voting outcomes in Zug to factor potential tax adjustments into your living cost budget.",
+      "category": "Life in Switzerland",
+      "sourceName": "Tages-Anzeiger",
+      "sourceUrl": "https://www.tagesanzeiger.ch/zug-volk-entscheidet-am-28-februar-ueber-steuerrabatt-779020058701",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "d512ab93df22",
+      "headline": "Swiss Postage Rates Set to Rise",
+      "why": "Increases in everyday operational expenses, such as official mail and administrative correspondence, slightly raise baseline living costs in Switzerland.",
+      "action": "Account for minor inflationary increases in miscellaneous administrative expenses when projecting your annual student living budget.",
+      "category": "Life in Switzerland",
+      "sourceName": "The Local Switzerland",
+      "sourceUrl": "https://www.thelocal.ch/20261231/today-in-switzerland-a-roundup-of-the-latest-news-on-thursday-270",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "0fa9ac7c3480",
+      "headline": "Higher Penalties for Early Retirement in Germany",
+      "why": "Shifts in German social policy and pension structures reflect broader economic pressures affecting long-term financial planning and taxation in the country.",
+      "action": "Review long-term financing models and ensure your family's educational fund is insulated from broader macroeconomic shifts in German social systems.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/geld/2026-12/abschlaege-vorzeitiger-renteneintritt-rente-2025-reform",
       "cveId": null,
       "isKev": false
     },
     {
       "id": "db1389d6b073",
-      "headline": "Navigating Working Hours Increases Amid Rising Living Costs",
-      "why": "Rising living costs drive many part-time employees to seek increased working hours, presenting operational challenges and negotiation hurdles for employers managing workforce capacity.",
-      "action": "Prepare flexible internal pathways and evaluation metrics to efficiently handle employee requests for increasing their contracted working hours.",
+      "headline": "Navigating Working Hour Increases in Germany",
+      "why": "Understanding employment regulations and the dynamics of increasing working hours is essential for students planning part-time work alongside their degrees.",
+      "action": "Familiarize yourself with German labor laws regarding working hour adjustments if you plan to finance part of your studies through part-time employment.",
       "category": "Study & Campus",
       "sourceName": "FAZ Karriere & Hochschule",
       "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/die-karrierefrage/nach-elternzeit-oder-reduzierung-wie-stocke-ich-arbeitszeit-wieder-auf-201798854.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "999c0d21268b",
-      "headline": "German Solar Energy Expansion Reaches Record High",
-      "why": "Germany's installed solar power capacity surged by 15 percent as generation exceeded 100 terawatt-hours, signaling rapid structural changes in the domestic energy market.",
-      "action": "Factor the accelerating transition toward renewable energy assets and shifting infrastructure costs into corporate sustainability and energy procurement strategies.",
-      "category": "Germany Economy",
-      "sourceName": "ZEIT Wirtschaft",
-      "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "76cbe70f99f7",
-      "headline": "Anticipated Inflation Surge in Germany for the New Year",
-      "why": "European central bankers and analysts expect renewed inflationary pressure and rising prices across Germany at the start of the year, directly influencing operational budgeting and consumer purchasing power.",
-      "action": "Adjust financial forecasts, pricing models, and operational budgets to account for near-term inflationary increases in the German market.",
-      "category": "Germany Economy",
-      "sourceName": "Tagesschau Wirtschaft",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
       "cveId": null,
       "isKev": false
     }

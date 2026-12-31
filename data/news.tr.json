@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:35:16Z",
+ "generatedAt": "2026-12-31T06:10:39Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -1565,11 +1565,6 @@
   "018cec859eac": {
    "headline": "Hischier, haftanın NHL oyuncusu seçildi +++ Franzoni Val Gardena'da yok",
    "summary": "Watson Schweiz'ın Life in Switzerland kategorisindeki son mühendislik güncellemesi.",
-   "takeaway": ""
-  },
-  "87255eed2edf": {
-   "headline": "Parlamentoda Kış Oturumu: Bundeshaus'taki en önemli tartışmalar",
-   "summary": "30 Kasım - 18 Aralık tarihleri arasında Ulusal Konsey ve Eyaletler Konseyi Bern'de toplanıyor. Gündemde birkaç hassas konu yer alıyor.",
    "takeaway": ""
   },
   "9d8b08a5d787": {
@@ -9222,11 +9217,6 @@
    "summary": "Pahalı etiket, düşük fayda: Giderek daha fazla gıda \"Yüksek Protein\" (High Protein) ibaresi taşıyor. Ticaret sektörü ve mandıralar bundan harika paralar kazanıyor. Tüketiciler her trendin peşinden eleştirmeden gitmemeli.",
    "takeaway": ""
   },
-  "74ab041a7fe6": {
-   "headline": "CANLI BÜLTEN - Havana'da ABD askeri saldırısı: Marco Rubio „Egemenlik istemiyoruz“ diyor +++ İsvişre ve Almanya'da Küba saldırısına karşı gösteriler",
-   "summary": "Amerikan ordusu pazartesi günü Havana limanındaki bir askeri tesise ve deniz tersanesine saldırdı. Canlı bültendeki en son gelişmeler.",
-   "takeaway": ""
-  },
   "b5f8d485d756": {
    "headline": "Bizon, vaşak ve turna kuşu geri dönüyor: Hayvanların büyük yok oluşuna karşı küçük başarılar",
    "summary": "Dünyanın biyolojik çeşitliliği azalıyor, nadir bitki ve hayvan türlerini koruma planları çok yavaş ilerliyor. Ancak bunların işe yarayabileceğini gösteren görüntüler de var.",
@@ -9246,30 +9236,160 @@
    "headline": "Gülsha'nın köşe yazısı: Gerçekten seven insan kendi elmasına özen göstermelidir",
    "summary": "Başlangıçta birbirimize tüm dikkatimizi veririz, sonrasında ise yenilik cazip gelir. Oysa sevgi daha fazla çeşitliliğe değil, daha fazla merak duygusuna ihtiyaç duyar.",
    "takeaway": ""
+  },
+  "0b1fed798a22": {
+   "headline": "Bira, şarap ve diğerleri: \"Kuru Ocak\" (Dry January) ortadan kalkabilir mi? Alkol tüketimi nasıl değişiyor",
+   "summary": "Bira satışları düşüyor, alkolsüz alternatifler popülerleşiyor ve giderek daha fazla insan tamamen alkolden uzak duruyor. Ancak bu eğilim iki farklı yönde ilerliyor.",
+   "takeaway": ""
+  },
+  "852e8983e2a6": {
+   "headline": "Araştırma sonucu: Yılbaşı kararları: Adından daha iyi",
+   "summary": "Spor yapmak, kilo vermek, daha sağlıklı beslenmek: Birçok insan yeni yıla büyük hedeflerle girer ve hayal kırıklığı içinde vazgeçer. Bir araştırmaya göre, bazı hususlara dikkat edildiğinde kararlar oldukça faydalıdır.",
+   "takeaway": ""
+  },
+  "70252943eb4c": {
+   "headline": "Yeni korona varyantı Perijove bu kışa hakim oluyor – şimdi de influenza ve korona virüslerinden oluşan büyük bir çift dalga kabarıyor",
+   "summary": "Atık sularda korona virüsleri en son üç yıl önce şimdiki kadar yüksek seviyelerde ölçüldü. Yeni varyant hakkında bilinenler.",
+   "takeaway": ""
+  },
+  "afee9779a44d": {
+   "headline": "Trump, Küba'yı yeni bir İran olarak görüyor: Peki Havana gerçekten Amerikan gemilerini vurmak istedi mi?",
+   "summary": "Washington, Küba'ya ait dronların Avrupa'ya giden tankerleri tehdit ettiğini belirtiyor. Uzmanlar bundan şüphe duyuyor. Ancak ABD, komünistlerin aklına bu hamleyle bir fikir sokmuş olabilir.",
+   "takeaway": ""
+  },
+  "534e6ad985cb": {
+   "headline": "Göklerde sevinç, yerin dibinde keder: On hisse senediyle 2026 yılı",
+   "summary": "Yapay zeka coşkusu ve tarihin en büyük halka arzları geride kalan borsa yılına damgasını vurdu. Aynı zamanda siyasi şoklar ve sürekli belirsizlik, bir zamanların gözde borsa hisselerinin çöküşüne neden oldu.",
+   "takeaway": ""
+  },
+  "e2fe1ad01042": {
+   "headline": "İçicilerin sayısı azalıyor. Tütün şirketlerinin bir şeyler bulması gerekiyor – yoksa ortadan kaybolacaklar",
+   "summary": "Dünya genelinde içilen sigara sayısı giderek azalıyor. Bu nedenle İngiliz sektör devi Imperial Brands bağımsızlığını kaybedebilir.",
+   "takeaway": ""
+  },
+  "f481a3578b86": {
+   "headline": "88 yaşındaki Klaus Schwab hesap soruyor ve WEF'in peşini bırakmıyor",
+   "summary": "Dünya Ekonomik Forumu'nun kurucusu, kendi bakış açısını ortaya koymak ve vakfın rotasını eleştirmek üzere NZZ'de ve X'te bir metin yayımladı. Vakfı yeniden doğru yola sokması için favorisi Christine Lagarde'a güveniyor.",
+   "takeaway": ""
+  },
+  "af2572a7707d": {
+   "headline": "Büyükbabasına Küba'yı özgürlüğe kavuşturacağını söylemişti. Marco Rubio bunun için neredeyse her şeyi feda etti. Kaçan Kübalıları bile",
+   "summary": "Amerikan dışişleri bakanı, Castro rejimine karşı mücadeleyi temel programı haline getirdi. Aile tarihi dünyayı değiştirebilir.",
+   "takeaway": ""
+  },
+  "0decefc5c1bf": {
+   "headline": "Manş Denizi'ndeki yasa dışı geçişler keskin bir düşüş gösteriyor",
+   "summary": "Büyük Britanya, Fransa'dan gelen düzensiz tekne göçünde son beş yılın en düşük seviyesini kaydediyor. Bu rahatlamanın arkasında Suriye'deki durumun yanı sıra AB dış sınırlarındaki daha sıkı kontroller de yer alıyor.",
+   "takeaway": ""
+  },
+  "3b46ea852e1b": {
+   "headline": "Miami'deki Little Havana'da Trump kutlanıyor: \"Haberleri duyduk ve hepimiz çok mutlu olduk\"",
+   "summary": "Sürgündeki Kübalılar, Amerikan saldırısını eleştirenlerin ne yaptıklarından haberleri olmadığını söylüyor. Bir gençten domuzlar körfezi çıkarmasının 91 yaşındaki gazisine kadar herkes tek bir şey istiyor: Askeri saldırıların devam etmesi.",
+   "takeaway": ""
+  },
+  "1d0842243a0f": {
+   "headline": "Savaşın gölgesindeki salgın: Rusya'nın HIV sorunu giderek büyüyor",
+   "summary": "Avrupa'da bağışıklık yetmezliği virüsünün Rusya'dan daha hızlı yayıldığı ve Aids nedeniyle insanların daha fazla öldüğü başka bir yer yok. Bunun son yıllardaki siyasi gelişmelerle büyük bir ilgisi var.",
+   "takeaway": ""
+  },
+  "2a808666c038": {
+   "headline": "Baltık Denizi ölüyor. Ve balıkçı Anders Jansson çaresizlik içinde bunu izlemek zorunda.",
+   "summary": "Baltık Denizi'ndeki morina ve ringa balığı stokları dramatik bir şekilde azaldı. Endüstriyel troller saatte 100 tona kadar balık avlarken, küçük balıkçı Anders Jansson hayatta kalma mücadelesi veriyor. Daha ne kadar süre?",
+   "takeaway": ""
+  },
+  "2ea37bbce2d2": {
+   "headline": "CANLI ANLATIM - ABD'nin Havana'daki askeri saldırısı: Kübalı muhalifin nerede olduğu bilinmiyor",
+   "summary": "Amerika ordusu Pazartesi günü Havana limanındaki bir askeri tesise ve deniz tersanesine saldırı düzenledi. Canlı anlatımda en son gelişmeler.",
+   "takeaway": ""
+  },
+  "2a36441b5e2a": {
+   "headline": "İsviçre, facia yangınının birinci yıl dönümüne hazırlanıyor",
+   "summary": "İsviçre'nin Crans-Montana kentinde meydana gelen ölümcül yılbaşı yangınından kurtulanlar birinci yıl dönümüne hazırlanırken, biri bunun taşınamayacak kadar ağır olabileceğini söylüyor, psikologlar ise destek ihtiyacı olanlar için gece boyunca hazır bulunuyor.",
+   "takeaway": ""
+  },
+  "d512ab93df22": {
+   "headline": "Bugün İsviçre'de: Perşembe gününün en son haberlerinden bir derleme",
+   "summary": "Eric Fırtınası İsviçre'nin birçok bölgesinde kasırga şiddetinde rüzgarlar estiriyor; sahteciliğe karşı teknoloji nedeniyle İsviçre posta pulları 2027'de daha pahalı hale gelecek; ve 2026'nın son günü olan Perşembe günkü derlememizde daha fazla haber.",
+   "takeaway": ""
+  },
+  "7347a447c2f6": {
+   "headline": "Sandıkta karar: Devletten para iadesi: Zug vergi devriminin eşiğinde",
+   "summary": "Yıllardır kantonlar harcadıklarından çok daha fazla para topluyor. Şimdi ise direniş baş gösterdi. Zug, gelecekte fazlalıkları vergi indirimi yoluyla iade etmek istiyor. Basel ve Zürih de bunu takip edebilir.",
+   "takeaway": ""
+  },
+  "4d68f0fbccb8": {
+   "headline": "Engellenen kaçış yolları, eksik yangın söndürücüler: Crans-Montana sonrasında İsviçre yangın polisleri denetimleri nasıl yoğunlaştırdı",
+   "summary": "Felaketten bir yıl sonra yangın güvenliğine odaklanma büyük ölçüde arttı. Ancak Valais'de hükümet, bugüne kadar tam olarak kaç mekanın denetlendiğini bilmiyor.",
+   "takeaway": ""
+  },
+  "84164d0ad5f1": {
+   "headline": "Huzurevinde geçen sıcak yazın ardından: Margrith Aschwanden sıcaklıkla nasıl başa çıktı ve oğlunun ölümünü nasıl kabullenmek zorunda kaldı",
+   "summary": "Neumarkt huzurevindeki sıcak yaz, 81 yaşındaki kadın için bu yıl başa çıkmak zorunda kaldığı tek şey değildi. Buna rağmen şöyle diyor: \"Durumum iyi.\"",
+   "takeaway": ""
+  },
+  "4c24a0a3efda": {
+   "headline": "İmdat, kıyafet kuralı!: «Alpine Casual» ve «Elegant Cocktail Attire» – insan buralarda ne giymeli?",
+   "summary": "Ev sahipleri bugünlerde konuklarının ne giymesi gerektiğini yine memnuniyetle şart koşuyor. Ancak eğlence ile stres arasındaki çizgi oldukça ince.",
+   "takeaway": ""
+  },
+  "ee58ed2c9330": {
+   "headline": "Tonlarca portakal, salata ve et: «Görüntü beni şoke ediyor»",
+   "summary": "Erlenbach'ta bir haber muhabiri bir süpermarketin arkasında hâlâ taze görünen yiyeceklerle dolu iki konteyner keşfetti. Muhtemelen konteynerlerin sahibi olan Denner, gıda israfına karşı aldığı önlemleri açıklıyor.",
+   "takeaway": ""
+  },
+  "0940b6fcc1b7": {
+   "headline": "Yabancı bir kişi Sylvia'ya 142 Frank değerinde sirk bileti hediye etti",
+   "summary": "Sylvia Salem (77) ve meslektaşı Noel'den kısa süre önce Conelli Sirki'nin çadırına baktıklarında, birden yabancı biri yanlarına yaklaşır ve kendilerine spontane bir şekilde iki bilet satın alır.",
+   "takeaway": ""
+  },
+  "cd29ac73ed48": {
+   "headline": "«Sadece birkaç Frank harcayanlar dönerciye gitsin»",
+   "summary": "Şarap yok, tatlı yok, bunun yerine ana yemek olarak başlangıç: Zürih'teki bir Akdeniz restoranının işletmecisi Vanessa, tatillerde eli sıkı misafirlere sinirleniyor.",
+   "takeaway": ""
+  },
+  "d7f952d4c99f": {
+   "headline": "Schumi ailesini sarsan kavga: Cora neden oğlunu evlatlıktan reddediyor",
+   "summary": "Cora Schumacher oğlu David'i evlatlıktan reddetmek istiyor. İkisi arasında acı bir aile krizi patlak verdi – özellikle de Cora ve eski eşi Ralf'in boşanmasından bu yana.",
+   "takeaway": ""
+  },
+  "8ae9c5537344": {
+   "headline": "Gelecek yılın en popüler seyahat rotaları bunlardır",
+   "summary": "2027 yılı için büyük seyahat rezervasyonunuzu şimdiden yaptınız mı? En son seyahat trendleri, İsviçrelilerin büyük bir keşif arzusunda olduğunu gösteriyor. Blick sektörün nabzını tuttu ve size en trend destinasyonları gösteriyor.",
+   "takeaway": ""
+  },
+  "cda43a1b79b4": {
+   "headline": "Yapay zeka filozofu ile söyleşi: „Birçok insan geleceğin çoktan yazılmış olduğunu varsayıyor“",
+   "summary": "Günümüzde birçok kişi yapay zekaya dayalı tahminlere güveniyor – Carissa Véliz bunun toksik bir kültür olduğunu söylüyor. Elon Musk'ın Delfi Kehanet Merkezi ile hangi benzerlikleri var ve veriler neden her zaman bir tahmini daha iyi hale getirmiyor.",
+   "takeaway": ""
+  },
+  "b3461efb1998": {
+   "headline": "Ane'nin yılın hit geçidi: 25'inciden 1'inciye: En sevdiğimiz 2026 şarkıları: Bir Alman içki şarkısı birinciliği ele geçiriyor",
+   "summary": "Bu yıl tasasız olmak için pek çok neden sunmuyor. En sevdiğimiz şarkı ise buna karşı çıkıyor – ve 2026'da bizi derinden etkileyen müzik seçkisinin başında yer alıyor.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2026-12-30T23:34:45Z",
+  "generatedAt": "2026-12-31T06:10:23Z",
   "items": {
-   "25944d2e6319": {
-    "headline": "Personel Nakilleri Hakkında Yeni İş Mahkemesi Kararı",
-    "why": "Son dönemde verilen bir iş hukuku kararı, işverenlerin iş yerindeki anlaşmazlıkları çözmek için personeli başka bir yere nakledebileceğini açıklığa kavuşturmaktadır; bu durum Almanya'daki kurumsal organizasyon yönetimini ve gelecekteki iş ilişkilerini doğrudan etkilemektedir.",
-    "action": "Güncel Alman iş hukuku içtihatlarıyla uyumu sağlamak için iş yeri uyuşmazlıklarının çözümü ve nakil maddeleriyle ilgili dahili İK politikasını gözden geçirin."
+   "7347a447c2f6": {
+    "headline": "Zug Kantonu Vergi İndirimlerini Değerlendiriyor",
+    "why": "Kanton vergi politikaları, İsviçre'deki öğrenciler ve sakinler için genel yaşam maliyetini ve finansal planlamayı büyük ölçüde etkiler.",
+    "action": "Olası vergi düzenlemelerini yaşam maliyeti bütçenize dahil etmek için Zug'daki yaklaşan kanton oylaması sonuçlarını takip edin."
+   },
+   "d512ab93df22": {
+    "headline": "İsviçre Posta Ücretleri Artışa Geçiyor",
+    "why": "Resmi postalar ve idari yazışmalar gibi günlük operasyonel giderlerdeki artışlar, İsviçre'deki temel yaşam maliyetlerini hafifçe yükseltmektedir.",
+    "action": "Yıllık öğrenci yaşam bütçenizi öngörürken çeşitli idari giderlerdeki küçük enflasyonist artışları hesaba katın."
+   },
+   "0fa9ac7c3480": {
+    "headline": "Almanya'da Erken Emeklilik İçin Daha Yüksek Cezalar",
+    "why": "Alman sosyal politikasındaki ve emeklilik yapılarındaki değişimler, ülkedeki uzun vadeli finansal planlamayı ve vergilendirmeyi etkileyen daha geniş ekonomik baskıları yansıtmaktadır.",
+    "action": "Uzun vadeli finansman modellerini gözden geçirin ve ailenizin eğitim fonunun Alman sosyal sistemlerindeki daha geniş makroekonomik değişimlerden etkilenmemesini sağlayın."
    },
    "db1389d6b073": {
-    "headline": "Artan Yaşam Maliyetleri Ortasında Çalışma Saatlerinin Artırılması",
-    "why": "Artan yaşam maliyetleri, birçok yarı zamanlı çalışanı daha fazla çalışma saati talep etmeye yöneltmekte; bu durum, iş gücü kapasitesini yöneten işverenler için operasyonel zorluklar ve müzakere engelleri ortaya çıkarmaktadır.",
-    "action": "Çalışanların sözleşmeli çalışma saatlerini artırma yönündeki taleplerini verimli bir şekilde ele almak için esnek dahili süreçler ve değerlendirme metrikleri hazırlayın."
-   },
-   "999c0d21268b": {
-    "headline": "Almanya'da Güneş Enerjisi Genişlemesi Rekor Seviyeye Ulaştı",
-    "why": "Almanya'nın kurulu güneş enerjisi kapasitesi yüzde 15 artarken, üretim 100 teravatsaatin üzerine çıktı ve bu durum iç enerji piyasasında hızlı yapısal değişikliklerin sinyalini verdi.",
-    "action": "Yenilenebilir enerji varlıklarına yönelik hızlanan geçişi ve değişen altyapı maliyetlerini kurumsal sürdürülebilirlik ve enerji tedarik stratejilerine dahil edin."
-   },
-   "76cbe70f99f7": {
-    "headline": "Yeni Yılda Almanya'da Beklenen Enflasyon Artışı",
-    "why": "Avrupalı merkez bankacıları ve analistler, yılbaşında Almanya genelinde yenilenen enflasyon baskısı ve artan fiyatlar beklemekte olup, bu durum operasyonel bütçelemeyi ve tüketici satın alma gücünü doğrudan etkilemektedir.",
-    "action": "Alman pazarındaki yakın vadeli enflasyon artışlarını hesaba katmak için finansal tahminleri, fiyatlandırma modellerini ve operasyonel bütçeleri ayarlayın."
+    "headline": "Almanya'da Çalışma Saatlerinin Artışıyla Başa Çıkmak",
+    "why": "İstihdam düzenlemelerini ve çalışma saatlerini artırma dinamiklerini anlamak, eğitimlerinin yanında yarı zamanlı çalışmayı planlayan öğrenciler için esastır.",
+    "action": "Eğitiminizin bir kısmını yarı zamanlı istihdam yoluyla finanse etmeyi planlıyorsanız, çalışma saati ayarlamalarıyla ilgili Alman iş kanunları hakkında bilgi edinin."
    }
   }
  }
