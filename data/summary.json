@@ -1,35 +1,13 @@
 {
-  "generatedAt": "2026-12-31T23:30:40Z",
+  "generatedAt": "2027-01-01T06:45:39Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "31af6f53e135551a",
+  "inputHash": "40384fd5e04b0849",
   "items": [
     {
-      "id": "561391b0845c",
-      "headline": "Chinese Automakers Pressure German Brands",
-      "why": "German automakers faced a difficult year marked by high costs, falling sales, and mounting pressure from Chinese competitors gaining market share. This structural shift directly impacts the future stability and hiring trends of the German corporate sector that you plan to enter post-graduation.",
-      "action": "Research how traditional German manufacturing firms are adapting their business models to counter Asian market entrants.",
-      "category": "Germany Economy",
-      "sourceName": "Tagesschau Wirtschaft",
-      "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-      "cveId": null,
-      "isKev": false
-    },
-    {
-      "id": "ffac097e52a4",
-      "headline": "Extreme Rental Prices in Swiss Cities",
-      "why": "The Swiss housing market remains severely constrained, with small studio apartments in hubs like Zurich commanding extreme prices per square metre. This directly affects your prospective living costs and monthly budgeting if you choose a university in Switzerland.",
-      "action": "Begin exploring student housing cooperatives and peripheral neighborhoods well in advance of your relocation to Switzerland.",
-      "category": "Swiss Economy",
-      "sourceName": "Blick Wirtschaft",
-      "sourceUrl": "https://www.blick.ch/wirtschaft/miet-irrsinn-zuercher-1-zimmer-wohnung-kostet-1380-franken/8bs5rwg",
-      "cveId": null,
-      "isKev": false
-    },
-    {
       "id": "6e926e9600f7",
-      "headline": "Shift in German Labor Market Trends",
-      "why": "The German labor market experienced major shifts throughout 2026, resulting in job losses in certain sectors while generating new opportunities in others. Understanding these structural changes is essential for targeting high-growth industries during your future German-language business studies.",
-      "action": "Analyze current sector-specific employment reports to identify which business and economic fields are expanding their graduate intake.",
+      "headline": "Shifts in the German Labor Market",
+      "why": "Significant shifts in the German labor market occurred in 2026, altering job availability across various sectors and affecting graduate employment prospects in economics and business.",
+      "action": "Research high-demand employment sectors in Germany to align your business studies and specialization choices with future labor market needs.",
       "category": "Germany Economy",
       "sourceName": "ZEIT Wirtschaft",
       "sourceUrl": "https://www.zeit.de/wirtschaft/2026-12/trend-arbeitsmarkt-handwerk-ruestungsindustrie-autoindustrie-teilzeit",
@@ -37,13 +15,35 @@
       "isKev": false
     },
     {
-      "id": "c95c8ea2ab7d",
-      "headline": "Stricter Accounting Rules for Swiss Corporations",
-      "why": "Starting in 2027, stricter reporting regulations will apply to large Swiss corporations to curb aggressive profit presentation and improve financial transparency. This regulatory shift is crucial knowledge for any upcoming Economics or Business student focusing on corporate finance and auditing in Switzerland.",
-      "action": "Review the upcoming Swiss reporting standard adjustments to understand how corporate balance sheets will be evaluated moving forward.",
+      "id": "cca90889c267",
+      "headline": "New State-Backed Investment Depots in Germany",
+      "why": "The German state has introduced new financial incentives for equity and capital market savings, impacting personal finance dynamics and general economic conditions in the country.",
+      "action": "Review how new national savings and investment policies might affect your personal budgeting and cost-of-living planning while studying in Germany.",
+      "category": "Germany Economy",
+      "sourceName": "ZEIT Wirtschaft",
+      "sourceUrl": "https://www.zeit.de/geld/2026-12/altersvorsorgedepot-boerse-foerderung-2027",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "561391b0845c",
+      "headline": "Pressure on German Automakers and Corporate Trends",
+      "why": "German automotive companies face high costs, falling revenues, and increased pressure from international competitors, signaling broader turbulence in core German industries that hire business graduates.",
+      "action": "Analyze corporate strategy adjustments in traditional German industries to understand employer expectations for upcoming business graduates.",
+      "category": "Germany Economy",
+      "sourceName": "Tagesschau Wirtschaft",
+      "sourceUrl": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+      "cveId": null,
+      "isKev": false
+    },
+    {
+      "id": "6dff584be157",
+      "headline": "EU Entry System and Swiss Travel Delays",
+      "why": "New digital EU border controls are causing long travel delays, prompting Switzerland to consider special exemptions during peak traffic times that may affect cross-border student transit.",
+      "action": "Factor potential travel delays caused by digital border controls into your timeline when planning relocations or cross-border travel between Switzerland and Germany.",
       "category": "Swiss Economy",
-      "sourceName": "Blick Wirtschaft",
-      "sourceUrl": "https://www.blick.ch/wirtschaft/ubs-und-co-neue-regeln-fuer-geschoente-geschaeftszahlen/xmb6gpw",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/europas-reisebranche-warnt-vor-langen-wartezeiten-wegen-des-neuen-eu-einreisesystems-ld.10105135",
       "cveId": null,
       "isKev": false
     }
