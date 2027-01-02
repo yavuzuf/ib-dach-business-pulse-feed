@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T19:47:52Z",
+  "generatedAt": "2027-01-02T06:00:11Z",
   "model": "gemini-3.5-flash-lite",
-  "inputHash": "b94e4bc09db4ede8",
+  "inputHash": "998589847e344405",
   "items": [
     {
       "id": "c0370ee24bb4",
-      "headline": "German Minimum Wage Rises to 14.60 Euros",
-      "why": "The statutory minimum wage in Germany has increased to 14.60 euros per hour, which directly impacts student budgeting, part-time job earnings (Werkstudentenjobs), and the cost of living structures for students entering the German market.",
-      "action": "Calculate your expected monthly student budget using the new 14.60 euro hourly wage baseline to determine how many part-time hours you will need to work.",
+      "headline": "Mindestlohn in Deutschland auf 14,60 Euro gestiegen",
+      "why": "The increase in Germany's minimum wage directly impacts student budgeting, part-time earnings, and the cost of living calculations required for student visa financial proof (Sperrkonto).",
+      "action": "Review your estimated monthly student living expenses and adjust your financial planning for studying in Germany accordingly.",
       "category": "Germany Economy",
       "sourceName": "Tagesschau Wirtschaft",
       "sourceUrl": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
@@ -15,10 +15,21 @@
       "isKev": false
     },
     {
+      "id": "ccd949470e62",
+      "headline": "Neue Ansätze gegen den Wohnungsmangel in deutschen und Schweizer Großstädten",
+      "why": "Persistent housing shortages and high rental costs in major university cities across Germany and Switzerland directly impact student accommodation security.",
+      "action": "Begin researching student housing options and applying for university dormitories several months before your intended semester start.",
+      "category": "Swiss Economy",
+      "sourceName": "NZZ Wirtschaft",
+      "sourceUrl": "https://www.nzz.ch/wirtschaft/fertige-waende-statt-stein-auf-stein-ist-das-die-loesung-fuer-den-wohnungsmangel-in-den-grossstaedten-ld.10079886",
+      "cveId": null,
+      "isKev": false
+    },
+    {
       "id": "6dff584be157",
-      "headline": "Europe Warns of Long Wait Times Due to New EU Entry System",
-      "why": "Digital border controls are causing hours of delays at European airports, with Switzerland considering exemptions for peak congestion times, which affects international student travel logistics when moving to the region.",
-      "action": "Factor potential digital border control delays and new EU entry procedures into your travel planning when moving to Switzerland or Germany for your studies.",
+      "headline": "Europas Reisebranche warnt vor langen Wartezeiten wegen des neuen EU-Einreisesystems",
+      "why": "New digital EU border controls can cause significant transit delays, which affects international student travel planning when moving to Switzerland or Germany.",
+      "action": "Build extra travel time into your schedule when crossing borders for university enrollment or initial arrival.",
       "category": "Swiss Economy",
       "sourceName": "NZZ Wirtschaft",
       "sourceUrl": "https://www.nzz.ch/wirtschaft/europas-reisebranche-warnt-vor-langen-wartezeiten-wegen-des-neuen-eu-einreisesystems-ld.10105135",
@@ -26,21 +37,10 @@
       "isKev": false
     },
     {
-      "id": "2c389b66853a",
-      "headline": "EU Ban on Russian LNG Imports Comes into Effect",
-      "why": "The European Union has officially ended imports of Russian liquefied natural gas, further reshaping European energy markets and potentially influencing overall utility costs and inflation rates that impact student housing expenses.",
-      "action": "Monitor upcoming student housing utility fee adjustments and budgeting forecasts to account for potential energy-driven inflation in Germany and Switzerland.",
-      "category": "Life in Germany",
-      "sourceName": "The Local Germany",
-      "sourceUrl": "https://www.thelocal.de/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
-      "cveId": null,
-      "isKev": false
-    },
-    {
       "id": "39a689a1930f",
-      "headline": "Demand for More Depth and Less Banality in the Workplace",
-      "why": "Working professionals and graduates are increasingly seeking deeper, more substantive workplace relationships amid fast-paced transformations, which highlights shifting cultural expectations in German-speaking corporate environments.",
-      "action": "Focus your networking efforts on building substantive professional connections and deep academic engagement rather than superficial resume-padding.",
+      "headline": "Diskussion über mehr Tiefgang und weniger Oberflächlichkeit in der modernen Arbeitswelt",
+      "why": "Shifting professional expectations and workplace culture trends in German-speaking markets influence graduate career planning and networking strategies.",
+      "action": "Focus on building deep professional competencies and meaningful mentorship connections during your undergraduate studies.",
       "category": "Study & Campus",
       "sourceName": "FAZ Karriere & Hochschule",
       "sourceUrl": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/zwingen-uns-ki-soziale-medien-und-dauerstress-zur-oberflaechlichkeit-was-dagegen-helfen-kann-accg-201776957.html",

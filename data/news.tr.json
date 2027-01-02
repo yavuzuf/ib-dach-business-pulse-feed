@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:48:05Z",
+ "generatedAt": "2027-01-02T06:00:19Z",
  "model": "gemini-3.5-flash-lite",
  "items": {
   "bed5cbb88657": {
@@ -645,21 +645,6 @@
   "faecb496d296": {
    "headline": "Boris Vujčić: Euro bölgesi ve ECB için yapay zeka fırsatı",
    "summary": "Avrupa ve Piyasalar kategorisinde ECB Basın'dan son mühendislik güncellemesi.",
-   "takeaway": ""
-  },
-  "43a141f696b7": {
-   "headline": "Emeklilik: Yüz binlerce kişi erken emekli oluyor ve çalışmaya devam ediyor",
-   "summary": "Erken emekli olup yine de çalışmaya devam etmek, her geçen gün daha fazla insanın tercih ettiği bir yol. Koalisyon şimdi kesintisiz erken emekliliği kısıtlamak istiyor. Bazıları için ocak ayında bazı şeyler değişiyor.",
-   "takeaway": ""
-  },
-  "7a9aa54386f9": {
-   "headline": "Boris Vujčić: Belirsiz bir dünyada etkili makroihtiyati politika",
-   "summary": "Avrupa ve Piyasalar'daki ECB Press'ten son mühendislik güncellemesi.",
-   "takeaway": ""
-  },
-  "53464b033fb0": {
-   "headline": "Ford, Opel, VW: Fabrika kapandığında bölgelere ne kalıyor",
-   "summary": "Ford, Köln'deki üretimini neredeyse 100 yıl sonra sonlandırıyor. Otomobil üreticisi bantları durdurduğunda bir bölgeye ne olur? Yanıtlar, eski Opel tesisi Bochum'da ve \"VW şehri\" Zwickau'da bulunabilir.",
    "takeaway": ""
   },
   "83b3848970c0": {
@@ -9941,30 +9926,105 @@
    "headline": "Uyanıyorum, o halde varım: Bilinç her gece kapanıyor. Aslında neden?",
    "summary": "Derin uykudayken hiçbir şeyin farkına varmayız, duyularımız körelir, kafamız kapanır. Bilincimiz her gün mola verir. Bu durum araştırmacıları kafaya takmaya sevk ederken aynı zamanda bir gerçeği de gözler önüne seriyor.",
    "takeaway": ""
+  },
+  "1bb171d64257": {
+   "headline": "Polio'nun Kökü Kazılıyor mü? Polio'nun Kökünü Kazımak Neden Zor?",
+   "summary": "Pakistan ve Afganistan'da vahşi tip çocuk felci virüsü dolaşmaya devam ediyor. Aşı kampanyaları çocuklara eksiksiz ulaşmaya çalışıyor. İyimserliğe rağmen durumun neden zorluklarla dolu olduğu hakkında.",
+   "takeaway": ""
+  },
+  "ccd949470e62": {
+   "headline": "Taş Üstüne Taş Koymak Yerine Hazır Duvarlar: Büyükşehirlerdeki Konut Krizi İçin Çözüm Bu mu?",
+   "summary": "İsviçre ve Almanya'da binlerce konut eksik, yeni binalar yavaş inşa ediliyor ve pahalı. Leipzig'deki bir proje işlerin nasıl farklı yürüyebileceğini gösteriyor. Bir model olarak uygun mu?",
+   "takeaway": ""
+  },
+  "e8b471e2b045": {
+   "headline": "ABD ve İsrail İran'a Karşı Yeni Bir Saldırı Dalgası Başlattı – Açık Savaş Yeniden Patlak Veriyor",
+   "summary": "Cumartesi gecesi ABD, İran'daki birçok şehre hava saldırıları düzenledi. İsrail, İran'ın dini lideri Mojtaba Khamenei'yi ortadan kaldırmak için yeniden girişimde bulundu. \"Hakikat İttifakı Operasyonu\"nun birkaç gün sürmesi bekleniyor.",
+   "takeaway": ""
+  },
+  "439f7202c894": {
+   "headline": "CANLI ANLATIM - İran Savaşı: Tahran ABD Müttefiklerine ve İsrail'e Ateş Açtı +++ ABD «Süper Bomba» Kullanıyor +++ Trump İran'ın En Yüksek Liderinin Ölümünü Olası Görüyor",
+   "summary": "Saldırıları, karşı saldırıları ve uluslararası tepkiler: İran'daki savaş Orta Doğu'daki durumu değiştiriyor. En son gelişmeler canlı anlatımda.",
+   "takeaway": ""
+  },
+  "55ccd787a25a": {
+   "headline": "İran'a Karşı Savaş: Trump İran'a Yeniden Saldırıyor - Şimdi Görevden Alma (İmpeachment) Çağrıları Yükseliyor",
+   "summary": "Kongredeki güç dengeleri değişmeden hemen önce ABD Başkanı yeni bir askeri saldırı emri verdi. Demokratlar başkanı durdurmaya kararlı.",
+   "takeaway": ""
+  },
+  "f0563269c70e": {
+   "headline": "Zürih Bahnhofstrasse'de «Büyük Çaplı» Polis Operasyonu",
+   "summary": "Cumartesi sabahının erken saatlerinde Bahnhofstrasse civarında kısıtlamalar yaşanıyor. Bir polis operasyonu devam ediyor. Sebebi henüz bilinmiyor.",
+   "takeaway": ""
+  },
+  "cc81d48da1fe": {
+   "headline": "Lara 336 Red Aldı: «Zihinsel Bir Çöküntü Yaşadım»",
+   "summary": "İş arama süreci Lara'yı (26) sınırlarına kadar zorladı. Eğitimli bir medyatik (Mediamatikerin) olarak bir iş için hatta yurt dışına bile göç edebilirdi. Bir Linkedin gönderisi sayesinde Lara artık beş iş teklifi arasından seçim yapabiliyor.",
+   "takeaway": ""
+  },
+  "758269527483": {
+   "headline": "«Üç Hafta Sonra Yangın Güvenliğine Olan İlgi Bitti»",
+   "summary": "Crans-Montana'daki yangın felaketinden sonra herkes yangın güvenliği hakkında konuşmak istedi. Bundan geriye ne kaldı? Yedi kanton ve bir itfaiyeciye sorduk.",
+   "takeaway": ""
+  },
+  "b339541e4100": {
+   "headline": "«Kamerun'daki Annemiz İçin Bir Kreş Hayal Ediyoruz»",
+   "summary": "Sascha Britschgi bir yıl içinde Serie A'da adını duyurdu ve milli takım oyuncusu seviyesine yükseldi. 20 Minuten onu ve kardeşini ziyaret etti.",
+   "takeaway": ""
+  },
+  "d6b34c7e0af3": {
+   "headline": "Tuvaletlerini Milyonlar Kullanıyor",
+   "summary": "Halka açık tuvaletleriyle Andreas Wanner (43) Asya pazarını feth ediyor. Schaffhausenli, ailesiyle birlikte Bangkok'ta yaşıyor. Başarısız planlar, Tayland'daki sabır sınavları ve memlekette bisiklet turu yapma özlemi üzerine bir söyleşi.",
+   "takeaway": ""
+  },
+  "25b2f1d8d6db": {
+   "headline": "Spora Hissiz misiniz?: Bu Tüzüklerle İçinizdeki Tembelliği Alt Edin",
+   "summary": "En iyi niyetlerimize rağmen kendimizi bir türlü toparlayamadığımız o günleri hepimiz biliriz. Spor masası, yine de başarılı olmanızı sağlayacak 30 ipucu derledi – belki.",
+   "takeaway": ""
+  },
+  "18b8ef3e5db5": {
+   "headline": "İyi Bir Başlangıç İçin İpuçları: Bir Dakika Koşun, Bir Dakika Yürüyün: Jokinge Böyle Başlanır",
+   "summary": "Nefes nefese kalmadan koşmak sadece yeni başlayanlar için şiddetle tavsiye edilir. Bir doktor ve bir koşu antrenörü, düşük nabız bölgesinde koşu yaparken nelere dikkat edilmesi gerektiğini açıklıyor.",
+   "takeaway": ""
+  },
+  "8d779e2a3e3c": {
+   "headline": "Okafor Leeds'in Galibiyetinde Gol Attı +++ Josi ve Niederreiter'den Asistler",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "19fe77e8cc9a": {
+   "headline": "Selke Bundesliga'ya Döndü +++ Lugano'lu Zanotti Muhtemelen İtalya'ya Transfer Oluyor",
+   "summary": "İsviçre'deki Yaşam kategorisinde watson Schweiz'den güncel mühendislik güncellemesi.",
+   "takeaway": ""
+  },
+  "64cb4582adac": {
+   "headline": "«Şoktayım»: Topluluk Eric Fırtınasını Böyle Yaşıyor",
+   "summary": "Eric Fırtınası, 150 km/saate varan rüzgarlarla İsviçre'yi kasıp kavuruyor. Haber avcıları devrilen ağaçları, etrafta uçuşan trampetleri (traningleri) ve inanılmaz şanslarını bildiriyorlar.",
+   "takeaway": ""
   }
  },
  "summary": {
-  "generatedAt": "2027-01-01T19:47:52Z",
+  "generatedAt": "2027-01-02T06:00:11Z",
   "items": {
    "c0370ee24bb4": {
-    "headline": "Almanya'da Asgari Ücret 14.60 Euro'ya Yükseldi",
-    "why": "Almanya'daki yasal asgari ücret saatlik 14.60 euroya yükselmiştir; bu durum öğrenci bütçelerini, yarı zamanlı iş kazançlarını (Werkstudentenjobs) ve Alman piyasasına giren öğrencilerin yaşam maliyeti yapısını doğrudan etkilemektedir.",
-    "action": "Yarı zamanlı olarak kaç saat çalışmanız gerekeceğini belirlemek için yeni saatlik 14.60 euro asgari ücret tabanını kullanarak beklenen aylık öğrenci bütçenizi hesaplayın."
+    "headline": "Almanya'da asgari ücret 14,60 Euro'ya yükseldi",
+    "why": "Almanya'daki asgari ücret artışı, öğrenci bütçelerini, yarı zamanlı kazançları ve öğrenci vizesi finansal kanıtı (Sperrkonto) için gereken geçim masrafı hesaplamalarını doğrudan etkilemektedir.",
+    "action": "Tahmini aylık öğrenci geçim giderlerinizi gözden geçirin ve Almanya'da eğitim alırken finansal planlamanızı buna göre ayarlayın."
+   },
+   "ccd949470e62": {
+    "headline": "Almanya ve İsviçre'deki büyük şehirlerde konut kıtlığına karşı yeni yaklaşımlar",
+    "why": "Almanya ve İsviçre'deki büyük üniversite şehirlerinde kalıcı konut kıtlığı ve yüksek kira maliyetleri, öğrencilerin barınma güvenliğini doğrudan etkilemektedir.",
+    "action": "Planladığınız sömestr başlangıcından birkaç ay önce öğrenci konaklama seçeneklerini araştırmaya ve üniversite yurtlarına başvurmaya başlayın."
    },
    "6dff584be157": {
-    "headline": "Avrupa'dan Yeni AB Giriş Sistemi Nedeniyle Uzun Bekleme Süreleri Uyarısı",
-    "why": "Dijital sınır kontrolleri Avrupa havalimanlarında saatlerce gecikmelere neden olmakta, İsviçre ise yoğunluk zamanları için muafiyetleri değerlendirmektedir; bu durum bölgeye taşınırken uluslararası öğrencilerin seyahat lojistiğini etkilemektedir.",
-    "action": "İsviçre veya Almanya'ya öğreniminiz için taşınırken potansiyel dijital sınır kontrolü gecikmelerini ve yeni AB giriş prosedürlerini seyahat planlamanıza dahil edin."
-   },
-   "2c389b66853a": {
-    "headline": "Rus LNG İthalatına Yönelik AB Yasağı Yürürlüğe Girdi",
-    "why": "Avrupa Birliği, Rus sıvılaştırılmış doğalgazı ithalatını resmi olarak sonlandırmış, Avrupa enerji piyasalarını yeniden şekillendirmiş ve öğrenci konut masraflarını etkileyen genel kamu hizmeti maliyetleri ile enflasyon oranlarını potansiyel olarak etkilemiştir.",
-    "action": "Almanya ve İsviçre'deki enerji kaynaklı potansiyel enflasyonu hesaba katmak için yaklaşan öğrenci konutu kamu hizmeti ücreti ayarlamalarını ve bütçe tahminlerini takip edin."
+    "headline": "Avrupa seyahat sektörü, yeni AB giriş sistemi nedeniyle uzun bekleme sürelerine karşı uyardı",
+    "why": "Yeni dijital AB sınır kontrolleri, İsviçre veya Almanya'ya taşınırken uluslararası öğrencilerin seyahat planlamasını etkileyebilecek önemli transit gecikmelere neden olabilir.",
+    "action": "Üniversite kaydı veya ilk varış için sınırları geçerken programınıza ekstra seyahat süresi ekleyin."
    },
    "39a689a1930f": {
-    "headline": "İş Yerinde Daha Fazla Derinlik ve Daha Az Sıradanlık Talebi",
-    "why": "Çalışan profesyoneller ve mezunlar, hızlı tempolu dönüşümlerin ortasında daha derin, daha anlamlı iş yeri ilişkileri arayışını artırmaktadır; bu durum Almanca konuşulan kurumsal ortamlardaki değişen kültürel beklentileri öne çıkarmaktadır.",
-    "action": "Ağ kurma çabalarınızı yüzeysel özgeçmiş doldurma çabaları yerine anlamlı profesyonel bağlantılar kurmaya ve derin akademik katılıma odaklayın."
+    "headline": "Modern iş dünyasında daha fazla derinlik ve daha az yüzeysellik üzerine tartışmalar",
+    "why": "Almanca konuşulan pazarlardaki değişen profesyonel beklentiler ve iş yeri kültürü trendleri, mezunların kariyer planlamasını ve ağ kurma stratejilerini etkilemektedir.",
+    "action": "Lisans eğitiminiz sırasında derinlemesine mesleki yetkinlikler ve anlamlı mentorluk bağlantıları kurmaya odaklanın."
    }
   }
  }
